@@ -6,6 +6,16 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "2f9933d6-1d6e-fc80-89ee-0e2cf6c201b3",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -84,7 +94,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -97,7 +107,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -108,7 +118,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -120,7 +130,7 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -131,10 +141,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "b02502fc-7939-54dc-bd47-ce0da855ff08",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 14.8,
 				name = "[MT] BW/NF (20)",
 				timeRange = true,
@@ -188,7 +199,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -199,10 +210,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "f9aaef7a-7320-5b1c-9e25-5e357bde2f9a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 14.8,
 				name = "[MT] Rampart (20)",
@@ -258,7 +270,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -269,10 +281,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "16c3844e-0d6b-7604-8bf0-a6b9316b10a6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 14.8,
 				name = "[MT] Damnation (40)",
 				timeRange = true,
@@ -327,7 +340,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -338,10 +351,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "217c44f9-4432-cd56-be2b-d7d5a9b90ff8",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 14.8,
 				name = "[MT] ToB (HP Upscale)",
@@ -402,7 +416,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -414,7 +428,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -425,10 +439,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "b8b5912c-2546-993c-afa2-66d69214e057",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 14.8,
 				name = "[MT] Equilibrium (Regen)",
 				timeRange = true,
@@ -450,6 +465,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 14.8,
 				name = "_________________",
 				timelineIndex = 2,
@@ -501,7 +517,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -512,10 +528,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "e0a1cdfe-518b-cee3-b730-9c9b9cb18c63",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 14.8,
 				name = "[MT] Holmgang (Invincible)",
@@ -527,9 +544,52 @@ local tbl =
 			},
 			inheritedIndex = 7,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "26fa3ef5-62c2-3ee1-78e8-d23bf8a68685",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\core",
+				uuid = "53da6771-98f7-8535-9468-d11748eb1081",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "d3aaf851-5e4f-e62d-411a-d98bac58bd81",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[3] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "c818bb67-27e1-9c11-8e41-28fc44522705",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -612,8 +672,20 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "b7f88af7-b791-a86f-a5fd-d975564fd45a",
+							version = 3,
+						},
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -625,7 +697,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -636,7 +708,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -648,22 +720,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "b7f88af7-b791-a86f-a5fd-d975564fd45a",
-							version = 2,
-						},
-						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 18.9,
 				name = "[ST] BW/NF (20)",
 				timeRange = true,
@@ -717,7 +778,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -728,11 +789,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "a79e657c-2309-fb3e-b902-f5af20a41a4d",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 18.9,
 				name = "[ST] Rampart (20)",
@@ -788,7 +850,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -799,11 +861,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e5e82b88-712f-10b6-b741-bfdac9fb6098",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 18.9,
 				name = "[ST] Damnation (40)",
 				timeRange = true,
@@ -858,7 +921,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -869,11 +932,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "9b3cea30-7fc4-572e-8ce0-e21fdb224aa5",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 18.9,
 				name = "[ST] ToB (HP Upscale)",
@@ -934,19 +998,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							comparator = 2,
-							conditionType = 2,
-							hpValue = 60,
-							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -957,11 +1009,24 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "1d554292-893b-7ce7-8fdc-f69bdbe27028",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							comparator = 2,
+							conditionType = 2,
+							hpValue = 60,
+							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
+							version = 3,
+						},
+					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 18.9,
 				name = "[ST] Equilibrium (Regen)",
 				timeRange = true,
@@ -983,6 +1048,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 18.9,
 				name = "_________________",
 				timelineIndex = 3,
@@ -1034,7 +1100,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1045,11 +1111,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "6183bd63-3ace-48b8-aa56-a88de7a4a889",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 18.9,
 				name = "[ST] Holmgang (Invincible)",
@@ -1061,9 +1128,94 @@ local tbl =
 			},
 			inheritedIndex = 7,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "1108c914-d4ab-4370-448a-275aa1efd324",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[6] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "651bd541-43df-1c95-dc31-b0c7c44f8491",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\core",
+				uuid = "89dd1015-4e18-2511-5a16-549bfd525965",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "b7a9e98d-35d0-0571-dcfd-44d733f1c8bd",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[7] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "f5b45260-e307-89c4-d4cc-f942aff28750",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[9] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "85f27606-76ad-b502-8b8b-8a04d72a8876",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[11] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "1576840a-9cd4-fabf-a8cd-a1226c7d22f5",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1090,7 +1242,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 				},
 				conditions = 
@@ -1105,10 +1257,11 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 59.5,
 				name = "NF LowHP(20)",
 				timeRange = true,
@@ -1119,9 +1272,130 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "0a78e57d-c7dc-2d81-81b7-315b752ececd",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[12] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\core",
+				uuid = "19aa27a8-3e60-f5e4-3c10-06c24715f878",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "aee0c6e6-d952-caaa-1a91-551c2bcf5f16",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[13] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "24c5bb8b-b3ec-ea1f-f09f-8cc94251377b",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[16] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\core",
+				uuid = "7be93f1c-40f8-6eb0-6c85-b4f64b40f16c",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "b877db42-63aa-036e-f39e-fd389bb8dcf2",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[19] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "690016d5-d8af-ca49-7f41-c6b329164925",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\core",
+				uuid = "784db551-b96f-4c2d-fffb-e9ff930ec1a1",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "3e5ca8b1-d88d-f265-5273-8e1326c2a321",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[22] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "13d3a740-c5a8-f993-93c6-54ca7b66819f",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1204,7 +1478,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1217,7 +1491,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1228,7 +1502,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1240,7 +1514,7 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1251,10 +1525,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "b02502fc-7939-54dc-bd47-ce0da855ff08",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 114,
 				name = "[MT] BW/NF (20)",
 				timeRange = true,
@@ -1308,7 +1583,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1319,10 +1594,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "f9aaef7a-7320-5b1c-9e25-5e357bde2f9a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 114,
 				name = "[MT] Rampart (20)",
 				timeRange = true,
@@ -1377,7 +1653,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1388,10 +1664,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "16c3844e-0d6b-7604-8bf0-a6b9316b10a6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 114,
 				name = "[MT] Damnation (40)",
@@ -1447,7 +1724,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1458,10 +1735,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "217c44f9-4432-cd56-be2b-d7d5a9b90ff8",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 114,
 				name = "[MT] ToB (HP Upscale)",
 				timeRange = true,
@@ -1521,7 +1799,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1533,7 +1811,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1544,10 +1822,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "b8b5912c-2546-993c-afa2-66d69214e057",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 114,
 				name = "[MT] Equilibrium (Regen)",
 				timeRange = true,
@@ -1569,6 +1848,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 114,
 				name = "_________________",
 				timelineIndex = 22,
@@ -1620,7 +1900,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1631,10 +1911,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "e0a1cdfe-518b-cee3-b730-9c9b9cb18c63",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 114,
 				name = "[MT] Holmgang (Invincible)",
@@ -1646,9 +1927,30 @@ local tbl =
 			},
 			inheritedIndex = 7,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "75434f53-0665-29d7-4bd1-5f3968390623",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[23] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "bd1ddf04-f736-ca66-b2f7-2c5c796ff647",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1731,8 +2033,20 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "b7f88af7-b791-a86f-a5fd-d975564fd45a",
+							version = 3,
+						},
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -1744,7 +2058,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1755,7 +2069,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1767,22 +2081,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "b7f88af7-b791-a86f-a5fd-d975564fd45a",
-							version = 2,
-						},
-						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 118.1,
 				name = "[ST] BW/NF (20)",
 				timeRange = true,
@@ -1836,7 +2139,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1847,11 +2150,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "a79e657c-2309-fb3e-b902-f5af20a41a4d",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 118.1,
 				name = "[ST] Rampart (20)",
 				timeRange = true,
@@ -1906,7 +2210,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1917,11 +2221,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e5e82b88-712f-10b6-b741-bfdac9fb6098",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 118.1,
 				name = "[ST] Damnation (40)",
@@ -1977,7 +2282,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1988,11 +2293,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "9b3cea30-7fc4-572e-8ce0-e21fdb224aa5",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 118.1,
 				name = "[ST] ToB (HP Upscale)",
 				timeRange = true,
@@ -2052,19 +2358,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							comparator = 2,
-							conditionType = 2,
-							hpValue = 60,
-							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2075,11 +2369,24 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "1d554292-893b-7ce7-8fdc-f69bdbe27028",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							comparator = 2,
+							conditionType = 2,
+							hpValue = 60,
+							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
+							version = 3,
+						},
+					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 118.1,
 				name = "[ST] Equilibrium (Regen)",
 				timeRange = true,
@@ -2101,6 +2408,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 118.1,
 				name = "_________________",
 				timelineIndex = 23,
@@ -2152,7 +2460,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2163,11 +2471,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "6183bd63-3ace-48b8-aa56-a88de7a4a889",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 118.1,
 				name = "[ST] Holmgang (Invincible)",
@@ -2179,9 +2488,94 @@ local tbl =
 			},
 			inheritedIndex = 7,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "f470a532-16d0-7b36-9b64-09a85667ed02",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "913c31ce-ac84-97b2-ef53-00482b2122fe",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[24] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "2b2604ad-f325-c759-f9be-d63b7333069d",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[25] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "bd7b0180-594c-db2c-1c60-d1d62ecb6430",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[26] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "eabd847f-4c72-750b-1285-af8d45fa2a0f",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\core",
+				uuid = "992d2bc3-bf5b-a927-0f3d-e87985deefd3",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\core",
+			objectType = "folder",
+		},
 	},
 	[32] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "30dd9306-3696-97ac-a3a9-405b85fd3519",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2208,7 +2602,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 				},
 				conditions = 
@@ -2223,10 +2617,11 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 154.3,
 				name = "NF LowHP(20)",
 				timeRange = true,
@@ -2244,6 +2639,16 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "0058bd35-5965-ff36-b403-694ea6f849b1",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -2266,7 +2671,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 				},
 				conditions = 
@@ -2281,10 +2686,11 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 165.2,
 				name = "NF LowHP(20)",
 				timeRange = true,
@@ -2294,6 +2700,34 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+	},
+	[40] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "6c05cd23-5c6e-313f-af86-413d79aa0393",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[43] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "087f0b84-56fc-a1b0-e5a6-be6e51d11794",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
 		},
 	},
 	[44] = 
@@ -2333,7 +2767,7 @@ local tbl =
 							uuid = "a1aed48d-295b-da3e-978a-460aac09e87e",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 				},
 				conditions = 
@@ -2346,7 +2780,7 @@ local tbl =
 							eventArgType = 2,
 							eventMarkerID = 381,
 							uuid = "bf2d5893-2b7c-47a3-ad8b-cd55378c3028",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2355,13 +2789,12 @@ local tbl =
 						{
 							category = "Party",
 							conditionType = 10,
-							inGroupTargetType = "Self",
 							name = "marker on Self",
 							partyTargetType = "Event Entity",
 							uuid = "d73a437b-daee-5b25-9e29-bfcac45843c2",
-							version = 2,
+							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 2,
 					},
 				},
 				eventType = 4,
@@ -2376,6 +2809,16 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "9243c5d9-d3a1-5d66-acd8-a136088006f6",
+			},
+			objectType = "folder",
 		},
 		
 		{
@@ -2421,7 +2864,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2432,10 +2875,11 @@ local tbl =
 							conditionLua = "return data.selfMarked",
 							name = "if self marked",
 							uuid = "d7d8570a-60e1-1925-b54c-243c52015173",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				loop = true,
 				mechanicTime = 199.5,
 				name = "BW/NF (20)",
@@ -2449,8 +2893,60 @@ local tbl =
 			inheritedIndex = 2,
 		},
 	},
+	[50] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "f963c8f0-ae10-2b1c-855d-205e593e3000",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[51] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "877ac461-9f1c-c19d-eafa-c99f0dae38f1",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[52] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "667140be-7e64-517a-b2e0-b610c9fcb74e",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
 	[53] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "46f66a27-33d2-ba6e-badf-6ff3371033a1",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2494,7 +2990,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2504,10 +3000,11 @@ local tbl =
 							channelCheckSpellID = 44587,
 							conditionType = 7,
 							uuid = "c79f3e33-1b66-2d91-8a8e-c4f6a5bc2506",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 279,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -2518,7 +3015,7 @@ local tbl =
 				uuid = "814e37c3-b387-ec03-a921-8da42055f26d",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 1,
 		},
 		
 		{
@@ -2565,7 +3062,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2575,11 +3072,12 @@ local tbl =
 							channelCheckSpellID = 44587,
 							conditionType = 7,
 							uuid = "75a9813d-3b65-8992-bfdf-3cd1248103d2",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 279,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -2594,6 +3092,16 @@ local tbl =
 	},
 	[54] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "4e64bf3c-a7d2-effe-815a-6af62a59a398",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2637,7 +3145,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2647,11 +3155,12 @@ local tbl =
 							channelCheckSpellID = 44587,
 							conditionType = 7,
 							uuid = "02785236-c3e8-f7e6-81a6-4478c0f0444c",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 284.1,
 				name = "Damnation (40)",
@@ -2662,7 +3171,7 @@ local tbl =
 				uuid = "8a8dd290-512e-2077-99ef-211d5e359c71",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 1,
 		},
 		
 		{
@@ -2709,7 +3218,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2719,11 +3228,12 @@ local tbl =
 							channelCheckSpellID = 44587,
 							conditionType = 7,
 							uuid = "75a9813d-3b65-8992-bfdf-3cd1248103d2",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 284.1,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -2742,6 +3252,16 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "d24d8c81-e210-0066-98eb-29fc6b78d8d4",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -2783,7 +3303,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2793,11 +3313,12 @@ local tbl =
 							channelCheckSpellID = 44587,
 							conditionType = 7,
 							uuid = "75a9813d-3b65-8992-bfdf-3cd1248103d2",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 289.3,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -2807,11 +3328,183 @@ local tbl =
 				uuid = "b37238a6-04f5-fd10-b103-6e5516077ff3",
 				version = 2,
 			},
-			inheritedIndex = 2,
+			inheritedIndex = 1,
+		},
+	},
+	[56] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "68eb1832-6852-d386-1aee-1754cae26002",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[57] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "e9bdc253-4c25-b8e7-1b8d-be35dcb37923",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[59] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "35349445-3cfb-1d51-3b87-493786889d35",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[61] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\core",
+				uuid = "7c3d2e06-02c7-f34a-a4a7-17285703cf56",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\core",
+			objectType = "folder",
+		},
+	},
+	[62] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\core",
+				uuid = "911a604b-d148-b73f-d030-c6e9653e659b",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "ca855c27-aa22-9153-86c6-bba96d1007d7",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[63] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\core",
+				uuid = "b4bdca8c-7d75-95b0-79fb-4b2292927a1c",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "a4908d92-9cae-686e-0a28-21fc64dfbc42",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[64] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "b7671839-2f1b-e9cd-0cd5-2d57e7019629",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[65] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "495cb68c-35c9-b5a0-04a4-e1c26a62fc7c",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[66] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "acb9019b-ecf1-4f1f-7dae-4085d12d9c8b",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[67] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "c8788e36-1257-2faa-4114-2d985b48a7e6",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
 		},
 	},
 	[68] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "e2f82f3a-532a-2b0d-9b97-a36ba686944f",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2838,7 +3531,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 				},
 				conditions = 
@@ -2853,10 +3546,11 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 387.7,
 				name = "NF LowHP(20)",
 				timeRange = true,
@@ -2867,9 +3561,52 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "f574fa51-3ebf-ffdd-87b0-6993afe7c321",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\core",
+				uuid = "e78ee825-d79d-fdc9-e358-6adf33cbbd75",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "5b0a5f7d-553a-1a09-78d9-f173ae262b6d",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[79] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "9c899312-094c-759e-973e-37f1b4a8483e",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2896,7 +3633,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 				},
 				conditions = 
@@ -2911,10 +3648,11 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 435.3,
 				name = "NF LowHP(20)",
 				timeRange = true,
@@ -2925,9 +3663,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "841fa2df-a041-ba4b-a931-34d1e11553ef",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[83] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "83ed6d75-bc2d-bb5a-8161-c24fe730e5ae",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3010,7 +3769,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3023,7 +3782,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3034,7 +3793,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3046,7 +3805,7 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3057,10 +3816,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "b02502fc-7939-54dc-bd47-ce0da855ff08",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 465.8,
 				name = "[MT] BW/NF (20)",
 				timeRange = true,
@@ -3114,7 +3874,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3125,10 +3885,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "f9aaef7a-7320-5b1c-9e25-5e357bde2f9a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 465.8,
 				name = "[MT] Rampart (20)",
@@ -3184,7 +3945,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3195,10 +3956,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "16c3844e-0d6b-7604-8bf0-a6b9316b10a6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 465.8,
 				name = "[MT] Damnation (40)",
 				timeRange = true,
@@ -3253,7 +4015,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3264,10 +4026,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "217c44f9-4432-cd56-be2b-d7d5a9b90ff8",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 465.8,
 				name = "[MT] ToB (HP Upscale)",
@@ -3328,7 +4091,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3340,7 +4103,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3351,10 +4114,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "b8b5912c-2546-993c-afa2-66d69214e057",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 465.8,
 				name = "[MT] Equilibrium (Regen)",
 				timeRange = true,
@@ -3376,6 +4140,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 465.8,
 				name = "_________________",
 				timelineIndex = 83,
@@ -3427,7 +4192,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3438,10 +4203,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "e0a1cdfe-518b-cee3-b730-9c9b9cb18c63",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 465.8,
 				name = "[MT] Holmgang (Invincible)",
@@ -3453,9 +4219,30 @@ local tbl =
 			},
 			inheritedIndex = 7,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "b6981e48-9f38-8c3c-2055-f41279a47d18",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[84] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "3d6e6307-1395-22e1-a02c-5a4f066b412e",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3538,8 +4325,20 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "b7f88af7-b791-a86f-a5fd-d975564fd45a",
+							version = 3,
+						},
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -3551,7 +4350,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3562,7 +4361,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3574,22 +4373,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "b7f88af7-b791-a86f-a5fd-d975564fd45a",
-							version = 2,
-						},
-						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 469.9,
 				name = "[ST] BW/NF (20)",
 				timeRange = true,
@@ -3643,7 +4431,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3654,11 +4442,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "a79e657c-2309-fb3e-b902-f5af20a41a4d",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 469.9,
 				name = "[ST] Rampart (20)",
@@ -3714,7 +4503,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3725,11 +4514,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e5e82b88-712f-10b6-b741-bfdac9fb6098",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 469.9,
 				name = "[ST] Damnation (40)",
 				timeRange = true,
@@ -3784,7 +4574,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3795,11 +4585,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "9b3cea30-7fc4-572e-8ce0-e21fdb224aa5",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 469.9,
 				name = "[ST] ToB (HP Upscale)",
@@ -3860,19 +4651,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							comparator = 2,
-							conditionType = 2,
-							hpValue = 60,
-							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3883,11 +4662,24 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "1d554292-893b-7ce7-8fdc-f69bdbe27028",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							comparator = 2,
+							conditionType = 2,
+							hpValue = 60,
+							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
+							version = 3,
+						},
+					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 469.9,
 				name = "[ST] Equilibrium (Regen)",
 				timeRange = true,
@@ -3909,6 +4701,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 469.9,
 				name = "_________________",
 				timelineIndex = 84,
@@ -3960,7 +4753,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3971,11 +4764,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "6183bd63-3ace-48b8-aa56-a88de7a4a889",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 469.9,
 				name = "[ST] Holmgang (Invincible)",
@@ -3987,9 +4781,175 @@ local tbl =
 			},
 			inheritedIndex = 7,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "593d44ab-2481-a387-2ab3-7541cc2ee27b",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "33fe93db-6e60-b897-2f6c-898daaee57cb",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[85] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "3f965f76-813e-5f02-6d76-f260b2ce0d26",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[87] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\core",
+				uuid = "ad4e3b52-f374-2716-8ea6-35a43ee589e2",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\core",
+			objectType = "folder",
+		},
+	},
+	[88] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\core",
+				uuid = "9ee0b6f3-03b2-671f-37bb-9c89ec538dc3",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "f3552e0f-2682-d3b3-b79b-27c9dab4677f",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[89] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\core",
+				uuid = "4d43ac74-3e4c-7910-ff92-dfc2f0dc8ac4",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "ee7e1c5a-cef6-bd4e-e18c-f01cf1dcf90a",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[90] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "dd997a64-0d19-5b68-91e1-e37e13803994",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[91] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "72136f11-d8dd-afd5-b832-d3a3c12c7581",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[92] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "97f841ee-c745-5452-3e12-eaf4c10a039e",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[93] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "a56c6ad3-35c5-a1e7-9415-1ae1cdbf23c3",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[94] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "8d922b4c-2e36-0d73-b76a-7a04fb682209",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4016,7 +4976,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 				},
 				conditions = 
@@ -4031,10 +4991,11 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 526.5,
 				name = "NF LowHP(20)",
 				timeRange = true,
@@ -4045,9 +5006,88 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "8aaa0890-929f-1aec-4ecc-08cef8351320",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\core",
+				uuid = "f52e947e-dfd1-8ad2-7272-e254c2919f4e",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "31138f20-c5e4-ca4c-5242-f7bac4c63f50",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[97] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "c2c41c1f-c08b-9f2b-927d-8a7185fc0f2f",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\core",
+				uuid = "37b88f63-2856-12c7-016c-bd45b589f1f3",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "e83b289f-38b4-ba5b-d9f3-c71d9fbd0f0f",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[107] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "968b8f70-623c-bb1f-98a4-06c05e546efc",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4074,7 +5114,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 				},
 				conditions = 
@@ -4089,10 +5129,11 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 583.7,
 				name = "NF LowHP(20)",
 				timeRange = true,
@@ -4103,9 +5144,44 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "54178009-78c0-2edd-73b1-f31f809e8b59",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[108] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "adb81d2e-5c79-a6aa-86a1-77dcdbdff51e",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[115] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "bdd44b7f-987d-cc8b-b625-8db3fba4881a",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4132,7 +5208,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 				},
 				conditions = 
@@ -4147,10 +5223,11 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 619.3,
 				name = "NF LowHP(20)",
 				timeRange = true,
@@ -4161,9 +5238,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "80612e88-cc9f-49ec-353d-e7caf6d2fa98",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[120] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "57ead906-77e8-3aec-b0ab-37a0ff8ed5ce",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4190,7 +5288,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 				},
 				conditions = 
@@ -4205,10 +5303,11 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 630.4,
 				name = "NF LowHP(20)",
 				timeRange = true,
@@ -4219,9 +5318,44 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "39867db4-90fc-d0b0-9fa1-ae9a22a7dd44",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[123] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\necron\\modules\\draws",
+				uuid = "9af714b3-a690-a83f-a458-6869b82f0ae3",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\necron\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[126] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "897149f4-6cad-0c93-bdf0-7c3f437eafc0",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4248,7 +5382,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 				},
 				conditions = 
@@ -4263,10 +5397,11 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 652,
 				name = "NF LowHP(20)",
 				timeRange = true,
@@ -4277,6 +5412,17 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX5-TANKGENERAL",
+				uuid = "6666fe3e-4ee3-b1f2-fba5-6b1882d68b0e",
+			},
+			inheritanceRoot = "Tank\\EX5-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	inheritedProfiles = 
 	{
@@ -4284,8 +5430,8 @@ local tbl =
 		"store\\anyone\\extremes\\necron\\modules\\core",
 		"store\\anyone\\extremes\\necron\\modules\\draws",
 	},
-	mapID = 1296,
-	version = 1,
+	timelineName = "necron-ex",
+	version = "1.0.1",
 }
 
 

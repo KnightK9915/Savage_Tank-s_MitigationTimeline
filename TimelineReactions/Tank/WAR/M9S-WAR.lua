@@ -1,7 +1,31 @@
 local tbl = 
 {
+	[2] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "7c7fd95b-5836-2aa7-e930-08d9c58dcd6b",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
 	[3] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "e4fb112b-7bec-1727-b507-5d67038c0e5f",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -68,7 +92,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -83,7 +107,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -94,7 +118,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "9f852441-bc51-a651-9f50-9f455fcc5ce8",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -105,7 +129,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "0f1f6025-1451-6d44-b738-ac6127fc792e",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -117,10 +141,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7da54576-d46a-29e5-8ca2-0cc984100507",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 20.5,
 				name = "BW (20)",
 				timeRange = true,
@@ -209,7 +234,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -220,7 +245,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c67d7e3b-c60a-37e1-b685-7c52e499bf4a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -231,7 +256,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e7ca6393-a4d7-67cc-bbeb-c42c0ce0b6ff",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -243,10 +268,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7dd01d3f-3c45-7e6e-a1fa-ef5e3c5a3b82",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 20.5,
 				name = "Rampart (20)",
@@ -338,7 +364,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -349,7 +375,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "36c371d2-c8ba-9ef8-9fac-8d437f6a80c2",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -360,7 +386,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "2d536a46-b386-c668-a572-dba47b26b279",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -372,10 +398,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "50a4a32e-b816-ba1d-97ae-915cb22ccd2e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 20.5,
 				name = "Damnation (40)",
 				timeRange = true,
@@ -465,7 +492,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -476,7 +503,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c3afbee2-38a7-eeeb-9283-ca457023b6d7",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -487,7 +514,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "8b96eba9-2165-1430-98da-0c290bc3dedf",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -499,10 +526,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "d736fa32-a95a-a3ad-b945-b57d62776b1b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 20.5,
 				name = "ToB (HP Upscale)",
@@ -525,6 +553,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 20.5,
 				name = "_________________",
 				timelineIndex = 3,
@@ -581,7 +610,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -592,7 +621,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "e1b4dcbf-5567-2cf1-a785-7f70ef2e2dec",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -603,7 +632,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e45a75df-8009-e643-b542-f804adbe02c3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -615,10 +644,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "0ad04636-2fc0-3600-ab92-6d08b7c0448c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 20.5,
 				name = "Holmgang (Invincible)",
@@ -727,7 +757,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -740,38 +770,14 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 2,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 2,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								82,
@@ -779,7 +785,7 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "059f60e3-e3cd-75e1-bba2-f225d888d7e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -791,8 +797,32 @@ local tbl =
 							category = "Self",
 							conditionType = 4,
 							uuid = "ed18ea1f-af38-69b5-b4ea-9bd5213f2b7f",
-							version = 2,
+							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
 					},
 					
 					{
@@ -802,10 +832,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 20.5,
 				name = "BW/NF (for regen)",
@@ -865,7 +896,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -877,7 +908,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -888,10 +919,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "74edd8bd-5e32-5e37-a337-cc09805a0121",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 20.5,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -939,7 +971,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -986,7 +1018,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -997,7 +1029,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "bdf156e7-33b6-a5e3-be25-08ca093ed854",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1008,7 +1040,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dcfea1e7-e583-f231-9f59-ba6f4d000fc6",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -1020,10 +1052,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "54f4709a-1083-f731-bc7e-29d33d5487ac",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 20.5,
 				name = "NF ST (20)",
@@ -1126,7 +1159,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 80,
 							uuid = "611607a0-3a5f-4602-96a6-fa1e144643a3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -1140,7 +1173,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1153,7 +1186,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1164,7 +1197,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1176,7 +1209,7 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1187,10 +1220,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				loop = true,
 				mechanicTime = 20.5,
@@ -1204,9 +1238,55 @@ local tbl =
 			},
 			inheritedIndex = 10,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "9595e07e-6f2b-6e2a-8000-f1ccfa5a0b8e",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[6] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "ee12a36f-9e10-41b3-4fdf-9b75652a017f",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[9] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "41c5f0c8-5a2d-3de4-89f3-58c2c4cb9c58",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "9560293f-3aa4-3d8e-ade9-504e85060316",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1289,7 +1369,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1302,7 +1382,18 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
+							version = 3,
 						},
 					},
 					
@@ -1313,7 +1404,7 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 and e.targetid == me.id then\n        return true\n    end\nend\n\nreturn false\n",
 							name = "Vamp targeting self",
 							uuid = "2f0f3cc3-329f-2c70-9386-bbec618eb4b9",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 4,
 					},
@@ -1325,22 +1416,12 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nlocal found = false\n\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 then\n        found = true\n        if e.targetid == me.id then\n            return false\n        end\n    end\nend\n\nreturn found\n",
 							name = "Vamp not targeting self",
 							uuid = "bcc05084-e0dd-c157-a6fd-d512808d8bcc",
-							version = 2,
+							version = 3,
 						},
-						inheritedIndex = 4,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
-						},
+						inheritedIndex = 5,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 46.7,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -1349,7 +1430,7 @@ local tbl =
 				uuid = "c7817f0e-331f-3172-b5fc-8a20422c08b7",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 8,
 		},
 	},
 	[11] = 
@@ -1358,6 +1439,27 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "539ba331-9c2b-5fa5-32a0-48afd173c341",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "132abc16-033a-0f7a-8c69-1e74e48581d1",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -1436,7 +1538,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1449,7 +1551,18 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
+							version = 3,
 						},
 					},
 					
@@ -1460,7 +1573,7 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 and e.targetid == me.id then\n        return true\n    end\nend\n\nreturn false\n",
 							name = "Vamp targeting self",
 							uuid = "2f0f3cc3-329f-2c70-9386-bbec618eb4b9",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 4,
 					},
@@ -1472,22 +1585,12 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nlocal found = false\n\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 then\n        found = true\n        if e.targetid == me.id then\n            return false\n        end\n    end\nend\n\nreturn found\n",
 							name = "Vamp not targeting self",
 							uuid = "bcc05084-e0dd-c157-a6fd-d512808d8bcc",
-							version = 2,
+							version = 3,
 						},
-						inheritedIndex = 4,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
-						},
+						inheritedIndex = 5,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 60.7,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -1496,7 +1599,7 @@ local tbl =
 				uuid = "44b1b1aa-a720-7d20-a3c7-24701e2e4eb8",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 8,
 		},
 	},
 	[47] = 
@@ -1505,149 +1608,23 @@ local tbl =
 		{
 			data = 
 			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 25751,
-							conditions = 
-							{
-								
-								{
-									"7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-									true,
-								},
-								
-								{
-									"2f0f3cc3-329f-2c70-9386-bbec618eb4b9",
-									true,
-								},
-								
-								{
-									"76972acd-7619-6ac7-84c9-ec57dd1225aa",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuWAR3_CD",
-							ignoreWeaveRules = true,
-							uuid = "f128886d-3f9c-d873-b184-840ce732e9d1",
-							version = 2.1,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16464,
-							conditions = 
-							{
-								
-								{
-									"cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-									true,
-								},
-								
-								{
-									"bcc05084-e0dd-c157-a6fd-d512808d8bcc",
-									true,
-								},
-								
-								{
-									"76972acd-7619-6ac7-84c9-ec57dd1225aa",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							targetSubType = "Lowest HP",
-							targetType = "Other Tank",
-							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
-							version = 2.1,
-						},
-						inheritedIndex = 2,
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 25751,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							name = "CD BW",
-							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16464,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							name = "CD NF",
-							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 and e.targetid == me.id then\n        return true\n    end\nend\n\nreturn false\n",
-							name = "Vamp targeting self",
-							uuid = "2f0f3cc3-329f-2c70-9386-bbec618eb4b9",
-							version = 2,
-						},
-						inheritedIndex = 4,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nlocal found = false\n\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 then\n        found = true\n        if e.targetid == me.id then\n            return false\n        end\n    end\nend\n\nreturn found\n",
-							name = "Vamp not targeting self",
-							uuid = "bcc05084-e0dd-c157-a6fd-d512808d8bcc",
-							version = 2,
-						},
-						inheritedIndex = 4,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 137.9,
-				name = "BW/NF (20)",
-				timeRange = true,
-				timelineIndex = 47,
-				timerStartOffset = -2.5,
-				uuid = "d5683ba9-f737-362b-89b5-42b617aeda12",
-				version = 2,
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "b60f2430-e3d6-3964-1772-ce9ab8929780",
 			},
-			inheritedIndex = 10,
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
 		},
-	},
-	[51] = 
-	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "41f3a858-c8a1-8632-8209-17fb054b5215",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1730,7 +1707,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1743,7 +1720,18 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
+							version = 3,
 						},
 					},
 					
@@ -1754,7 +1742,7 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 and e.targetid == me.id then\n        return true\n    end\nend\n\nreturn false\n",
 							name = "Vamp targeting self",
 							uuid = "2f0f3cc3-329f-2c70-9386-bbec618eb4b9",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 4,
 					},
@@ -1766,9 +1754,171 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nlocal found = false\n\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 then\n        found = true\n        if e.targetid == me.id then\n            return false\n        end\n    end\nend\n\nreturn found\n",
 							name = "Vamp not targeting self",
 							uuid = "bcc05084-e0dd-c157-a6fd-d512808d8bcc",
-							version = 2,
+							version = 3,
 						},
-						inheritedIndex = 4,
+						inheritedIndex = 5,
+					},
+				},
+				displayPath = "WAR",
+				mechanicTime = 137.9,
+				name = "BW/NF (20)",
+				timeRange = true,
+				timelineIndex = 47,
+				timerStartOffset = -2.5,
+				uuid = "d5683ba9-f737-362b-89b5-42b617aeda12",
+				version = 2,
+			},
+			inheritedIndex = 7,
+		},
+	},
+	[48] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "8f303b87-27b9-3d33-6606-2b7d92510b57",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[49] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "62b9988a-9d23-9336-dc2b-2800f3da3e1a",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[51] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "34f2e6bd-3a88-8559-b2af-223381f7034d",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "bcc78921-781d-99ec-95da-228932c7adbe",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 25751,
+							conditions = 
+							{
+								
+								{
+									"7ff7d550-e7f1-b813-8c61-8d51598a9cff",
+									true,
+								},
+								
+								{
+									"2f0f3cc3-329f-2c70-9386-bbec618eb4b9",
+									true,
+								},
+								
+								{
+									"76972acd-7619-6ac7-84c9-ec57dd1225aa",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuWAR3_CD",
+							ignoreWeaveRules = true,
+							uuid = "f128886d-3f9c-d873-b184-840ce732e9d1",
+							version = 2.1,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16464,
+							conditions = 
+							{
+								
+								{
+									"cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
+									true,
+								},
+								
+								{
+									"bcc05084-e0dd-c157-a6fd-d512808d8bcc",
+									true,
+								},
+								
+								{
+									"76972acd-7619-6ac7-84c9-ec57dd1225aa",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							targetSubType = "Lowest HP",
+							targetType = "Other Tank",
+							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
+							version = 2.1,
+						},
+						inheritedIndex = 2,
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 25751,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							name = "CD BW",
+							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16464,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							name = "CD NF",
+							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
+							version = 3,
+						},
 					},
 					
 					{
@@ -1778,10 +1928,35 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
+							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 and e.targetid == me.id then\n        return true\n    end\nend\n\nreturn false\n",
+							name = "Vamp targeting self",
+							uuid = "2f0f3cc3-329f-2c70-9386-bbec618eb4b9",
+							version = 3,
+						},
+						inheritedIndex = 4,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nlocal found = false\n\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 then\n        found = true\n        if e.targetid == me.id then\n            return false\n        end\n    end\nend\n\nreturn found\n",
+							name = "Vamp not targeting self",
+							uuid = "bcc05084-e0dd-c157-a6fd-d512808d8bcc",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 171.3,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -1790,11 +1965,35 @@ local tbl =
 				uuid = "0fd23fb3-ee28-f914-b0e7-9a8b0e923c69",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 7,
+		},
+	},
+	[53] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "fef2b0cb-b4ff-7c37-55b1-66e56735c2db",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
 		},
 	},
 	[54] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "abb8ac6c-e267-eaeb-ab81-395f3180cc36",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1843,7 +2042,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1854,7 +2053,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1865,10 +2064,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "5fc25d3f-1835-fbb7-9d96-bf7e5ced46db",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 192.3,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -1929,7 +2129,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1941,7 +2141,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1952,10 +2152,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "74edd8bd-5e32-5e37-a337-cc09805a0121",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 192.3,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -1965,11 +2166,21 @@ local tbl =
 				uuid = "b94edc0b-6746-57b4-b8e4-b1bc40edf038",
 				version = 2,
 			},
-			inheritedIndex = 8,
+			inheritedIndex = 2,
 		},
 	},
 	[58] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "b547f14f-c4da-a8ad-a645-c2b9287995d0",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2036,7 +2247,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -2051,7 +2262,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2062,7 +2273,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "9f852441-bc51-a651-9f50-9f455fcc5ce8",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2073,7 +2284,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "0f1f6025-1451-6d44-b738-ac6127fc792e",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -2085,10 +2296,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7da54576-d46a-29e5-8ca2-0cc984100507",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 219.7,
 				name = "BW (20)",
 				timeRange = true,
@@ -2177,7 +2389,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2188,7 +2400,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c67d7e3b-c60a-37e1-b685-7c52e499bf4a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2199,7 +2411,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e7ca6393-a4d7-67cc-bbeb-c42c0ce0b6ff",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -2211,10 +2423,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7dd01d3f-3c45-7e6e-a1fa-ef5e3c5a3b82",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 219.7,
 				name = "Rampart (20)",
@@ -2306,7 +2519,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2317,7 +2530,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "36c371d2-c8ba-9ef8-9fac-8d437f6a80c2",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2328,7 +2541,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "2d536a46-b386-c668-a572-dba47b26b279",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -2340,10 +2553,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "50a4a32e-b816-ba1d-97ae-915cb22ccd2e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 219.7,
 				name = "Damnation (40)",
 				timeRange = true,
@@ -2433,7 +2647,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2444,7 +2658,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c3afbee2-38a7-eeeb-9283-ca457023b6d7",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2455,7 +2669,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "8b96eba9-2165-1430-98da-0c290bc3dedf",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -2467,10 +2681,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "d736fa32-a95a-a3ad-b945-b57d62776b1b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 219.7,
 				name = "ToB (HP Upscale)",
@@ -2493,6 +2708,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 219.7,
 				name = "_________________",
 				timelineIndex = 58,
@@ -2549,7 +2765,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2560,7 +2776,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "e1b4dcbf-5567-2cf1-a785-7f70ef2e2dec",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2571,7 +2787,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e45a75df-8009-e643-b542-f804adbe02c3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -2583,10 +2799,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "0ad04636-2fc0-3600-ab92-6d08b7c0448c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 219.7,
 				name = "Holmgang (Invincible)",
@@ -2695,7 +2912,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2708,38 +2925,14 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 2,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 2,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								82,
@@ -2747,7 +2940,7 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "059f60e3-e3cd-75e1-bba2-f225d888d7e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2759,8 +2952,32 @@ local tbl =
 							category = "Self",
 							conditionType = 4,
 							uuid = "ed18ea1f-af38-69b5-b4ea-9bd5213f2b7f",
-							version = 2,
+							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
 					},
 					
 					{
@@ -2770,10 +2987,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 219.7,
 				name = "BW/NF (for regen)",
@@ -2833,7 +3051,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2845,7 +3063,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2856,10 +3074,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "74edd8bd-5e32-5e37-a337-cc09805a0121",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 219.7,
 				name = "Equilibrium (Regen)",
@@ -2908,7 +3127,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -2955,7 +3174,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2966,7 +3185,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "bdf156e7-33b6-a5e3-be25-08ca093ed854",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2977,7 +3196,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dcfea1e7-e583-f231-9f59-ba6f4d000fc6",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -2989,10 +3208,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "54f4709a-1083-f731-bc7e-29d33d5487ac",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 219.7,
 				name = "NF ST (20)",
@@ -3095,7 +3315,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 80,
 							uuid = "611607a0-3a5f-4602-96a6-fa1e144643a3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -3109,7 +3329,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3122,7 +3342,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3133,7 +3353,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3145,7 +3365,7 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3156,10 +3376,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				loop = true,
 				mechanicTime = 219.7,
@@ -3173,9 +3394,41 @@ local tbl =
 			},
 			inheritedIndex = 10,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "cba65ab8-8907-2674-a3e4-5a7e2c7bda48",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[62] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "111ea467-4352-9f13-0b16-b21d1c5cd0b7",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "69d76552-f3ed-6f2d-9dae-dbe88f24834e",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3258,7 +3511,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3271,7 +3524,18 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
+							version = 3,
 						},
 					},
 					
@@ -3282,7 +3546,7 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 and e.targetid == me.id then\n        return true\n    end\nend\n\nreturn false\n",
 							name = "Vamp targeting self",
 							uuid = "2f0f3cc3-329f-2c70-9386-bbec618eb4b9",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 4,
 					},
@@ -3294,22 +3558,12 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nlocal found = false\n\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 then\n        found = true\n        if e.targetid == me.id then\n            return false\n        end\n    end\nend\n\nreturn found\n",
 							name = "Vamp not targeting self",
 							uuid = "bcc05084-e0dd-c157-a6fd-d512808d8bcc",
-							version = 2,
+							version = 3,
 						},
-						inheritedIndex = 4,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
-						},
+						inheritedIndex = 5,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 233.9,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -3319,11 +3573,21 @@ local tbl =
 				uuid = "d5deb0a5-1478-a1e6-b4fd-4103d0590631",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 3,
 		},
 	},
 	[66] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "4905aebe-63f3-3396-bc81-375887f1fd87",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3372,7 +3636,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3384,7 +3648,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3395,10 +3659,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "74edd8bd-5e32-5e37-a337-cc09805a0121",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 245.9,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -3408,11 +3673,32 @@ local tbl =
 				uuid = "381775d0-c1a2-b37d-b548-682b3a169043",
 				version = 2,
 			},
-			inheritedIndex = 8,
+			inheritedIndex = 1,
 		},
 	},
 	[68] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "b11b5df1-9570-c2ad-ec3c-6d43e1c2b001",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "eb86ac24-e0c9-a7d7-b983-cf8a2c4825be",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3495,7 +3781,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3508,7 +3794,18 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
+							version = 3,
 						},
 					},
 					
@@ -3519,7 +3816,7 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 and e.targetid == me.id then\n        return true\n    end\nend\n\nreturn false\n",
 							name = "Vamp targeting self",
 							uuid = "2f0f3cc3-329f-2c70-9386-bbec618eb4b9",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 4,
 					},
@@ -3531,22 +3828,12 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nlocal found = false\n\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 then\n        found = true\n        if e.targetid == me.id then\n            return false\n        end\n    end\nend\n\nreturn found\n",
 							name = "Vamp not targeting self",
 							uuid = "bcc05084-e0dd-c157-a6fd-d512808d8bcc",
-							version = 2,
+							version = 3,
 						},
-						inheritedIndex = 4,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
-						},
+						inheritedIndex = 5,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 256.1,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -3555,11 +3842,63 @@ local tbl =
 				uuid = "0c2a4ebb-49e8-f0dc-8469-482b51a9b456",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 8,
+		},
+	},
+	[69] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "8c213fa4-5c88-e2b0-fb52-a946f0647af4",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[70] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "09c23fba-b2e5-2ee6-9a96-5f9c7090ab8a",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[71] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "90335277-ae4a-44e3-c831-d4e99d074e87",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
 		},
 	},
 	[72] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "ae31aa66-36ff-27cd-b24c-46d3ad114da1",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3626,7 +3965,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -3641,7 +3980,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3652,7 +3991,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "9f852441-bc51-a651-9f50-9f455fcc5ce8",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3663,7 +4002,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "0f1f6025-1451-6d44-b738-ac6127fc792e",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -3675,10 +4014,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7da54576-d46a-29e5-8ca2-0cc984100507",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 295.3,
 				name = "BW (20)",
 				timeRange = true,
@@ -3767,7 +4107,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3778,7 +4118,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c67d7e3b-c60a-37e1-b685-7c52e499bf4a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3789,7 +4129,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e7ca6393-a4d7-67cc-bbeb-c42c0ce0b6ff",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -3801,10 +4141,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7dd01d3f-3c45-7e6e-a1fa-ef5e3c5a3b82",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 295.3,
 				name = "Rampart (20)",
@@ -3896,7 +4237,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3907,7 +4248,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "36c371d2-c8ba-9ef8-9fac-8d437f6a80c2",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3918,7 +4259,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "2d536a46-b386-c668-a572-dba47b26b279",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -3930,10 +4271,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "50a4a32e-b816-ba1d-97ae-915cb22ccd2e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 295.3,
 				name = "Damnation (40)",
@@ -4024,7 +4366,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4035,7 +4377,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c3afbee2-38a7-eeeb-9283-ca457023b6d7",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4046,7 +4388,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "8b96eba9-2165-1430-98da-0c290bc3dedf",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -4058,10 +4400,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "d736fa32-a95a-a3ad-b945-b57d62776b1b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 295.3,
 				name = "ToB (HP Upscale)",
@@ -4084,6 +4427,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 295.3,
 				name = "_________________",
 				timelineIndex = 72,
@@ -4140,7 +4484,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4151,7 +4495,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "e1b4dcbf-5567-2cf1-a785-7f70ef2e2dec",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4162,7 +4506,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e45a75df-8009-e643-b542-f804adbe02c3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -4174,10 +4518,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "0ad04636-2fc0-3600-ab92-6d08b7c0448c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 295.3,
 				name = "Holmgang (Invincible)",
@@ -4286,7 +4631,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4299,38 +4644,14 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 2,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 2,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								82,
@@ -4338,7 +4659,7 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "059f60e3-e3cd-75e1-bba2-f225d888d7e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4350,8 +4671,32 @@ local tbl =
 							category = "Self",
 							conditionType = 4,
 							uuid = "ed18ea1f-af38-69b5-b4ea-9bd5213f2b7f",
-							version = 2,
+							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
 					},
 					
 					{
@@ -4361,10 +4706,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 295.3,
 				name = "BW/NF (for regen)",
@@ -4424,7 +4770,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4436,7 +4782,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4447,10 +4793,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "74edd8bd-5e32-5e37-a337-cc09805a0121",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 295.3,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -4498,7 +4845,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -4545,7 +4892,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4556,7 +4903,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "bdf156e7-33b6-a5e3-be25-08ca093ed854",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4567,7 +4914,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dcfea1e7-e583-f231-9f59-ba6f4d000fc6",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -4579,10 +4926,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "54f4709a-1083-f731-bc7e-29d33d5487ac",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 295.3,
 				name = "NF ST (20)",
@@ -4685,7 +5033,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 80,
 							uuid = "611607a0-3a5f-4602-96a6-fa1e144643a3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -4699,7 +5047,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4712,7 +5060,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4723,7 +5071,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4735,7 +5083,7 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4746,10 +5094,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				loop = true,
 				mechanicTime = 295.3,
@@ -4764,8 +5113,32 @@ local tbl =
 			inheritedIndex = 10,
 		},
 	},
+	[75] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "28360143-2e2f-bf97-9056-8005aaaff393",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
 	[76] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "8df0e85e-d599-3049-9c05-2ebccd11aead",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4832,7 +5205,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -4847,7 +5220,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4858,7 +5231,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "9f852441-bc51-a651-9f50-9f455fcc5ce8",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4869,7 +5242,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "0f1f6025-1451-6d44-b738-ac6127fc792e",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -4881,10 +5254,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7da54576-d46a-29e5-8ca2-0cc984100507",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 313.4,
 				name = "BW (20)",
@@ -4974,7 +5348,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4985,7 +5359,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c67d7e3b-c60a-37e1-b685-7c52e499bf4a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4996,7 +5370,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e7ca6393-a4d7-67cc-bbeb-c42c0ce0b6ff",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -5008,10 +5382,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7dd01d3f-3c45-7e6e-a1fa-ef5e3c5a3b82",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 313.4,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -5102,7 +5477,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5113,7 +5488,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "36c371d2-c8ba-9ef8-9fac-8d437f6a80c2",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5124,7 +5499,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "2d536a46-b386-c668-a572-dba47b26b279",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -5136,10 +5511,12 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "50a4a32e-b816-ba1d-97ae-915cb22ccd2e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
+				enabled = false,
 				mechanicTime = 313.4,
 				name = "Damnation (40)",
 				timeRange = true,
@@ -5229,7 +5606,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5240,7 +5617,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c3afbee2-38a7-eeeb-9283-ca457023b6d7",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5251,7 +5628,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "8b96eba9-2165-1430-98da-0c290bc3dedf",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -5263,10 +5640,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "d736fa32-a95a-a3ad-b945-b57d62776b1b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 313.4,
 				name = "ToB (HP Upscale)",
 				timeRange = true,
@@ -5288,6 +5666,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 313.4,
 				name = "_________________",
 				timelineIndex = 76,
@@ -5344,7 +5723,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5355,7 +5734,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "e1b4dcbf-5567-2cf1-a785-7f70ef2e2dec",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5366,7 +5745,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e45a75df-8009-e643-b542-f804adbe02c3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -5378,10 +5757,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "0ad04636-2fc0-3600-ab92-6d08b7c0448c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 313.4,
 				name = "Holmgang (Invincible)",
@@ -5490,7 +5870,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5503,38 +5883,14 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 2,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 2,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								82,
@@ -5542,7 +5898,7 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "059f60e3-e3cd-75e1-bba2-f225d888d7e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5554,8 +5910,32 @@ local tbl =
 							category = "Self",
 							conditionType = 4,
 							uuid = "ed18ea1f-af38-69b5-b4ea-9bd5213f2b7f",
-							version = 2,
+							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
 					},
 					
 					{
@@ -5565,10 +5945,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 313.4,
 				name = "BW/NF (for regen)",
@@ -5628,7 +6009,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5640,7 +6021,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5651,10 +6032,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "74edd8bd-5e32-5e37-a337-cc09805a0121",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 313.4,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -5702,7 +6084,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -5749,7 +6131,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5760,7 +6142,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "bdf156e7-33b6-a5e3-be25-08ca093ed854",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5771,7 +6153,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dcfea1e7-e583-f231-9f59-ba6f4d000fc6",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -5783,10 +6165,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "54f4709a-1083-f731-bc7e-29d33d5487ac",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 313.4,
 				name = "NF ST (20)",
@@ -5889,7 +6272,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 80,
 							uuid = "611607a0-3a5f-4602-96a6-fa1e144643a3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -5903,7 +6286,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5916,7 +6299,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5927,7 +6310,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5939,7 +6322,7 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5950,10 +6333,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				loop = true,
 				mechanicTime = 313.4,
@@ -5968,8 +6352,32 @@ local tbl =
 			inheritedIndex = 10,
 		},
 	},
+	[79] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "76f2bbbf-a56c-6f4b-4013-22d118d6afcf",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
 	[80] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "adc7113d-455b-2421-ac49-6765c52f8766",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -6036,7 +6444,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -6051,7 +6459,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6062,7 +6470,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "9f852441-bc51-a651-9f50-9f455fcc5ce8",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6073,7 +6481,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "0f1f6025-1451-6d44-b738-ac6127fc792e",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -6085,10 +6493,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7da54576-d46a-29e5-8ca2-0cc984100507",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 331.5,
 				name = "BW (20)",
 				timeRange = true,
@@ -6177,7 +6586,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6188,7 +6597,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c67d7e3b-c60a-37e1-b685-7c52e499bf4a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6199,7 +6608,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e7ca6393-a4d7-67cc-bbeb-c42c0ce0b6ff",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -6211,10 +6620,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7dd01d3f-3c45-7e6e-a1fa-ef5e3c5a3b82",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 331.5,
 				name = "Rampart (20)",
@@ -6306,7 +6716,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6317,7 +6727,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "36c371d2-c8ba-9ef8-9fac-8d437f6a80c2",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6328,7 +6738,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "2d536a46-b386-c668-a572-dba47b26b279",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -6340,10 +6750,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "50a4a32e-b816-ba1d-97ae-915cb22ccd2e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 331.5,
 				name = "Damnation (40)",
 				timeRange = true,
@@ -6433,7 +6844,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6444,7 +6855,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c3afbee2-38a7-eeeb-9283-ca457023b6d7",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6455,7 +6866,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "8b96eba9-2165-1430-98da-0c290bc3dedf",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -6467,10 +6878,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "d736fa32-a95a-a3ad-b945-b57d62776b1b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 331.5,
 				name = "ToB (HP Upscale)",
@@ -6493,6 +6905,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 331.5,
 				name = "_________________",
 				timelineIndex = 80,
@@ -6549,7 +6962,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6560,7 +6973,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "e1b4dcbf-5567-2cf1-a785-7f70ef2e2dec",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6571,7 +6984,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e45a75df-8009-e643-b542-f804adbe02c3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -6583,10 +6996,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "0ad04636-2fc0-3600-ab92-6d08b7c0448c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 331.5,
 				name = "Holmgang (Invincible)",
@@ -6695,7 +7109,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6708,38 +7122,14 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 2,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 2,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								82,
@@ -6747,7 +7137,7 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "059f60e3-e3cd-75e1-bba2-f225d888d7e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6759,8 +7149,32 @@ local tbl =
 							category = "Self",
 							conditionType = 4,
 							uuid = "ed18ea1f-af38-69b5-b4ea-9bd5213f2b7f",
-							version = 2,
+							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
 					},
 					
 					{
@@ -6770,10 +7184,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 331.5,
 				name = "BW/NF (for regen)",
@@ -6833,7 +7248,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6845,7 +7260,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6856,10 +7271,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "74edd8bd-5e32-5e37-a337-cc09805a0121",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 331.5,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -6907,7 +7323,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -6954,7 +7370,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6965,7 +7381,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "bdf156e7-33b6-a5e3-be25-08ca093ed854",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6976,7 +7392,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dcfea1e7-e583-f231-9f59-ba6f4d000fc6",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -6988,10 +7404,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "54f4709a-1083-f731-bc7e-29d33d5487ac",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 331.5,
 				name = "NF ST (20)",
@@ -7094,7 +7511,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 80,
 							uuid = "611607a0-3a5f-4602-96a6-fa1e144643a3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -7108,7 +7525,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -7121,7 +7538,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -7132,7 +7549,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -7144,7 +7561,7 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -7155,10 +7572,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				loop = true,
 				mechanicTime = 331.5,
@@ -7173,8 +7591,43 @@ local tbl =
 			inheritedIndex = 10,
 		},
 	},
+	[85] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "266402b2-5037-4bde-6d2f-a358b375af02",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
 	[87] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "546794e4-457d-c8b0-aaac-f60658235234",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "60b62682-ddf5-a7fe-a63f-607bdb3c83d7",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -7257,7 +7710,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -7270,7 +7723,18 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
+							version = 3,
 						},
 					},
 					
@@ -7281,7 +7745,7 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 and e.targetid == me.id then\n        return true\n    end\nend\n\nreturn false\n",
 							name = "Vamp targeting self",
 							uuid = "2f0f3cc3-329f-2c70-9386-bbec618eb4b9",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 4,
 					},
@@ -7293,22 +7757,12 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nlocal found = false\n\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 then\n        found = true\n        if e.targetid == me.id then\n            return false\n        end\n    end\nend\n\nreturn found\n",
 							name = "Vamp not targeting self",
 							uuid = "bcc05084-e0dd-c157-a6fd-d512808d8bcc",
-							version = 2,
+							version = 3,
 						},
-						inheritedIndex = 4,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
-						},
+						inheritedIndex = 5,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 388.9,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -7317,11 +7771,32 @@ local tbl =
 				uuid = "2e177941-70cb-84d5-9314-0b2f432793b6",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 7,
 		},
 	},
 	[90] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "41eac9cc-1714-16c0-7d1e-220a8e08e91c",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "e422096b-88ad-a98f-96da-2c17b3de9a04",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -7449,7 +7924,7 @@ local tbl =
 							uuid = "c1aa81d4-a82b-b1d9-bc86-94d049c55f78",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
 					},
 				},
 				conditions = 
@@ -7464,7 +7939,7 @@ local tbl =
 							eventSpellID = 45980,
 							name = "Roles",
 							uuid = "bae6505c-a68e-423e-8b55-13d91d04706d",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -7477,7 +7952,7 @@ local tbl =
 							inGroupTargetType = "ContentID",
 							partyTargetType = "Event Entity",
 							uuid = "03650120-049f-42ec-b886-1f2ed9aef45a",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
@@ -7489,14 +7964,14 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "f70e8f97-d760-c157-9274-de8e0a4823f0",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								4731,
@@ -7512,7 +7987,7 @@ local tbl =
 							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "ad9399af-b2db-295e-a4fc-d9b43951a1ae",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -7523,10 +7998,11 @@ local tbl =
 							contentid = 14300,
 							name = "isTargetingBoss",
 							uuid = "05fe33ad-2afa-b220-b846-be7b2602e176",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				eventType = 3,
 				loop = true,
 				mechanicTime = 400,
@@ -7540,6 +8016,158 @@ local tbl =
 				uuid = "9fecec92-f2cb-821f-b2f8-c53547104619",
 				version = 2,
 			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 25751,
+							conditions = 
+							{
+								
+								{
+									"a2a94c77-f1da-0caf-a197-643e2be80306",
+									true,
+								},
+								
+								{
+									"36dc885b-1f9c-0471-bc08-7a017c15d6e1",
+									true,
+								},
+								
+								{
+									"74edd8bd-5e32-5e37-a337-cc09805a0121",
+									true,
+								},
+								
+								{
+									"78710b56-db9b-d977-be29-8c37adc781f8",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuWAR3_CD",
+							ignoreWeaveRules = true,
+							uuid = "b7d63118-bf95-9965-813a-0a5aa0adf155",
+							version = 2.1,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							actionID = 3552,
+							conditions = 
+							{
+								
+								{
+									"765cdb05-b839-9d7e-96f5-d5b01de337bf",
+									true,
+								},
+								
+								{
+									"36dc885b-1f9c-0471-bc08-7a017c15d6e1",
+									true,
+								},
+								
+								{
+									"74edd8bd-5e32-5e37-a337-cc09805a0121",
+									true,
+								},
+								
+								{
+									"78710b56-db9b-d977-be29-8c37adc781f8",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuWAR3_CD",
+							ignoreWeaveRules = true,
+							uuid = "a53a5321-b7a7-656f-8d8f-34823340d239",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 3552,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 25751,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							name = "CD BW",
+							uuid = "a2a94c77-f1da-0caf-a197-643e2be80306",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							comparator = 2,
+							conditionType = 2,
+							hpValue = 60,
+							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "74edd8bd-5e32-5e37-a337-cc09805a0121",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffID = 409,
+							category = "Self",
+							uuid = "78710b56-db9b-d977-be29-8c37adc781f8",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "WAR",
+				mechanicTime = 400,
+				name = "Equilibrium (Regen)",
+				timeRange = true,
+				timelineIndex = 90,
+				timerEndOffset = 450,
+				timerStartOffset = -15,
+				uuid = "4356a4a9-b9f4-b1ce-a493-99a3a400e10b",
+				version = 2,
+			},
+			inheritedIndex = 6,
 		},
 		
 		{
@@ -7600,7 +8228,7 @@ local tbl =
 							eventSpellID = 45980,
 							name = "Roles",
 							uuid = "bae6505c-a68e-423e-8b55-13d91d04706d",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -7613,7 +8241,7 @@ local tbl =
 							inGroupTargetType = "ContentID",
 							partyTargetType = "Event Entity",
 							uuid = "03650120-049f-42ec-b886-1f2ed9aef45a",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
@@ -7625,14 +8253,14 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "f70e8f97-d760-c157-9274-de8e0a4823f0",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								4731,
@@ -7648,7 +8276,7 @@ local tbl =
 							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "ad9399af-b2db-295e-a4fc-d9b43951a1ae",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -7659,10 +8287,11 @@ local tbl =
 							contentid = 14300,
 							name = "isTargetingBoss",
 							uuid = "05fe33ad-2afa-b220-b846-be7b2602e176",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				eventType = 3,
 				loop = true,
@@ -7678,160 +8307,19 @@ local tbl =
 				version = 2,
 			},
 		},
+	},
+	[107] = 
+	{
 		
 		{
 			data = 
 			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 3552,
-							conditions = 
-							{
-								
-								{
-									"765cdb05-b839-9d7e-96f5-d5b01de337bf",
-									true,
-								},
-								
-								{
-									"36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-									true,
-								},
-								
-								{
-									"74edd8bd-5e32-5e37-a337-cc09805a0121",
-									true,
-								},
-								
-								{
-									"78710b56-db9b-d977-be29-8c37adc781f8",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuWAR3_CD",
-							ignoreWeaveRules = true,
-							uuid = "a53a5321-b7a7-656f-8d8f-34823340d239",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionID = 25751,
-							conditions = 
-							{
-								
-								{
-									"a2a94c77-f1da-0caf-a197-643e2be80306",
-									true,
-								},
-								
-								{
-									"36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-									true,
-								},
-								
-								{
-									"74edd8bd-5e32-5e37-a337-cc09805a0121",
-									true,
-								},
-								
-								{
-									"78710b56-db9b-d977-be29-8c37adc781f8",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuWAR3_CD",
-							ignoreWeaveRules = true,
-							uuid = "b7d63118-bf95-9965-813a-0a5aa0adf155",
-							version = 2.1,
-						},
-						inheritedIndex = 1,
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 3552,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionID = 25751,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							name = "CD BW",
-							uuid = "a2a94c77-f1da-0caf-a197-643e2be80306",
-							version = 2,
-						},
-						inheritedIndex = 2,
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							comparator = 2,
-							conditionType = 2,
-							hpValue = 60,
-							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "74edd8bd-5e32-5e37-a337-cc09805a0121",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffID = 409,
-							category = "Self",
-							uuid = "78710b56-db9b-d977-be29-8c37adc781f8",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 400,
-				name = "Equilibrium (Regen)",
-				timeRange = true,
-				timelineIndex = 90,
-				timerEndOffset = 450,
-				timerStartOffset = -15,
-				uuid = "4356a4a9-b9f4-b1ce-a493-99a3a400e10b",
-				version = 2,
+				displayPath = "",
+				name = "WAR",
+				uuid = "e0c68b31-55e5-a20a-ac01-b3d5ecdbfddf",
 			},
-			inheritedIndex = 12,
+			objectType = "folder",
 		},
-	},
-	[107] = 
-	{
 		
 		{
 			data = 
@@ -7882,7 +8370,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -7893,7 +8381,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "9f852441-bc51-a651-9f50-9f455fcc5ce8",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -7904,7 +8392,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "0f1f6025-1451-6d44-b738-ac6127fc792e",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -7916,10 +8404,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7da54576-d46a-29e5-8ca2-0cc984100507",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 507.9,
 				name = "BW (20)",
 				timeRange = true,
@@ -7978,7 +8467,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -7989,7 +8478,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c67d7e3b-c60a-37e1-b685-7c52e499bf4a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8000,7 +8489,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e7ca6393-a4d7-67cc-bbeb-c42c0ce0b6ff",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -8012,10 +8501,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7dd01d3f-3c45-7e6e-a1fa-ef5e3c5a3b82",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 507.9,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -8075,7 +8565,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8086,7 +8576,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "36c371d2-c8ba-9ef8-9fac-8d437f6a80c2",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8097,7 +8587,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "2d536a46-b386-c668-a572-dba47b26b279",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -8109,10 +8599,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "50a4a32e-b816-ba1d-97ae-915cb22ccd2e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 507.9,
 				name = "Damnation (40)",
@@ -8173,7 +8664,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8184,7 +8675,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c3afbee2-38a7-eeeb-9283-ca457023b6d7",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8195,7 +8686,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "8b96eba9-2165-1430-98da-0c290bc3dedf",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -8207,10 +8698,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "d736fa32-a95a-a3ad-b945-b57d62776b1b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 507.9,
 				name = "ToB (HP Upscale)",
 				timeRange = true,
@@ -8232,6 +8724,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 507.9,
 				name = "_________________",
 				timelineIndex = 107,
@@ -8288,7 +8781,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8299,7 +8792,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "e1b4dcbf-5567-2cf1-a785-7f70ef2e2dec",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8310,7 +8803,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e45a75df-8009-e643-b542-f804adbe02c3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -8322,10 +8815,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "0ad04636-2fc0-3600-ab92-6d08b7c0448c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 507.9,
 				name = "Holmgang (Invincible)",
@@ -8434,7 +8928,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8447,38 +8941,14 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 2,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 2,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								82,
@@ -8486,7 +8956,7 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "059f60e3-e3cd-75e1-bba2-f225d888d7e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8498,8 +8968,32 @@ local tbl =
 							category = "Self",
 							conditionType = 4,
 							uuid = "ed18ea1f-af38-69b5-b4ea-9bd5213f2b7f",
-							version = 2,
+							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
 					},
 					
 					{
@@ -8509,10 +9003,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 507.9,
 				name = "BW/NF (for regen)",
@@ -8572,7 +9067,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8584,7 +9079,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8595,10 +9090,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "74edd8bd-5e32-5e37-a337-cc09805a0121",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 507.9,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -8646,7 +9142,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -8693,7 +9189,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8704,7 +9200,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "bdf156e7-33b6-a5e3-be25-08ca093ed854",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8715,7 +9211,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dcfea1e7-e583-f231-9f59-ba6f4d000fc6",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -8727,10 +9223,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "54f4709a-1083-f731-bc7e-29d33d5487ac",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 507.9,
 				name = "NF ST (20)",
@@ -8833,7 +9330,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 80,
 							uuid = "611607a0-3a5f-4602-96a6-fa1e144643a3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -8847,7 +9344,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8860,7 +9357,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8871,7 +9368,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8883,7 +9380,7 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8894,10 +9391,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				loop = true,
 				mechanicTime = 507.9,
@@ -8912,8 +9410,46 @@ local tbl =
 			inheritedIndex = 10,
 		},
 	},
+	[109] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "a8229455-855d-a041-d116-f97ff00ae6a5",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[123] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "a74eb119-ea51-fc15-83bd-b98b72ff2169",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
 	[127] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "eabd54f9-e161-636f-a9e5-308650f10b3b",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -8964,7 +9500,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8975,7 +9511,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "9f852441-bc51-a651-9f50-9f455fcc5ce8",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -8986,7 +9522,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "0f1f6025-1451-6d44-b738-ac6127fc792e",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -8998,10 +9534,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7da54576-d46a-29e5-8ca2-0cc984100507",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 615,
 				name = "BW (20)",
 				timeRange = true,
@@ -9060,7 +9597,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9071,7 +9608,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c67d7e3b-c60a-37e1-b685-7c52e499bf4a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9082,7 +9619,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e7ca6393-a4d7-67cc-bbeb-c42c0ce0b6ff",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -9094,10 +9631,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7dd01d3f-3c45-7e6e-a1fa-ef5e3c5a3b82",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 615,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -9157,7 +9695,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9168,7 +9706,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "36c371d2-c8ba-9ef8-9fac-8d437f6a80c2",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9179,7 +9717,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "2d536a46-b386-c668-a572-dba47b26b279",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -9191,10 +9729,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "50a4a32e-b816-ba1d-97ae-915cb22ccd2e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 615,
 				name = "Damnation (40)",
@@ -9255,7 +9794,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9266,7 +9805,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c3afbee2-38a7-eeeb-9283-ca457023b6d7",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9277,7 +9816,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "8b96eba9-2165-1430-98da-0c290bc3dedf",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -9289,10 +9828,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "d736fa32-a95a-a3ad-b945-b57d62776b1b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 615,
 				name = "ToB (HP Upscale)",
 				timeRange = true,
@@ -9314,6 +9854,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 615,
 				name = "_________________",
 				timelineIndex = 127,
@@ -9370,7 +9911,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9381,7 +9922,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "e1b4dcbf-5567-2cf1-a785-7f70ef2e2dec",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9392,7 +9933,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e45a75df-8009-e643-b542-f804adbe02c3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -9404,10 +9945,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "0ad04636-2fc0-3600-ab92-6d08b7c0448c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 615,
 				name = "Holmgang (Invincible)",
@@ -9516,7 +10058,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9529,38 +10071,14 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 2,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 2,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								82,
@@ -9568,7 +10086,7 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "059f60e3-e3cd-75e1-bba2-f225d888d7e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9580,8 +10098,32 @@ local tbl =
 							category = "Self",
 							conditionType = 4,
 							uuid = "ed18ea1f-af38-69b5-b4ea-9bd5213f2b7f",
-							version = 2,
+							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
 					},
 					
 					{
@@ -9591,10 +10133,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 615,
 				name = "BW/NF (for regen)",
@@ -9654,7 +10197,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9666,7 +10209,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9677,10 +10220,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "74edd8bd-5e32-5e37-a337-cc09805a0121",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 615,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -9728,7 +10272,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -9775,7 +10319,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9786,7 +10330,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "bdf156e7-33b6-a5e3-be25-08ca093ed854",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9797,7 +10341,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dcfea1e7-e583-f231-9f59-ba6f4d000fc6",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -9809,10 +10353,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "54f4709a-1083-f731-bc7e-29d33d5487ac",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 615,
 				name = "NF ST (20)",
@@ -9915,7 +10460,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 80,
 							uuid = "611607a0-3a5f-4602-96a6-fa1e144643a3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -9929,7 +10474,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9942,7 +10487,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9953,7 +10498,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9965,7 +10510,7 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -9976,10 +10521,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				loop = true,
 				mechanicTime = 615,
@@ -9996,6 +10542,16 @@ local tbl =
 	},
 	[143] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "a4d2ecd7-70ca-3994-8418-9a82e72cd3d3",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -10046,7 +10602,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10057,7 +10613,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "9f852441-bc51-a651-9f50-9f455fcc5ce8",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10068,7 +10624,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "0f1f6025-1451-6d44-b738-ac6127fc792e",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -10080,10 +10636,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7da54576-d46a-29e5-8ca2-0cc984100507",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 730.2,
 				name = "BW (20)",
 				timeRange = true,
@@ -10142,7 +10699,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10153,7 +10710,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c67d7e3b-c60a-37e1-b685-7c52e499bf4a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10164,7 +10721,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e7ca6393-a4d7-67cc-bbeb-c42c0ce0b6ff",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -10176,10 +10733,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7dd01d3f-3c45-7e6e-a1fa-ef5e3c5a3b82",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 730.2,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -10240,7 +10798,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10251,7 +10809,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "36c371d2-c8ba-9ef8-9fac-8d437f6a80c2",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10262,7 +10820,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "2d536a46-b386-c668-a572-dba47b26b279",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -10274,10 +10832,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "50a4a32e-b816-ba1d-97ae-915cb22ccd2e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 730.2,
 				name = "Damnation (40)",
@@ -10338,7 +10897,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10349,7 +10908,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c3afbee2-38a7-eeeb-9283-ca457023b6d7",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10360,7 +10919,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "8b96eba9-2165-1430-98da-0c290bc3dedf",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -10372,10 +10931,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "d736fa32-a95a-a3ad-b945-b57d62776b1b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 730.2,
 				name = "ToB (HP Upscale)",
@@ -10398,6 +10958,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 730.2,
 				name = "_________________",
 				timelineIndex = 143,
@@ -10454,7 +11015,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10465,7 +11026,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "e1b4dcbf-5567-2cf1-a785-7f70ef2e2dec",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10476,7 +11037,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e45a75df-8009-e643-b542-f804adbe02c3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -10488,10 +11049,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "0ad04636-2fc0-3600-ab92-6d08b7c0448c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 730.2,
 				name = "Holmgang (Invincible)",
@@ -10600,7 +11162,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10613,38 +11175,14 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 2,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 2,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								82,
@@ -10652,7 +11190,7 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "059f60e3-e3cd-75e1-bba2-f225d888d7e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10664,8 +11202,32 @@ local tbl =
 							category = "Self",
 							conditionType = 4,
 							uuid = "ed18ea1f-af38-69b5-b4ea-9bd5213f2b7f",
-							version = 2,
+							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
 					},
 					
 					{
@@ -10675,10 +11237,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 730.2,
 				name = "BW/NF (for regen)",
@@ -10738,7 +11301,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10750,7 +11313,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10761,10 +11324,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "74edd8bd-5e32-5e37-a337-cc09805a0121",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 730.2,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -10812,7 +11376,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -10859,7 +11423,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10870,7 +11434,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "bdf156e7-33b6-a5e3-be25-08ca093ed854",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -10881,7 +11445,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dcfea1e7-e583-f231-9f59-ba6f4d000fc6",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -10893,10 +11457,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "54f4709a-1083-f731-bc7e-29d33d5487ac",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 730.2,
 				name = "NF ST (20)",
@@ -10999,7 +11564,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 80,
 							uuid = "611607a0-3a5f-4602-96a6-fa1e144643a3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -11013,7 +11578,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11026,7 +11591,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11037,7 +11602,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11049,7 +11614,7 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11060,10 +11625,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				loop = true,
 				mechanicTime = 730.2,
@@ -11078,8 +11644,46 @@ local tbl =
 			inheritedIndex = 10,
 		},
 	},
+	[145] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "d5ae1fcd-7187-59c9-cfad-d78f668dc3dd",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[155] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "81a907ca-dd05-ada6-9cb4-2cb4c2401b1a",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
 	[159] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "f1328208-46e0-18f9-950e-bcda8476d7a8",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -11130,7 +11734,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11141,7 +11745,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "9f852441-bc51-a651-9f50-9f455fcc5ce8",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11152,7 +11756,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "0f1f6025-1451-6d44-b738-ac6127fc792e",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -11164,10 +11768,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7da54576-d46a-29e5-8ca2-0cc984100507",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 837.3,
 				name = "BW (20)",
 				timeRange = true,
@@ -11226,7 +11831,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11237,7 +11842,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c67d7e3b-c60a-37e1-b685-7c52e499bf4a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11248,7 +11853,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e7ca6393-a4d7-67cc-bbeb-c42c0ce0b6ff",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -11260,10 +11865,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7dd01d3f-3c45-7e6e-a1fa-ef5e3c5a3b82",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 837.3,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -11324,7 +11930,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11335,7 +11941,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "36c371d2-c8ba-9ef8-9fac-8d437f6a80c2",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11346,7 +11952,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "2d536a46-b386-c668-a572-dba47b26b279",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -11358,10 +11964,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "50a4a32e-b816-ba1d-97ae-915cb22ccd2e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 837.3,
 				name = "Damnation (40)",
@@ -11422,7 +12029,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11433,7 +12040,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c3afbee2-38a7-eeeb-9283-ca457023b6d7",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11444,7 +12051,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "8b96eba9-2165-1430-98da-0c290bc3dedf",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -11456,10 +12063,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "d736fa32-a95a-a3ad-b945-b57d62776b1b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 837.3,
 				name = "ToB (HP Upscale)",
@@ -11482,6 +12090,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 837.3,
 				name = "_________________",
 				timelineIndex = 159,
@@ -11538,7 +12147,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11549,7 +12158,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "e1b4dcbf-5567-2cf1-a785-7f70ef2e2dec",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11560,7 +12169,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e45a75df-8009-e643-b542-f804adbe02c3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -11572,10 +12181,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "0ad04636-2fc0-3600-ab92-6d08b7c0448c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 837.3,
 				name = "Holmgang (Invincible)",
@@ -11684,7 +12294,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11697,38 +12307,14 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 2,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 2,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								82,
@@ -11736,7 +12322,7 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "059f60e3-e3cd-75e1-bba2-f225d888d7e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11748,8 +12334,32 @@ local tbl =
 							category = "Self",
 							conditionType = 4,
 							uuid = "ed18ea1f-af38-69b5-b4ea-9bd5213f2b7f",
-							version = 2,
+							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
 					},
 					
 					{
@@ -11759,10 +12369,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 837.3,
 				name = "BW/NF (for regen)",
@@ -11822,7 +12433,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11834,7 +12445,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11845,10 +12456,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "74edd8bd-5e32-5e37-a337-cc09805a0121",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 837.3,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -11896,7 +12508,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -11943,7 +12555,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11954,7 +12566,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "bdf156e7-33b6-a5e3-be25-08ca093ed854",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -11965,7 +12577,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dcfea1e7-e583-f231-9f59-ba6f4d000fc6",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -11977,10 +12589,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "54f4709a-1083-f731-bc7e-29d33d5487ac",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 837.3,
 				name = "NF ST (20)",
@@ -12083,7 +12696,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 80,
 							uuid = "611607a0-3a5f-4602-96a6-fa1e144643a3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -12097,7 +12710,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12110,7 +12723,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12121,7 +12734,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12133,7 +12746,7 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12144,10 +12757,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				loop = true,
 				mechanicTime = 837.3,
@@ -12164,6 +12778,27 @@ local tbl =
 	},
 	[178] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "5c4c88f5-cc8e-2ea9-5090-c93bda06f5c5",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "615aa2cc-94d8-47b9-9a72-7411fe566a58",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -12246,7 +12881,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12259,7 +12894,18 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
+							version = 3,
 						},
 					},
 					
@@ -12270,7 +12916,7 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 and e.targetid == me.id then\n        return true\n    end\nend\n\nreturn false\n",
 							name = "Vamp targeting self",
 							uuid = "2f0f3cc3-329f-2c70-9386-bbec618eb4b9",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 4,
 					},
@@ -12282,22 +12928,12 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nlocal found = false\n\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 then\n        found = true\n        if e.targetid == me.id then\n            return false\n        end\n    end\nend\n\nreturn found\n",
 							name = "Vamp not targeting self",
 							uuid = "bcc05084-e0dd-c157-a6fd-d512808d8bcc",
-							version = 2,
+							version = 3,
 						},
-						inheritedIndex = 4,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
-						},
+						inheritedIndex = 5,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 896.9,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -12306,11 +12942,35 @@ local tbl =
 				uuid = "7af3b25a-831f-a055-83eb-734276b9c8f1",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 8,
+		},
+	},
+	[181] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "e2c55da5-0573-1671-b696-a4df19aa9db5",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
 		},
 	},
 	[185] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "e20b6189-b600-65fb-9ec7-0187e4c3f97b",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -12359,7 +13019,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12371,7 +13031,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12382,10 +13042,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "74edd8bd-5e32-5e37-a337-cc09805a0121",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 926,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -12395,11 +13056,21 @@ local tbl =
 				uuid = "b3bbd5a0-70be-2175-a5df-d2f6d00b8ab2",
 				version = 2,
 			},
-			inheritedIndex = 8,
+			inheritedIndex = 1,
 		},
 	},
 	[187] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "bd54d9a8-2c26-e499-b57b-136e9203edad",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -12466,7 +13137,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -12481,7 +13152,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12492,7 +13163,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "9f852441-bc51-a651-9f50-9f455fcc5ce8",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12503,7 +13174,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "0f1f6025-1451-6d44-b738-ac6127fc792e",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -12515,10 +13186,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7da54576-d46a-29e5-8ca2-0cc984100507",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 936.1,
 				name = "BW (20)",
 				timeRange = true,
@@ -12607,7 +13279,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12618,7 +13290,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c67d7e3b-c60a-37e1-b685-7c52e499bf4a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12629,7 +13301,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e7ca6393-a4d7-67cc-bbeb-c42c0ce0b6ff",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -12641,10 +13313,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "7dd01d3f-3c45-7e6e-a1fa-ef5e3c5a3b82",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 936.1,
 				name = "Rampart (20)",
@@ -12736,7 +13409,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12747,7 +13420,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "36c371d2-c8ba-9ef8-9fac-8d437f6a80c2",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12758,7 +13431,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "2d536a46-b386-c668-a572-dba47b26b279",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -12770,10 +13443,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "50a4a32e-b816-ba1d-97ae-915cb22ccd2e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 936.1,
 				name = "Damnation (40)",
 				timeRange = true,
@@ -12863,7 +13537,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12874,7 +13548,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "c3afbee2-38a7-eeeb-9283-ca457023b6d7",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12885,7 +13559,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "8b96eba9-2165-1430-98da-0c290bc3dedf",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -12897,10 +13571,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "d736fa32-a95a-a3ad-b945-b57d62776b1b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 936.1,
 				name = "ToB (HP Upscale)",
 				timeRange = true,
@@ -12922,6 +13597,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 936.1,
 				name = "_________________",
 				timelineIndex = 187,
@@ -12978,7 +13654,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -12989,7 +13665,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "e1b4dcbf-5567-2cf1-a785-7f70ef2e2dec",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -13000,7 +13676,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e45a75df-8009-e643-b542-f804adbe02c3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -13012,10 +13688,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "0ad04636-2fc0-3600-ab92-6d08b7c0448c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 936.1,
 				name = "Holmgang (Invincible)",
@@ -13124,7 +13801,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -13137,38 +13814,14 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 2,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 2,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								82,
@@ -13176,7 +13829,7 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "059f60e3-e3cd-75e1-bba2-f225d888d7e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -13188,8 +13841,32 @@ local tbl =
 							category = "Self",
 							conditionType = 4,
 							uuid = "ed18ea1f-af38-69b5-b4ea-9bd5213f2b7f",
-							version = 2,
+							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
 					},
 					
 					{
@@ -13199,10 +13876,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 936.1,
 				name = "BW/NF (for regen)",
@@ -13262,7 +13940,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -13274,7 +13952,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -13285,10 +13963,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "74edd8bd-5e32-5e37-a337-cc09805a0121",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 936.1,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -13336,7 +14015,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -13383,7 +14062,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -13394,7 +14073,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "bdf156e7-33b6-a5e3-be25-08ca093ed854",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -13405,7 +14084,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dcfea1e7-e583-f231-9f59-ba6f4d000fc6",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -13417,10 +14096,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "54f4709a-1083-f731-bc7e-29d33d5487ac",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 936.1,
 				name = "NF ST (20)",
@@ -13523,7 +14203,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 80,
 							uuid = "611607a0-3a5f-4602-96a6-fa1e144643a3",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -13537,7 +14217,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -13550,7 +14230,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -13561,7 +14241,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -13573,7 +14253,7 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -13584,10 +14264,11 @@ local tbl =
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				loop = true,
 				mechanicTime = 936.1,
@@ -13601,9 +14282,55 @@ local tbl =
 			},
 			inheritedIndex = 10,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "72acd3e7-2203-761b-bc82-43bd8a8c97f7",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[189] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "4a66b68d-b9dc-9209-0f45-5e1741698b9d",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[195] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "6df99fe6-98f4-fb8a-3d9e-81305d8b4af6",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "0877acd4-6791-9bfa-979c-e573b0c68fd2",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -13686,7 +14413,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -13699,7 +14426,18 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
+							version = 3,
 						},
 					},
 					
@@ -13710,7 +14448,7 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 and e.targetid == me.id then\n        return true\n    end\nend\n\nreturn false\n",
 							name = "Vamp targeting self",
 							uuid = "2f0f3cc3-329f-2c70-9386-bbec618eb4b9",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 4,
 					},
@@ -13722,22 +14460,12 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nlocal found = false\n\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 then\n        found = true\n        if e.targetid == me.id then\n            return false\n        end\n    end\nend\n\nreturn found\n",
 							name = "Vamp not targeting self",
 							uuid = "bcc05084-e0dd-c157-a6fd-d512808d8bcc",
-							version = 2,
+							version = 3,
 						},
-						inheritedIndex = 4,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
-						},
+						inheritedIndex = 5,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 968.4,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -13746,11 +14474,46 @@ local tbl =
 				uuid = "470e1521-11c8-7f8a-8563-420b0f077901",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 7,
+		},
+	},
+	[196] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "33a82155-22ec-4c29-fa32-abbb7b9073a5",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
 		},
 	},
 	[197] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL",
+				uuid = "2d348a38-9311-e2dc-4858-045e5f046488",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "1eb28e0f-6674-a9e8-a284-da8c200f618a",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -13833,7 +14596,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -13846,7 +14609,18 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
+							version = 3,
 						},
 					},
 					
@@ -13857,7 +14631,7 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 and e.targetid == me.id then\n        return true\n    end\nend\n\nreturn false\n",
 							name = "Vamp targeting self",
 							uuid = "2f0f3cc3-329f-2c70-9386-bbec618eb4b9",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 4,
 					},
@@ -13869,22 +14643,12 @@ local tbl =
 							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14300\") or {}\nlocal found = false\n\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 then\n        found = true\n        if e.targetid == me.id then\n            return false\n        end\n    end\nend\n\nreturn found\n",
 							name = "Vamp not targeting self",
 							uuid = "bcc05084-e0dd-c157-a6fd-d512808d8bcc",
-							version = 2,
+							version = 3,
 						},
-						inheritedIndex = 4,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "76972acd-7619-6ac7-84c9-ec57dd1225aa",
-							version = 2,
-						},
+						inheritedIndex = 5,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 982.5,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -13893,15 +14657,12 @@ local tbl =
 				uuid = "2b06e8d2-54d3-ff84-b6e5-fe94a1bff7ce",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 7,
 		},
 	},
 	inheritedProfiles = 
 	{
 		"Tank\\M9S-TANKGENERAL",
-		"store\\anyone\\savage6\\m9s\\modules\\core_old",
-		"store\\anyone\\savage6\\m9s\\modules\\draws_old",
-		"store\\anyone\\savage6\\m9s\\modules\\optimization_old",
 	},
 	timelineName = "r9s",
 	version = "1.0.2",

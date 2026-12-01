@@ -6,6 +6,17 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "863d10cd-1039-e719-a28d-a3173494fdfd",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -54,6 +65,16 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "d472bdaf-b5d3-af94-b0e1-5fe57656c411",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -122,7 +143,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -135,7 +156,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -146,7 +167,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -158,10 +179,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 15.6,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -171,6 +193,28 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "0fe3437b-2c51-7f27-aac2-3001af85ba8b",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "0a971d3e-5bdc-37ea-2074-ff7c4325396e",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
 		},
 		
 		{
@@ -209,7 +253,7 @@ local tbl =
 							buffID = 91,
 							category = "Self",
 							uuid = "9c2ff43e-09cd-57fb-9b8b-3c8eec9154b0",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -228,6 +272,28 @@ local tbl =
 	}, 
 	[4] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "8a48d039-3726-205d-01bd-d5a358b6c949",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "74338154-630f-1f88-8dd4-05e60d303144",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -272,8 +338,57 @@ local tbl =
 			},
 		},
 	},
+	[6] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "7a2af3e2-bd27-e886-2116-aee88aea3792",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[7] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "1ad5c410-5606-24f4-defd-6106a2234960",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "73f2432f-cd54-cd73-bec2-4415c464d25f",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
 	[8] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "90d84dea-968e-872a-b60b-0b298980679b",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -346,7 +461,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -359,7 +474,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -370,7 +485,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -382,10 +497,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 57.6,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -395,6 +511,28 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "295c8ddd-9812-62b9-5833-485f4fc0e6ad",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "2ebd8008-a885-20d4-b546-fdc247347878",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
 		},
 		
 		{
@@ -411,8 +549,110 @@ local tbl =
 			},
 		},
 	},
+	[9] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "R4S-CNChannelShared",
+				uuid = "58b749db-3ff1-e6ff-2f18-5c2106b5d4ab",
+			},
+			inheritanceRoot = "R4S-CNChannelShared",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "5e47feb5-70ce-acd1-0402-4c8f1e7372e5",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[10] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "78be4696-2b3c-8f7a-31ca-54d438568b26",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[12] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "a8f64803-a13b-1617-b681-701582669af3",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[14] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "8931278a-388e-0206-819e-875867c1139a",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "cd598aa9-bd6f-b715-9a4c-cf17c54bb499",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[16] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "537f9547-1565-3ed3-ce46-31f9ce2eddb7",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
 	[18] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "da85ed19-1ee3-e575-88ba-0f88dad7ac0b",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -485,7 +725,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -498,7 +738,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -509,7 +749,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -521,10 +761,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 117.9,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -534,6 +775,34 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+	},
+	[21] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "f2d9bb9d-22a9-fc71-6e94-0787fdcc538d",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[22] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "85eec32b-1583-059f-6685-d291743d5bbb",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
 		},
 	},
 	[23] = 
@@ -577,7 +846,7 @@ local tbl =
 							conditionType = 4,
 							enmityValue = 99,
 							uuid = "158e3d7c-aed1-3623-ad3e-9ac368bbd03d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -591,7 +860,7 @@ local tbl =
 				uuid = "6b15eeb1-1618-01fe-a278-fc72cbc19d3e",
 				version = 2,
 			},
-			inheritedIndex = 8,
+			inheritedIndex = 1,
 		},
 		
 		{
@@ -630,7 +899,7 @@ local tbl =
 							buffID = 91,
 							category = "Self",
 							uuid = "9c2ff43e-09cd-57fb-9b8b-3c8eec9154b0",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -643,385 +912,11 @@ local tbl =
 				uuid = "ab5f5cbb-264f-e1b1-8e3f-1166abf85169",
 				version = 2,
 			},
-			inheritedIndex = 11,
+			inheritedIndex = 2,
 		},
 	},
 	[24] = 
 	{
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 25751,
-							conditions = 
-							{
-								
-								{
-									"7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-									true,
-								},
-								
-								{
-									"0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuWAR3_CD",
-							ignoreWeaveRules = true,
-							uuid = "f128886d-3f9c-d873-b184-840ce732e9d1",
-							version = 2.1,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16464,
-							conditions = 
-							{
-								
-								{
-									"cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-									true,
-								},
-								
-								{
-									"4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							targetSubType = "Lowest HP",
-							targetType = "Other Tank",
-							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
-							version = 2.1,
-						},
-						inheritedIndex = 2,
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 25751,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							name = "CD BW",
-							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16464,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							name = "CD NF",
-							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							conditionType = 4,
-							enmityValue = 100,
-							name = "is MT",
-							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							comparator = 2,
-							conditionType = 4,
-							enmityValue = 99,
-							name = "is ST",
-							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 145.7,
-				name = "BW/NF (20)",
-				timeRange = true,
-				timelineIndex = 24,
-				timerEndOffset = 5,
-				uuid = "56c24f2b-63a4-6264-967a-a888f7b582ae",
-				version = 2,
-			},
-			inheritedIndex = 1,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 36923,
-							conditions = 
-							{
-								
-								{
-									"0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuWAR3_CD",
-							ignoreWeaveRules = true,
-							uuid = "e3339fc5-29f8-ea78-b047-31e1f4105077",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 36923,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
-						},
-					},
-				},
-				enabled = false,
-				mechanicTime = 145.7,
-				name = "Damnation (40)",
-				timeRange = true,
-				timelineIndex = 24,
-				timerEndOffset = 5,
-				timerOffset = -5,
-				timerStartOffset = 1,
-				uuid = "2e2ced29-7c22-cb79-87d6-99b8a5d5638a",
-				version = 2,
-			},
-			inheritedIndex = 2,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 40,
-							conditions = 
-							{
-								
-								{
-									"79d32c05-7ccb-e6a2-9493-167f1c04431a",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuWAR3_CD",
-							ignoreWeaveRules = true,
-							uuid = "9123327e-7223-9aa2-9e4b-6b502c61d83d",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 40,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
-						},
-					},
-				},
-				enabled = false,
-				mechanicTime = 145.7,
-				name = "ToB (HP Upscale)",
-				timeRange = true,
-				timelineIndex = 24,
-				timerEndOffset = 5,
-				timerOffset = -1,
-				timerStartOffset = -5,
-				uuid = "b66ed5cd-8dbd-ed19-8440-7bababe7b4ad",
-				version = 2,
-			},
-			inheritedIndex = 3,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 3552,
-							conditions = 
-							{
-								
-								{
-									"765cdb05-b839-9d7e-96f5-d5b01de337bf",
-									true,
-								},
-								
-								{
-									"36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuWAR3_CD",
-							ignoreWeaveRules = true,
-							uuid = "a53a5321-b7a7-656f-8d8f-34823340d239",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 3552,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							comparator = 2,
-							conditionType = 2,
-							hpValue = 60,
-							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
-						},
-					},
-				},
-				enabled = false,
-				mechanicTime = 145.7,
-				name = "Equilibrium (Regen)",
-				timeRange = true,
-				timelineIndex = 24,
-				timerEndOffset = 10,
-				timerStartOffset = 1,
-				uuid = "79164066-f309-f8c2-bde4-4f96db217100",
-				version = 2,
-			},
-			inheritedIndex = 4,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-				},
-				conditions = 
-				{
-				},
-				mechanicTime = 145.7,
-				name = "_________________",
-				timelineIndex = 24,
-				uuid = "de77a39d-d46a-b256-8da0-058010d748fd",
-				version = 2,
-			},
-			inheritedIndex = 5,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 43,
-							conditions = 
-							{
-								
-								{
-									"aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-									true,
-								},
-							},
-							gVar = "ACR_RikuWAR3_CD",
-							ignoreWeaveRules = true,
-							uuid = "a62e49e7-f005-8fa5-ae7f-0c85bbae4c05",
-							version = 2.1,
-						},
-						inheritedIndex = 1,
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 43,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
-						},
-					},
-				},
-				enabled = false,
-				mechanicTime = 145.7,
-				name = "Holmgang (Invincible)",
-				timeRange = true,
-				timelineIndex = 24,
-				timerStartOffset = -3,
-				uuid = "6e5b35c2-a11b-d232-b6f8-4aebccd2a05c",
-				version = 2,
-			},
-			inheritedIndex = 6,
-		},
 		
 		{
 			data = 
@@ -1061,7 +956,7 @@ local tbl =
 							conditionType = 4,
 							enmityValue = 99,
 							uuid = "158e3d7c-aed1-3623-ad3e-9ac368bbd03d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1121,7 +1016,7 @@ local tbl =
 							conditionType = 4,
 							enmityValue = 99,
 							uuid = "f0eaecb7-c7fd-4486-a153-e2ff288e57b4",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1134,7 +1029,7 @@ local tbl =
 							conditionType = 9,
 							partyTargetType = "Other Tank",
 							uuid = "06e223a0-2c8e-bbf2-b4b3-9b6f87978bd8",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1148,9 +1043,16 @@ local tbl =
 			},
 			inheritedIndex = 8,
 		},
-	},
-	[34] = 
-	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "66523a33-c432-fea0-9e2d-2437385ccf4f",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1223,7 +1125,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1236,7 +1138,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1247,7 +1149,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1259,10 +1161,482 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
+				mechanicTime = 145.7,
+				name = "BW/NF (20)",
+				timeRange = true,
+				timelineIndex = 24,
+				timerEndOffset = 5,
+				uuid = "56c24f2b-63a4-6264-967a-a888f7b582ae",
+				version = 2,
+			},
+			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 36923,
+							conditions = 
+							{
+								
+								{
+									"0aeec9c1-c189-d8ba-8695-4f2d2314a955",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuWAR3_CD",
+							ignoreWeaveRules = true,
+							uuid = "e3339fc5-29f8-ea78-b047-31e1f4105077",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 36923,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "WAR",
+				enabled = false,
+				mechanicTime = 145.7,
+				name = "Damnation (40)",
+				timeRange = true,
+				timelineIndex = 24,
+				timerEndOffset = 5,
+				timerOffset = -5,
+				timerStartOffset = 1,
+				uuid = "2e2ced29-7c22-cb79-87d6-99b8a5d5638a",
+				version = 2,
+			},
+			inheritedIndex = 2,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 40,
+							conditions = 
+							{
+								
+								{
+									"79d32c05-7ccb-e6a2-9493-167f1c04431a",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuWAR3_CD",
+							ignoreWeaveRules = true,
+							uuid = "9123327e-7223-9aa2-9e4b-6b502c61d83d",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 40,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "WAR",
+				enabled = false,
+				mechanicTime = 145.7,
+				name = "ToB (HP Upscale)",
+				timeRange = true,
+				timelineIndex = 24,
+				timerEndOffset = 5,
+				timerOffset = -1,
+				timerStartOffset = -5,
+				uuid = "b66ed5cd-8dbd-ed19-8440-7bababe7b4ad",
+				version = 2,
+			},
+			inheritedIndex = 3,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 3552,
+							conditions = 
+							{
+								
+								{
+									"765cdb05-b839-9d7e-96f5-d5b01de337bf",
+									true,
+								},
+								
+								{
+									"36dc885b-1f9c-0471-bc08-7a017c15d6e1",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuWAR3_CD",
+							ignoreWeaveRules = true,
+							uuid = "a53a5321-b7a7-656f-8d8f-34823340d239",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 3552,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							comparator = 2,
+							conditionType = 2,
+							hpValue = 60,
+							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "WAR",
+				enabled = false,
+				mechanicTime = 145.7,
+				name = "Equilibrium (Regen)",
+				timeRange = true,
+				timelineIndex = 24,
+				timerEndOffset = 10,
+				timerStartOffset = 1,
+				uuid = "79164066-f309-f8c2-bde4-4f96db217100",
+				version = 2,
+			},
+			inheritedIndex = 4,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+				},
+				conditions = 
+				{
+				},
+				displayPath = "WAR",
+				mechanicTime = 145.7,
+				name = "_________________",
+				timelineIndex = 24,
+				uuid = "de77a39d-d46a-b256-8da0-058010d748fd",
+				version = 2,
+			},
+			inheritedIndex = 5,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 43,
+							conditions = 
+							{
+								
+								{
+									"aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
+									true,
+								},
+							},
+							gVar = "ACR_RikuWAR3_CD",
+							ignoreWeaveRules = true,
+							uuid = "a62e49e7-f005-8fa5-ae7f-0c85bbae4c05",
+							version = 2.1,
+						},
+						inheritedIndex = 1,
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 43,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "WAR",
+				enabled = false,
+				mechanicTime = 145.7,
+				name = "Holmgang (Invincible)",
+				timeRange = true,
+				timelineIndex = 24,
+				timerStartOffset = -3,
+				uuid = "6e5b35c2-a11b-d232-b6f8-4aebccd2a05c",
+				version = 2,
+			},
+			inheritedIndex = 6,
+		},
+	},
+	[26] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "8d7a1def-ff84-f61b-4139-5c4d3014a6bf",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "cc714f32-41c1-855e-b7ac-bd18104176a2",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[30] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "9febaaef-785d-1a73-31a6-71d9c14b22df",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[31] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "874b3ca2-6830-3586-4189-f7dc87d08812",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[32] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "07b62312-d073-bda6-bf30-e2387682b0a2",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "0c87a611-3da1-eb35-4236-eef79b26da81",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[34] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "60ef0f40-8eca-8617-adfd-7a8ae9ccbf36",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 25751,
+							conditions = 
+							{
+								
+								{
+									"7ff7d550-e7f1-b813-8c61-8d51598a9cff",
+									true,
+								},
+								
+								{
+									"0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuWAR3_CD",
+							ignoreWeaveRules = true,
+							uuid = "f128886d-3f9c-d873-b184-840ce732e9d1",
+							version = 2.1,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16464,
+							conditions = 
+							{
+								
+								{
+									"cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
+									true,
+								},
+								
+								{
+									"4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							targetSubType = "Lowest HP",
+							targetType = "Other Tank",
+							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
+							version = 2.1,
+						},
+						inheritedIndex = 2,
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 25751,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							name = "CD BW",
+							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16464,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							name = "CD NF",
+							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							conditionType = 4,
+							enmityValue = 100,
+							name = "is MT",
+							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							comparator = 2,
+							conditionType = 4,
+							enmityValue = 99,
+							name = "is ST",
+							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "WAR",
 				mechanicTime = 189.2,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -1272,6 +1646,56 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "67024dab-c425-5d37-a2db-d7f50cf4591b",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[35] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "c7c03dbb-dacc-1e27-4f05-c49d8a5a780b",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "34380bfe-06e4-84ea-f458-1548400b89ee",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[36] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "87f43ffe-ffde-461a-510d-3a3474b9704e",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
 		},
 	},
 	[37] = 
@@ -1292,8 +1716,69 @@ local tbl =
 			},
 		},
 	},
+	[38] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "4c003fb8-1648-02ac-7ae6-c592b6282d88",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "6ca71f77-7ca0-956b-e217-7591b6d68e67",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[40] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "3507b742-b324-c57e-96c6-b848b2f8e632",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
 	[41] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "bcaac570-9f8c-72ec-cafe-a9e661b5fb00",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "83c3060f-e5ef-072b-454a-7af54e4e7fff",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1307,6 +1792,84 @@ local tbl =
 			{
 				timerStartOffset = 0.10000000149012,
 			},
+		},
+	},
+	[42] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "66389399-57dc-6375-061c-f303bdca8fe9",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "1e554b34-7bd8-7dc0-e8e4-ff46d6a12664",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[44] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "f99e1d1e-0637-f622-e3f8-9adc1062f80e",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[46] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "99827295-000f-bdf9-f3d7-2867324a7a25",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "770e2460-ba97-8194-9409-e0aa2d36bad0",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[47] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "57f0dfad-8b74-5f91-e4a5-91f7d961529d",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
 		},
 	},
 	[48] = 
@@ -1380,7 +1943,7 @@ local tbl =
 							conditionType = 4,
 							enmityValue = 99,
 							uuid = "158e3d7c-aed1-3623-ad3e-9ac368bbd03d",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1393,7 +1956,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "2f17e31b-ada7-ab03-a2fb-59e4e1b007c3",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1405,7 +1968,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "81ed08e9-e046-1b2f-af5c-934c9388f327",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1418,7 +1981,7 @@ local tbl =
 				uuid = "e4c1b3ec-2ff0-c060-a154-3c1e8c23e237",
 				version = 2,
 			},
-			inheritedIndex = 8,
+			inheritedIndex = 1,
 		},
 		
 		{
@@ -1457,7 +2020,7 @@ local tbl =
 							buffID = 91,
 							category = "Self",
 							uuid = "9c2ff43e-09cd-57fb-9b8b-3c8eec9154b0",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1470,11 +2033,147 @@ local tbl =
 				uuid = "6aab01ae-d479-c784-b5ce-7c8234a86e10",
 				version = 2,
 			},
-			inheritedIndex = 11,
+			inheritedIndex = 2,
 		},
 	},
 	[49] = 
 	{
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7533,
+							conditions = 
+							{
+								
+								{
+									"158e3d7c-aed1-3623-ad3e-9ac368bbd03d",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_Hotbar_Provoke",
+							ignoreWeaveRules = true,
+							targetType = "Current Target",
+							uuid = "001b735f-0c3d-3481-8712-978c4ccf1420",
+							variableTogglesType = 2,
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							comparator = 2,
+							conditionType = 4,
+							enmityValue = 99,
+							uuid = "158e3d7c-aed1-3623-ad3e-9ac368bbd03d",
+							version = 3,
+						},
+					},
+				},
+				enabled = false,
+				mechanicTime = 291.8,
+				name = "Provoke",
+				timeRange = true,
+				timelineIndex = 49,
+				timerOffset = -3,
+				timerStartOffset = -15,
+				uuid = "58bf6a57-a462-62d6-babd-10afad5b72d6",
+				version = 2,
+			},
+			inheritedIndex = 8,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7537,
+							conditions = 
+							{
+								
+								{
+									"f0eaecb7-c7fd-4486-a153-e2ff288e57b4",
+									true,
+								},
+								
+								{
+									"06e223a0-2c8e-bbf2-b4b3-9b6f87978bd8",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_Hotbar_ShirkOT",
+							ignoreWeaveRules = true,
+							targetType = "Other Tank",
+							uuid = "5081694c-978d-1724-a1f2-f6c6f17dc2bf",
+							variableTogglesType = 2,
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							comparator = 2,
+							conditionType = 4,
+							enmityValue = 99,
+							uuid = "f0eaecb7-c7fd-4486-a153-e2ff288e57b4",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionCDValue = 1,
+							actionID = 7533,
+							category = "Party",
+							conditionType = 9,
+							partyTargetType = "Other Tank",
+							uuid = "06e223a0-2c8e-bbf2-b4b3-9b6f87978bd8",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 291.8,
+				name = "Shirk OT",
+				timeRange = true,
+				timelineIndex = 49,
+				timerEndOffset = 10,
+				uuid = "5f69a1ff-50c5-918f-80b7-098f35031460",
+				version = 2,
+			},
+			inheritedIndex = 9,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "ed1dab3a-2c1e-3847-9c5f-3a798749dca0",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1547,7 +2246,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1560,7 +2259,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1571,7 +2270,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1583,10 +2282,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 291.8,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -1635,10 +2335,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 291.8,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -1688,10 +2389,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 291.8,
 				name = "Damnation (40)",
 				timeRange = true,
@@ -1741,10 +2443,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 291.8,
 				name = "ToB (HP Upscale)",
 				timeRange = true,
@@ -1800,7 +2503,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1812,10 +2515,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 291.8,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -1836,6 +2540,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 291.8,
 				name = "_________________",
 				timelineIndex = 49,
@@ -1902,10 +2607,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 291.8,
 				name = "Holmgang (Invincible)",
 				timeRange = true,
@@ -1916,135 +2622,19 @@ local tbl =
 			},
 			inheritedIndex = 7,
 		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7533,
-							conditions = 
-							{
-								
-								{
-									"158e3d7c-aed1-3623-ad3e-9ac368bbd03d",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_Hotbar_Provoke",
-							ignoreWeaveRules = true,
-							targetType = "Current Target",
-							uuid = "001b735f-0c3d-3481-8712-978c4ccf1420",
-							variableTogglesType = 2,
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							comparator = 2,
-							conditionType = 4,
-							enmityValue = 99,
-							uuid = "158e3d7c-aed1-3623-ad3e-9ac368bbd03d",
-							version = 2,
-						},
-					},
-				},
-				enabled = false,
-				mechanicTime = 291.8,
-				name = "Provoke",
-				timeRange = true,
-				timelineIndex = 49,
-				timerOffset = -3,
-				timerStartOffset = -15,
-				uuid = "58bf6a57-a462-62d6-babd-10afad5b72d6",
-				version = 2,
-			},
-			inheritedIndex = 8,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7537,
-							conditions = 
-							{
-								
-								{
-									"f0eaecb7-c7fd-4486-a153-e2ff288e57b4",
-									true,
-								},
-								
-								{
-									"06e223a0-2c8e-bbf2-b4b3-9b6f87978bd8",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_Hotbar_ShirkOT",
-							ignoreWeaveRules = true,
-							targetType = "Other Tank",
-							uuid = "5081694c-978d-1724-a1f2-f6c6f17dc2bf",
-							variableTogglesType = 2,
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							comparator = 2,
-							conditionType = 4,
-							enmityValue = 99,
-							uuid = "f0eaecb7-c7fd-4486-a153-e2ff288e57b4",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionCDValue = 1,
-							actionID = 7533,
-							category = "Party",
-							conditionType = 9,
-							partyTargetType = "Other Tank",
-							uuid = "06e223a0-2c8e-bbf2-b4b3-9b6f87978bd8",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 291.8,
-				name = "Shirk OT",
-				timeRange = true,
-				timelineIndex = 49,
-				timerEndOffset = 10,
-				uuid = "5f69a1ff-50c5-918f-80b7-098f35031460",
-				version = 2,
-			},
-			inheritedIndex = 9,
-		},
 	},
 	[50] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "2252417d-7c00-71ec-8f29-95b603f58af9",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2117,7 +2707,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2130,7 +2720,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2141,7 +2731,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2153,10 +2743,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 302.9,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -2167,9 +2758,44 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "170aeaa1-2771-cdfd-a5de-c6e7f30f3d11",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[52] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "c55845ff-02ea-d89b-2df9-dec9867341ef",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
 	},
 	[56] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "024591d6-9307-10f8-8b96-19a294f0e08e",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2208,10 +2834,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "208ef0e4-7b7b-6d69-a256-a944f3bd6445",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 332.9,
 				name = "NF LowHP (25)",
 				timeRange = true,
@@ -2223,62 +2850,62 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "beac73dc-1515-3960-3d6d-a7b6f7268f6c",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
 	},
-	[65] = 
+	[57] = 
 	{
 		
 		{
 			data = 
 			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16464,
-							conditions = 
-							{
-								
-								{
-									"208ef0e4-7b7b-6d69-a256-a944f3bd6445",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							targetType = "Ranged Caster DPS",
-							uuid = "cf13f9cf-8be6-cdfc-b34e-e5efc26a91d3",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16464,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "208ef0e4-7b7b-6d69-a256-a944f3bd6445",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 358.9,
-				name = "NF LowHP (25)",
-				timeRange = true,
-				timelineIndex = 65,
-				timerOffset = -4,
-				timerStartOffset = -2,
-				uuid = "d406f064-e4e1-d03c-b71e-9683e8e96249",
-				version = 2,
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "876cbe0e-7dc7-0792-3323-01781abfa2fe",
 			},
-			inheritedIndex = 1,
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
 		},
+	},
+	[59] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "ae4bb56c-3a11-4878-76d8-c0925281bf5c",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[61] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "3c557a99-5fde-5a15-4620-c98bcf064289",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[65] = 
+	{
 		
 		{
 			data = 
@@ -2320,9 +2947,136 @@ local tbl =
 			},
 			inheritedIndex = 2,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "361024e6-59be-9ff8-8e9e-deb7b96ed676",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16464,
+							conditions = 
+							{
+								
+								{
+									"208ef0e4-7b7b-6d69-a256-a944f3bd6445",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							targetType = "Ranged Caster DPS",
+							uuid = "cf13f9cf-8be6-cdfc-b34e-e5efc26a91d3",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16464,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "208ef0e4-7b7b-6d69-a256-a944f3bd6445",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "WAR",
+				mechanicTime = 358.9,
+				name = "NF LowHP (25)",
+				timeRange = true,
+				timelineIndex = 65,
+				timerOffset = -4,
+				timerStartOffset = -2,
+				uuid = "d406f064-e4e1-d03c-b71e-9683e8e96249",
+				version = 2,
+			},
+			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "8bd96d26-3b85-407a-9196-84305a60aff6",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[66] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "e9437c06-f7a2-014a-b6c7-8b746097e5b6",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[68] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "d4a0b454-9869-80e0-d995-b0a63df36704",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[72] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "011fef0e-7013-694a-ddba-929ce4c20f9e",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
 	},
 	[73] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "159b58e0-3ac3-d84a-b199-0fb4b4fa71c7",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2395,7 +3149,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2408,7 +3162,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2419,7 +3173,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2431,10 +3185,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 383.9,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -2445,9 +3200,45 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "f9a26670-cfa7-11ec-54f8-504e00045e60",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[74] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "affe9d1f-60b4-ee43-469d-7ae10cb9400f",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
 	},
 	[75] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "5e4f8e52-041a-1496-1bc5-6ba4bdfdf142",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2521,8 +3312,32 @@ local tbl =
 			},
 		},
 	},
+	[77] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "ca461089-12a3-0a4d-e8ca-e1af12b5b199",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
 	[78] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "dff790da-97ea-f556-a701-252d6ff92379",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2595,7 +3410,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2608,7 +3423,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2619,7 +3434,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2631,10 +3446,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 426,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -2645,9 +3461,41 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "3329fe84-0a1b-de80-8922-0d965ace1f54",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "43b79b63-e6b3-a27f-f307-00c51f6ebf53",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
 	},
 	[84] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "f8268b59-fd24-668f-9537-be65b1161938",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2720,7 +3568,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2733,7 +3581,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2744,7 +3592,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2756,10 +3604,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 453.1,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -2808,10 +3657,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 453.1,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -2861,10 +3711,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 453.1,
 				name = "Damnation (40)",
 				timeRange = true,
@@ -2914,10 +3765,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 453.1,
 				name = "ToB (HP Upscale)",
 				timeRange = true,
@@ -2973,7 +3825,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2985,10 +3837,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 453.1,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -2999,9 +3852,66 @@ local tbl =
 			},
 			inheritedIndex = 5,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "93e039bf-d6aa-48db-9789-b9bd75a296cf",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "29b9dfa2-d61c-339e-7667-37e82a3f2b12",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[85] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "425a4def-2034-0dcb-1412-cd1563b9c5df",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
 	},
 	[87] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "aef64911-346e-f62d-6c08-54d33d957d81",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "8245b720-b9b5-cc75-bbf4-590211558165",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3024,6 +3934,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 479.8,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -3037,8 +3948,32 @@ local tbl =
 			inheritedIndex = 5,
 		},
 	},
+	[88] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "13552fc6-b2c4-bb4a-f3e5-1ab4fcf82176",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
 	[89] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "cf95298d-7958-30f1-988a-eeb068c3164d",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3111,7 +4046,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3124,7 +4059,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3135,7 +4070,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3147,10 +4082,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 500.9,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -3161,9 +4097,66 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "ee2548b4-3276-d358-f7f7-08b20e5f5ac4",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "b5c5bab3-fecc-7317-cd5c-efb160f41223",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[91] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "aec2a285-459f-1169-e8d6-b4abcf60d9d5",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
 	},
 	[92] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "266cc21b-a1d6-5c7f-25fa-e81df987340b",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "22d7ca5f-64c6-919c-b445-31f5f9025ab6",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3186,6 +4179,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 518.1,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -3195,11 +4189,21 @@ local tbl =
 				uuid = "0537b4fe-6072-7956-942f-8e05edbfe161",
 				version = 2,
 			},
-			inheritedIndex = 5,
+			inheritedIndex = 4,
 		},
 	},
 	[94] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "bfe08911-9724-a822-a5d1-a782e334fc11",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3272,7 +4276,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3285,7 +4289,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3296,7 +4300,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3308,10 +4312,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 536.4,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -3322,9 +4327,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "b49f4381-2ce9-2f1d-9ae8-157fcf221ff1",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
 	},
 	[95] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "4e4d3bd9-abbc-8499-9de1-20451524677a",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3397,7 +4423,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3410,7 +4436,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3421,7 +4447,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3433,10 +4459,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 547.5,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -3447,9 +4474,44 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "975719c9-ba1e-fba5-f062-0f6f2be438d9",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[97] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "a148f112-63ea-d48e-233a-bbe4f5bddd02",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
 	},
 	[98] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "5acf5bc6-cb33-2175-afee-09f8dd8088aa",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3522,7 +4584,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3535,7 +4597,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3546,7 +4608,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3558,10 +4620,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 563.6,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -3572,9 +4635,41 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "ca3d0536-4f82-074a-4842-e6e4203fafc6",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "34d22c65-37f6-ebe9-14e9-6143bfce8055",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
 	},
 	[100] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "b2c7f049-7055-4d60-aa0e-5098a88f7963",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3647,7 +4742,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3660,7 +4755,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3671,7 +4766,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3683,10 +4778,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 589,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -3697,9 +4793,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "a1ee8a4d-1cb2-7ad9-a7d1-0ae7b2784e7d",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
 	},
 	[101] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "2dd277a4-a5f0-5275-a41d-541b64f8e07a",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3772,7 +4889,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3785,7 +4902,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3796,7 +4913,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3808,10 +4925,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 610.1,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -3823,9 +4941,41 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "70bcd935-5860-cd61-167d-f53798260f85",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
 	},
 	[102] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "b8f8226b-2d42-f7f7-2fec-22c98df1591b",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "702f48d9-9777-b5bc-91f6-fe8c70a00231",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3848,6 +4998,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 637.2,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -3860,8 +5011,32 @@ local tbl =
 			inheritedIndex = 5,
 		},
 	},
+	[103] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "264896be-dca7-46aa-1ebd-36ccc10889ee",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
 	[104] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "aef289b7-1fa4-b540-bdd2-9c9374cd7669",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3934,7 +5109,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3947,7 +5122,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3958,7 +5133,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3970,10 +5145,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 653.1,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -4022,10 +5198,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 653.1,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -4075,10 +5252,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "0aeec9c1-c189-d8ba-8695-4f2d2314a955",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 653.1,
 				name = "Damnation (40)",
 				timeRange = true,
@@ -4128,10 +5306,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "79d32c05-7ccb-e6a2-9493-167f1c04431a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 653.1,
 				name = "ToB (HP Upscale)",
 				timeRange = true,
@@ -4187,7 +5366,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "765cdb05-b839-9d7e-96f5-d5b01de337bf",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4199,10 +5378,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "36dc885b-1f9c-0471-bc08-7a017c15d6e1",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 653.1,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -4212,6 +5392,28 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 5,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "5ed82c52-b963-6be6-ccd2-0b44c3b1b0a2",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "582e86d1-8de7-e0f5-af7f-eba31c23da81",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
 		},
 		
 		{
@@ -4251,7 +5453,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "a67a6486-bbc4-f517-8f7f-0f1600122981",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -4267,6 +5469,27 @@ local tbl =
 	},
 	[105] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "8fe4fad4-df64-1e48-4b83-faf68b1381c4",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "05ba391a-d6e9-6669-a6e8-5c30c4230098",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4325,10 +5548,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aeb29bc7-62f7-4fec-a7f0-e449ceee7e7b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 662.8,
 				name = "Holmgang (Invincible)",
 				timeRange = true,
@@ -4346,6 +5570,16 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "09bbbc0e-f652-14c6-9d09-3c00677db500",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -4414,7 +5648,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4427,7 +5661,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4438,7 +5672,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4450,10 +5684,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 678.6,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -4464,9 +5699,55 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "8d905490-4fba-ad34-352c-d3b6ca2706e0",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "8fa3bcaf-d3f2-f033-0c54-3fe5424822df",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[108] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "79f97835-cd23-7e91-b245-9f5f9c56c365",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
 	},
 	[109] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "58d86408-8ccc-6300-8a93-7e3bee33344c",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4539,7 +5820,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4552,7 +5833,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4563,7 +5844,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4575,10 +5856,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 704,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -4589,9 +5871,66 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "9c171e5d-2d53-82f9-3415-474f77c4a42d",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "R4S-CNChannelShared",
+				uuid = "838d80a0-2747-6ae4-6dce-73ee2e0e2ab0",
+			},
+			inheritanceRoot = "R4S-CNChannelShared",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "4a6ef988-fc46-a094-78cb-0492c517c8f8",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[110] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "432a51ce-4a70-e6ba-98b8-fc483e2b45fe",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
 	},
 	[111] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "64280d5a-2572-2c6b-b104-a30839fd727c",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4664,7 +6003,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD BW",
 							uuid = "7ff7d550-e7f1-b813-8c61-8d51598a9cff",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4677,7 +6016,7 @@ local tbl =
 							conditionType = 4,
 							name = "CD NF",
 							uuid = "cd0403dc-3f11-9f27-8ca1-4eec020e0bc9",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4688,7 +6027,7 @@ local tbl =
 							enmityValue = 100,
 							name = "is MT",
 							uuid = "0f8628f3-99de-2bb0-b1ff-1df3c94b2276",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4700,10 +6039,11 @@ local tbl =
 							enmityValue = 99,
 							name = "is ST",
 							uuid = "4f25e7d2-e5c2-ae81-bd11-727a54c8ac3e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 720.6,
 				name = "BW/NF (20)",
 				timeRange = true,
@@ -4714,9 +6054,52 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "R4S-CNChannelShared",
+				uuid = "72cdd775-089c-3379-4909-d01b1c296cc5",
+			},
+			inheritanceRoot = "R4S-CNChannelShared",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "75f2b87b-59a0-1087-473c-bef570f587ab",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
 	},
 	[112] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "690fd390-1156-30ec-ead7-434606defe40",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "3ade3582-781f-1dc8-99d6-7c51b4989c53",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4739,6 +6122,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 727.9,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -4751,8 +6135,57 @@ local tbl =
 			inheritedIndex = 5,
 		},
 	},
+	[113] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "f3fb995d-be83-50e9-8d47-ce337ec9538d",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[114] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "d377ca2f-0d2d-d9f3-61bb-37617d43a6bf",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "352898f2-45c9-3396-e5ea-dedc913e76a2",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
 	[115] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "64f14640-deee-1f96-970a-d21b03fda2ea",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4791,10 +6224,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "208ef0e4-7b7b-6d69-a256-a944f3bd6445",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 751.8,
 				name = "NF LowHP (25)",
 				timeRange = true,
@@ -4806,9 +6240,66 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "1c7a7fbf-a264-0d43-d607-58d9a9dee4ef",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+	},
+	[116] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "1f01d529-3fe6-cf4d-eb96-5467b5218b79",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "09f76d24-a2b8-c618-95fc-24aa459e0214",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
 	},
 	[117] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "34cf7c61-31b8-a305-e697-d5f7167ae011",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "32f921e7-b1d6-9c75-b5a5-e5f8a1c9f8ae",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4831,6 +6322,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 768.8,
 				name = "Oblation ST (10)",
 				timeRange = true,
@@ -4840,11 +6332,46 @@ local tbl =
 				uuid = "bdd4ecaa-03ef-dda6-b599-00c9471b0ec9",
 				version = 2,
 			},
-			inheritedIndex = 5,
+			inheritedIndex = 4,
+		},
+	},
+	[118] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "0e97abb3-ff58-336f-8e7a-92757c4fbd83",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage4\\r4s",
+				uuid = "9fb0d9d6-8d0d-27b2-76dc-7ac07ad9c6c6",
+			},
+			inheritanceRoot = "store\\anyone\\savage4\\r4s",
+			objectType = "folder",
 		},
 	},
 	[119] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "c2039bd7-34a7-95bd-a6a1-907dc28e4d56",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4883,10 +6410,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "208ef0e4-7b7b-6d69-a256-a944f3bd6445",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 785.6,
 				name = "NF LowHP (25)",
 				timeRange = true,
@@ -4899,14 +6427,28 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[120] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\R4S-TANKGENERAL-ST",
+				uuid = "dccd0118-3077-c7d4-2fee-5a2eadcb04a8",
+			},
+			inheritanceRoot = "Tank\\R4S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
 	inheritedProfiles = 
 	{
 		"Tank\\R4S-TANKGENERAL-ST",
 		"R4S-CNChannelShared",
 		"store\\anyone\\savage4\\r4s",
 	},
-	mapID = 1232,
-	version = 2,
+	timelineName = "r4s",
+	version = "1.0.2",
 }
 
 

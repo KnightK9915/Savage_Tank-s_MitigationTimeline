@@ -1,7 +1,59 @@
 local tbl = 
 {
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\core",
+				uuid = "5053e28c-513c-bad0-e353-e4f6ac4ca39c",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\core",
+			objectType = "folder",
+		},
+	},
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "67334899-2102-28a5-e47d-d4a7bbb78269",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "035e719c-e058-cff8-8199-9e92af0af66c",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	}, 
 	[5] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "88fb6fda-b848-6b38-893f-334dd291be3c",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -68,7 +120,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -121,6 +173,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 30.4,
 				name = "BW (20)",
 				timeRange = true,
@@ -247,6 +300,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 30.4,
 				name = "Rampart (20)",
@@ -376,6 +430,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 30.4,
 				name = "Damnation (40)",
@@ -504,6 +559,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 30.4,
 				name = "ToB (HP Upscale)",
@@ -526,6 +582,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 30.4,
 				name = "_________________",
 				timelineIndex = 5,
@@ -620,6 +677,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 30.4,
 				name = "Holmgang (Invincible)",
@@ -748,30 +806,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 3,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 3,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffIDList = 
 							{
@@ -800,6 +834,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
@@ -807,6 +865,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 30.4,
 				name = "BW/NF (for regen)",
@@ -893,6 +952,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 30.4,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -940,7 +1000,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -1025,6 +1085,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 30.4,
 				name = "NF ST (20)",
@@ -1036,9 +1097,83 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "831f9886-ab08-469a-7f1f-96d0e72de516",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[7] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\core",
+				uuid = "d04f9e72-0e80-865e-ea8f-1648977ceb42",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "d825fb6c-2d12-2480-e744-080686fd0a9c",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[9] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "fce557d2-c068-ccfe-dd31-a75c8b027b62",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[10] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "1ed43b00-efe1-4c84-657d-6d1252ece8b0",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[12] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "aa6e50ef-4db9-7b33-8d84-28f6cdb36b94",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1105,7 +1240,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -1158,6 +1293,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 68.6,
 				name = "BW (20)",
 				timeRange = true,
@@ -1284,6 +1420,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 68.6,
 				name = "Rampart (20)",
@@ -1413,6 +1550,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 68.6,
 				name = "Damnation (40)",
@@ -1541,6 +1679,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 68.6,
 				name = "ToB (HP Upscale)",
@@ -1563,6 +1702,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 68.6,
 				name = "_________________",
 				timelineIndex = 12,
@@ -1657,6 +1797,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 68.6,
 				name = "Holmgang (Invincible)",
@@ -1785,30 +1926,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 3,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 3,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffIDList = 
 							{
@@ -1837,6 +1954,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
@@ -1844,6 +1985,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 68.6,
 				name = "BW/NF (for regen)",
@@ -1930,6 +2072,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 68.6,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -1977,7 +2120,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -2062,6 +2205,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 68.6,
 				name = "NF ST (20)",
@@ -2073,9 +2217,30 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "d35d551a-56cf-30be-676a-311c27723baa",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[14] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "f8d4dbbf-3817-6ba0-b5a1-66ff7c04116a",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2142,7 +2307,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -2195,6 +2360,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 84.2,
 				name = "BW (20)",
 				timeRange = true,
@@ -2322,6 +2488,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 84.2,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -2451,6 +2618,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 84.2,
 				name = "Damnation (40)",
@@ -2579,6 +2747,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 84.2,
 				name = "ToB (HP Upscale)",
@@ -2601,6 +2770,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 84.2,
 				name = "_________________",
 				timelineIndex = 14,
@@ -2695,6 +2865,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 84.2,
 				name = "Holmgang (Invincible)",
@@ -2823,30 +2994,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 3,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 3,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffIDList = 
 							{
@@ -2875,6 +3022,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
@@ -2882,6 +3053,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 84.2,
 				name = "BW/NF (for regen)",
@@ -2968,6 +3140,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 84.2,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -3014,7 +3187,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -3099,6 +3272,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 84.2,
 				name = "NF ST (20)",
@@ -3111,8 +3285,46 @@ local tbl =
 			inheritedIndex = 9,
 		},
 	},
+	[16] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "b7a4698e-ee8b-eaaa-abcb-12ecfdd0fc7e",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[18] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "e9a2efe8-92b6-88dc-c660-b43a8e821718",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[19] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "0d719b60-4559-e939-82fb-071df9f94174",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3179,7 +3391,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -3232,6 +3444,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 134.1,
 				name = "BW (20)",
 				timeRange = true,
@@ -3358,6 +3571,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 134.1,
 				name = "Rampart (20)",
@@ -3487,6 +3701,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 134.1,
 				name = "Damnation (40)",
@@ -3615,6 +3830,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 134.1,
 				name = "ToB (HP Upscale)",
@@ -3637,6 +3853,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 134.1,
 				name = "_________________",
 				timelineIndex = 19,
@@ -3731,6 +3948,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 134.1,
 				name = "Holmgang (Invincible)",
@@ -3859,30 +4077,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 3,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 3,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffIDList = 
 							{
@@ -3911,6 +4105,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
@@ -3918,6 +4136,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 134.1,
 				name = "BW/NF (for regen)",
@@ -4004,6 +4223,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 134.1,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -4051,7 +4271,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -4136,6 +4356,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 134.1,
 				name = "NF ST (20)",
@@ -4146,6 +4367,167 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 9,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "18fdd691-db06-e065-a086-c4671dcdcb21",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "7d47d1e5-0282-8369-e7dd-376fc7bf40d5",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[20] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "6cc8f215-cfe3-8919-420d-cb578b7bb425",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[21] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "671b04e8-6c0e-b21c-8b08-5e824ad25b78",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[22] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "4573039b-da39-bd3f-a4f1-f0b1a8532a6b",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[24] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "3dc4d7ad-68b3-bcf9-1814-aadb5a32989d",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+				uuid = "fa01a8df-053f-5f33-8d01-b125e684ef8f",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[25] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "1aa066dc-c732-6f28-26f9-a89e085e1c6c",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\core",
+				uuid = "8c1aa3ce-5b30-63f2-b80e-d2786ebb84de",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "877854d0-f7fc-e3ec-038e-8d1629f0c800",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+				uuid = "715ea514-7c97-2e18-7d65-21924c4c37c4",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[31] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\core",
+				uuid = "fc131f33-4acb-275f-615a-bcbdebf351c3",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+				uuid = "08079f21-2108-84ed-a5f9-d5f747fce051",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+			objectType = "folder",
 		},
 	},
 	[32] = 
@@ -4199,6 +4581,16 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "7aac305e-9151-51dd-86d2-5d1bb515661e",
+			},
+			objectType = "folder",
 		},
 		
 		{
@@ -4286,7 +4678,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -4368,7 +4760,7 @@ local tbl =
 							uuid = "0c7f0251-9702-6036-981c-9b0af5f75ced",
 							version = 3,
 						},
-						inheritedIndex = 5,
+						inheritedIndex = 6,
 					},
 					
 					{
@@ -4383,6 +4775,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 198.3,
 				name = "BW (20)",
 				timeRange = true,
@@ -4574,6 +4967,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 198.3,
 				name = "Rampart (20)",
@@ -4768,6 +5162,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 198.3,
 				name = "Damnation (40)",
@@ -4946,7 +5341,7 @@ local tbl =
 							uuid = "c0673934-cfcf-b607-97c9-d317bf8a14ca",
 							version = 3,
 						},
-						inheritedIndex = 5,
+						inheritedIndex = 6,
 					},
 					
 					{
@@ -4961,6 +5356,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 198.3,
 				name = "ToB (HP Upscale)",
@@ -4984,6 +5380,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 198.3,
 				name = "_________________",
 				timelineIndex = 32,
@@ -5076,7 +5473,7 @@ local tbl =
 							uuid = "346b24d8-1846-aa68-bf77-d1c9d2c0a9c2",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -5173,6 +5570,7 @@ local tbl =
 						inheritedIndex = 7,
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 198.3,
 				name = "Holmgang (Invincible)",
 				timeRange = true,
@@ -5321,30 +5719,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 3,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 3,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffIDList = 
 							{
@@ -5367,6 +5741,30 @@ local tbl =
 							uuid = "ed18ea1f-af38-69b5-b4ea-9bd5213f2b7f",
 							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
 					},
 					
 					{
@@ -5409,7 +5807,7 @@ local tbl =
 							uuid = "1a2b8572-4348-7fad-98ed-b3f54f03b787",
 							version = 3,
 						},
-						inheritedIndex = 8,
+						inheritedIndex = 9,
 					},
 					
 					{
@@ -5424,6 +5822,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 198.3,
 				name = "BW/NF (for regen)",
 				timeRange = true,
@@ -5549,7 +5948,7 @@ local tbl =
 							uuid = "a95580b8-3b92-d109-b1de-8d97a5297f5a",
 							version = 3,
 						},
-						inheritedIndex = 4,
+						inheritedIndex = 5,
 					},
 					
 					{
@@ -5564,6 +5963,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 198.3,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -5621,7 +6021,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -5745,7 +6145,7 @@ local tbl =
 							uuid = "53f7d703-9eeb-3be8-9cf9-96eda6e0dcd8",
 							version = 3,
 						},
-						inheritedIndex = 5,
+						inheritedIndex = 6,
 					},
 					
 					{
@@ -5761,6 +6161,7 @@ local tbl =
 						inheritedIndex = 7,
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 198.3,
 				name = "NF ST (20)",
@@ -5772,6 +6173,39 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 10,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "7b86e324-6b4b-8158-0ee2-45b26dca6434",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\core",
+				uuid = "df231816-27f2-dfa2-79b0-82b4ca7646e6",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "4161a3d8-66e6-e77c-820b-7b9aaf0ecd08",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
 		},
 		
 		{
@@ -6044,8 +6478,71 @@ local tbl =
 			},
 		},
 	},
+	[35] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "9ae21d03-8bdd-da2f-7238-d0bd01ed5e53",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[42] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "bb8472ed-da7a-9449-3658-e527f64f1a3d",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+				uuid = "782c40bb-f575-b76f-0689-e7815d4732eb",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[45] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "d516df22-49e8-cc76-d0fa-a75092f88f32",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
 	[48] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "928237e6-5074-618b-8de2-d0a136149ba7",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -6112,7 +6609,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -6165,6 +6662,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 534.2,
 				name = "BW (20)",
 				timeRange = true,
@@ -6291,6 +6789,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 534.2,
 				name = "Rampart (20)",
@@ -6420,6 +6919,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 534.2,
 				name = "Damnation (40)",
@@ -6548,6 +7048,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 534.2,
 				name = "ToB (HP Upscale)",
@@ -6570,6 +7071,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 534.2,
 				name = "_________________",
 				timelineIndex = 48,
@@ -6664,6 +7166,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 534.2,
 				name = "Holmgang (Invincible)",
@@ -6792,30 +7295,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 3,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 3,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffIDList = 
 							{
@@ -6844,6 +7323,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
@@ -6851,6 +7354,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 534.2,
 				name = "BW/NF (for regen)",
@@ -6937,6 +7441,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 534.2,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -6984,7 +7489,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -7069,6 +7574,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 534.2,
 				name = "NF ST (20)",
@@ -7080,9 +7586,30 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "6bfc662b-6b04-de97-3ebe-17d9884c50bb",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[54] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "22d44f94-d62c-eef0-b49b-2c92750a4f5b",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -7149,7 +7676,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -7202,6 +7729,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 583.1,
 				name = "BW (20)",
 				timeRange = true,
@@ -7328,6 +7856,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 583.1,
 				name = "Rampart (20)",
@@ -7457,6 +7986,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 583.1,
 				name = "Damnation (40)",
@@ -7585,6 +8115,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 583.1,
 				name = "ToB (HP Upscale)",
@@ -7607,6 +8138,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 583.1,
 				name = "_________________",
 				timelineIndex = 54,
@@ -7701,6 +8233,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 583.1,
 				name = "Holmgang (Invincible)",
@@ -7829,30 +8362,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 3,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 3,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffIDList = 
 							{
@@ -7881,6 +8390,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
@@ -7888,6 +8421,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 583.1,
 				name = "BW/NF (for regen)",
@@ -7974,6 +8508,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 583.1,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -8021,7 +8556,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -8106,6 +8641,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 583.1,
 				name = "NF ST (20)",
@@ -8117,9 +8653,97 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "c55b0644-910a-f748-ff82-d1820c605fd4",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[55] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "69e32c81-9bc0-4475-b688-3e578e111451",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[59] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "55522079-d004-5055-788b-15b3fa3d73e9",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[60] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\core",
+				uuid = "bf799725-7f5f-81e9-911d-9c5f897cba75",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "417bdc7d-4d57-1ca9-8646-ddf393c4726d",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[61] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "8205ed4c-cb60-92f8-b9be-be76eb807a9c",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[63] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "c2b9d10e-27e0-2169-8a4a-f1eb49aca214",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -8186,7 +8810,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -8239,6 +8863,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 632.2,
 				name = "BW (20)",
 				timeRange = true,
@@ -8366,6 +8991,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 632.2,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -8495,6 +9121,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 632.2,
 				name = "Damnation (40)",
@@ -8623,6 +9250,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 632.2,
 				name = "ToB (HP Upscale)",
@@ -8645,6 +9273,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 632.2,
 				name = "_________________",
 				timelineIndex = 63,
@@ -8739,6 +9368,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 632.2,
 				name = "Holmgang (Invincible)",
@@ -8867,30 +9497,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 3,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 3,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffIDList = 
 							{
@@ -8919,6 +9525,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
@@ -8926,6 +9556,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 632.2,
 				name = "BW/NF (for regen)",
@@ -9012,6 +9643,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 632.2,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -9058,7 +9690,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -9143,6 +9775,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 632.2,
 				name = "NF ST (20)",
@@ -9155,8 +9788,88 @@ local tbl =
 			inheritedIndex = 9,
 		},
 	},
+	[64] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "31519605-9598-dfe9-8739-592f314ae2d5",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[66] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "1a91a9cb-fa55-a94f-4a50-864971409e5b",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[70] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "5091d27e-905c-a00a-52f2-438c85fbec6e",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[75] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "94bfe727-6446-7bdb-2dbb-ad8dbf36d097",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[76] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "6c9e0cbc-f7cb-cac0-17d6-652ac42a6a4c",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
 	[80] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "a00b14b5-d23e-3335-aa99-c95795a4ba56",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -9223,7 +9936,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -9276,6 +9989,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 789.2,
 				name = "BW (20)",
 				timeRange = true,
@@ -9402,6 +10116,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 789.2,
 				name = "Rampart (20)",
@@ -9531,6 +10246,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 789.2,
 				name = "Damnation (40)",
@@ -9659,6 +10375,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 789.2,
 				name = "ToB (HP Upscale)",
@@ -9681,6 +10398,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 789.2,
 				name = "_________________",
 				timelineIndex = 80,
@@ -9775,6 +10493,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 789.2,
 				name = "Holmgang (Invincible)",
@@ -9903,30 +10622,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 3,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 3,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffIDList = 
 							{
@@ -9955,6 +10650,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
@@ -9962,6 +10681,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 789.2,
 				name = "BW/NF (for regen)",
@@ -10048,6 +10768,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 789.2,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -10095,7 +10816,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -10180,6 +10901,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 789.2,
 				name = "NF ST (20)",
@@ -10191,9 +10913,30 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "33d7b717-93ab-451b-21af-0c553ba827e7",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[83] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "8b5480a2-4f19-a53c-bd17-2a13f5f11be7",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -10260,7 +11003,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -10313,6 +11056,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 821.9,
 				name = "BW (20)",
 				timeRange = true,
@@ -10439,6 +11183,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 821.9,
 				name = "Rampart (20)",
@@ -10568,6 +11313,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 821.9,
 				name = "Damnation (40)",
@@ -10696,6 +11442,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 821.9,
 				name = "ToB (HP Upscale)",
@@ -10718,6 +11465,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 821.9,
 				name = "_________________",
 				timelineIndex = 83,
@@ -10812,6 +11560,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 821.9,
 				name = "Holmgang (Invincible)",
@@ -10940,30 +11689,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 3,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 3,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffIDList = 
 							{
@@ -10992,6 +11717,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
@@ -10999,6 +11748,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 821.9,
 				name = "BW/NF (for regen)",
@@ -11085,6 +11835,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 821.9,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -11132,7 +11883,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -11217,6 +11968,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 821.9,
 				name = "NF ST (20)",
@@ -11228,9 +11980,41 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "c7766d74-b553-4668-5ba5-cb061e8a9d44",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "d43de748-7540-af2c-d680-fede9a04fb78",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[86] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "02708752-c1da-0fca-a70d-d88aa6f7b9a0",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -11297,7 +12081,7 @@ local tbl =
 							uuid = "ed504477-09c0-5a88-83cd-f0b074bcf21d",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -11350,6 +12134,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 837.1,
 				name = "BW (20)",
 				timeRange = true,
@@ -11476,6 +12261,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 837.1,
 				name = "Rampart (20)",
@@ -11605,6 +12391,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 837.1,
 				name = "Damnation (40)",
@@ -11733,6 +12520,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 837.1,
 				name = "ToB (HP Upscale)",
@@ -11755,6 +12543,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "WAR",
 				mechanicTime = 837.1,
 				name = "_________________",
 				timelineIndex = 86,
@@ -11849,6 +12638,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 837.1,
 				name = "Holmgang (Invincible)",
@@ -11977,30 +12767,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
-							version = 3,
-						},
-						inheritedIndex = 5,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
-							version = 3,
-						},
-						inheritedIndex = 6,
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffIDList = 
 							{
@@ -12029,6 +12795,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "4e12bfe5-7c18-cbf1-974b-8b1835922283",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4042cb30-7bb1-1554-b48b-6ff455ed4be2",
+							version = 3,
+						},
+						inheritedIndex = 6,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "60be94ae-b3d1-ccf2-8451-13861c2342bb",
@@ -12036,6 +12826,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 837.1,
 				name = "BW/NF (for regen)",
@@ -12122,6 +12913,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				mechanicTime = 837.1,
 				name = "Equilibrium (Regen)",
 				timeRange = true,
@@ -12169,7 +12961,7 @@ local tbl =
 							uuid = "9ea7cc5f-8777-744b-b6de-e198fbc4ef27",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -12254,6 +13046,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "WAR",
 				enabled = false,
 				mechanicTime = 837.1,
 				name = "NF ST (20)",
@@ -12264,6 +13057,59 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 9,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "ff43790d-788a-0859-4a0f-af3f3f062cdd",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[87] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "b321f580-68d8-a85c-47cb-280a34af3710",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[88] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "e0363faf-6059-a363-185f-3c5d70b69fbf",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[89] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "8ad69cfa-8e40-53ee-0e08-46906e72188a",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
 		},
 	},
 	inheritedProfiles = 
