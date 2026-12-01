@@ -1,7 +1,53 @@
 local tbl = 
 {
-	[2] = 
+	
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\core",
+				uuid = "c4339281-e410-f25d-add1-ca4f3de56211",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "bf7d6381-9af1-3035-c9f0-aec3b5e70c71",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "TTK\\M5S-TTK-draw",
+				uuid = "461b6f77-f51f-060b-64de-98257c58efc7",
+			},
+			inheritanceRoot = "TTK\\M5S-TTK-draw",
+			objectType = "folder",
+		},
+	},
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "a469bfe3-ab7e-38df-bc5f-48341f69b0b7",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -39,10 +85,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 15.3,
 				name = "TBN (25)",
@@ -93,10 +140,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 15.3,
 				name = "Rampart (20)",
@@ -146,10 +194,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 15.3,
 				name = "Vigil (40)",
@@ -183,6 +232,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 15.3,
 				name = "Oblation (10)",
@@ -238,7 +288,7 @@ local tbl =
 							eventArgType = 2,
 							eventSpellName = "ディープカット",
 							uuid = "85632b1d-acad-d58b-b26f-ede352e4c489",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -251,10 +301,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 15.3,
 				name = "Dark Mind (M20)",
@@ -277,6 +328,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 15.3,
 				name = "_________________",
 				timelineIndex = 2,
@@ -323,10 +375,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 15.3,
 				name = "Living Dead (Invinsible)",
 				timeRange = true,
@@ -380,7 +433,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -393,10 +446,11 @@ local tbl =
 							category = "Self",
 							comparator = 2,
 							uuid = "89a748f9-f22d-bd86-8ee8-9aafcbd5450d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 15.3,
 				name = "Vigil (for regen)",
 				timeRange = true,
@@ -431,6 +485,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 15.3,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -480,10 +535,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 15.3,
 				name = "TBN ST (25)",
 				timeRange = true,
@@ -495,9 +551,147 @@ local tbl =
 			},
 			inheritedIndex = 10,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "a1728c23-e933-490f-edf2-1139f54bdc33",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\core",
+				uuid = "63f9359f-cb6d-93cb-d657-48711d59046f",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "35f9e733-1b7f-6ea7-3e41-2b51551f1263",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\core",
+				uuid = "cb8c3772-e924-e526-cab8-f080564a1782",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\core",
+			objectType = "folder",
+		},
+	},
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "6830c1ed-781b-0d89-9873-264fbe8294dd",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+	}, 
+	[7] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "95485638-1a94-ca7c-f82f-ee761045cc48",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "4483fc3f-272c-dafb-d24d-e5bd03dcb96f",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[8] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\core",
+				uuid = "bfd88dc6-1ea1-e652-0c9f-8784fa5d6d16",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "18c4c468-27e4-d4cc-ff1e-59ca1e3572d8",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[11] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "cc2015e9-e487-b1ed-2eba-277725243af9",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
 	},
 	[12] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "9a13e41a-7c17-cf46-b4c7-58925db7240d",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -536,10 +730,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 65,
 				name = "TBN ST (25)",
 				timeRange = true,
@@ -551,9 +746,77 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "6c8bf954-fa63-a328-f805-c336f2985b24",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[13] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "efac5cf2-c967-f4de-b016-447c9f052ea2",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[15] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\core",
+				uuid = "0b9a4ad2-58f4-132e-019e-12fc02d4c3a2",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "b2eb0a4c-7582-69b0-569a-9fa2f880d37c",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "TTK\\M5S-TTK-draw",
+				uuid = "28a28fea-aa84-c14e-77f7-a794b44c9eba",
+			},
+			inheritanceRoot = "TTK\\M5S-TTK-draw",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "6ea38890-9850-2bd1-a258-10a0c8cf6dc6",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -594,10 +857,11 @@ local tbl =
 							hpValue = 70,
 							partyTargetType = "Main Tank",
 							uuid = "07ceeaab-f347-b574-8c22-9da46dffb184",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 82.5,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -610,8 +874,110 @@ local tbl =
 			inheritedIndex = 8,
 		},
 	},
+	[17] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "31f45f6e-76fc-54e2-7446-8170496e8a9e",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "TTK\\M5S-TTK-draw",
+				uuid = "f1c5d620-01f8-bc54-03f8-b58e44cf3df0",
+			},
+			inheritanceRoot = "TTK\\M5S-TTK-draw",
+			objectType = "folder",
+		},
+	},
+	[22] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "TTK\\M5S-TTK-draw",
+				uuid = "e7d9acbc-f8f7-3828-30f8-edbe93685fcc",
+			},
+			inheritanceRoot = "TTK\\M5S-TTK-draw",
+			objectType = "folder",
+		},
+	},
+	[25] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\core",
+				uuid = "9e3f679d-5b70-51d9-28d3-5c2307e75aad",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "a0ce0775-bb04-ff39-d131-cf5fdf8cc5e5",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[30] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "ca78de38-b725-aabc-48d1-6b520f90c988",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[31] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "889ece87-ce04-868b-bcd1-2dd9d3a9bb97",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
 	[32] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "0dd97278-d63b-0aec-9134-849ff2f22c7a",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -649,10 +1015,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 136,
 				name = "TBN (25)",
 				timeRange = true,
@@ -702,10 +1069,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 136,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -754,10 +1122,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 136,
 				name = "Vigil (40)",
@@ -791,6 +1160,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 136,
 				name = "Oblation (10)",
@@ -846,7 +1216,7 @@ local tbl =
 							eventArgType = 2,
 							eventSpellName = "ディープカット",
 							uuid = "85632b1d-acad-d58b-b26f-ede352e4c489",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -859,10 +1229,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 136,
 				name = "Dark Mind (M20)",
 				timeRange = true,
@@ -884,6 +1255,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 136,
 				name = "_________________",
 				timelineIndex = 32,
@@ -930,10 +1302,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 136,
 				name = "Living Dead (Invinsible)",
@@ -968,6 +1341,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 136,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -1017,10 +1391,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 136,
 				name = "TBN ST (25)",
@@ -1034,8 +1409,171 @@ local tbl =
 			inheritedIndex = 9,
 		},
 	},
+	[34] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\core",
+				uuid = "7fa67d9f-967b-d48b-65fb-2c85b4d5a62f",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "c7c23f33-056a-8f67-01f4-d05d0e50ea23",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "TTK\\M5S-TTK-draw",
+				uuid = "86a3e1f5-7075-2499-1d57-d1436f92bc05",
+			},
+			inheritanceRoot = "TTK\\M5S-TTK-draw",
+			objectType = "folder",
+		},
+	},
+	[38] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\core",
+				uuid = "334b4ceb-f2be-9e3f-7aaf-b439592106fb",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "80057347-56bd-3653-ba86-bb19f85a0db7",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[42] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "54159cf4-35cc-ada8-3105-e57e5ccc4d64",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "TTK\\M5S-TTK-draw",
+				uuid = "1d692d02-0674-c056-f499-fbd044cdbdd2",
+			},
+			inheritanceRoot = "TTK\\M5S-TTK-draw",
+			objectType = "folder",
+		},
+	},
+	[46] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "3a3ca128-4fa5-a974-273f-f0025fba2858",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "TTK\\M5S-TTK-draw",
+				uuid = "b6194fd6-6dc4-9d82-88b7-58f4bb35d7a6",
+			},
+			inheritanceRoot = "TTK\\M5S-TTK-draw",
+			objectType = "folder",
+		},
+	},
+	[58] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "c92e65b6-a4c1-7372-16d7-0e9ccba04c46",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[59] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "eefa87fc-aeba-d170-f951-5a7acf3bf36c",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[60] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "6892f54c-164e-f040-2c56-2606ae28be7c",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[61] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "04197abb-1e97-6435-a501-b2c24338b22f",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1074,10 +1612,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 242.6,
 				name = "TBN Near (25)",
 				timeRange = true,
@@ -1090,8 +1629,71 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[62] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "TTK\\M5S-TTK-draw",
+				uuid = "d42f1920-0740-ae84-0c1e-9532273880f0",
+			},
+			inheritanceRoot = "TTK\\M5S-TTK-draw",
+			objectType = "folder",
+		},
+	},
+	[66] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\core",
+				uuid = "98c6ba6c-750e-fd30-644f-76761735f0fc",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "a55447f2-e32c-56ee-863a-99b854ad19a2",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[68] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "c42d26c5-f2dd-9451-db3a-a5b7f9104615",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
 	[69] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "2b8b3a75-cae6-e054-88dd-8bf4b36267e7",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1129,10 +1731,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 283.6,
 				name = "TBN (25)",
 				timeRange = true,
@@ -1182,10 +1785,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 283.6,
 				name = "Rampart (20)",
@@ -1235,10 +1839,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 283.6,
 				name = "Vigil (40)",
 				timeRange = true,
@@ -1271,6 +1876,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 283.6,
 				name = "Oblation (10)",
@@ -1326,7 +1932,7 @@ local tbl =
 							eventArgType = 2,
 							eventSpellName = "ディープカット",
 							uuid = "85632b1d-acad-d58b-b26f-ede352e4c489",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -1339,10 +1945,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 283.6,
 				name = "Dark Mind (M20)",
 				timeRange = true,
@@ -1364,6 +1971,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 283.6,
 				name = "_________________",
 				timelineIndex = 69,
@@ -1410,10 +2018,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 283.6,
 				name = "Living Dead (Invinsible)",
@@ -1448,6 +2057,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 283.6,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -1497,10 +2107,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 283.6,
 				name = "TBN ST (25)",
@@ -1514,8 +2125,32 @@ local tbl =
 			inheritedIndex = 9,
 		},
 	},
+	[70] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "23062a44-f9ed-7b90-88fa-3d8ee565fc14",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
 	[73] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "e1a8305c-53fc-34ee-95e7-2f0f95688b96",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1554,10 +2189,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 315.5,
 				name = "TBN Near (25)",
 				timeRange = true,
@@ -1569,9 +2205,125 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "b2c35419-1726-a635-ec4c-e38f2251d8a9",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[75] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "e9d8ed3e-aa07-ac2a-ff3c-abc8daedb0ae",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[76] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "56389456-c6bc-f31a-1dae-64fce597d6e6",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[77] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "d506991c-1b94-5398-0f34-d8dae6502c8c",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[78] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "7ad44b2c-3e40-dc88-ee38-2526887597bc",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[79] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\core",
+				uuid = "e041ece4-ac6f-ec60-3a5c-fcd2e1c4d734",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "ae779faa-e568-f9be-4f69-404cda0c811a",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[81] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "415b31fc-1ed6-0e20-c2ba-d27210d5b40c",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
 	},
 	[82] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "0a695dcc-368f-cd82-a1f1-d0a5beaa179b",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1610,10 +2362,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 362.9,
 				name = "TBN ST (25)",
 				timeRange = true,
@@ -1625,9 +2378,122 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "d1b6e4d1-8629-3885-d4f6-cb5350973c21",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[83] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "TTK\\M5S-TTK-draw",
+				uuid = "babe03ef-40cd-f94b-adad-3ae58df63bff",
+			},
+			inheritanceRoot = "TTK\\M5S-TTK-draw",
+			objectType = "folder",
+		},
+	},
+	[85] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\core",
+				uuid = "ed4eaf4b-7925-d9a7-8b79-b2a555577f5b",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "f0ddb927-ab92-4fbb-e5a7-26fd8b47a597",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[88] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\core",
+				uuid = "0298286c-cbc0-0ef0-6ace-47b681075efc",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "3a0471f2-829f-5cae-ac1c-48f8e95d43a2",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[93] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "TTK\\M5S-TTK-draw",
+				uuid = "413be02c-3532-e408-4520-d762e8ee113c",
+			},
+			inheritanceRoot = "TTK\\M5S-TTK-draw",
+			objectType = "folder",
+		},
+	},
+	[96] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r5s\\modules\\draws",
+				uuid = "8383ec37-02d9-c30b-92bb-8b49a810f867",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r5s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[104] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "6b21518d-2134-adc9-b057-9807e76a9f51",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1671,7 +2537,7 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1682,11 +2548,12 @@ local tbl =
 							category = "Party",
 							partyTargetSubType = "Lowest HP",
 							uuid = "a1b638fb-0be1-11a0-b336-589ae41c9e6d",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 428.2,
 				name = "TBN Near (25)",
 				timeRange = true,
@@ -1698,9 +2565,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "14835b86-21b1-e7aa-9da8-a278ad311456",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
 	},
 	[115] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "a65587b6-d633-271c-b46a-ab6f64b90519",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1738,10 +2626,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 512.3,
 				name = "TBN (25)",
@@ -1792,10 +2681,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 512.3,
 				name = "Rampart (20)",
@@ -1845,10 +2735,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 512.3,
 				name = "Vigil (40)",
@@ -1882,6 +2773,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 512.3,
 				name = "Oblation (10)",
@@ -1937,7 +2829,7 @@ local tbl =
 							eventArgType = 2,
 							eventSpellName = "ディープカット",
 							uuid = "85632b1d-acad-d58b-b26f-ede352e4c489",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -1950,10 +2842,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 512.3,
 				name = "Dark Mind (M20)",
@@ -1976,6 +2869,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 512.3,
 				name = "_________________",
 				timelineIndex = 115,
@@ -2022,10 +2916,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 512.3,
 				name = "Living Dead (Invinsible)",
 				timeRange = true,
@@ -2079,7 +2974,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2092,10 +2987,11 @@ local tbl =
 							category = "Self",
 							comparator = 2,
 							uuid = "89a748f9-f22d-bd86-8ee8-9aafcbd5450d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 512.3,
 				name = "Vigil (for regen)",
 				timeRange = true,
@@ -2130,6 +3026,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 512.3,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -2179,10 +3076,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 512.3,
 				name = "TBN ST (25)",
 				timeRange = true,
@@ -2197,6 +3095,16 @@ local tbl =
 	},
 	[117] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "eb05f4ce-14cc-60c4-9aa1-9bcf897903ab",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2237,10 +3145,11 @@ local tbl =
 							hpValue = 70,
 							partyTargetType = "Main Tank",
 							uuid = "07ceeaab-f347-b574-8c22-9da46dffb184",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 523.2,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -2250,11 +3159,21 @@ local tbl =
 				uuid = "2a7c224c-08d6-0084-af26-2f7b2c3dda46",
 				version = 2,
 			},
-			inheritedIndex = 8,
+			inheritedIndex = 1,
 		},
 	},
 	[119] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "fcad820b-0317-e251-8245-2775836d2409",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2293,10 +3212,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 530.8,
 				name = "TBN Near (25)",
 				timeRange = true,
@@ -2315,6 +3235,16 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "c5051825-bf80-e39b-934d-da23e2a92450",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -2349,10 +3279,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 550.6,
 				name = "TBN Near (25)",
 				timeRange = true,
@@ -2365,8 +3296,32 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[129] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "6e2ca28f-a613-09eb-ed50-61dd80ef571f",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
 	[130] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "7ff0f583-6b33-5556-ac1e-d74fad3999e7",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2405,10 +3360,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 568,
 				name = "TBN ST (25)",
 				timeRange = true,
@@ -2420,6 +3376,17 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M5S-TANKGENERAL-ST",
+				uuid = "4ae159f1-721d-028d-e3ec-b75f4f959901",
+			},
+			inheritanceRoot = "Tank\\M5S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
 	},
 	inheritedProfiles = 
 	{
@@ -2429,8 +3396,8 @@ local tbl =
 		"store\\anyone\\savage5\\r5s\\modules\\optimization",
 		"TTK\\M5S-TTK-draw",
 	},
-	mapID = 1257,
-	version = 2,
+	timelineName = "r5s",
+	version = "1.0.2",
 }
 
 

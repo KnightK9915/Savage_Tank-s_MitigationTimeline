@@ -1,7 +1,70 @@
 local tbl = 
 {
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "0b66c31c-3ae4-7170-b294-a0e2ea9a5c8c",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	}, 
+	[3] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "733153d6-94b0-70ea-6009-ed4828c87ec6",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[7] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "20555a6a-e78c-6a56-33b1-a05479efdd1a",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
 	[10] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "0b64da04-2eb3-0e10-37e9-7ebe5d4e43b4",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "432a686f-36a7-aba1-a874-a522d7a59cc8",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -39,10 +102,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 58.9,
 				name = "Vigil",
 				timeRange = true,
@@ -90,10 +154,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "67a85098-6004-12cb-bddf-8ad1ccd44c8a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 58.9,
 				name = "Oblation",
 				randomOffset = -1,
@@ -140,10 +205,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 58.9,
 				name = "TBN Self",
 				timeRange = true,
@@ -192,10 +258,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 58.9,
 				name = "Dark Mind",
 				timeRange = true,
@@ -210,6 +277,17 @@ local tbl =
 	},
 	[11] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "7f4515cd-9db2-f899-0d55-c747e614a87d",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -237,6 +315,16 @@ local tbl =
 			{
 				timerStartOffset = -14.89999961853,
 			},
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "91549fd9-fa27-3688-a9e4-e203a901b10c",
+			},
+			objectType = "folder",
 		},
 		
 		{
@@ -275,10 +363,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "67a85098-6004-12cb-bddf-8ad1ccd44c8a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 74.2,
 				name = "Oblation",
 				randomOffset = -1,
@@ -289,8 +378,74 @@ local tbl =
 			},
 		},
 	},
+	[14] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "e301e6f8-a723-153c-1e6e-6412abca6328",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[16] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "53d4b112-4b82-3076-ad9b-99f81f3cffc2",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[17] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "c1c118fb-8884-b95f-7686-fd01a8d71bab",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[19] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "8c385175-587f-7331-0fcc-cf6f32883a25",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
 	[21] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "2b332f33-ecf2-823c-8660-eda676750461",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -328,10 +483,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 146.4,
 				name = "TBN Self",
 				timeRange = true,
@@ -350,57 +506,23 @@ local tbl =
 		{
 			data = 
 			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7393,
-							conditions = 
-							{
-								
-								{
-									"f9f28c63-3ddc-7568-a885-a9436d917fd5",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "cf13f9cf-8be6-cdfc-b34e-e5efc26a91d3",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 3,
-							mpType = 2,
-							mpValue = 3000,
-							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 151.4,
-				name = "TBN Self",
-				timeRange = true,
-				timelineIndex = 22,
-				timerEndOffset = -1,
-				timerOffset = -4,
-				timerStartOffset = -2,
-				uuid = "43071666-e7e7-ee62-99b0-6f82a4bb7075",
-				version = 2,
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "b901d8df-fbb8-db6b-3989-dd71c05b474f",
 			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
 		},
-	},
-	[32] = 
-	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "256ceefc-cff3-79e3-91e6-d7cfc14d376a",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -438,10 +560,116 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
+				mechanicTime = 151.4,
+				name = "TBN Self",
+				timeRange = true,
+				timelineIndex = 22,
+				timerEndOffset = -1,
+				timerOffset = -4,
+				timerStartOffset = -2,
+				uuid = "43071666-e7e7-ee62-99b0-6f82a4bb7075",
+				version = 2,
+			},
+		},
+	},
+	[23] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "7bff4ff6-0cd7-af82-c980-9b68fbdc4426",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[29] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "13b23e34-46fe-98d0-7927-adcafe6c8564",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[32] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "d46d2c40-35ea-60dc-fd0f-37f2e97f79b0",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "29954828-aa74-1b9c-9c8d-a0ab958784f8",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7393,
+							conditions = 
+							{
+								
+								{
+									"f9f28c63-3ddc-7568-a885-a9436d917fd5",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "cf13f9cf-8be6-cdfc-b34e-e5efc26a91d3",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 3,
+							mpType = 2,
+							mpValue = 3000,
+							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "DRK",
 				mechanicTime = 202.4,
 				name = "TBN Self",
 				timeRange = true,
@@ -456,6 +684,16 @@ local tbl =
 	},
 	[34] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "da32c254-20be-9439-a424-8efaae3fa148",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -494,10 +732,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 221,
 				name = "Rampart",
 				timeRange = true,
@@ -508,11 +747,21 @@ local tbl =
 				uuid = "3aa748ff-59f1-d2e3-ada6-ac2d9071e997",
 				version = 2,
 			},
-			inheritedIndex = 2,
+			inheritedIndex = 1,
 		},
 	},
 	[35] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "85f9e906-bb75-8722-bb39-e3a5e4cd1871",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -550,10 +799,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 264.8,
 				name = "TBN Self",
 				timeRange = true,
@@ -602,10 +852,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "67a85098-6004-12cb-bddf-8ad1ccd44c8a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 264.8,
 				name = "Oblation",
 				randomOffset = -1,
@@ -618,6 +869,16 @@ local tbl =
 	},
 	[37] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "ffef027e-37ce-99d1-a8fd-46e7ba1b3ca5",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -639,6 +900,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 271,
 				name = "Living Dead",
 				timeRange = true,
@@ -656,6 +918,17 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "8056d832-6deb-bece-21c9-a7000406b562",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				name = "[Ranged] Party Mit",
 				uuid = "6e8e808f-3c2f-c8a5-ad68-803d09c12d78",
 				version = 2,
@@ -665,6 +938,16 @@ local tbl =
 			{
 				timerStartOffset = -14.89999961853,
 			},
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "9c54196a-c22d-bb61-8059-bb5182aed42a",
+			},
+			objectType = "folder",
 		},
 		
 		{
@@ -703,10 +986,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "67a85098-6004-12cb-bddf-8ad1ccd44c8a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 286.3,
 				name = "Oblation",
 				randomOffset = -1,
@@ -723,6 +1007,16 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "caaeac3e-61c8-38ed-a4e1-942a9c6886f1",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -756,10 +1050,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 304.4,
 				name = "TBN Self",
 				timeRange = true,
@@ -772,9 +1067,44 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "90698e9b-9672-59d7-ab3b-93c9ce7705cb",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[40] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "94316f63-99ea-8397-d254-14ad18b2e3d3",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
 	},
 	[42] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "3351ad78-8b39-5d43-8a9e-3b0652daef14",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -812,10 +1142,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 333.6,
 				name = "TBN Self",
 				timeRange = true,
@@ -828,8 +1159,71 @@ local tbl =
 			},
 		},
 	},
+	[45] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "d6d12906-7fc1-fe22-a0df-67d856e03cb6",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[50] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "834ea290-b6c9-4584-49e5-a162dbeabb00",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[51] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "f24e8d19-2aa9-814d-1455-f1cb655ca7c9",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
 	[53] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "80ae9d13-ee20-7fc7-f16f-4bd18f101b83",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "e0d2b786-e500-427a-8d02-ff5db56645f7",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -867,10 +1261,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 390.5,
 				name = "TBN Self",
 				timeRange = true,
@@ -883,8 +1278,43 @@ local tbl =
 			},
 		},
 	},
+	[54] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "fbbea9bc-8e66-5278-2de3-cfcec3c1c86c",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
 	[62] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "50546feb-6466-445f-b385-e7a5da05941b",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "5a48fb93-e348-d7f8-9491-181c6446d1e8",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -922,10 +1352,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 441.9,
 				name = "Vigil",
 				timeRange = true,
@@ -973,10 +1404,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "67a85098-6004-12cb-bddf-8ad1ccd44c8a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 441.9,
 				name = "Oblation",
 				randomOffset = -1,
@@ -1023,10 +1455,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 441.9,
 				name = "TBN Self",
 				timeRange = true,
@@ -1075,10 +1508,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 441.9,
 				name = "Dark Mind",
 				timeRange = true,
@@ -1093,6 +1527,16 @@ local tbl =
 	},
 	[64] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "6049749d-1562-28ac-acec-d880335d686f",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1131,10 +1575,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 460.5,
 				name = "Rampart",
 				timeRange = true,
@@ -1145,7 +1590,7 @@ local tbl =
 				uuid = "f0b9053b-24e7-4b5f-acb7-def90a98f77f",
 				version = 2,
 			},
-			inheritedIndex = 2,
+			inheritedIndex = 1,
 		},
 	},
 	[68] = 
@@ -1179,6 +1624,16 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "ecb674bf-a529-a9f9-9267-78933df77345",
+			},
+			objectType = "folder",
 		},
 		
 		{
@@ -1224,7 +1679,7 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1239,10 +1694,11 @@ local tbl =
 							},
 							partyTargetType = "Other Tank",
 							uuid = "1a6b0c56-8f68-4611-bb25-d245adc7dc65",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 505.3,
 				name = "TBN ST",
 				timeRange = true,
@@ -1294,6 +1750,16 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "2593de58-a37e-63eb-b863-d89f2aaa5549",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -1328,10 +1794,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 511.5,
 				name = "Rampart",
 				timeRange = true,
@@ -1350,6 +1817,17 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "84a7a97f-cdae-8343-5e61-ec15c9ede36f",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				name = "[Ranged] Party Mit",
 				uuid = "9bb072de-7317-6a4f-8e82-ac92bee115cb",
 				version = 2,
@@ -1359,6 +1837,16 @@ local tbl =
 			{
 				timerStartOffset = -14.89999961853,
 			},
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "bb0b9b7c-7faa-a435-8397-243abf13babc",
+			},
+			objectType = "folder",
 		},
 		
 		{
@@ -1397,10 +1885,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "67a85098-6004-12cb-bddf-8ad1ccd44c8a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 526.8,
 				name = "Oblation",
 				randomOffset = -1,
@@ -1411,8 +1900,32 @@ local tbl =
 			},
 		},
 	},
+	[74] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "d4f5d5aa-4791-84e6-9f06-df4040acea1a",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
 	[75] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "c36fcc0d-cb38-4fe7-82a6-e51b3229ff23",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1450,10 +1963,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 562.2,
 				name = "TBN Self",
 				timeRange = true,
@@ -1466,8 +1980,74 @@ local tbl =
 			},
 		},
 	},
+	[80] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "8751981f-52dc-6bab-f459-0f314e8b6d8f",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[81] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "3162ac36-c942-4fc2-cd8a-da2845065566",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[82] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "11e471e5-7c9d-e831-ca97-92ab3ca17515",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[84] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "f3355353-7a84-7037-07d5-1f7dcb2353c3",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
 	[86] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "b176bd56-1a7c-b48e-85f9-8f5133d944b6",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1505,10 +2085,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 611.9,
 				name = "TBN Self",
 				timeRange = true,
@@ -1527,6 +2108,17 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "fad763d0-0753-93b4-c773-e2ae7d466840",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				name = "[Ranged] Party Mit",
 				uuid = "8f527c27-bfbe-7943-b5b7-45d38e8727c0",
 				version = 2,
@@ -1536,6 +2128,16 @@ local tbl =
 			{
 				timerStartOffset = -14.89999961853,
 			},
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "42ec3171-c53c-1fbc-a3ef-cc31e8bc2c3c",
+			},
+			objectType = "folder",
 		},
 		
 		{
@@ -1574,10 +2176,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 616.9,
 				name = "TBN Self",
 				timeRange = true,
@@ -1590,13 +2193,41 @@ local tbl =
 			},
 		},
 	},
+	[91] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "0511ec55-cf18-93a1-8f46-103fa7d1a385",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[92] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "fa7d28a6-73f8-2db2-2e09-741c983202d6",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
 	inheritedProfiles = 
 	{
 		"store\\anyone\\extremes\\zoraalja",
 		"EX2-tank-general-MT",
 	},
-	mapID = 1201,
-	version = 2,
+	timelineName = "zoraal-ja-ex",
+	version = "1.0.2",
 }
 
 

@@ -1,7 +1,32 @@
 local tbl = 
 {
-	[2] = 
+	
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "42b71e56-d3c2-b882-bade-7a14d44bbbe6",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "75502a5d-5309-63a9-c58b-9f9fe2f71aad",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -12,13 +37,62 @@ local tbl =
 			},
 			inheritedIndex = 1,
 			inheritedObjectUUID = "0c9fcf4c-5d99-c8df-bfb3-a615592de43f",
-			inheritedOverwrites = 
+		},
+	},
+	
+	{
+		
+		{
+			data = 
 			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "47d14b94-92f3-58a0-b5c4-4cd64738b964",
 			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	}, 
+	[6] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "76d06299-de63-f0ed-585d-20ab887fb569",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[7] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "0a0ef290-a365-0ba4-d4ac-c4f2b1119d60",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
 		},
 	},
 	[8] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "0a9e89ae-1ce9-2fc7-b432-68f94c777232",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -57,10 +131,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 76.3,
 				name = "TBN MT",
 				timeRange = true,
@@ -74,8 +149,33 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[9] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "ce1800ae-049b-209a-c513-156c97eaacbe",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
 	[11] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "a03ca9d5-b425-b249-34a9-684f30c63d65",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -93,6 +193,16 @@ local tbl =
 	},
 	[12] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "254e4697-fa80-1cdf-90dc-214d571da4bf",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -131,10 +241,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 102.8,
 				name = "Vigil",
 				timeRange = true,
@@ -183,10 +294,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "67a85098-6004-12cb-bddf-8ad1ccd44c8a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 102.8,
 				name = "Oblation",
 				timelineIndex = 12,
@@ -202,51 +314,11 @@ local tbl =
 		{
 			data = 
 			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 25754,
-							conditions = 
-							{
-								
-								{
-									"67a85098-6004-12cb-bddf-8ad1ccd44c8a",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "e0f64b1e-dab0-f59a-a416-478e41cf7199",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 25754,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "67a85098-6004-12cb-bddf-8ad1ccd44c8a",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 112.8,
-				name = "Oblation",
-				timelineIndex = 14,
-				timerOffset = -3,
-				uuid = "d66f6307-c134-b192-9ea2-cb489f3e0ef7",
-				version = 2,
+				displayPath = "",
+				name = "DRK",
+				uuid = "f1e73cc2-cef4-5155-8a3d-387dcf14d323",
 			},
+			objectType = "folder",
 		},
 		
 		{
@@ -286,10 +358,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "569f86da-29cc-6d79-beaf-243fe3be5a0d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 112.8,
 				name = "Dark Mind",
 				timelineIndex = 14,
@@ -297,11 +370,8 @@ local tbl =
 				uuid = "60a04d8b-7e00-1493-98fb-80a846b87c6a",
 				version = 2,
 			},
-			inheritedIndex = 4,
+			inheritedIndex = 2,
 		},
-	},
-	[16] = 
-	{
 		
 		{
 			data = 
@@ -312,18 +382,19 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 7393,
+							actionID = 25754,
 							conditions = 
 							{
 								
 								{
-									"f9f28c63-3ddc-7568-a885-a9436d917fd5",
+									"67a85098-6004-12cb-bddf-8ad1ccd44c8a",
 									true,
 								},
 							},
+							endIfUsed = true,
 							gVar = "ACR_RikuDRK3_CD",
 							ignoreWeaveRules = true,
-							uuid = "cf13f9cf-8be6-cdfc-b34e-e5efc26a91d3",
+							uuid = "e0f64b1e-dab0-f59a-a416-478e41cf7199",
 							version = 2.1,
 						},
 					},
@@ -334,25 +405,36 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 25754,
 							category = "Self",
-							conditionType = 3,
-							mpType = 2,
-							mpValue = 3000,
-							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							comparator = 2,
+							conditionType = 4,
+							uuid = "67a85098-6004-12cb-bddf-8ad1ccd44c8a",
+							version = 3,
 						},
 					},
 				},
-				mechanicTime = 122.8,
-				name = "TBN Self",
-				timeRange = true,
-				timelineIndex = 16,
-				timerEndOffset = -1,
-				timerOffset = -4,
-				timerStartOffset = -4,
-				uuid = "6813a025-82dc-7910-a3c6-7ea8d24faccf",
+				displayPath = "DRK",
+				mechanicTime = 112.8,
+				name = "Oblation",
+				timelineIndex = 14,
+				timerOffset = -3,
+				uuid = "d66f6307-c134-b192-9ea2-cb489f3e0ef7",
 				version = 2,
 			},
+		},
+	},
+	[16] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "c1323987-ff54-2794-81c0-1c59b69d1d2d",
+			},
+			objectType = "folder",
 		},
 		
 		{
@@ -392,10 +474,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 122.8,
 				name = "Rampart",
 				timeRange = true,
@@ -407,9 +490,100 @@ local tbl =
 			},
 			inheritedIndex = 2,
 		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7393,
+							conditions = 
+							{
+								
+								{
+									"f9f28c63-3ddc-7568-a885-a9436d917fd5",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "cf13f9cf-8be6-cdfc-b34e-e5efc26a91d3",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 3,
+							mpType = 2,
+							mpValue = 3000,
+							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "DRK",
+				mechanicTime = 122.8,
+				name = "TBN Self",
+				timeRange = true,
+				timelineIndex = 16,
+				timerEndOffset = -1,
+				timerOffset = -4,
+				timerStartOffset = -4,
+				uuid = "6813a025-82dc-7910-a3c6-7ea8d24faccf",
+				version = 2,
+			},
+		},
+	},
+	[19] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "fdacc07d-d40b-0421-63cf-ad27b2915e8d",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[20] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "8a2eb2bd-b2ad-b771-e13d-aa2b343553cd",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
 	},
 	[21] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "0a555829-4a62-be6b-ad9a-e0f9623ea64a",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -448,10 +622,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 167.1,
 				name = "TBN MT",
 				timeRange = true,
@@ -465,8 +640,102 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[22] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "082bca7f-c9e9-10a3-72be-1a995502b88f",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[23] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "523c5b36-a3dc-e00a-05fc-aa9088776d06",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[24] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "aabcb2f9-c212-5a75-4e6c-291fa2f3ad89",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[25] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "254c8c70-cba0-d5ac-3ea4-d656c943f100",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[26] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "eba3b60b-a20c-78f7-713d-e25de4d55d1b",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[28] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "d66b3515-0401-7c59-6ef2-f0e30671f1a5",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
 	[30] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "5c656289-0414-4c61-afc8-1e7ab991f8ae",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -505,10 +774,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "569f86da-29cc-6d79-beaf-243fe3be5a0d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 216.2,
 				name = "Dark Mind",
 				timelineIndex = 30,
@@ -516,7 +786,133 @@ local tbl =
 				uuid = "66e78db6-d83e-022c-921c-1287a507d72f",
 				version = 2,
 			},
-			inheritedIndex = 4,
+			inheritedIndex = 1,
+		},
+	},
+	[33] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "9bc4ad0d-053c-1e01-ceb2-9bd76dfed99d",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[39] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "c60f79a7-375c-77bb-9b6c-f3fde7b4c677",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[46] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "3809c129-755b-592d-e20e-2fe790537ab9",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[47] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "77f3b620-d99c-f7e4-7dc4-b4de18398330",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[52] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "7cd086d2-72a3-03de-0a03-c9084d07e362",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[54] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "9e9d4cf4-6358-dd38-4b61-dd6ea6430304",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[56] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "516b9636-1f30-1afa-d6c2-86ac87a6a806",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[59] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "70767c91-ee8d-064d-3146-ddebf909db61",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[62] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "d14584d3-2987-b74f-6124-81ede7ff6ee3",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
 		},
 	},
 	[64] = 
@@ -525,51 +921,11 @@ local tbl =
 		{
 			data = 
 			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 25754,
-							conditions = 
-							{
-								
-								{
-									"67a85098-6004-12cb-bddf-8ad1ccd44c8a",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "e0f64b1e-dab0-f59a-a416-478e41cf7199",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 25754,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "67a85098-6004-12cb-bddf-8ad1ccd44c8a",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 2156.8,
-				name = "Oblation",
-				timelineIndex = 64,
-				timerOffset = -3,
-				uuid = "111e028e-4b3d-75ef-af0f-1fccbca33f10",
-				version = 2,
+				displayPath = "",
+				name = "DRK",
+				uuid = "f3770999-8159-bad0-be54-1daa84b181d6",
 			},
+			objectType = "folder",
 		},
 		
 		{
@@ -609,10 +965,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 2156.8,
 				name = "Rampart",
 				timeRange = true,
@@ -661,10 +1018,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 2156.8,
 				name = "TBN Self",
 				timeRange = true,
@@ -675,28 +1033,8 @@ local tbl =
 				uuid = "6101b52d-177a-477b-92c5-a07da65cd484",
 				version = 2,
 			},
-			inheritedIndex = 4,
+			inheritedIndex = 3,
 		},
-	},
-	[65] = 
-	{
-		
-		{
-			data = 
-			{
-				name = "Knockback Cancel",
-				uuid = "a1c79f91-93bb-c98b-b2a0-9f3fd08ed345",
-				version = 2,
-			},
-			inheritedObjectUUID = "bf9ce3fb-d046-9c9d-adff-5e1ed4879bd0",
-			inheritedOverwrites = 
-			{
-				timerStartOffset = -5.6999998092651,
-			},
-		},
-	},
-	[71] = 
-	{
 		
 		{
 			data = 
@@ -735,10 +1073,128 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "67a85098-6004-12cb-bddf-8ad1ccd44c8a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
+				mechanicTime = 2156.8,
+				name = "Oblation",
+				timelineIndex = 64,
+				timerOffset = -3,
+				uuid = "111e028e-4b3d-75ef-af0f-1fccbca33f10",
+				version = 2,
+			},
+		},
+	},
+	[65] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "3168609c-52ad-4fc0-5683-4982c7001cec",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				name = "Knockback Cancel",
+				uuid = "a1c79f91-93bb-c98b-b2a0-9f3fd08ed345",
+				version = 2,
+			},
+			inheritedObjectUUID = "bf9ce3fb-d046-9c9d-adff-5e1ed4879bd0",
+			inheritedOverwrites = 
+			{
+				timerStartOffset = -5.6999998092651,
+			},
+		},
+	},
+	[70] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "113e5d8a-3383-2556-c23b-faf0c8a46cda",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[71] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "374a8e23-434a-781f-47ac-21791d82f9b3",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "538bcb28-9867-e9b7-be34-b835ead7dd07",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 25754,
+							conditions = 
+							{
+								
+								{
+									"67a85098-6004-12cb-bddf-8ad1ccd44c8a",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "e0f64b1e-dab0-f59a-a416-478e41cf7199",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 25754,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "67a85098-6004-12cb-bddf-8ad1ccd44c8a",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "DRK",
 				mechanicTime = 3031.8,
 				name = "Oblation",
 				timelineIndex = 71,
@@ -785,10 +1241,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "569f86da-29cc-6d79-beaf-243fe3be5a0d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 3031.8,
 				name = "Dark Mind",
 				timelineIndex = 71,
@@ -835,10 +1292,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 3031.8,
 				name = "TBN Self",
 				timeRange = true,
@@ -857,59 +1315,12 @@ local tbl =
 		{
 			data = 
 			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7393,
-							conditions = 
-							{
-								
-								{
-									"f9f28c63-3ddc-7568-a885-a9436d917fd5",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							targetType = "Other Tank",
-							uuid = "cf13f9cf-8be6-cdfc-b34e-e5efc26a91d3",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 3,
-							mpType = 2,
-							mpValue = 3000,
-							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 3049.6,
-				name = "TBN MT",
-				timeRange = true,
-				timelineIndex = 74,
-				timerEndOffset = -1,
-				timerOffset = -4,
-				timerStartOffset = -6,
-				uuid = "a669b58d-0d97-53ce-a09d-534ccec162dd",
-				version = 2,
+				displayPath = "",
+				name = "DRK",
+				uuid = "b4527663-2e87-25a3-bb02-783d79fa7a46",
 			},
-			inheritedIndex = 1,
+			objectType = "folder",
 		},
-	},
-	[80] = 
-	{
 		
 		{
 			data = 
@@ -948,10 +1359,121 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
+				mechanicTime = 3049.6,
+				name = "TBN MT",
+				timeRange = true,
+				timelineIndex = 74,
+				timerEndOffset = -1,
+				timerOffset = -4,
+				timerStartOffset = -6,
+				uuid = "a669b58d-0d97-53ce-a09d-534ccec162dd",
+				version = 2,
+			},
+			inheritedIndex = 1,
+		},
+	},
+	[75] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "0f6df677-d61b-f92b-271e-213dd5df40c7",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[76] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "3902532c-fada-f990-ef2b-c9b6a8926afc",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[79] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "9386aa6b-a468-0537-0e36-b0117fb002fb",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[80] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "ad39da5c-6c29-c302-a11d-1ea66bdecd38",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7393,
+							conditions = 
+							{
+								
+								{
+									"f9f28c63-3ddc-7568-a885-a9436d917fd5",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							targetType = "Other Tank",
+							uuid = "cf13f9cf-8be6-cdfc-b34e-e5efc26a91d3",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 3,
+							mpType = 2,
+							mpValue = 3000,
+							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "DRK",
 				mechanicTime = 3115.6,
 				name = "TBN MT",
 				timeRange = true,
@@ -965,8 +1487,85 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[81] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "77bdbcba-d571-affe-4ecc-cbbcea55f28a",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[83] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "f9b298f8-42da-55bc-e164-25fe455b2a88",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[84] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "c6e03ea7-04d7-b073-11ff-5901e8858b77",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[85] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "b96a409e-7d0a-c59a-0a21-975886b93eee",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
 	[86] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "1aca50e5-060c-e301-10ca-2673088b6cf5",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "a2db6a57-ad00-7c87-8312-a2ab06618757",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -988,6 +1587,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 3157.7,
 				name = "Living Dead",
 				timeRange = true,
@@ -999,8 +1599,32 @@ local tbl =
 			},
 		},
 	},
+	[90] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "a6cf9514-e884-b328-fb60-b10e617cfe24",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
 	[92] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "776f73a9-ab88-9416-b871-d2baff3fd012",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1039,10 +1663,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 4029.6,
 				name = "Vigil",
 				timeRange = true,
@@ -1091,10 +1716,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "67a85098-6004-12cb-bddf-8ad1ccd44c8a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 4029.6,
 				name = "Oblation",
 				timelineIndex = 92,
@@ -1110,51 +1736,11 @@ local tbl =
 		{
 			data = 
 			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 25754,
-							conditions = 
-							{
-								
-								{
-									"67a85098-6004-12cb-bddf-8ad1ccd44c8a",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "e0f64b1e-dab0-f59a-a416-478e41cf7199",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 25754,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "67a85098-6004-12cb-bddf-8ad1ccd44c8a",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 4039.6,
-				name = "Oblation",
-				timelineIndex = 94,
-				timerOffset = -3,
-				uuid = "e6e5b49f-9c8d-51e1-8a48-d2cefc78c8b3",
-				version = 2,
+				displayPath = "",
+				name = "DRK",
+				uuid = "9554f02a-b87a-8095-b24d-d031143cca55",
 			},
+			objectType = "folder",
 		},
 		
 		{
@@ -1194,10 +1780,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "569f86da-29cc-6d79-beaf-243fe3be5a0d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 4039.6,
 				name = "Dark Mind",
 				timelineIndex = 94,
@@ -1205,11 +1792,8 @@ local tbl =
 				uuid = "8f9788a0-9e09-9455-ac43-2adff40ff168",
 				version = 2,
 			},
-			inheritedIndex = 4,
+			inheritedIndex = 2,
 		},
-	},
-	[96] = 
-	{
 		
 		{
 			data = 
@@ -1220,18 +1804,19 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 7393,
+							actionID = 25754,
 							conditions = 
 							{
 								
 								{
-									"f9f28c63-3ddc-7568-a885-a9436d917fd5",
+									"67a85098-6004-12cb-bddf-8ad1ccd44c8a",
 									true,
 								},
 							},
+							endIfUsed = true,
 							gVar = "ACR_RikuDRK3_CD",
 							ignoreWeaveRules = true,
-							uuid = "cf13f9cf-8be6-cdfc-b34e-e5efc26a91d3",
+							uuid = "e0f64b1e-dab0-f59a-a416-478e41cf7199",
 							version = 2.1,
 						},
 					},
@@ -1242,25 +1827,36 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 25754,
 							category = "Self",
-							conditionType = 3,
-							mpType = 2,
-							mpValue = 3000,
-							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							comparator = 2,
+							conditionType = 4,
+							uuid = "67a85098-6004-12cb-bddf-8ad1ccd44c8a",
+							version = 3,
 						},
 					},
 				},
-				mechanicTime = 4049.6,
-				name = "TBN Self",
-				timeRange = true,
-				timelineIndex = 96,
-				timerEndOffset = -1,
-				timerOffset = -4,
-				timerStartOffset = -6,
-				uuid = "fd22d18e-c017-cedd-9a9c-4fe0e6c67853",
+				displayPath = "DRK",
+				mechanicTime = 4039.6,
+				name = "Oblation",
+				timelineIndex = 94,
+				timerOffset = -3,
+				uuid = "e6e5b49f-9c8d-51e1-8a48-d2cefc78c8b3",
 				version = 2,
 			},
+		},
+	},
+	[96] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "019934c3-9dd3-02dc-b309-43118833b7ce",
+			},
+			objectType = "folder",
 		},
 		
 		{
@@ -1300,10 +1896,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 4049.6,
 				name = "Rampart",
 				timeRange = true,
@@ -1315,14 +1912,95 @@ local tbl =
 			},
 			inheritedIndex = 2,
 		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7393,
+							conditions = 
+							{
+								
+								{
+									"f9f28c63-3ddc-7568-a885-a9436d917fd5",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "cf13f9cf-8be6-cdfc-b34e-e5efc26a91d3",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 3,
+							mpType = 2,
+							mpValue = 3000,
+							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "DRK",
+				mechanicTime = 4049.6,
+				name = "TBN Self",
+				timeRange = true,
+				timelineIndex = 96,
+				timerEndOffset = -1,
+				timerOffset = -4,
+				timerStartOffset = -6,
+				uuid = "fd22d18e-c017-cedd-9a9c-4fe0e6c67853",
+				version = 2,
+			},
+		},
+	},
+	[99] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "f6a80b35-3d5b-3579-a6bc-c2ffaca22e45",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
+	},
+	[100] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\valigarmanda",
+				uuid = "ab45982e-b1c2-50ba-b9c0-ee3c318167be",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\valigarmanda",
+			objectType = "folder",
+		},
 	},
 	inheritedProfiles = 
 	{
 		"EX1-tank-general-ST",
 		"store\\anyone\\extremes\\valigarmanda",
 	},
-	mapID = 1196,
-	version = 2,
+	timelineName = "valigarmanda-ex",
+	version = "1.0.2",
 }
 
 

@@ -6,6 +6,16 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "a41929e4-3cf9-749c-bdee-ded735a28280",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -46,14 +56,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -62,10 +72,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 10.5,
 				name = "TBN (25)",
 				timeRange = true,
@@ -77,9 +88,77 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
-	}, 
-	[3] = 
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "c8bdb19e-991e-7c1a-cdd6-26906066fe6e",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\core",
+				uuid = "68048ff3-cf96-bef7-363d-5c35fced8923",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "96c3c90f-a3b5-6aeb-f341-5b2db666a65f",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+				uuid = "97f1dde1-90a8-d535-53d8-975f2c8795b1",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "41ce629c-bba7-e468-7d8a-32de5d8fed2c",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "2c9a178a-7095-53fd-b614-6f7d1119fc14",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -146,7 +225,7 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -157,7 +236,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "327cc917-d67c-a122-bf6a-8089c1830a29",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
@@ -169,10 +248,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "50c0bfb8-f2bc-f2b6-a7cb-b2c94de4dd12",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 32,
 				name = "TBN (25)",
 				timeRange = true,
@@ -228,7 +308,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -239,10 +319,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "a133fd1f-ff1e-5db7-b614-0be39a03cf82",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 32,
 				name = "Rampart (20)",
@@ -297,7 +378,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -308,10 +389,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "842a7d80-f6d6-f137-8800-b6e91111dc48",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 32,
 				name = "Vigil (40)",
 				timeRange = true,
@@ -360,14 +442,14 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								2682,
 							},
 							category = "Self",
 							uuid = "2fb95b5f-eb89-f379-b1c8-4228683ea457",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -378,10 +460,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "710a0af1-4b7e-096f-87ca-554c6a8d7ff8",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 32,
 				name = "Oblation (10)",
 				randomOffset = -1,
@@ -441,7 +524,7 @@ local tbl =
 							eventArgType = 2,
 							eventSpellName = "ディープカット",
 							uuid = "85632b1d-acad-d58b-b26f-ede352e4c489",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -454,7 +537,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -465,10 +548,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "90a05b22-9305-deda-b6dd-900381d5d18a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 32,
 				name = "Dark Mind (M20)",
@@ -491,6 +575,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 32,
 				name = "_________________",
 				timelineIndex = 3,
@@ -542,7 +627,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -553,10 +638,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "6ec4a75d-8c3e-e3c9-9312-0d33dbddc7a4",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 32,
 				name = "Living Dead (Invinsible)",
 				timeRange = true,
@@ -606,7 +692,7 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								2682,
@@ -614,7 +700,7 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "ed91b6f3-14fa-440c-b613-d832f637aca8",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -625,10 +711,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "4f84c31e-47ab-ba6b-92d6-f952831e2758",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 32,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -688,7 +775,7 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -699,7 +786,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "333b784f-1321-76d9-ae49-a0e4fa179bea",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
@@ -707,7 +794,7 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 82,
 							buffIDList = 
 							{
@@ -717,10 +804,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "af1e3664-ea13-7d71-9a34-734b8b605dd1",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 32,
 				name = "TBN ST (25)",
 				timeRange = true,
@@ -733,9 +821,81 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "93aa0a28-633a-c2c4-0bff-b8460de88838",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\core",
+				uuid = "18bd39bd-d11b-3311-f92e-d92bab4ee72d",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "52650215-739f-0f71-de87-27879b8ef365",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+	}, 
+	[8] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+				uuid = "9cc3886a-9000-235e-8f12-5fa89c22effa",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[9] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "98f8b767-c744-6063-34f0-5db5ae044fb7",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[11] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "80f35f39-f457-ec3d-7bf7-073f9d264209",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -765,8 +925,32 @@ local tbl =
 			},
 		},
 	},
+	[14] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "a42038eb-eb0f-8b07-0852-b5ed4cb019fb",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[17] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "9e2d345f-94bf-9b2c-b5cc-94f80d4e2653",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -811,14 +995,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -827,10 +1011,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Main Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				loop = true,
 				mechanicTime = 65.4,
 				name = "TBN (25)",
@@ -883,10 +1068,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 65.4,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -932,7 +1118,7 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								2682,
@@ -942,10 +1128,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Main Tank",
 							uuid = "30457d91-c692-f0ab-967b-321579f01d89",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				loop = true,
 				mechanicTime = 65.4,
 				name = "Oblation (10)",
@@ -959,9 +1146,53 @@ local tbl =
 			},
 			inheritedIndex = 3,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "61a35aa7-ccdc-8e03-e1d0-dbd14a621bf7",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
 	},
 	[19] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "50360fe1-366a-0a15-a83a-21d77c99a071",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\core",
+				uuid = "1ce61b30-cce0-2a0c-142a-e3163522f160",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+				uuid = "e04e2ada-43a9-38e6-4d52-668cff1ceeea",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -983,6 +1214,28 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "5ac49627-4e5b-d4db-4005-7cbdd8c80637",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+				uuid = "35a74609-49df-df25-3d69-942f29c88699",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				name = "[Opti] Find Target",
 				uuid = "63682ef8-237b-828a-8b65-331b2f9cec2e",
 				version = 2,
@@ -994,8 +1247,32 @@ local tbl =
 			},
 		},
 	},
+	[23] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "23c2ebcd-b86c-32e1-2ae3-9ed79c3c6a1d",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[26] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "906675e2-11e2-d69e-ab34-a23c79c5dcc1",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1040,14 +1317,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -1056,10 +1333,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 110.6,
 				name = "TBN (25)",
 				timeRange = true,
@@ -1071,9 +1349,63 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "a5333e1f-82fb-13fb-3369-ab8dbe61c72f",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\core",
+				uuid = "377b24ce-4a34-e5a2-51d2-b4741f4576be",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "506367d0-54d6-597c-1ba7-b45a35935960",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+				uuid = "39ae4614-cf33-b6e8-1411-551e5fa119a4",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+			objectType = "folder",
+		},
 	},
 	[27] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "0fe8d70a-efd1-a16c-8845-b1bbb8161c00",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1117,7 +1449,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1128,11 +1460,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "f56e9dc3-1394-556b-b972-9056fe49f05f",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 117.5,
 				name = "Rampart (20)",
@@ -1188,7 +1521,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1199,11 +1532,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "5f5fe21d-47fc-6e0f-b8bb-6e4489e0ca22",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 117.5,
 				name = "Vigil (40)",
 				timeRange = true,
@@ -1252,14 +1586,14 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								2682,
 							},
 							category = "Self",
 							uuid = "28f2a72d-3c7f-480c-ae26-4094b5075afa",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1270,11 +1604,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "d79a6ff4-ac76-9c9f-b989-b691337a3398",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 117.5,
 				name = "Oblation (10)",
 				randomOffset = -1,
@@ -1330,7 +1665,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1341,11 +1676,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "af5dd088-4bbd-9292-a622-88ceb5638aad",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 117.5,
 				name = "Dark Mind (M20)",
@@ -1368,6 +1704,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 117.5,
 				name = "_________________",
 				timelineIndex = 27,
@@ -1419,7 +1756,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1430,10 +1767,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "d495a702-ff73-9dbb-bc95-7a4433b689df",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 117.5,
 				name = "Living Dead (Invinsible)",
 				timeRange = true,
@@ -1483,7 +1821,7 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								2682,
@@ -1491,7 +1829,7 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "dbc956cd-c18b-887a-89a1-2fb1f24c2f5d",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1502,10 +1840,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "146be3fc-8e4c-a9cb-98af-15de8cd5b749",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 117.5,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -1565,7 +1904,7 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1576,7 +1915,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "ecacef44-6698-245d-bb98-1365760bf87c",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
@@ -1584,7 +1923,7 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 82,
 							buffIDList = 
 							{
@@ -1594,10 +1933,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "481a827d-b3cc-fd3b-93b9-e51153986bdc",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 117.5,
 				name = "TBN ST (25)",
 				timeRange = true,
@@ -1609,9 +1949,44 @@ local tbl =
 			},
 			inheritedIndex = 8,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "e549e73c-cfd8-aa08-2efd-58c289335c8c",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+	},
+	[29] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "d751cbcf-670a-0d93-dcb2-c785e12a5cdf",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[30] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "7d42cd86-b37c-00ba-9b9d-957a42fa9bf7",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1656,14 +2031,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -1672,10 +2047,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 127.3,
 				name = "TBN (25)",
 				timeRange = true,
@@ -1687,9 +2063,133 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "115d4364-b21d-06d8-47bb-9b66821876f4",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+	},
+	[31] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "0c26ec88-8871-144c-bf6f-237ea8035918",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[32] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "2259e90b-53cd-ca7f-4471-5d4d53d8189b",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+				uuid = "126f40d5-8120-ad51-5dfb-6fffac9cd6e5",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[33] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "66c05605-0708-fef9-4f24-79231a5de895",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+				uuid = "a8a7bb16-121b-3172-7a9a-2510d2d9c366",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[37] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "703cde56-6128-3322-7111-d950ff4aa026",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+				uuid = "91cb98d2-19f9-60b6-a501-8e9429727162",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[38] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "0d2f5889-8685-a63d-f800-3d4fc1454519",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[41] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "2007cff0-8818-f726-b59f-4b0176a099de",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1734,14 +2234,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -1750,10 +2250,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 195.2,
 				name = "TBN (25)",
 				timeRange = true,
@@ -1765,9 +2266,66 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "5321a5dc-d7e5-d678-9060-1a52fa024fac",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "35f2ab59-e4b7-5425-eeeb-6873efadc429",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[43] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "ffdb7293-8c11-6b1f-f4ac-ebb9da2044a3",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[44] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "5f802843-53e9-db07-2912-2bb14beaaf53",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "3f1e5cc6-3f6f-5ae8-b8a8-09012525d88f",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1810,7 +2368,7 @@ local tbl =
 							eventArgType = 2,
 							eventSpellName = "ディープカット",
 							uuid = "85632b1d-acad-d58b-b26f-ede352e4c489",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -1823,10 +2381,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 222.5,
 				name = "Dark Mind (M20)",
 				timeRange = true,
@@ -1837,83 +2396,6 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 7,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7393,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"f9f28c63-3ddc-7568-a885-a9436d917fd5",
-									true,
-								},
-								
-								{
-									"b1eaa207-d018-5733-8e86-0dab32e19c28",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							targetType = "Ranged Physical DPS",
-							uuid = "cf13f9cf-8be6-cdfc-b34e-e5efc26a91d3",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 3,
-							mpType = 2,
-							mpValue = 3000,
-							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 5,
-							buffID = 1178,
-							buffIDList = 
-							{
-								1178,
-							},
-							category = "Party",
-							partyTargetType = "Off Tank",
-							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
-						},
-					},
-				},
-				enabled = false,
-				loop = true,
-				mechanicTime = 222.5,
-				name = "TBN D3 (25)",
-				timeRange = true,
-				timelineIndex = 44,
-				timerOffset = -4,
-				timerStartOffset = -3.5,
-				uuid = "c6a2b0ef-8e9b-dc19-86fe-d00bef44230b",
-				version = 2,
-			},
-			inheritedIndex = 10,
 		},
 		
 		{
@@ -1959,14 +2441,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -1975,10 +2457,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				loop = true,
 				mechanicTime = 222.5,
 				name = "TBN (25)",
@@ -1991,9 +2474,125 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7393,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"f9f28c63-3ddc-7568-a885-a9436d917fd5",
+									true,
+								},
+								
+								{
+									"b1eaa207-d018-5733-8e86-0dab32e19c28",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							targetType = "Ranged Physical DPS",
+							uuid = "cf13f9cf-8be6-cdfc-b34e-e5efc26a91d3",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 3,
+							mpType = 2,
+							mpValue = 3000,
+							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1178,
+							buffIDList = 
+							{
+								1178,
+							},
+							category = "Party",
+							partyTargetType = "Off Tank",
+							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "DRK",
+				enabled = false,
+				loop = true,
+				mechanicTime = 222.5,
+				name = "TBN D3 (25)",
+				timeRange = true,
+				timelineIndex = 44,
+				timerOffset = -4,
+				timerStartOffset = -3.5,
+				uuid = "c6a2b0ef-8e9b-dc19-86fe-d00bef44230b",
+				version = 2,
+			},
+			inheritedIndex = 10,
+		},
+	},
+	[47] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "e46eb4c7-d170-a84b-fa19-484d3787d157",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[50] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "accda0a3-0e86-aa6f-4540-229d45e7aff3",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[52] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "5df61685-a6db-1d8f-83ce-5c1a0c6c9267",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2038,14 +2637,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -2054,10 +2653,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 257.6,
 				name = "TBN (25)",
 				timeRange = true,
@@ -2069,9 +2669,52 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "a28d23ac-bf8f-f908-0575-21b63cbf133c",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "c25b2029-008f-a6f5-81cb-beb74ba93339",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[54] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "c0538cd6-87a1-d20a-53a7-6e0c8d903ae6",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "83779509-019f-1ece-bbd3-de8e3d70bcf9",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2110,10 +2753,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 281.1,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -2169,14 +2813,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -2185,10 +2829,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				loop = true,
 				mechanicTime = 281.1,
 				name = "TBN (25)",
@@ -2245,14 +2890,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -2261,10 +2906,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				loop = true,
 				mechanicTime = 281.1,
@@ -2278,9 +2924,58 @@ local tbl =
 			},
 			inheritedIndex = 10,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "0a352d57-98b3-e9db-e385-b50988173a27",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[55] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "5e552b2e-f8ea-65d2-de97-11e0cc1355fe",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[59] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "f9f99822-cf87-451e-3157-5c2c26d6d732",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[65] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "ad804bac-56d9-a6af-99ca-60bb85b74524",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2325,14 +3020,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -2341,10 +3036,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 319.1,
 				name = "TBN (25)",
 				timeRange = true,
@@ -2356,9 +3052,66 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "6adf3b4e-b00f-6d02-85e4-4bc85e91fd1e",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "4c5af23f-0923-3ae3-d65b-113584761f8f",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[67] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "c5c117c5-15a5-8e69-159f-ebaf40175895",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+				uuid = "7aaef6a7-e25d-29a3-40aa-b701107fc277",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+			objectType = "folder",
+		},
 	},
 	[70] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "96bfdb70-7ca8-afd5-9dc0-1a9984765b2d",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2403,14 +3156,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -2419,10 +3172,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 340,
 				name = "TBN (25)",
 				timeRange = true,
@@ -2434,9 +3188,94 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "d20929a8-a0e6-d754-d1a3-839acc2265f8",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+	},
+	[71] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "d0f9489b-666e-3d77-3298-b865045e58eb",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\core",
+				uuid = "1af846c2-9ae9-7436-6677-a0bcc689a972",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\core",
+			objectType = "folder",
+		},
+	},
+	[72] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+				uuid = "de6be161-a0ea-6645-c03d-07dbc6a1d8f1",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[73] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\core",
+				uuid = "fd11cac8-b26c-62ec-f01b-a94680f3e078",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+				uuid = "d4146c42-d50f-22c6-dd61-c21cb11def92",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+			objectType = "folder",
+		},
 	},
 	[74] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "f75d8504-8b2f-3123-a671-c45b0824ce97",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2481,14 +3320,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -2497,10 +3336,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 381.5,
 				name = "TBN (25)",
 				timeRange = true,
@@ -2512,9 +3352,44 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "3dae3ad4-3541-c628-7c7f-c7cec62a5ca4",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+	},
+	[75] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\core",
+				uuid = "d36b2bb6-e276-8f42-64e6-4c98d5a62126",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\core",
+			objectType = "folder",
+		},
 	},
 	[78] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "d625c3c7-8318-c01e-aba2-8de6bf105f74",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2559,14 +3434,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -2575,10 +3450,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 409,
 				name = "TBN (25)",
 				timeRange = true,
@@ -2590,9 +3466,44 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "d5c4a4f0-f64f-e9fc-5e77-5d02c3d29b00",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+	},
+	[80] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "2ec6eb44-158f-ada8-8907-1b9ea49d7914",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[83] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "b63a1af6-c158-cd82-a1df-f8ea49242ab7",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2636,7 +3547,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2647,10 +3558,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "a133fd1f-ff1e-5db7-b614-0be39a03cf82",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 432.3,
 				name = "Rampart (20)",
@@ -2705,7 +3617,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2716,10 +3628,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "842a7d80-f6d6-f137-8800-b6e91111dc48",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 432.3,
 				name = "Vigil (40)",
 				timeRange = true,
@@ -2768,14 +3681,14 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								2682,
 							},
 							category = "Self",
 							uuid = "2fb95b5f-eb89-f379-b1c8-4228683ea457",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2786,10 +3699,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "710a0af1-4b7e-096f-87ca-554c6a8d7ff8",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 432.3,
 				name = "Oblation (10)",
 				randomOffset = -1,
@@ -2849,7 +3763,7 @@ local tbl =
 							eventArgType = 2,
 							eventSpellName = "ディープカット",
 							uuid = "85632b1d-acad-d58b-b26f-ede352e4c489",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -2862,7 +3776,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2873,10 +3787,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "90a05b22-9305-deda-b6dd-900381d5d18a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 432.3,
 				name = "Dark Mind (M20)",
@@ -2899,6 +3814,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 432.3,
 				name = "_________________",
 				timelineIndex = 83,
@@ -2950,7 +3866,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2961,10 +3877,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "6ec4a75d-8c3e-e3c9-9312-0d33dbddc7a4",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 432.3,
 				name = "Living Dead (Invinsible)",
 				timeRange = true,
@@ -3014,7 +3931,7 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								2682,
@@ -3022,7 +3939,7 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "ed91b6f3-14fa-440c-b613-d832f637aca8",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3033,10 +3950,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "4f84c31e-47ab-ba6b-92d6-f952831e2758",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 432.3,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -3096,7 +4014,7 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3107,7 +4025,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "333b784f-1321-76d9-ae49-a0e4fa179bea",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
@@ -3115,7 +4033,7 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 82,
 							buffIDList = 
 							{
@@ -3125,10 +4043,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "af1e3664-ea13-7d71-9a34-734b8b605dd1",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 432.3,
 				name = "TBN ST (25)",
 				timeRange = true,
@@ -3141,9 +4060,30 @@ local tbl =
 			},
 			inheritedIndex = 8,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "f3d49536-07c1-a5da-4762-edd06c6b4a46",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
 	},
 	[84] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "f487859c-4ffe-97bd-a436-f4f73abd2c01",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3188,14 +4128,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -3204,10 +4144,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 441.5,
 				name = "TBN (25)",
 				timeRange = true,
@@ -3219,9 +4160,55 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "77354c2f-d7b4-b8cb-0029-a3fd84586dff",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+	},
+	[85] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\core",
+				uuid = "becc1e49-d114-d74d-5342-b2ff0fcc8b39",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "c2d74389-d8da-dc05-6ae1-f91376ed3019",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[86] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "42fbb415-fa71-9118-8c4c-e54977f5a156",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3259,10 +4246,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 463.2,
 				name = "TBN (25)",
 				timeRange = true,
@@ -3312,10 +4300,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 463.2,
 				name = "Rampart (20)",
@@ -3365,10 +4354,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 463.2,
 				name = "Vigil (40)",
 				timeRange = true,
@@ -3412,17 +4402,18 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								2682,
 							},
 							category = "Self",
 							uuid = "e86d5564-4eb9-19e9-8663-f9ae98925f4e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 463.2,
 				name = "Oblation (10)",
 				randomOffset = -1,
@@ -3477,7 +4468,7 @@ local tbl =
 							eventArgType = 2,
 							eventSpellName = "ディープカット",
 							uuid = "85632b1d-acad-d58b-b26f-ede352e4c489",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -3490,10 +4481,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 463.2,
 				name = "Dark Mind (M20)",
@@ -3516,6 +4508,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 463.2,
 				name = "_________________",
 				timelineIndex = 86,
@@ -3562,10 +4555,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 463.2,
 				name = "Living Dead (Invinsible)",
@@ -3611,7 +4605,7 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								2682,
@@ -3619,10 +4613,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "72de2eec-13ac-e6b0-8e8c-7d5e41aa7083",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 463.2,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -3672,10 +4667,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 463.2,
 				name = "TBN ST (25)",
@@ -3688,9 +4684,105 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "1bdf416d-1751-aff9-6bae-563fe8947bbd",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\core",
+				uuid = "e26af854-551c-4258-05b8-7c6ea7ce9604",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "95cd99ba-5d3b-a676-2eb4-e2f0ca322d4a",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[88] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "10a8eaac-c4ed-ff00-0987-17e62423cc3c",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[91] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "42101791-028f-b2b5-93d6-a5e7b7f3ece1",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+	},
+	[93] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+				uuid = "75292870-2e82-286c-a8cf-47365f86d280",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+			objectType = "folder",
+		},
 	},
 	[94] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "18faf3b2-5ae8-c7de-b309-2158a44bfc82",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "229a94da-521d-be9f-a992-0bc29763d33d",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3735,14 +4827,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -3751,10 +4843,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				loop = true,
 				mechanicTime = 494.4,
 				name = "TBN (25)",
@@ -3806,10 +4899,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 494.4,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -3853,7 +4947,7 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								2682,
@@ -3861,10 +4955,11 @@ local tbl =
 							},
 							category = "Self",
 							uuid = "30457d91-c692-f0ab-967b-321579f01d89",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				loop = true,
 				mechanicTime = 494.4,
 				name = "Oblation (10)",
@@ -3885,6 +4980,16 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "8b4c5023-7a39-f678-8714-643d02d89d93",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -3924,14 +5029,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -3940,10 +5045,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 495.7,
 				name = "TBN (25)",
 				timeRange = true,
@@ -3955,9 +5061,94 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "911f4fbd-e150-72c9-c858-224ba5dfad4d",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+	},
+	[97] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "2ce341ff-cc46-8b5b-07f5-19796454ef0f",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "dccc2b30-082f-955c-ab6b-a6f6466dfac0",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+				uuid = "65c72ef4-cce1-6748-a0f1-17f265428a84",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[100] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+				uuid = "287bddc1-15d4-d435-5845-a2cf7be9bc91",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[105] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "a10cafd2-4ec4-c036-6668-70200ee75b62",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[106] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "fd973a1b-65a0-f173-bd91-e057ec9581d1",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4002,14 +5193,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -4018,10 +5209,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 541.7,
 				name = "TBN (25)",
 				timeRange = true,
@@ -4033,9 +5225,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "00fc2bb4-9c0f-9e18-d21c-9d62349ac444",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
 	},
 	[108] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "f998051e-3e85-b03e-9156-155e6c4e8954",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4080,14 +5293,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -4096,10 +5309,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 550,
 				name = "TBN (25)",
 				timeRange = true,
@@ -4111,9 +5325,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "6344ed06-2c78-4c82-a7db-69f8dfd99d96",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
 	},
 	[119] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "0530ec25-614c-4c03-86ae-c5cd13bd5ad9",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4157,7 +5392,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4168,11 +5403,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "f56e9dc3-1394-556b-b972-9056fe49f05f",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 611.2,
 				name = "Rampart (20)",
@@ -4228,7 +5464,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4239,11 +5475,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "5f5fe21d-47fc-6e0f-b8bb-6e4489e0ca22",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 611.2,
 				name = "Vigil (40)",
 				timeRange = true,
@@ -4292,14 +5529,14 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								2682,
 							},
 							category = "Self",
 							uuid = "28f2a72d-3c7f-480c-ae26-4094b5075afa",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4310,11 +5547,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "d79a6ff4-ac76-9c9f-b989-b691337a3398",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 611.2,
 				name = "Oblation (10)",
 				randomOffset = -1,
@@ -4370,7 +5608,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4381,11 +5619,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "af5dd088-4bbd-9292-a622-88ceb5638aad",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 611.2,
 				name = "Dark Mind (M20)",
@@ -4408,6 +5647,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 611.2,
 				name = "_________________",
 				timelineIndex = 119,
@@ -4459,7 +5699,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4470,10 +5710,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "d495a702-ff73-9dbb-bc95-7a4433b689df",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 611.2,
 				name = "Living Dead (Invinsible)",
 				timeRange = true,
@@ -4523,7 +5764,7 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								2682,
@@ -4531,7 +5772,7 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "dbc956cd-c18b-887a-89a1-2fb1f24c2f5d",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4542,10 +5783,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "146be3fc-8e4c-a9cb-98af-15de8cd5b749",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 611.2,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -4605,7 +5847,7 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4616,7 +5858,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "ecacef44-6698-245d-bb98-1365760bf87c",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
@@ -4624,7 +5866,7 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 82,
 							buffIDList = 
 							{
@@ -4634,10 +5876,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "481a827d-b3cc-fd3b-93b9-e51153986bdc",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 611.2,
 				name = "TBN ST (25)",
 				timeRange = true,
@@ -4649,9 +5892,55 @@ local tbl =
 			},
 			inheritedIndex = 8,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "66d50980-c968-5f1c-58ff-be2a81481310",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+	},
+	[120] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\core",
+				uuid = "2942e481-8f7e-8745-274f-19b700723331",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\draws",
+				uuid = "d69b7981-7ff4-c51d-e19e-c8abdc0e4611",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[121] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "193fab55-c528-f2de-b61d-c80d061612d5",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4689,10 +5978,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 626.3,
 				name = "TBN (25)",
 				timeRange = true,
@@ -4742,10 +6032,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 626.3,
 				name = "Rampart (20)",
@@ -4795,10 +6086,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 626.3,
 				name = "Vigil (40)",
 				timeRange = true,
@@ -4842,17 +6134,18 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								2682,
 							},
 							category = "Self",
 							uuid = "2cad86fd-9072-abf3-9c2c-bb5408068c12",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 626.3,
 				name = "Oblation (10)",
 				randomOffset = -1,
@@ -4907,7 +6200,7 @@ local tbl =
 							eventArgType = 2,
 							eventSpellName = "ディープカット",
 							uuid = "85632b1d-acad-d58b-b26f-ede352e4c489",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -4920,10 +6213,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 626.3,
 				name = "Dark Mind (M20)",
@@ -4946,6 +6240,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 626.3,
 				name = "_________________",
 				timelineIndex = 121,
@@ -4992,10 +6287,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 626.3,
 				name = "Living Dead (Invinsible)",
@@ -5041,7 +6337,7 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								2682,
@@ -5049,10 +6345,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "7d31eb1c-1fd0-955b-b68a-e3332c2fe176",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 626.3,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -5102,10 +6399,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 626.3,
 				name = "TBN ST (25)",
@@ -5118,9 +6416,30 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "fdad3b77-5bb5-a333-2bc2-19253d29a4c7",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
 	},
 	[124] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "e7888f5b-4b53-1ed8-8229-c08ea2313ed6",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -5165,14 +6484,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -5181,10 +6500,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 637.4,
 				name = "TBN (25)",
 				timeRange = true,
@@ -5196,9 +6516,41 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "cc80c428-21a8-5d8c-7f4e-298e309dff38",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+				uuid = "c46e5cf7-b49d-8143-3223-1bd1b6a732c7",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r7s\\modules\\optimization",
+			objectType = "folder",
+		},
 	},
 	[126] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "561b681c-41c4-efbb-9a5b-45be3ca730c2",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -5243,14 +6595,14 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffID = 1178,
 							buffIDList = 
 							{
@@ -5259,10 +6611,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Off Tank",
 							uuid = "b1eaa207-d018-5733-8e86-0dab32e19c28",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 665.6,
 				name = "TBN (25)",
 				timeRange = true,
@@ -5274,6 +6627,31 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "01946b9e-45a3-4922-71c9-e958831c756e",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
+	},
+	[128] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M7S-TANKGENERAL-MT",
+				uuid = "8d8ee7fc-65c3-f4b8-dd75-6fc2ec82680c",
+			},
+			inheritanceRoot = "Tank\\M7S-TANKGENERAL-MT",
+			objectType = "folder",
+		},
 	},
 	inheritedProfiles = 
 	{
@@ -5282,8 +6660,8 @@ local tbl =
 		"store\\anyone\\savage5\\r7s\\modules\\draws",
 		"store\\anyone\\savage5\\r7s\\modules\\optimization",
 	},
-	mapID = 1261,
-	version = 2,
+	timelineName = "r7s",
+	version = "1.0.2",
 }
 
 

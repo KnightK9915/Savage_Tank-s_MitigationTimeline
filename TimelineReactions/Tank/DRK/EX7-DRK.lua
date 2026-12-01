@@ -1,7 +1,59 @@
 local tbl = 
 {
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\core",
+				uuid = "5e036274-3639-e918-7df5-f10e72108f04",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\core",
+			objectType = "folder",
+		},
+	},
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "0fb55321-bacd-7ded-be3d-f73fe96104f1",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "01877c64-1f4c-a9e0-bbf9-700a0ecc8ff4",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	}, 
 	[5] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "17fe3b04-84ce-4723-9eb6-c726df36c137",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -116,6 +168,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 30.4,
 				name = "TBN (15)",
 				timeRange = true,
@@ -244,6 +297,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 30.4,
 				name = "Oblation (10)",
 				randomOffset = -1,
@@ -372,6 +426,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 30.4,
 				name = "Rampart (20)",
@@ -498,6 +553,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 30.4,
 				name = "Vigil (40)",
@@ -624,6 +680,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 30.4,
 				name = "Dark Mind (M20)",
@@ -646,6 +703,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 30.4,
 				name = "_________________",
 				timelineIndex = 5,
@@ -740,6 +798,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 30.4,
 				name = "Living Dead (Invinsible)",
@@ -847,6 +906,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 30.4,
 				name = "TBN ST (25)",
@@ -960,6 +1020,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 30.4,
 				name = "Oblation ST (10)",
@@ -972,9 +1033,83 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "290cc6ce-d45f-ea22-ab36-a928d73f97de",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[7] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\core",
+				uuid = "73e53a3a-9aa0-ca06-38b4-9e00e4a4a78a",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "52f95374-8a01-02a8-158d-c6de764bf124",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[9] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "1959c3aa-6235-ccd6-6c11-f4c4d22cbf7a",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[10] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "a20a50b8-b05f-327c-6c61-5f9acb2ee328",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[12] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "681ba9c0-9b97-23b3-92f0-804bbf2d381e",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1089,6 +1224,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 68.6,
 				name = "TBN (15)",
 				timeRange = true,
@@ -1217,6 +1353,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 68.6,
 				name = "Oblation (10)",
 				randomOffset = -1,
@@ -1345,6 +1482,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 68.6,
 				name = "Rampart (20)",
@@ -1471,6 +1609,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 68.6,
 				name = "Vigil (40)",
@@ -1597,6 +1736,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 68.6,
 				name = "Dark Mind (M20)",
@@ -1619,6 +1759,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 68.6,
 				name = "_________________",
 				timelineIndex = 12,
@@ -1713,6 +1854,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 68.6,
 				name = "Living Dead (Invinsible)",
@@ -1820,6 +1962,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 68.6,
 				name = "TBN ST (25)",
@@ -1933,6 +2076,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 68.6,
 				name = "Oblation ST (10)",
@@ -1945,9 +2089,30 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "de504a12-b7b0-1a76-bba3-baa46919a2a2",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[14] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "a5f4c1d3-cbb0-a472-9aef-6d1b20b80c30",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2062,6 +2227,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 84.2,
 				name = "TBN (15)",
 				timeRange = true,
@@ -2191,6 +2357,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 84.2,
 				name = "Oblation (10)",
@@ -2320,6 +2487,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 84.2,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -2446,6 +2614,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 84.2,
 				name = "Vigil (40)",
@@ -2572,6 +2741,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 84.2,
 				name = "Dark Mind (M20)",
@@ -2594,6 +2764,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 84.2,
 				name = "_________________",
 				timelineIndex = 14,
@@ -2688,6 +2859,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 84.2,
 				name = "Living Dead (Invinsible)",
@@ -2795,6 +2967,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 84.2,
 				name = "TBN ST (25)",
@@ -2907,6 +3080,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 84.2,
 				name = "Oblation ST (10)",
@@ -2920,8 +3094,46 @@ local tbl =
 			inheritedIndex = 9,
 		},
 	},
+	[16] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "8f19cb86-a12c-1222-5740-8cb45bdd5bb6",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[18] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "c45600d0-17e3-3424-cd49-f8f2b138e340",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[19] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "e7fa7bb3-a872-f870-86b1-b58bede61490",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3036,6 +3248,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 134.1,
 				name = "TBN (15)",
 				timeRange = true,
@@ -3046,6 +3259,167 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "4999b2d9-a437-ee8d-ad2c-2f1f6e7999a9",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "7aa283ad-105b-b2f1-9de0-3867b8c514dd",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[20] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "dbba0f4d-2b5b-8391-dc4e-235f79d9595d",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[21] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "727d57c0-f9d3-4414-256a-962a6f826390",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[22] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "fd2d22d3-ab17-3e37-b362-25b9e0079423",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[24] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "87ca7485-86cb-4891-9796-a1839c0f8f35",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+				uuid = "6fd0df67-eae6-b2fb-643e-93fdfc3c1697",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[25] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "690a28b4-508e-3420-3729-2fa6595dc9c4",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\core",
+				uuid = "35f1b866-7731-212a-b5f8-0ca0c64d44b6",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "62627988-86f4-9a44-a43a-1efeb5048ff8",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+				uuid = "910b2c3c-c56e-01a0-b24b-472a7a8a882c",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[31] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\core",
+				uuid = "5946b58b-a517-0297-b5ed-7945ce158fdb",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+				uuid = "ad81f349-76db-efd5-4c7f-c30f523ab4f9",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+			objectType = "folder",
 		},
 	},
 	[32] = 
@@ -3099,6 +3473,16 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "bbdc573b-22eb-a55f-872c-59361bad2b11",
+			},
+			objectType = "folder",
 		},
 		
 		{
@@ -3277,6 +3661,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 198.3,
 				name = "TBN (15)",
@@ -3470,6 +3855,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 198.3,
 				name = "Oblation (10)",
@@ -3663,6 +4049,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 198.3,
 				name = "Rampart (20)",
@@ -3853,6 +4240,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 198.3,
 				name = "Vigil (40)",
@@ -4043,6 +4431,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 198.3,
 				name = "Dark Mind (M20)",
@@ -4066,6 +4455,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 198.3,
 				name = "_________________",
 				timelineIndex = 32,
@@ -4253,6 +4643,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 198.3,
 				name = "Living Dead (Invinsible)",
 				timeRange = true,
@@ -4413,6 +4804,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 198.3,
 				name = "TBN ST (25)",
 				timeRange = true,
@@ -4578,6 +4970,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 198.3,
 				name = "Oblation ST (10)",
 				randomOffset = 2,
@@ -4589,6 +4982,39 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 10,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "8efac3fc-ceec-0350-137a-2c9a1608b0cc",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\core",
+				uuid = "9e2d676e-6d61-295a-12d9-291c81feb3be",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "2ec2d3f0-018a-5114-5425-39429f2e6060",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
 		},
 		
 		{
@@ -4861,8 +5287,57 @@ local tbl =
 			},
 		},
 	},
+	[35] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "838c153b-344a-4127-8974-0ea5ae946d4b",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[42] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "55b86d65-9e0e-6ec1-0947-fd2fe18ac675",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+				uuid = "f8cd4fa3-93cd-1457-0509-10f99165e853",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
 	[44] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "1c29f1a5-ada0-4715-944a-35df08f954b4",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4977,6 +5452,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 507.9,
 				name = "TBN (15)",
 				timeRange = true,
@@ -4989,8 +5465,32 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[45] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "cc20fa5a-ddeb-4c6e-e8b5-a458edcaf52a",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
 	[48] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "6bed559b-3539-5bcc-854d-bacdbfbbbb11",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -5105,6 +5605,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 534.2,
 				name = "TBN (15)",
 				timeRange = true,
@@ -5233,6 +5734,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 534.2,
 				name = "Oblation (10)",
 				randomOffset = -1,
@@ -5361,6 +5863,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 534.2,
 				name = "Rampart (20)",
@@ -5487,6 +5990,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 534.2,
 				name = "Vigil (40)",
@@ -5613,6 +6117,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 534.2,
 				name = "Dark Mind (M20)",
@@ -5635,6 +6140,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 534.2,
 				name = "_________________",
 				timelineIndex = 48,
@@ -5729,6 +6235,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 534.2,
 				name = "Living Dead (Invinsible)",
@@ -5836,6 +6343,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 534.2,
 				name = "TBN ST (25)",
@@ -5949,6 +6457,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 534.2,
 				name = "Oblation ST (10)",
@@ -5961,9 +6470,30 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "d4d40e73-6b19-ebff-cb1c-9ff1834535c3",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[54] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "f6611715-cb79-154e-8632-82fda1bab8c5",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -6078,6 +6608,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 583.1,
 				name = "TBN (15)",
 				timeRange = true,
@@ -6206,6 +6737,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 583.1,
 				name = "Oblation (10)",
 				randomOffset = -1,
@@ -6334,6 +6866,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 583.1,
 				name = "Rampart (20)",
@@ -6460,6 +6993,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 583.1,
 				name = "Vigil (40)",
@@ -6586,6 +7120,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 583.1,
 				name = "Dark Mind (M20)",
@@ -6608,6 +7143,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 583.1,
 				name = "_________________",
 				timelineIndex = 54,
@@ -6702,6 +7238,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 583.1,
 				name = "Living Dead (Invinsible)",
@@ -6809,6 +7346,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 583.1,
 				name = "TBN ST (25)",
@@ -6922,6 +7460,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 583.1,
 				name = "Oblation ST (10)",
@@ -6934,9 +7473,30 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "e6c03f1c-f118-a5c0-99e5-092aceb6d5ec",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[55] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "3ef2476f-d615-1ea5-b724-681edc3f3df4",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -7051,6 +7611,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 593.6,
 				name = "TBN (15)",
 				timeRange = true,
@@ -7062,9 +7623,83 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "4a951619-5a55-5d4d-50c8-965fdb6361e9",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[59] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "18ef9161-e49a-09bd-7f00-c06b15e54a11",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[60] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\core",
+				uuid = "638b5a7d-5e8f-c441-d72c-ee67a606b3cd",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "575dc2d5-0f18-7141-ee3e-5a7b9198f985",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[61] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "613dd664-d7cd-d3f0-d439-53be34231db4",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[63] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "d0114fa7-4663-4093-aaeb-9df605dab943",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -7179,6 +7814,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 632.2,
 				name = "TBN (15)",
 				timeRange = true,
@@ -7308,6 +7944,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 632.2,
 				name = "Oblation (10)",
@@ -7437,6 +8074,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 632.2,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -7563,6 +8201,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 632.2,
 				name = "Vigil (40)",
@@ -7689,6 +8328,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 632.2,
 				name = "Dark Mind (M20)",
@@ -7711,6 +8351,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 632.2,
 				name = "_________________",
 				timelineIndex = 63,
@@ -7805,6 +8446,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 632.2,
 				name = "Living Dead (Invinsible)",
@@ -7912,6 +8554,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 632.2,
 				name = "TBN ST (25)",
@@ -8024,6 +8667,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 632.2,
 				name = "Oblation ST (10)",
@@ -8037,8 +8681,74 @@ local tbl =
 			inheritedIndex = 9,
 		},
 	},
+	[64] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "96da417d-2cdc-5061-a835-6277a6d3044d",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[66] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "0e8a5e43-ba05-2cc7-8c09-6ed1c84617d3",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[70] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "7d977c76-3f8d-3302-a73e-46548973d126",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[75] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "3b9581df-0151-8dd3-e333-e3352f7469cf",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[76] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "129d7495-617b-0d1f-a88b-8a714088818c",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -8153,6 +8863,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 760.4,
 				name = "TBN (15)",
 				timeRange = true,
@@ -8164,9 +8875,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "7b37f614-1247-c2b8-e2ff-bb52840419a4",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[80] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "c3115570-8fd0-2f07-99c3-15660effa45a",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -8281,6 +9013,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 789.2,
 				name = "TBN (15)",
 				timeRange = true,
@@ -8409,6 +9142,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 789.2,
 				name = "Oblation (10)",
 				randomOffset = -1,
@@ -8537,6 +9271,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 789.2,
 				name = "Rampart (20)",
@@ -8663,6 +9398,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 789.2,
 				name = "Vigil (40)",
@@ -8789,6 +9525,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 789.2,
 				name = "Dark Mind (M20)",
@@ -8811,6 +9548,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 789.2,
 				name = "_________________",
 				timelineIndex = 80,
@@ -8905,6 +9643,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 789.2,
 				name = "Living Dead (Invinsible)",
@@ -9012,6 +9751,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 789.2,
 				name = "TBN ST (25)",
@@ -9125,6 +9865,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 789.2,
 				name = "Oblation ST (10)",
@@ -9137,9 +9878,30 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "60f910ff-01a0-1f43-4116-fbad49c8930f",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[83] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "d0b17a56-9863-3c29-a262-03ffccc54bfe",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -9254,6 +10016,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 821.9,
 				name = "TBN (15)",
 				timeRange = true,
@@ -9265,9 +10028,41 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "ae62c5dc-3c37-ddb0-b460-3ffedd3890ac",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\enuo\\modules\\draws",
+				uuid = "223363d0-31f4-de74-3684-b9f60f164640",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\enuo\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[86] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "1316b6b0-bf48-acd4-9e15-617c332986f4",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -9382,6 +10177,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 837.1,
 				name = "TBN (15)",
 				timeRange = true,
@@ -9510,6 +10306,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 837.1,
 				name = "Oblation (10)",
 				randomOffset = -1,
@@ -9638,6 +10435,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 837.1,
 				name = "Rampart (20)",
@@ -9764,6 +10562,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 837.1,
 				name = "Vigil (40)",
@@ -9890,6 +10689,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 837.1,
 				name = "Dark Mind (M20)",
@@ -9912,6 +10712,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 837.1,
 				name = "_________________",
 				timelineIndex = 86,
@@ -10006,6 +10807,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 837.1,
 				name = "Living Dead (Invinsible)",
@@ -10113,6 +10915,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 837.1,
 				name = "TBN ST (25)",
@@ -10226,6 +11029,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 837.1,
 				name = "Oblation ST (10)",
@@ -10238,9 +11042,30 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "008b5115-6281-6e21-645b-f5b720d16265",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[87] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "94452624-f5c6-c1c2-a797-14d6b2624de0",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -10355,6 +11180,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 847.9,
 				name = "TBN (15)",
 				timeRange = true,
@@ -10365,6 +11191,45 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "fadd63e8-5453-9764-6dd3-88e25ec569b8",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[88] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "b5aef327-d9c2-59fb-14f9-9ba57095c177",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[89] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-TANKGENERAL",
+				uuid = "52cabd12-7de4-7826-d450-42f8dd9415a2",
+			},
+			inheritanceRoot = "Tank\\EX7-TANKGENERAL",
+			objectType = "folder",
 		},
 	},
 	inheritedProfiles = 

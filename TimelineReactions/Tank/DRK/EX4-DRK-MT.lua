@@ -6,57 +6,12 @@ local tbl =
 		{
 			data = 
 			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7393,
-							conditions = 
-							{
-								
-								{
-									"f9f28c63-3ddc-7568-a885-a9436d917fd5",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "cf13f9cf-8be6-cdfc-b34e-e5efc26a91d3",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 3,
-							mpType = 2,
-							mpValue = 3000,
-							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 11.4,
-				name = "TBN (25)",
-				timeRange = true,
-				timelineIndex = 1,
-				timerOffset = -4,
-				timerStartOffset = -2,
-				uuid = "285cab7c-62d0-d02c-8073-46a320f5699b",
-				version = 2,
+				displayPath = "",
+				name = "DRK",
+				uuid = "def3f563-0369-67fe-a461-67bb95624532",
 			},
-			inheritedIndex = 1,
+			objectType = "folder",
 		},
-	}, 
-	[6] = 
-	{
 		
 		{
 			data = 
@@ -94,10 +49,110 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
+				mechanicTime = 11.4,
+				name = "TBN (25)",
+				timeRange = true,
+				timelineIndex = 1,
+				timerOffset = -4,
+				timerStartOffset = -2,
+				uuid = "285cab7c-62d0-d02c-8073-46a320f5699b",
+				version = 2,
+			},
+			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "ee6ea520-c4d3-905c-09b7-cdcee4623f50",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\core",
+				uuid = "4b48b28a-ecc4-5516-2b63-abd04b773fba",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "0a894224-b634-aad8-312f-b60e2dd7fbf4",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	}, 
+	[6] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "aaaa0573-1c20-3144-8749-65b76690561c",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7393,
+							conditions = 
+							{
+								
+								{
+									"f9f28c63-3ddc-7568-a885-a9436d917fd5",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "cf13f9cf-8be6-cdfc-b34e-e5efc26a91d3",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 3,
+							mpType = 2,
+							mpValue = 3000,
+							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "DRK",
 				mechanicTime = 44.7,
 				name = "TBN (25)",
 				timeRange = true,
@@ -147,10 +202,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 44.7,
 				name = "Rampart (20)",
@@ -200,10 +256,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 44.7,
 				name = "Vigil (40)",
 				timeRange = true,
@@ -236,6 +293,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 44.7,
 				name = "Oblation (10)",
 				randomOffset = 5,
@@ -284,10 +342,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 44.7,
 				name = "Dark Mind (M20)",
@@ -310,6 +369,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 44.7,
 				name = "_________________",
 				timelineIndex = 6,
@@ -362,7 +422,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -374,10 +434,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 10,
 							uuid = "58ea22ca-90dd-9f24-b202-1b8a0f1f7da4",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 44.7,
 				name = "Living Dead (Invinsible)",
 				timeRange = true,
@@ -389,8 +450,32 @@ local tbl =
 			inheritedIndex = 7,
 		},
 	},
+	[8] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "90476c37-41da-604b-115b-5d612ce55047",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[13] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "01a321ea-b676-c11d-823a-ca3241084950",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -459,7 +544,7 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -472,7 +557,7 @@ local tbl =
 							hpValue = 98,
 							name = "SELF HP < 98",
 							uuid = "a9936941-a3fb-e61a-b497-b3dfac858a50",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -484,11 +569,12 @@ local tbl =
 							hpValue = 98,
 							name = "SELF HP > 98",
 							uuid = "6eceecb6-e563-2a61-9ecb-503777922e76",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 83.4,
 				name = "TBN (25) SELForLowestHP",
 				timeRange = true,
@@ -521,6 +607,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 83.4,
 				name = "Oblation (10)",
 				randomOffset = 5,
@@ -532,9 +619,111 @@ local tbl =
 			},
 			inheritedIndex = 4,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "8c4c3791-8e35-4575-2f0e-62570e22a581",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "4ff8ec71-1944-4ddd-56b8-28634816c441",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[16] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "62da4682-5757-3056-f7cc-b8f4c5ac2fd2",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[23] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "05e1a1fa-bc83-501e-4fa8-158492720e6a",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
+	[30] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "5273cdaa-ea7e-79ce-1ef0-88c8d0c2d31a",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
+	[34] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "f107b536-9690-a1fa-1e06-63a066421946",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[35] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "0be17951-a8e5-8eb5-ab71-4a6b690a6aa1",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[42] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "35ab6933-a942-75b4-a807-0cb85f078e26",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -572,10 +761,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 242.3,
 				name = "TBN (25)",
 				timeRange = true,
@@ -625,10 +815,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 242.3,
 				name = "Rampart (20)",
@@ -678,10 +869,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 242.3,
 				name = "Vigil (40)",
 				timeRange = true,
@@ -714,6 +906,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 242.3,
 				name = "Oblation (10)",
 				randomOffset = 5,
@@ -762,10 +955,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 242.3,
 				name = "Dark Mind (M20)",
@@ -788,6 +982,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 242.3,
 				name = "_________________",
 				timelineIndex = 42,
@@ -840,7 +1035,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -852,10 +1047,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 10,
 							uuid = "58ea22ca-90dd-9f24-b202-1b8a0f1f7da4",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 242.3,
 				name = "Living Dead (Invinsible)",
 				timeRange = true,
@@ -867,8 +1063,74 @@ local tbl =
 			inheritedIndex = 7,
 		},
 	},
+	[48] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "34bf65d9-afbf-041d-3467-06bf015be669",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[51] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "6a77e34b-cdc4-f507-e8df-8ffd1edb1abb",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
+	[55] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "6155ec27-5cc9-7f2b-228f-ebb91dee9f17",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
+	[57] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "51207661-e27a-452d-a995-821b3285a071",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[62] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "8eb3b1c7-daf4-cf22-a1a2-4af1739bb557",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -937,7 +1199,7 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -950,7 +1212,7 @@ local tbl =
 							hpValue = 98,
 							name = "SELF HP < 98",
 							uuid = "a9936941-a3fb-e61a-b497-b3dfac858a50",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -962,11 +1224,12 @@ local tbl =
 							hpValue = 98,
 							name = "SELF HP > 98",
 							uuid = "6eceecb6-e563-2a61-9ecb-503777922e76",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 339,
 				name = "TBN (25) SELForLowestHP",
 				timeRange = true,
@@ -999,6 +1262,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 339,
 				name = "Oblation (10)",
 				randomOffset = 5,
@@ -1010,9 +1274,97 @@ local tbl =
 			},
 			inheritedIndex = 4,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "50260179-dc5d-4795-c728-822bd3efb029",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "be769689-08cb-577d-a6f4-df8f69170d59",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[66] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "272b5915-7cde-bf11-1a3e-a4b3cda56765",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[70] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "fa3f27fe-504e-6632-ca1e-51b0a54c768e",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[72] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "8cfcb8b4-66ea-df60-de06-9c8eba387064",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
+	[76] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "de93413c-7a33-9248-986e-733a31952e0c",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[82] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "13f69634-2fd5-d1e9-a871-7442886a2bfa",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1081,7 +1433,7 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1094,7 +1446,7 @@ local tbl =
 							hpValue = 98,
 							name = "SELF HP < 98",
 							uuid = "a9936941-a3fb-e61a-b497-b3dfac858a50",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1106,11 +1458,12 @@ local tbl =
 							hpValue = 98,
 							name = "SELF HP > 98",
 							uuid = "6eceecb6-e563-2a61-9ecb-503777922e76",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 436.9,
 				name = "TBN (25) SELForLowestHP",
 				timeRange = true,
@@ -1143,6 +1496,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 436.9,
 				name = "Oblation (10)",
 				randomOffset = 5,
@@ -1154,9 +1508,83 @@ local tbl =
 			},
 			inheritedIndex = 4,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "ffc26d2b-6d4e-636f-178c-16798ee9e81b",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "b85f8a8f-820f-fd2b-ad0b-eb8964d3bf9f",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[86] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "70bde307-6bfb-18f3-5301-5abd2e7bd9f7",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
+	[88] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "d5606595-f908-c111-6c09-98337bda73e5",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[89] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "8b9876da-8092-e4f6-c914-1e680505256a",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[97] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "ce562535-c687-1df4-9b4e-78a228707195",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1194,10 +1622,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 484.4,
 				name = "TBN (25)",
 				timeRange = true,
@@ -1247,10 +1676,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 484.4,
 				name = "Rampart (20)",
@@ -1300,10 +1730,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 484.4,
 				name = "Vigil (40)",
 				timeRange = true,
@@ -1336,6 +1767,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 484.4,
 				name = "Oblation (10)",
 				randomOffset = 5,
@@ -1384,10 +1816,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 484.4,
 				name = "Dark Mind (M20)",
@@ -1410,6 +1843,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 484.4,
 				name = "_________________",
 				timelineIndex = 97,
@@ -1462,7 +1896,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1474,10 +1908,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 10,
 							uuid = "58ea22ca-90dd-9f24-b202-1b8a0f1f7da4",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 484.4,
 				name = "Living Dead (Invinsible)",
 				timeRange = true,
@@ -1489,8 +1924,33 @@ local tbl =
 			inheritedIndex = 7,
 		},
 	},
+	[103] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "9e8b6d1d-d432-8781-2281-0c7bebbb562d",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[105] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "f2dece63-011a-824f-ef7e-2a35d0d9f2b3",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1506,8 +1966,32 @@ local tbl =
 			},
 		},
 	},
+	[115] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "bdb4725a-670e-243e-84c4-414822f5758a",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
 	[116] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "5414777b-b2f8-57e3-8a49-8458a169c0c6",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1545,10 +2029,11 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 580.8,
 				name = "TBN (25)",
 				timeRange = true,
@@ -1598,10 +2083,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 580.8,
 				name = "Rampart (20)",
@@ -1651,10 +2137,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "5cf17619-127d-b210-88cb-64658ca76476",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 580.8,
 				name = "Vigil (40)",
 				timeRange = true,
@@ -1687,6 +2174,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 580.8,
 				name = "Oblation (10)",
 				randomOffset = 5,
@@ -1735,10 +2223,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "332ed95f-a1e3-3bcd-b2c8-ffea09569c69",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				enabled = false,
 				mechanicTime = 580.8,
 				name = "Dark Mind (M20)",
@@ -1761,6 +2250,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 580.8,
 				name = "_________________",
 				timelineIndex = 116,
@@ -1813,7 +2303,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1825,10 +2315,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 10,
 							uuid = "58ea22ca-90dd-9f24-b202-1b8a0f1f7da4",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 580.8,
 				name = "Living Dead (Invinsible)",
 				timeRange = true,
@@ -1840,8 +2331,32 @@ local tbl =
 			inheritedIndex = 7,
 		},
 	},
+	[118] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "d109f499-22ef-f875-f0e0-b477e743c209",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
 	[119] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "f06446dd-1d8c-bda8-9472-a34de5d68094",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1910,7 +2425,7 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1923,7 +2438,7 @@ local tbl =
 							hpValue = 98,
 							name = "SELF HP < 98",
 							uuid = "a9936941-a3fb-e61a-b497-b3dfac858a50",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1935,11 +2450,12 @@ local tbl =
 							hpValue = 98,
 							name = "SELF HP > 98",
 							uuid = "6eceecb6-e563-2a61-9ecb-503777922e76",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 607.4,
 				name = "TBN (25) SELForLowestHP",
 				timeRange = true,
@@ -1972,6 +2488,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 607.4,
 				name = "Oblation (10)",
 				randomOffset = 5,
@@ -1983,9 +2500,30 @@ local tbl =
 			},
 			inheritedIndex = 4,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "956ea2ce-0a7f-d7ca-d2aa-cffcd80779fe",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
 	},
 	[120] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "DRK",
+				uuid = "a7819358-028d-1bed-8517-4538c0863dc1",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2054,7 +2592,7 @@ local tbl =
 							mpType = 2,
 							mpValue = 3000,
 							uuid = "f9f28c63-3ddc-7568-a885-a9436d917fd5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2067,7 +2605,7 @@ local tbl =
 							hpValue = 98,
 							name = "SELF HP < 98",
 							uuid = "a9936941-a3fb-e61a-b497-b3dfac858a50",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2079,11 +2617,12 @@ local tbl =
 							hpValue = 98,
 							name = "SELF HP > 98",
 							uuid = "6eceecb6-e563-2a61-9ecb-503777922e76",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
 				},
+				displayPath = "DRK",
 				mechanicTime = 620.5,
 				name = "TBN (25) SELForLowestHP",
 				timeRange = true,
@@ -2116,6 +2655,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "DRK",
 				mechanicTime = 620.5,
 				name = "Oblation (10)",
 				randomOffset = 5,
@@ -2127,6 +2667,17 @@ local tbl =
 			},
 			inheritedIndex = 4,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "1e97c28e-8f7d-27da-1860-0710ab5d55be",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
 	},
 	inheritedProfiles = 
 	{
@@ -2134,8 +2685,8 @@ local tbl =
 		"store\\anyone\\extremes\\zelenia\\modules\\core",
 		"store\\anyone\\extremes\\zelenia\\modules\\draws",
 	},
-	mapID = 1271,
-	version = 1,
+	timelineName = "zelenia-ex",
+	version = "1.0.1",
 }
 
 
