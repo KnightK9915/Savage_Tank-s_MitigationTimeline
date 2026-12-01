@@ -6,6 +6,27 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "3b1b7a16-2b61-1b9a-904a-05b82613eea6",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "3b026d38-d5a5-02b7-8fb3-8544eb04a645",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -39,10 +60,11 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 11.4,
 				name = "interven ST (15)",
 				timeRange = true,
@@ -53,9 +75,41 @@ local tbl =
 			},
 			inheritedIndex = 5,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\core",
+				uuid = "b05ab128-1396-22ac-3071-a052a48e35b8",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "66c93b66-d322-e332-31e6-a2cc26e94d56",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
 	}, 
 	[6] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "646b05fd-8b8a-bb25-a2ea-d39bb6caa8f8",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -94,10 +148,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 44.7,
 				name = "Rampart (20)",
@@ -148,10 +203,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 44.7,
 				name = "Guardian (40)",
 				timeRange = true,
@@ -200,11 +256,12 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 44.7,
 				name = "Bulwalk (Block)",
 				timeRange = true,
@@ -253,10 +310,11 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "ebeccbba-5a30-21d0-8545-a71b3d4174b3",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 44.7,
 				name = "sheltron (15)",
 				timeRange = true,
@@ -304,10 +362,11 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 44.7,
 				name = "interven ST (15)",
 				timeRange = true,
@@ -328,6 +387,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "PLD",
 				mechanicTime = 44.7,
 				name = "_________",
 				timelineIndex = 6,
@@ -380,7 +440,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -392,10 +452,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 10,
 							uuid = "c2de00cc-0299-c3ca-96ef-6aaafa21e1f5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 44.7,
 				name = "Hollowed Ground (Invinsible)",
 				timeRange = true,
@@ -407,8 +468,43 @@ local tbl =
 			inheritedIndex = 7,
 		},
 	},
+	[8] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "c4cce789-e9a3-0c75-8172-206f8bbe46f9",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[13] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "26a441cf-d3ff-bcdb-5957-b699fffb99df",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "bac80f8f-a2d5-8776-b410-fa355d9f8f66",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -479,7 +575,7 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -493,7 +589,7 @@ local tbl =
 							name = "MT HP < 98",
 							partyTargetType = "Other Tank",
 							uuid = "68cb899b-e28e-2263-bc9c-aca4c8cea0eb",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -506,11 +602,12 @@ local tbl =
 							name = "MT HP > 98",
 							partyTargetType = "Other Tank",
 							uuid = "1b0a3924-f6d6-e675-85f7-6725714eb955",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 83.4,
 				name = "interven STorLowestHP(15)",
 				timeRange = true,
@@ -521,9 +618,55 @@ local tbl =
 			},
 			inheritedIndex = 6,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "0c6d7e0b-4f4d-b8df-f044-c329ab19b4bb",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[16] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "f704b31c-8023-0638-939f-4cfa563f2e4c",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[23] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "c4551edc-f0ae-a478-c704-30822bba7dac",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "fe473cb7-bb99-10cf-ad2e-c4b2969bedd5",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -561,10 +704,11 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 155.9,
 				name = "interven ST (15)",
 				timeRange = true,
@@ -576,8 +720,60 @@ local tbl =
 			inheritedIndex = 5,
 		},
 	},
+	[30] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "b2c21f80-da0b-fe5c-8a91-72b265763fd0",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
+	[34] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "3f5732e8-9348-8074-1657-956e91c934d8",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[35] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "e24cacb3-cb4d-03ff-05a9-e009a8988be3",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[42] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "8265ba1a-3093-6d84-8d7b-465eb9db08ce",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -616,10 +812,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 242.3,
 				name = "Rampart (20)",
@@ -670,10 +867,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 242.3,
 				name = "Guardian (40)",
 				timeRange = true,
@@ -722,11 +920,12 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 242.3,
 				name = "Bulwalk (Block)",
 				timeRange = true,
@@ -775,10 +974,11 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "ebeccbba-5a30-21d0-8545-a71b3d4174b3",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 242.3,
 				name = "sheltron (15)",
 				timeRange = true,
@@ -826,10 +1026,11 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 242.3,
 				name = "interven ST (15)",
 				timeRange = true,
@@ -850,6 +1051,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "PLD",
 				mechanicTime = 242.3,
 				name = "_________",
 				timelineIndex = 42,
@@ -901,7 +1103,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -913,10 +1115,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 10,
 							uuid = "c2de00cc-0299-c3ca-96ef-6aaafa21e1f5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 242.3,
 				name = "Hollowed Ground (Invinsible)",
 				timeRange = true,
@@ -928,8 +1131,85 @@ local tbl =
 			inheritedIndex = 7,
 		},
 	},
+	[48] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "71ae5937-cb22-4173-28e7-5bc13665da67",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[51] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "5b273935-4794-a629-3ad6-42f35dc87a45",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
+	[55] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "7c5d33d1-2d41-042d-3c29-8d6f24071921",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
+	[57] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "e0b12f63-be16-3f67-3115-429937453853",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[62] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "ccb71403-cfa5-e4b7-42f6-6be1a57092d3",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "2017128a-109c-8a84-a6bf-7e81690c522a",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1000,7 +1280,7 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1014,7 +1294,7 @@ local tbl =
 							name = "MT HP < 98",
 							partyTargetType = "Other Tank",
 							uuid = "68cb899b-e28e-2263-bc9c-aca4c8cea0eb",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1027,11 +1307,12 @@ local tbl =
 							name = "MT HP > 98",
 							partyTargetType = "Other Tank",
 							uuid = "1b0a3924-f6d6-e675-85f7-6725714eb955",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 339,
 				name = "interven STorLowestHP(15)",
 				timeRange = true,
@@ -1042,9 +1323,97 @@ local tbl =
 			},
 			inheritedIndex = 6,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "549ae1d7-4545-2143-49db-0221a6d57807",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[66] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "71a38a1b-8d62-b9df-d978-910d963fd98b",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[70] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "f011caf8-a6ee-da64-5465-db566b46ffa8",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[72] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "3e387a86-a8ca-8a1a-0f16-9b1c4c44fcd6",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
+	[76] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "23360de2-3825-9046-82ab-37b43a151b12",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[82] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "d0737d01-8506-b08d-383c-a863529f3151",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "2d005387-e5af-af6f-a7e0-f2cff4375bb9",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1115,7 +1484,7 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1129,7 +1498,7 @@ local tbl =
 							name = "MT HP < 98",
 							partyTargetType = "Other Tank",
 							uuid = "68cb899b-e28e-2263-bc9c-aca4c8cea0eb",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1142,11 +1511,12 @@ local tbl =
 							name = "MT HP > 98",
 							partyTargetType = "Other Tank",
 							uuid = "1b0a3924-f6d6-e675-85f7-6725714eb955",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 436.9,
 				name = "interven STorLowestHP(15)",
 				timeRange = true,
@@ -1157,9 +1527,72 @@ local tbl =
 			},
 			inheritedIndex = 6,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "468c7bc1-1c24-1945-5409-3937dc4be1b1",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[86] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "b9f58925-5b4d-9c89-6f92-139f316936b5",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
+	[88] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "088d54db-0962-04ff-4c6c-e64d5b83eb4b",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[89] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "38fc5650-d15d-8174-fd84-2a724b084b80",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[97] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "e61fcff1-9210-a7eb-a1f4-b9fe22994cc7",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1198,10 +1631,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 484.4,
 				name = "Rampart (20)",
@@ -1252,10 +1686,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 484.4,
 				name = "Guardian (40)",
 				timeRange = true,
@@ -1304,11 +1739,12 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 484.4,
 				name = "Bulwalk (Block)",
 				timeRange = true,
@@ -1357,10 +1793,11 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "ebeccbba-5a30-21d0-8545-a71b3d4174b3",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 484.4,
 				name = "sheltron (15)",
 				timeRange = true,
@@ -1408,10 +1845,11 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 484.4,
 				name = "interven ST (15)",
 				timeRange = true,
@@ -1432,6 +1870,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "PLD",
 				mechanicTime = 484.4,
 				name = "_________",
 				timelineIndex = 97,
@@ -1483,7 +1922,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1495,10 +1934,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 10,
 							uuid = "c2de00cc-0299-c3ca-96ef-6aaafa21e1f5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 484.4,
 				name = "Hollowed Ground (Invinsible)",
 				timeRange = true,
@@ -1510,8 +1950,60 @@ local tbl =
 			inheritedIndex = 7,
 		},
 	},
+	[103] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "32b645b3-f969-b14f-bc89-0ae50a1315a3",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[105] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "4d97a92d-cc81-b681-a202-3f6bcdb6935d",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[115] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "1ddb1d50-2c28-d21c-e24c-dd72a13b85e0",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
 	[116] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "f9073d71-37f3-7f55-9326-8eee6ea232ba",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1550,10 +2042,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 580.8,
 				name = "Rampart (20)",
@@ -1604,10 +2097,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 580.8,
 				name = "Guardian (40)",
 				timeRange = true,
@@ -1656,11 +2150,12 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 580.8,
 				name = "Bulwalk (Block)",
 				timeRange = true,
@@ -1709,10 +2204,11 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "ebeccbba-5a30-21d0-8545-a71b3d4174b3",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 580.8,
 				name = "sheltron (15)",
 				timeRange = true,
@@ -1760,10 +2256,11 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 580.8,
 				name = "interven ST (15)",
 				timeRange = true,
@@ -1784,6 +2281,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "PLD",
 				mechanicTime = 580.8,
 				name = "_________",
 				timelineIndex = 116,
@@ -1835,7 +2333,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1847,10 +2345,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 10,
 							uuid = "c2de00cc-0299-c3ca-96ef-6aaafa21e1f5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 580.8,
 				name = "Hollowed Ground (Invinsible)",
 				timeRange = true,
@@ -1862,8 +2361,43 @@ local tbl =
 			inheritedIndex = 7,
 		},
 	},
+	[118] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "450b570f-154a-1ad3-1b1f-93c1f572e55f",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
 	[119] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "366551d4-4df7-0e68-7168-ef56f1a2c3a4",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "af7fea2a-a5c8-e3fa-9ef4-48d91aa93068",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1934,7 +2468,7 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1948,7 +2482,7 @@ local tbl =
 							name = "MT HP < 98",
 							partyTargetType = "Other Tank",
 							uuid = "68cb899b-e28e-2263-bc9c-aca4c8cea0eb",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1961,11 +2495,12 @@ local tbl =
 							name = "MT HP > 98",
 							partyTargetType = "Other Tank",
 							uuid = "1b0a3924-f6d6-e675-85f7-6725714eb955",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 607.4,
 				name = "interven STorLowestHP(15)",
 				timeRange = true,
@@ -1983,6 +2518,27 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "a0d91df8-0d27-7e6c-7c14-786622a5bc88",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "4013df1d-9030-ccd9-a736-483e8d455656",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -2049,7 +2605,7 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2063,7 +2619,7 @@ local tbl =
 							name = "MT HP < 98",
 							partyTargetType = "Other Tank",
 							uuid = "68cb899b-e28e-2263-bc9c-aca4c8cea0eb",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2076,11 +2632,12 @@ local tbl =
 							name = "MT HP > 98",
 							partyTargetType = "Other Tank",
 							uuid = "1b0a3924-f6d6-e675-85f7-6725714eb955",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 620.5,
 				name = "interven STorLowestHP(15)",
 				timeRange = true,
@@ -2098,8 +2655,8 @@ local tbl =
 		"store\\anyone\\extremes\\zelenia\\modules\\core",
 		"store\\anyone\\extremes\\zelenia\\modules\\draws",
 	},
-	mapID = 1271,
-	version = 1,
+	timelineName = "zelenia-ex",
+	version = "1.0.1",
 }
 
 

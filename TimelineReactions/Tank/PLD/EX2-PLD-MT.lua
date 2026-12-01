@@ -1,7 +1,70 @@
 local tbl = 
 {
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "45bf95cc-7470-c620-c017-d71274bf80bc",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	}, 
+	[3] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "9d661906-37e8-fd1a-4f45-0cf8191e9bf6",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[7] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "5e35b85a-e6c1-9ec6-77a8-0004a551a60a",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
 	[10] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "b4421c74-eb18-1b00-6c60-7feef8a36d24",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "c696a3a2-8689-aad9-be32-23ca1114061a",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -32,10 +95,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 58.9,
 				name = "Guardian",
 				timeRange = true,
@@ -85,11 +149,12 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 58.9,
 				name = "Bulwalk",
 				timeRange = true,
@@ -138,10 +203,11 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "ebeccbba-5a30-21d0-8545-a71b3d4174b3",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 58.9,
 				name = "sheltron",
 				timeRange = true,
@@ -189,10 +255,11 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 58.9,
 				name = "interven",
 				timeRange = true,
@@ -210,6 +277,17 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "26176e3d-748a-07c9-8a0a-937716df0b6d",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				name = "[Melee] Feint",
 				uuid = "a4f383c8-8962-3861-a331-73c857981e45",
 				version = 2,
@@ -221,8 +299,75 @@ local tbl =
 			},
 		},
 	},
+	[14] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "10bb7be8-d2ef-286c-6195-8402d17e6398",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[16] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "7347d782-2f28-1926-ff09-28685d41c8b2",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[17] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "6229036b-f3a7-1c4f-6f12-6a716d547f1b",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[19] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "c47bcee5-a9bb-53e1-2836-a19f70b32995",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
 	[22] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "b786c50f-e932-f41b-15f5-6ce13d7424ff",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -238,8 +383,47 @@ local tbl =
 			},
 		},
 	},
+	[23] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "ae01ace6-d920-3db2-fa86-69d8c0414f96",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[29] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "2d8d1024-2d36-91c0-55eb-70fa18729fd4",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
 	[32] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "54856170-c084-c98c-a38c-a3622bc2abe0",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -257,6 +441,16 @@ local tbl =
 	},
 	[35] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "3aa56821-e3d6-ded9-99e5-df7d4c2ce49d",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -295,10 +489,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 264.8,
 				name = "Rampart",
 				timeRange = true,
@@ -308,11 +503,21 @@ local tbl =
 				uuid = "9952391d-f4fc-b40d-803a-db3056992f8d",
 				version = 2,
 			},
-			inheritedIndex = 2,
+			inheritedIndex = 1,
 		},
 	},
 	[37] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "f90e39ab-85d0-618f-bb01-c6154909b1a2",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -355,7 +560,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -372,10 +577,11 @@ local tbl =
 							},
 							partyTargetType = "Other Tank",
 							uuid = "4656d9f6-ddb0-4949-b0e5-27b7dddf3dfa",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 271,
 				name = "Hollowed Ground",
 				timeRange = true,
@@ -393,6 +599,17 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "e6322622-0137-f2be-8905-67b01044edd2",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				name = "[Caster] Addle",
 				uuid = "c24b08de-d0b7-d12e-a5ac-7845097b84ad",
 				version = 2,
@@ -404,8 +621,61 @@ local tbl =
 			},
 		},
 	},
+	[39] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "76d6e78b-d6a4-3b47-377d-d2b91c00adbb",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[40] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "92833093-7453-d507-c218-ed9d225f0683",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[45] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "b1f25876-8c23-62d2-2ce3-7ac8b349a426",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
 	[50] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "0a6034c0-6c7b-a3b4-f85d-7bd2a0ecd9b0",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -421,8 +691,60 @@ local tbl =
 			},
 		},
 	},
+	[51] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "8114d889-f542-087d-0419-3bbb4f6544b9",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[53] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "583d2043-dfac-8037-d68e-d7c1edf1a133",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[54] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "be419c2c-baf7-c328-7fc3-777e6770e5dc",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
 	[62] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "980e4a7e-881c-9019-ac81-43400e891591",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -460,10 +782,11 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 441.9,
 				name = "interven",
 				timeRange = true,
@@ -511,10 +834,11 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "ebeccbba-5a30-21d0-8545-a71b3d4174b3",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 441.9,
 				name = "sheltron",
 				timeRange = true,
@@ -555,10 +879,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 441.9,
 				name = "Guardian",
 				timeRange = true,
@@ -609,11 +934,12 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 441.9,
 				name = "Bulwalk",
 				timeRange = true,
@@ -623,6 +949,17 @@ local tbl =
 				uuid = "ffe5d8a3-0bc5-df36-9028-832fe9269ffc",
 				version = 2,
 			},
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "8f9f17db-cf88-a74f-93ea-791541ed448b",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
 		},
 	},
 	[68] = 
@@ -669,7 +1006,7 @@ local tbl =
 							},
 							partyTargetType = "Other Tank",
 							uuid = "39c22009-66c9-32d1-8d99-172bc68e63b3",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -685,59 +1022,6 @@ local tbl =
 	},
 	[70] = 
 	{
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7531,
-							conditions = 
-							{
-								
-								{
-									"1465472a-0137-2f48-b9fc-aa7b9991077a",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
-							ignoreWeaveRules = true,
-							uuid = "58943ae5-203f-2351-8cec-638b59deaa88",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7531,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 511.5,
-				name = "Rampart",
-				timeRange = true,
-				timelineIndex = 70,
-				timerOffset = -15,
-				timerStartOffset = -15,
-				uuid = "1c3cd0c3-93d9-7aa4-a2c1-559c62f3dd6f",
-				version = 2,
-			},
-			inheritedIndex = 1,
-		},
 		
 		{
 			data = 
@@ -780,7 +1064,7 @@ local tbl =
 							},
 							partyTargetType = "Other Tank",
 							uuid = "b18cc9df-4c73-637e-8b75-9aa3d9b7e256",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -793,6 +1077,70 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 2,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "ada08081-4e63-cc8a-aaed-aaa2798a5b33",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7531,
+							conditions = 
+							{
+								
+								{
+									"1465472a-0137-2f48-b9fc-aa7b9991077a",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_CD",
+							ignoreWeaveRules = true,
+							uuid = "58943ae5-203f-2351-8cec-638b59deaa88",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7531,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "PLD",
+				mechanicTime = 511.5,
+				name = "Rampart",
+				timeRange = true,
+				timelineIndex = 70,
+				timerOffset = -15,
+				timerStartOffset = -15,
+				uuid = "1c3cd0c3-93d9-7aa4-a2c1-559c62f3dd6f",
+				version = 2,
+			},
+			inheritedIndex = 1,
 		},
 		
 		{
@@ -837,7 +1185,7 @@ local tbl =
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -852,10 +1200,11 @@ local tbl =
 							},
 							partyTargetType = "Other Tank",
 							uuid = "137a949c-32c3-af40-a1d0-312919fc8431",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 511.5,
 				name = "interven",
 				timeRange = true,
@@ -869,6 +1218,17 @@ local tbl =
 	},
 	[71] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "f741bf2f-45b1-a133-ff1a-a785401e139f",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -898,8 +1258,33 @@ local tbl =
 			},
 		},
 	},
+	[74] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "a9755bda-3c1f-c496-42d3-0df0c697acca",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
 	[80] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "d0d0bf4f-35d1-205b-7c5c-47a124f2f93f",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -915,8 +1300,61 @@ local tbl =
 			},
 		},
 	},
+	[81] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "0c51bc26-ea7c-20f2-9578-7c982b80edd6",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[82] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "16e67fd5-cdd9-c8e1-314e-981b3b208e85",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[84] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "7b671e83-0dd9-e4a7-dad9-246d63058e73",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
 	[87] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "c841be00-55d6-cf64-c8e3-9fde7ed8f4f0",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -932,13 +1370,41 @@ local tbl =
 			},
 		},
 	},
+	[91] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "2b6d3045-02fa-a9d1-2136-e76fc8607875",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
+	[92] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zoraalja",
+				uuid = "3d67dc96-5b70-ff62-08a0-6d8ca6f2ebc6",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zoraalja",
+			objectType = "folder",
+		},
+	},
 	inheritedProfiles = 
 	{
 		"store\\anyone\\extremes\\zoraalja",
 		"EX2-tank-general-MT",
 	},
-	mapID = 1201,
-	version = 2,
+	timelineName = "zoraal-ja-ex",
+	version = "1.0.2",
 }
 
 

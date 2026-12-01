@@ -1,7 +1,64 @@
 local tbl = 
 {
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "6485df52-273e-a23e-5f62-f9043dffe3e2",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\core",
+				uuid = "78f53ee8-e93b-0c24-4849-9fbe7237f598",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+				uuid = "31f52762-03ad-896e-bd61-62a426b41eb2",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+			objectType = "folder",
+		},
+	}, 
 	[3] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "3caebd30-5761-e40c-06e6-9d56ab84e700",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "6fce2523-eb07-c7da-85a5-5e4ec6405b3c",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -15,6 +72,11 @@ local tbl =
 							actionID = 25746,
 							conditions = 
 							{
+								
+								{
+									"012cc971-65da-d33e-933b-b4061453c01d",
+									true,
+								},
 								
 								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
@@ -47,6 +109,11 @@ local tbl =
 							{
 								
 								{
+									"012cc971-65da-d33e-933b-b4061453c01d",
+									true,
+								},
+								
+								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
 									true,
 								},
@@ -71,6 +138,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "012cc971-65da-d33e-933b-b4061453c01d",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -103,7 +183,7 @@ local tbl =
 							uuid = "67d10d27-7cc7-3942-b06d-850f234ecaf7",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -117,6 +197,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 20.344,
 				name = "sheltron (15)",
 				timeRange = true,
@@ -125,7 +206,7 @@ local tbl =
 				uuid = "0b58773c-3ffd-d03b-8163-a7b388149e7e",
 				version = 2,
 			},
-			inheritedIndex = 1,
+			inheritedIndex = 6,
 		},
 		
 		{
@@ -140,6 +221,11 @@ local tbl =
 							actionID = 7531,
 							conditions = 
 							{
+								
+								{
+									"0c3d7efe-7368-6285-a041-b16b3d320c44",
+									true,
+								},
 								
 								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
@@ -172,6 +258,11 @@ local tbl =
 							{
 								
 								{
+									"0c3d7efe-7368-6285-a041-b16b3d320c44",
+									true,
+								},
+								
+								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
 									true,
 								},
@@ -196,6 +287,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "0c3d7efe-7368-6285-a041-b16b3d320c44",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -229,7 +333,7 @@ local tbl =
 							uuid = "61a489a9-94cb-0c08-acd5-08b30eff4ec3",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -243,6 +347,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 20.344,
 				name = "Rampart (20)",
@@ -253,7 +358,7 @@ local tbl =
 				uuid = "03139585-0ff5-feea-bec5-bdcea8ce87db",
 				version = 2,
 			},
-			inheritedIndex = 2,
+			inheritedIndex = 7,
 		},
 		
 		{
@@ -268,6 +373,11 @@ local tbl =
 							actionID = 36920,
 							conditions = 
 							{
+								
+								{
+									"36115b8a-d725-663f-9d16-6e82a12f780a",
+									true,
+								},
 								
 								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
@@ -300,6 +410,11 @@ local tbl =
 							{
 								
 								{
+									"36115b8a-d725-663f-9d16-6e82a12f780a",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -324,6 +439,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "36115b8a-d725-663f-9d16-6e82a12f780a",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -357,7 +485,7 @@ local tbl =
 							uuid = "c8f12501-d004-5bb7-b879-4e0e59e35764",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -371,6 +499,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 20.344,
 				name = "Guardian (40)",
 				timeRange = true,
@@ -379,7 +508,7 @@ local tbl =
 				uuid = "50b1bd89-733f-4938-bfb9-de8ab48e08c7",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 8,
 		},
 		
 		{
@@ -394,6 +523,11 @@ local tbl =
 							actionID = 22,
 							conditions = 
 							{
+								
+								{
+									"5c0b3e92-0ccc-6515-a768-8d6dd7d639da",
+									true,
+								},
 								
 								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
@@ -426,6 +560,11 @@ local tbl =
 							{
 								
 								{
+									"5c0b3e92-0ccc-6515-a768-8d6dd7d639da",
+									true,
+								},
+								
+								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 									true,
 								},
@@ -454,6 +593,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "5c0b3e92-0ccc-6515-a768-8d6dd7d639da",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							actionID = 22,
 							category = "Self",
 							comparator = 2,
@@ -461,7 +613,7 @@ local tbl =
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -484,7 +636,7 @@ local tbl =
 							uuid = "762dc511-973c-ca3f-bb11-3a32885401b2",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -498,6 +650,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 20.344,
 				name = "Bulwalk (Block)",
@@ -508,7 +661,7 @@ local tbl =
 				uuid = "7a0e3116-dbab-fa59-bb92-c8f2d5ed2260",
 				version = 2,
 			},
-			inheritedIndex = 4,
+			inheritedIndex = 9,
 		},
 		
 		{
@@ -520,13 +673,14 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "PLD",
 				mechanicTime = 20.344,
 				name = "_________",
 				timelineIndex = 3,
 				uuid = "2e0ed8a0-4943-0397-81f3-4023b33240e0",
 				version = 2,
 			},
-			inheritedIndex = 5,
+			inheritedIndex = 10,
 		},
 		
 		{
@@ -541,6 +695,11 @@ local tbl =
 							actionID = 30,
 							conditions = 
 							{
+								
+								{
+									"1426a4da-2a16-3467-b961-89274f3ee5ed",
+									true,
+								},
 								
 								{
 									"e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
@@ -567,6 +726,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "1426a4da-2a16-3467-b961-89274f3ee5ed",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -600,7 +772,7 @@ local tbl =
 							uuid = "e6282624-eafb-8fcb-845f-c3dbf59459b6",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -614,6 +786,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 20.344,
 				name = "Hollowed Ground (Invinsible)",
@@ -623,7 +796,7 @@ local tbl =
 				uuid = "103997da-f999-760d-b140-2b782f449790",
 				version = 2,
 			},
-			inheritedIndex = 6,
+			inheritedIndex = 11,
 		},
 		
 		{
@@ -638,6 +811,11 @@ local tbl =
 							actionID = 7382,
 							conditions = 
 							{
+								
+								{
+									"d2f54265-a315-632b-ad22-ea3ecd9869cd",
+									true,
+								},
 								
 								{
 									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
@@ -675,35 +853,24 @@ local tbl =
 						data = 
 						{
 							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "d2f54265-a315-632b-ad22-ea3ecd9869cd",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -725,6 +892,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
+							version = 3,
+						},
+						inheritedIndex = 4,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "dc3d9b5f-7540-1b40-8101-38c42576be99",
@@ -732,6 +923,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 20.344,
 				name = "interven ST (15)",
 				timeRange = true,
@@ -741,7 +933,7 @@ local tbl =
 				uuid = "c214ca2a-3feb-b69f-bd3d-ecfbb11ec01c",
 				version = 2,
 			},
-			inheritedIndex = 7,
+			inheritedIndex = 12,
 		},
 		
 		{
@@ -756,6 +948,11 @@ local tbl =
 							aType = "ACR",
 							conditions = 
 							{
+								
+								{
+									"5e3adcc8-c8a3-837f-964f-60202511a8f7",
+									true,
+								},
 								
 								{
 									"9e5bce63-d85f-2627-845c-28f5adab22b4",
@@ -774,6 +971,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "5e3adcc8-c8a3-837f-964f-60202511a8f7",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
@@ -782,6 +992,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 20.344,
 				name = "Gauge ON",
@@ -792,7 +1003,7 @@ local tbl =
 				uuid = "8efb7ddf-022d-b580-8bf1-c77627969991",
 				version = 2,
 			},
-			inheritedIndex = 8,
+			inheritedIndex = 13,
 		},
 		
 		{
@@ -807,6 +1018,11 @@ local tbl =
 							aType = "ACR",
 							conditions = 
 							{
+								
+								{
+									"5510dec4-0a9d-7957-b6f3-88b8f4473c6f",
+									true,
+								},
 								
 								{
 									"d6a01341-179d-42ed-a194-d4a0a62dd445",
@@ -826,6 +1042,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "5510dec4-0a9d-7957-b6f3-88b8f4473c6f",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
@@ -834,6 +1063,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 20.344,
 				name = "Gauge OFF",
@@ -844,10 +1074,93 @@ local tbl =
 				uuid = "bc5136f8-5be1-96aa-9cd6-0864f5c35df5",
 				version = 2,
 			},
+			inheritedIndex = 14,
+		},
+	},
+	[5] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "9c37835e-569e-6232-a6c1-40e8da9b5eee",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\core",
+				uuid = "345e0c04-7b8f-5d08-7459-11f215bbfe34",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "1008ef4a-6ab4-31c6-9306-cdeca81ee61a",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[6] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "517ce755-41b5-8039-3e99-aa530235d025",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\core",
+				uuid = "597e7621-cab7-3155-be3f-2c534d9f3191",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "089bc8a1-a858-2ccd-f508-58eff768b2f1",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
 		},
 	},
 	[7] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "01081800-3b07-d9cd-8f7e-27df74a0ceb1",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -858,36 +1171,15 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 25746,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"a0c32fff-2645-ca70-a05a-0325df47bc64",
-									true,
-								},
-								
-								{
-									"d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
-							ignoreWeaveRules = true,
-							uuid = "ca8e3c49-672f-7f30-b556-8666222d88cf",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
 							actionID = 7382,
 							atomicPriority = true,
 							conditions = 
 							{
+								
+								{
+									"ebc1cf19-534c-d2ef-aec2-c29c03b417b2",
+									true,
+								},
 								
 								{
 									"a0c32fff-2645-ca70-a05a-0325df47bc64",
@@ -908,9 +1200,53 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
+					
+					{
+						data = 
+						{
+							actionID = 25746,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"ebc1cf19-534c-d2ef-aec2-c29c03b417b2",
+									true,
+								},
+								
+								{
+									"a0c32fff-2645-ca70-a05a-0325df47bc64",
+									true,
+								},
+								
+								{
+									"d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_CD",
+							ignoreWeaveRules = true,
+							uuid = "ca8e3c49-672f-7f30-b556-8666222d88cf",
+							version = 2.1,
+						},
+					},
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "ebc1cf19-534c-d2ef-aec2-c29c03b417b2",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -932,7 +1268,7 @@ local tbl =
 							uuid = "d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -944,9 +1280,10 @@ local tbl =
 							uuid = "c6af8a32-e26e-40fa-8bc1-49438507827f",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 46.704,
 				name = "Sheltron/Interven",
 				timeRange = true,
@@ -958,8 +1295,54 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[8] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "d8077acf-ac2e-3f43-829c-bcc1bc12365f",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[12] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "b39a6af2-5666-b236-0f61-09a4ce2b8342",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+				uuid = "325cf4c2-658e-ad26-e992-c084575846d2",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "b9640eb3-e05a-dbf6-9a3b-f4520e6ac4a2",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -970,36 +1353,15 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 25746,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"a0c32fff-2645-ca70-a05a-0325df47bc64",
-									true,
-								},
-								
-								{
-									"d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
-							ignoreWeaveRules = true,
-							uuid = "ca8e3c49-672f-7f30-b556-8666222d88cf",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
 							actionID = 7382,
 							atomicPriority = true,
 							conditions = 
 							{
+								
+								{
+									"0d89a314-176d-27f6-bee4-ece7df97b023",
+									true,
+								},
 								
 								{
 									"a0c32fff-2645-ca70-a05a-0325df47bc64",
@@ -1020,9 +1382,53 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
+					
+					{
+						data = 
+						{
+							actionID = 25746,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"0d89a314-176d-27f6-bee4-ece7df97b023",
+									true,
+								},
+								
+								{
+									"a0c32fff-2645-ca70-a05a-0325df47bc64",
+									true,
+								},
+								
+								{
+									"d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_CD",
+							ignoreWeaveRules = true,
+							uuid = "ca8e3c49-672f-7f30-b556-8666222d88cf",
+							version = 2.1,
+						},
+					},
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "0d89a314-176d-27f6-bee4-ece7df97b023",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -1044,7 +1450,7 @@ local tbl =
 							uuid = "d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -1056,9 +1462,10 @@ local tbl =
 							uuid = "c6af8a32-e26e-40fa-8bc1-49438507827f",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 60.969,
 				name = "Sheltron/Interven",
 				timeRange = true,
@@ -1070,8 +1477,107 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[14] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\core",
+				uuid = "192da1d6-ab60-1792-9d00-2c3068617486",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "c9256798-bcd8-ec0c-c3d9-53eef04d6a28",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[15] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+				uuid = "f85f2dab-bd90-4817-c2af-7e21e9438f7b",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[32] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "d651750c-666b-fac8-c2db-c6eab0cb101c",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+				uuid = "c0e5f9b8-dd82-617c-06f4-ce6e4e271f08",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[34] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "87629052-d610-0976-44e2-3984bea33e22",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[35] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "c47feb9f-1055-1e6b-2e2e-17391e03806f",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "4a2c58ce-40b9-c894-bb44-1a971855882a",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1082,36 +1588,15 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 25746,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"a0c32fff-2645-ca70-a05a-0325df47bc64",
-									true,
-								},
-								
-								{
-									"d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
-							ignoreWeaveRules = true,
-							uuid = "ca8e3c49-672f-7f30-b556-8666222d88cf",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
 							actionID = 7382,
 							atomicPriority = true,
 							conditions = 
 							{
+								
+								{
+									"6ea9dfa9-b627-60a2-9907-ab6e1e022997",
+									true,
+								},
 								
 								{
 									"a0c32fff-2645-ca70-a05a-0325df47bc64",
@@ -1132,9 +1617,53 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
+					
+					{
+						data = 
+						{
+							actionID = 25746,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"6ea9dfa9-b627-60a2-9907-ab6e1e022997",
+									true,
+								},
+								
+								{
+									"a0c32fff-2645-ca70-a05a-0325df47bc64",
+									true,
+								},
+								
+								{
+									"d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_CD",
+							ignoreWeaveRules = true,
+							uuid = "ca8e3c49-672f-7f30-b556-8666222d88cf",
+							version = 2.1,
+						},
+					},
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "6ea9dfa9-b627-60a2-9907-ab6e1e022997",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -1156,7 +1685,7 @@ local tbl =
 							uuid = "d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -1168,9 +1697,10 @@ local tbl =
 							uuid = "c6af8a32-e26e-40fa-8bc1-49438507827f",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 138.422,
 				name = "Sheltron/Interven",
 				timeRange = true,
@@ -1182,8 +1712,68 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[36] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "36c74c64-58e9-7e40-4316-f932994772f4",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+	},
+	[37] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "4841230d-74c5-5d29-f8e4-043b24e89d1d",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+	},
 	[39] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "f82a5e1b-2b5f-60af-1345-02ad5ab80f2b",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+				uuid = "3a880409-c45c-1f2d-de05-cee39c76b5d9",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "8a481056-7cfc-27c9-8c2f-c7f07101a216",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1194,36 +1784,15 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 25746,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"a0c32fff-2645-ca70-a05a-0325df47bc64",
-									true,
-								},
-								
-								{
-									"d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
-							ignoreWeaveRules = true,
-							uuid = "ca8e3c49-672f-7f30-b556-8666222d88cf",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
 							actionID = 7382,
 							atomicPriority = true,
 							conditions = 
 							{
+								
+								{
+									"9309b943-9bc2-1d56-a228-437bfc941a40",
+									true,
+								},
 								
 								{
 									"a0c32fff-2645-ca70-a05a-0325df47bc64",
@@ -1244,9 +1813,53 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
+					
+					{
+						data = 
+						{
+							actionID = 25746,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"9309b943-9bc2-1d56-a228-437bfc941a40",
+									true,
+								},
+								
+								{
+									"a0c32fff-2645-ca70-a05a-0325df47bc64",
+									true,
+								},
+								
+								{
+									"d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_CD",
+							ignoreWeaveRules = true,
+							uuid = "ca8e3c49-672f-7f30-b556-8666222d88cf",
+							version = 2.1,
+						},
+					},
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "9309b943-9bc2-1d56-a228-437bfc941a40",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -1268,7 +1881,7 @@ local tbl =
 							uuid = "d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -1280,9 +1893,10 @@ local tbl =
 							uuid = "c6af8a32-e26e-40fa-8bc1-49438507827f",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 171.844,
 				name = "Sheltron/Interven",
 				timeRange = true,
@@ -1294,8 +1908,65 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[41] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-Guide",
+				uuid = "544461a5-d0cf-9619-9d64-8d7bcb407eb5",
+			},
+			inheritanceRoot = "Tank\\M9S-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "2b80ed52-2616-f1ce-4dd1-042025216da2",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "40714026-ddf8-6a3a-03ef-0e14b2dcf9f6",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+				uuid = "0bd15162-0c8d-357e-4ba9-0b7035e178f2",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
 	[42] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "db958e82-7098-ae51-9742-383ec0261275",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1309,6 +1980,11 @@ local tbl =
 							actionID = 7531,
 							conditions = 
 							{
+								
+								{
+									"b3d5d167-84b1-6c0d-9562-387a49ae8e05",
+									true,
+								},
 								
 								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
@@ -1335,6 +2011,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "b3d5d167-84b1-6c0d-9562-387a49ae8e05",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -1370,6 +2059,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 192.86,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -1395,6 +2085,11 @@ local tbl =
 							atomicPriority = true,
 							conditions = 
 							{
+								
+								{
+									"a18292e9-f220-0c9c-b380-55bd35e1a549",
+									true,
+								},
 								
 								{
 									"9776c3b3-9137-666e-87a4-ffef60fce472",
@@ -1436,9 +2131,33 @@ local tbl =
 						data = 
 						{
 							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "a18292e9-f220-0c9c-b380-55bd35e1a549",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "9776c3b3-9137-666e-87a4-ffef60fce472",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "bbcab24b-9a54-7d98-a8e7-255a0f2ce5c5",
 							version = 3,
 						},
 					},
@@ -1452,18 +2171,7 @@ local tbl =
 							uuid = "73ab1ac2-c6b6-102d-aa9c-76f309070b81",
 							version = 3,
 						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "bbcab24b-9a54-7d98-a8e7-255a0f2ce5c5",
-							version = 3,
-						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -1490,6 +2198,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 192.86,
 				name = "Cover MT",
 				timeRange = true,
@@ -1507,6 +2216,27 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "4b0ca9ad-16f3-0459-c062-b71b9e7c57bd",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "af239f2f-3238-b5df-8a8e-c669b63f4b26",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -1516,6 +2246,11 @@ local tbl =
 							actionID = 25746,
 							conditions = 
 							{
+								
+								{
+									"00e85d67-c1c0-d81d-a31e-6d62f7a2e226",
+									true,
+								},
 								
 								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
@@ -1548,6 +2283,11 @@ local tbl =
 							{
 								
 								{
+									"00e85d67-c1c0-d81d-a31e-6d62f7a2e226",
+									true,
+								},
+								
+								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
 									true,
 								},
@@ -1572,6 +2312,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "00e85d67-c1c0-d81d-a31e-6d62f7a2e226",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -1604,7 +2357,7 @@ local tbl =
 							uuid = "67d10d27-7cc7-3942-b06d-850f234ecaf7",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -1618,6 +2371,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 220.142,
 				name = "sheltron (15)",
 				timeRange = true,
@@ -1641,6 +2395,11 @@ local tbl =
 							actionID = 7531,
 							conditions = 
 							{
+								
+								{
+									"62d64031-ae3e-e3da-85c8-ffd148df785c",
+									true,
+								},
 								
 								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
@@ -1673,6 +2432,11 @@ local tbl =
 							{
 								
 								{
+									"62d64031-ae3e-e3da-85c8-ffd148df785c",
+									true,
+								},
+								
+								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
 									true,
 								},
@@ -1697,6 +2461,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "62d64031-ae3e-e3da-85c8-ffd148df785c",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -1730,7 +2507,7 @@ local tbl =
 							uuid = "61a489a9-94cb-0c08-acd5-08b30eff4ec3",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -1744,6 +2521,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 220.142,
 				name = "Rampart (20)",
@@ -1771,6 +2549,11 @@ local tbl =
 							{
 								
 								{
+									"d2baad1b-abe5-291b-af7d-bde8bb8f9dbc",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -1801,6 +2584,11 @@ local tbl =
 							{
 								
 								{
+									"d2baad1b-abe5-291b-af7d-bde8bb8f9dbc",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -1825,6 +2613,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "d2baad1b-abe5-291b-af7d-bde8bb8f9dbc",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -1858,7 +2659,7 @@ local tbl =
 							uuid = "c8f12501-d004-5bb7-b879-4e0e59e35764",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -1872,6 +2673,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 220.142,
 				name = "Guardian (40)",
 				timeRange = true,
@@ -1895,6 +2697,11 @@ local tbl =
 							actionID = 22,
 							conditions = 
 							{
+								
+								{
+									"d6f35e8c-652a-aa72-99e4-d268d51c0076",
+									true,
+								},
 								
 								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
@@ -1927,6 +2734,11 @@ local tbl =
 							{
 								
 								{
+									"d6f35e8c-652a-aa72-99e4-d268d51c0076",
+									true,
+								},
+								
+								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 									true,
 								},
@@ -1955,6 +2767,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "d6f35e8c-652a-aa72-99e4-d268d51c0076",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							actionID = 22,
 							category = "Self",
 							comparator = 2,
@@ -1962,7 +2787,7 @@ local tbl =
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -1985,7 +2810,7 @@ local tbl =
 							uuid = "762dc511-973c-ca3f-bb11-3a32885401b2",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -1999,6 +2824,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 220.142,
 				name = "Bulwalk (Block)",
@@ -2021,6 +2847,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "PLD",
 				mechanicTime = 220.142,
 				name = "_________",
 				timelineIndex = 51,
@@ -2042,6 +2869,11 @@ local tbl =
 							actionID = 30,
 							conditions = 
 							{
+								
+								{
+									"a13c5dd7-666b-5a96-9042-7aa184f189ec",
+									true,
+								},
 								
 								{
 									"e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
@@ -2068,6 +2900,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "a13c5dd7-666b-5a96-9042-7aa184f189ec",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -2101,7 +2946,7 @@ local tbl =
 							uuid = "e6282624-eafb-8fcb-845f-c3dbf59459b6",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -2115,6 +2960,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 220.142,
 				name = "Hollowed Ground (Invinsible)",
@@ -2139,6 +2985,11 @@ local tbl =
 							actionID = 7382,
 							conditions = 
 							{
+								
+								{
+									"89fa3b59-2096-0a38-976d-03169d466e46",
+									true,
+								},
 								
 								{
 									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
@@ -2176,35 +3027,24 @@ local tbl =
 						data = 
 						{
 							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "89fa3b59-2096-0a38-976d-03169d466e46",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -2226,6 +3066,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
+							version = 3,
+						},
+						inheritedIndex = 4,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "dc3d9b5f-7540-1b40-8101-38c42576be99",
@@ -2233,6 +3097,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 220.142,
 				name = "interven ST (15)",
 				timeRange = true,
@@ -2259,6 +3124,11 @@ local tbl =
 							{
 								
 								{
+									"a25d40f1-72fe-dd3a-a311-1737a7e1089d",
+									true,
+								},
+								
+								{
 									"9e5bce63-d85f-2627-845c-28f5adab22b4",
 									true,
 								},
@@ -2275,6 +3145,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "a25d40f1-72fe-dd3a-a311-1737a7e1089d",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
@@ -2283,6 +3166,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 220.142,
 				name = "Gauge ON",
@@ -2310,6 +3194,11 @@ local tbl =
 							{
 								
 								{
+									"11cd762a-5abc-7fa9-8416-85094d1e0728",
+									true,
+								},
+								
+								{
 									"d6a01341-179d-42ed-a194-d4a0a62dd445",
 									true,
 								},
@@ -2327,6 +3216,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "11cd762a-5abc-7fa9-8416-85094d1e0728",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
@@ -2335,6 +3237,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 220.142,
 				name = "Gauge OFF",
@@ -2347,8 +3250,93 @@ local tbl =
 			},
 		},
 	},
+	[53] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\core",
+				uuid = "c448c1cf-ab8e-408b-807f-1af582c5863f",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "a7384d43-316a-9367-ec82-5bed119c6e53",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[54] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "2f5d8c68-7d6a-43ac-5eb9-8a9e4a102f78",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+	},
+	[58] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "7ba2220c-cff2-8308-6eef-776a9103419c",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\core",
+				uuid = "443edd96-84df-5dd2-e785-98708f6d3546",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "ec198c58-9aa7-f34c-ba96-d12e5fc872e8",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[59] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "c5a2b0c6-33b5-896e-bcc4-7cc6a48fc09f",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2359,36 +3347,15 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 25746,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"a0c32fff-2645-ca70-a05a-0325df47bc64",
-									true,
-								},
-								
-								{
-									"d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
-							ignoreWeaveRules = true,
-							uuid = "ca8e3c49-672f-7f30-b556-8666222d88cf",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
 							actionID = 7382,
 							atomicPriority = true,
 							conditions = 
 							{
+								
+								{
+									"77761ca5-f304-d9c0-ac9a-e8c506fe604b",
+									true,
+								},
 								
 								{
 									"a0c32fff-2645-ca70-a05a-0325df47bc64",
@@ -2409,9 +3376,53 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
+					
+					{
+						data = 
+						{
+							actionID = 25746,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"77761ca5-f304-d9c0-ac9a-e8c506fe604b",
+									true,
+								},
+								
+								{
+									"a0c32fff-2645-ca70-a05a-0325df47bc64",
+									true,
+								},
+								
+								{
+									"d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_CD",
+							ignoreWeaveRules = true,
+							uuid = "ca8e3c49-672f-7f30-b556-8666222d88cf",
+							version = 2.1,
+						},
+					},
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "77761ca5-f304-d9c0-ac9a-e8c506fe604b",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -2433,7 +3444,7 @@ local tbl =
 							uuid = "d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -2445,9 +3456,10 @@ local tbl =
 							uuid = "c6af8a32-e26e-40fa-8bc1-49438507827f",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 256.673,
 				name = "Sheltron/Interven",
 				timeRange = true,
@@ -2459,8 +3471,96 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[60] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "10543d81-b4a0-8685-5d54-a0037fd24b11",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[66] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "800ba3fb-0181-fbef-1838-86d1af58510b",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+	},
+	[67] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "96687406-e1d6-4da2-1407-092cd69f9d56",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+				uuid = "b7458bc2-a2b3-5c36-8cb3-ac58dc40ddd2",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[68] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "ff23966d-524f-9769-6d4a-8fe73feb677d",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+				uuid = "8f3f7923-7c29-e6af-d196-44453dd76ff3",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
 	[69] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "ffcdcdb0-4ede-fd73-bf77-aa9b1993da26",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2474,6 +3574,11 @@ local tbl =
 							actionID = 25746,
 							conditions = 
 							{
+								
+								{
+									"a0b8912e-0109-be98-aaff-235cb659d1cf",
+									true,
+								},
 								
 								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
@@ -2506,6 +3611,11 @@ local tbl =
 							{
 								
 								{
+									"a0b8912e-0109-be98-aaff-235cb659d1cf",
+									true,
+								},
+								
+								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
 									true,
 								},
@@ -2530,6 +3640,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "a0b8912e-0109-be98-aaff-235cb659d1cf",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -2562,7 +3685,7 @@ local tbl =
 							uuid = "67d10d27-7cc7-3942-b06d-850f234ecaf7",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -2576,6 +3699,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 296.251,
 				name = "sheltron (15)",
 				timeRange = true,
@@ -2599,6 +3723,11 @@ local tbl =
 							actionID = 7531,
 							conditions = 
 							{
+								
+								{
+									"1f79a2b7-2d1a-3b13-8351-78391c53ffe9",
+									true,
+								},
 								
 								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
@@ -2631,6 +3760,11 @@ local tbl =
 							{
 								
 								{
+									"1f79a2b7-2d1a-3b13-8351-78391c53ffe9",
+									true,
+								},
+								
+								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
 									true,
 								},
@@ -2655,6 +3789,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "1f79a2b7-2d1a-3b13-8351-78391c53ffe9",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -2688,7 +3835,7 @@ local tbl =
 							uuid = "61a489a9-94cb-0c08-acd5-08b30eff4ec3",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -2702,6 +3849,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 296.251,
 				name = "Rampart (20)",
@@ -2729,6 +3877,11 @@ local tbl =
 							{
 								
 								{
+									"604e04da-5851-fcc7-b765-5c399a966e08",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -2759,6 +3912,11 @@ local tbl =
 							{
 								
 								{
+									"604e04da-5851-fcc7-b765-5c399a966e08",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -2783,6 +3941,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "604e04da-5851-fcc7-b765-5c399a966e08",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -2816,7 +3987,7 @@ local tbl =
 							uuid = "c8f12501-d004-5bb7-b879-4e0e59e35764",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -2830,6 +4001,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 296.251,
 				name = "Guardian (40)",
@@ -2854,6 +4026,11 @@ local tbl =
 							actionID = 22,
 							conditions = 
 							{
+								
+								{
+									"7762de02-5f52-69fd-8ab5-615c61a4a289",
+									true,
+								},
 								
 								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
@@ -2886,6 +4063,11 @@ local tbl =
 							{
 								
 								{
+									"7762de02-5f52-69fd-8ab5-615c61a4a289",
+									true,
+								},
+								
+								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 									true,
 								},
@@ -2914,6 +4096,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "7762de02-5f52-69fd-8ab5-615c61a4a289",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							actionID = 22,
 							category = "Self",
 							comparator = 2,
@@ -2921,7 +4116,7 @@ local tbl =
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -2944,7 +4139,7 @@ local tbl =
 							uuid = "762dc511-973c-ca3f-bb11-3a32885401b2",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -2958,6 +4153,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 296.251,
 				name = "Bulwalk (Block)",
@@ -2980,6 +4176,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "PLD",
 				mechanicTime = 296.251,
 				name = "_________",
 				timelineIndex = 69,
@@ -3001,6 +4198,11 @@ local tbl =
 							actionID = 30,
 							conditions = 
 							{
+								
+								{
+									"71a37849-e7c2-65d8-9066-dff5d5c18d12",
+									true,
+								},
 								
 								{
 									"e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
@@ -3027,6 +4229,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "71a37849-e7c2-65d8-9066-dff5d5c18d12",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -3060,7 +4275,7 @@ local tbl =
 							uuid = "e6282624-eafb-8fcb-845f-c3dbf59459b6",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -3074,6 +4289,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 296.251,
 				name = "Hollowed Ground (Invinsible)",
@@ -3098,6 +4314,11 @@ local tbl =
 							actionID = 7382,
 							conditions = 
 							{
+								
+								{
+									"8f76ded5-b0bc-4661-83a0-6c38b4dd7b96",
+									true,
+								},
 								
 								{
 									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
@@ -3136,6 +4357,11 @@ local tbl =
 							{
 								
 								{
+									"8f76ded5-b0bc-4661-83a0-6c38b4dd7b96",
+									true,
+								},
+								
+								{
 									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
 									true,
 								},
@@ -3170,35 +4396,24 @@ local tbl =
 						data = 
 						{
 							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "8f76ded5-b0bc-4661-83a0-6c38b4dd7b96",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -3220,6 +4435,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
+							version = 3,
+						},
+						inheritedIndex = 4,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "dc3d9b5f-7540-1b40-8101-38c42576be99",
@@ -3227,6 +4466,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 296.251,
 				name = "interven ST (15)",
@@ -3254,6 +4494,11 @@ local tbl =
 							{
 								
 								{
+									"f7a2500f-5a01-5585-896e-f15224617714",
+									true,
+								},
+								
+								{
 									"9e5bce63-d85f-2627-845c-28f5adab22b4",
 									true,
 								},
@@ -3270,6 +4515,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "f7a2500f-5a01-5585-896e-f15224617714",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
@@ -3278,6 +4536,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 296.251,
 				name = "Gauge ON",
@@ -3305,6 +4564,11 @@ local tbl =
 							{
 								
 								{
+									"c835023a-c31c-b49a-a7a7-89e7351144c7",
+									true,
+								},
+								
+								{
 									"d6a01341-179d-42ed-a194-d4a0a62dd445",
 									true,
 								},
@@ -3322,6 +4586,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "c835023a-c31c-b49a-a7a7-89e7351144c7",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
@@ -3330,6 +4607,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 296.251,
 				name = "Gauge OFF",
@@ -3342,8 +4620,32 @@ local tbl =
 			},
 		},
 	},
+	[73] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "9b2a5785-3790-6a51-6ce5-0da3719d88d5",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+	},
 	[75] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "6f5db6af-1c02-db7f-9dbf-fbf8db30b8f2",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3357,6 +4659,11 @@ local tbl =
 							actionID = 25746,
 							conditions = 
 							{
+								
+								{
+									"247ea403-6435-2083-88f9-3bfa6c3a38cc",
+									true,
+								},
 								
 								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
@@ -3389,6 +4696,11 @@ local tbl =
 							{
 								
 								{
+									"247ea403-6435-2083-88f9-3bfa6c3a38cc",
+									true,
+								},
+								
+								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
 									true,
 								},
@@ -3413,6 +4725,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "247ea403-6435-2083-88f9-3bfa6c3a38cc",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -3445,7 +4770,7 @@ local tbl =
 							uuid = "67d10d27-7cc7-3942-b06d-850f234ecaf7",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -3459,6 +4784,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 314.376,
 				name = "sheltron (15)",
@@ -3483,6 +4809,11 @@ local tbl =
 							actionID = 7531,
 							conditions = 
 							{
+								
+								{
+									"fe68f4de-9c1e-7e63-addc-5073daa8409f",
+									true,
+								},
 								
 								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
@@ -3515,6 +4846,11 @@ local tbl =
 							{
 								
 								{
+									"fe68f4de-9c1e-7e63-addc-5073daa8409f",
+									true,
+								},
+								
+								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
 									true,
 								},
@@ -3539,6 +4875,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "fe68f4de-9c1e-7e63-addc-5073daa8409f",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -3572,7 +4921,7 @@ local tbl =
 							uuid = "61a489a9-94cb-0c08-acd5-08b30eff4ec3",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -3586,6 +4935,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 314.376,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -3610,6 +4960,11 @@ local tbl =
 							actionID = 36920,
 							conditions = 
 							{
+								
+								{
+									"0c2f62f3-e203-db89-815c-8f9c2daddd60",
+									true,
+								},
 								
 								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
@@ -3642,6 +4997,11 @@ local tbl =
 							{
 								
 								{
+									"0c2f62f3-e203-db89-815c-8f9c2daddd60",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -3666,6 +5026,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "0c2f62f3-e203-db89-815c-8f9c2daddd60",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -3699,7 +5072,7 @@ local tbl =
 							uuid = "c8f12501-d004-5bb7-b879-4e0e59e35764",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -3713,6 +5086,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 314.376,
 				name = "Guardian (40)",
@@ -3737,6 +5111,11 @@ local tbl =
 							actionID = 22,
 							conditions = 
 							{
+								
+								{
+									"e2abe60f-eab0-62a2-8b4b-651c68d98a5e",
+									true,
+								},
 								
 								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
@@ -3769,6 +5148,11 @@ local tbl =
 							{
 								
 								{
+									"e2abe60f-eab0-62a2-8b4b-651c68d98a5e",
+									true,
+								},
+								
+								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 									true,
 								},
@@ -3797,6 +5181,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "e2abe60f-eab0-62a2-8b4b-651c68d98a5e",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							actionID = 22,
 							category = "Self",
 							comparator = 2,
@@ -3804,7 +5201,7 @@ local tbl =
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -3827,7 +5224,7 @@ local tbl =
 							uuid = "762dc511-973c-ca3f-bb11-3a32885401b2",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -3841,6 +5238,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 314.376,
 				name = "Bulwalk (Block)",
 				timeRange = true,
@@ -3862,6 +5260,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "PLD",
 				mechanicTime = 314.376,
 				name = "_________",
 				timelineIndex = 75,
@@ -3883,6 +5282,11 @@ local tbl =
 							actionID = 30,
 							conditions = 
 							{
+								
+								{
+									"d9c98bf8-a700-7529-8410-5e40e73988b1",
+									true,
+								},
 								
 								{
 									"e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
@@ -3909,6 +5313,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "d9c98bf8-a700-7529-8410-5e40e73988b1",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -3942,7 +5359,7 @@ local tbl =
 							uuid = "e6282624-eafb-8fcb-845f-c3dbf59459b6",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -3956,6 +5373,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 314.376,
 				name = "Hollowed Ground (Invinsible)",
@@ -3980,6 +5398,11 @@ local tbl =
 							actionID = 7382,
 							conditions = 
 							{
+								
+								{
+									"06e588c3-96f3-843d-8fb8-395a72abb77f",
+									true,
+								},
 								
 								{
 									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
@@ -4018,6 +5441,11 @@ local tbl =
 							{
 								
 								{
+									"06e588c3-96f3-843d-8fb8-395a72abb77f",
+									true,
+								},
+								
+								{
 									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
 									true,
 								},
@@ -4052,35 +5480,24 @@ local tbl =
 						data = 
 						{
 							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "06e588c3-96f3-843d-8fb8-395a72abb77f",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -4102,6 +5519,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
+							version = 3,
+						},
+						inheritedIndex = 4,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "dc3d9b5f-7540-1b40-8101-38c42576be99",
@@ -4109,6 +5550,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 314.376,
 				name = "interven ST (15)",
@@ -4136,6 +5578,11 @@ local tbl =
 							{
 								
 								{
+									"8492fee9-3f98-9552-bafc-0d36eaf52850",
+									true,
+								},
+								
+								{
 									"9e5bce63-d85f-2627-845c-28f5adab22b4",
 									true,
 								},
@@ -4152,6 +5599,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "8492fee9-3f98-9552-bafc-0d36eaf52850",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
@@ -4160,6 +5620,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 314.376,
 				name = "Gauge ON",
@@ -4187,6 +5648,11 @@ local tbl =
 							{
 								
 								{
+									"2c5edf9d-ad1d-6142-943a-3f2d21781a6e",
+									true,
+								},
+								
+								{
 									"d6a01341-179d-42ed-a194-d4a0a62dd445",
 									true,
 								},
@@ -4204,6 +5670,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "2c5edf9d-ad1d-6142-943a-3f2d21781a6e",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
@@ -4212,6 +5691,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 314.376,
 				name = "Gauge OFF",
@@ -4224,8 +5704,32 @@ local tbl =
 			},
 		},
 	},
+	[79] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "98e9194f-5f1e-55fb-a252-2ec905b167df",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+	},
 	[81] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "77417cda-608e-2738-aa1b-598a50044394",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4239,6 +5743,11 @@ local tbl =
 							actionID = 25746,
 							conditions = 
 							{
+								
+								{
+									"2ec726a6-59e7-c2a8-bc6d-e8af2772fdec",
+									true,
+								},
 								
 								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
@@ -4271,6 +5780,11 @@ local tbl =
 							{
 								
 								{
+									"2ec726a6-59e7-c2a8-bc6d-e8af2772fdec",
+									true,
+								},
+								
+								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
 									true,
 								},
@@ -4295,6 +5809,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "2ec726a6-59e7-c2a8-bc6d-e8af2772fdec",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -4327,7 +5854,7 @@ local tbl =
 							uuid = "67d10d27-7cc7-3942-b06d-850f234ecaf7",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -4341,6 +5868,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 332.517,
 				name = "sheltron (15)",
 				timeRange = true,
@@ -4364,6 +5892,11 @@ local tbl =
 							actionID = 7531,
 							conditions = 
 							{
+								
+								{
+									"f498d594-337d-90a1-a90c-4dcc515380eb",
+									true,
+								},
 								
 								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
@@ -4396,6 +5929,11 @@ local tbl =
 							{
 								
 								{
+									"f498d594-337d-90a1-a90c-4dcc515380eb",
+									true,
+								},
+								
+								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
 									true,
 								},
@@ -4420,6 +5958,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "f498d594-337d-90a1-a90c-4dcc515380eb",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -4453,7 +6004,7 @@ local tbl =
 							uuid = "61a489a9-94cb-0c08-acd5-08b30eff4ec3",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -4467,6 +6018,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 332.517,
 				name = "Rampart (20)",
@@ -4492,6 +6044,11 @@ local tbl =
 							actionID = 36920,
 							conditions = 
 							{
+								
+								{
+									"f6823e57-d767-ec36-9725-84c65ec1b539",
+									true,
+								},
 								
 								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
@@ -4524,6 +6081,11 @@ local tbl =
 							{
 								
 								{
+									"f6823e57-d767-ec36-9725-84c65ec1b539",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -4548,6 +6110,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "f6823e57-d767-ec36-9725-84c65ec1b539",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -4581,7 +6156,7 @@ local tbl =
 							uuid = "c8f12501-d004-5bb7-b879-4e0e59e35764",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -4595,6 +6170,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 332.517,
 				name = "Guardian (40)",
 				timeRange = true,
@@ -4618,6 +6194,11 @@ local tbl =
 							actionID = 22,
 							conditions = 
 							{
+								
+								{
+									"363463fe-46a7-4022-8525-11f7fc7cdf40",
+									true,
+								},
 								
 								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
@@ -4650,6 +6231,11 @@ local tbl =
 							{
 								
 								{
+									"363463fe-46a7-4022-8525-11f7fc7cdf40",
+									true,
+								},
+								
+								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 									true,
 								},
@@ -4678,6 +6264,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "363463fe-46a7-4022-8525-11f7fc7cdf40",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							actionID = 22,
 							category = "Self",
 							comparator = 2,
@@ -4685,7 +6284,7 @@ local tbl =
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -4708,7 +6307,7 @@ local tbl =
 							uuid = "762dc511-973c-ca3f-bb11-3a32885401b2",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -4722,6 +6321,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 332.517,
 				name = "Bulwalk (Block)",
@@ -4744,6 +6344,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "PLD",
 				mechanicTime = 332.517,
 				name = "_________",
 				timelineIndex = 81,
@@ -4765,6 +6366,11 @@ local tbl =
 							actionID = 30,
 							conditions = 
 							{
+								
+								{
+									"19111510-b862-2921-9436-966b744abb2b",
+									true,
+								},
 								
 								{
 									"e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
@@ -4791,6 +6397,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "19111510-b862-2921-9436-966b744abb2b",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -4824,7 +6443,7 @@ local tbl =
 							uuid = "e6282624-eafb-8fcb-845f-c3dbf59459b6",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -4838,6 +6457,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 332.517,
 				name = "Hollowed Ground (Invinsible)",
@@ -4862,6 +6482,11 @@ local tbl =
 							actionID = 7382,
 							conditions = 
 							{
+								
+								{
+									"1f12466f-a6a3-f327-a98a-1969d5c6cb31",
+									true,
+								},
 								
 								{
 									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
@@ -4900,6 +6525,11 @@ local tbl =
 							{
 								
 								{
+									"1f12466f-a6a3-f327-a98a-1969d5c6cb31",
+									true,
+								},
+								
+								{
 									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
 									true,
 								},
@@ -4934,35 +6564,24 @@ local tbl =
 						data = 
 						{
 							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "1f12466f-a6a3-f327-a98a-1969d5c6cb31",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -4984,6 +6603,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
+							version = 3,
+						},
+						inheritedIndex = 4,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "dc3d9b5f-7540-1b40-8101-38c42576be99",
@@ -4991,6 +6634,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 332.517,
 				name = "interven ST (15)",
@@ -5018,6 +6662,11 @@ local tbl =
 							{
 								
 								{
+									"e378c994-fa8b-1d17-b132-3873258db3f8",
+									true,
+								},
+								
+								{
 									"9e5bce63-d85f-2627-845c-28f5adab22b4",
 									true,
 								},
@@ -5034,6 +6683,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "e378c994-fa8b-1d17-b132-3873258db3f8",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
@@ -5042,6 +6704,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 332.517,
 				name = "Gauge ON",
@@ -5069,6 +6732,11 @@ local tbl =
 							{
 								
 								{
+									"b8b06b63-6aae-cad5-a0bd-2710bc0b6709",
+									true,
+								},
+								
+								{
 									"d6a01341-179d-42ed-a194-d4a0a62dd445",
 									true,
 								},
@@ -5086,6 +6754,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "b8b06b63-6aae-cad5-a0bd-2710bc0b6709",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
@@ -5094,6 +6775,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 332.517,
 				name = "Gauge OFF",
@@ -5112,34 +6794,29 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "2e00e471-480b-655d-cd69-525bb3e56441",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "87850896-6ce7-4f31-a44c-50d9bfd91c9f",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
-					
-					{
-						data = 
-						{
-							actionID = 25746,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"a0c32fff-2645-ca70-a05a-0325df47bc64",
-									true,
-								},
-								
-								{
-									"d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
-							ignoreWeaveRules = true,
-							uuid = "ca8e3c49-672f-7f30-b556-8666222d88cf",
-							version = 2.1,
-						},
-					},
 					
 					{
 						data = 
@@ -5148,6 +6825,11 @@ local tbl =
 							atomicPriority = true,
 							conditions = 
 							{
+								
+								{
+									"94e417c7-f7c0-09d3-8a1c-fa7b25578f46",
+									true,
+								},
 								
 								{
 									"a0c32fff-2645-ca70-a05a-0325df47bc64",
@@ -5168,9 +6850,53 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
+					
+					{
+						data = 
+						{
+							actionID = 25746,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"94e417c7-f7c0-09d3-8a1c-fa7b25578f46",
+									true,
+								},
+								
+								{
+									"a0c32fff-2645-ca70-a05a-0325df47bc64",
+									true,
+								},
+								
+								{
+									"d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_CD",
+							ignoreWeaveRules = true,
+							uuid = "ca8e3c49-672f-7f30-b556-8666222d88cf",
+							version = 2.1,
+						},
+					},
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "94e417c7-f7c0-09d3-8a1c-fa7b25578f46",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -5192,7 +6918,7 @@ local tbl =
 							uuid = "d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -5204,9 +6930,10 @@ local tbl =
 							uuid = "c6af8a32-e26e-40fa-8bc1-49438507827f",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 356.407,
 				name = "Sheltron/Interven",
 				timeRange = true,
@@ -5218,8 +6945,69 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[88] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "05631b07-6de6-7b6b-dad5-614d177b2517",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+	},
+	[90] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "90a9a658-c0c3-bb8c-e962-53ae064317a8",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+				uuid = "9c9c3b88-b839-bd8c-7337-2c1e510c7b58",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
 	[92] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "ce5de07e-94d2-136a-9475-ae481b51564e",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+				uuid = "1c63ffaa-cd6f-cfee-1707-5ffc37b4ffba",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -5316,6 +7104,27 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "733ce569-902e-432d-ae76-202fd46b2a79",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "9ff522c8-4863-94dc-9f78-722c882fc83c",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -5325,6 +7134,11 @@ local tbl =
 							actionID = 25746,
 							conditions = 
 							{
+								
+								{
+									"729c0cd1-8b0a-e491-9ee6-80e9332ec3ca",
+									true,
+								},
 								
 								{
 									"27f119dd-8f3f-4455-85de-1b1940cdad99",
@@ -5377,6 +7191,11 @@ local tbl =
 							{
 								
 								{
+									"729c0cd1-8b0a-e491-9ee6-80e9332ec3ca",
+									true,
+								},
+								
+								{
 									"27f119dd-8f3f-4455-85de-1b1940cdad99",
 									true,
 								},
@@ -5425,6 +7244,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "729c0cd1-8b0a-e491-9ee6-80e9332ec3ca",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -5432,7 +7264,7 @@ local tbl =
 							uuid = "27f119dd-8f3f-4455-85de-1b1940cdad99",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -5446,7 +7278,19 @@ local tbl =
 							uuid = "df6d1e7e-3ed5-049f-bda5-c98037d046ee",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "67d10d27-7cc7-3942-b06d-850f234ecaf7",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -5469,18 +7313,6 @@ local tbl =
 							uuid = "35a1b1f0-9bdc-3684-b272-3868034e0aae",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "67d10d27-7cc7-3942-b06d-850f234ecaf7",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -5528,6 +7360,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 408.642,
 				name = "sheltron (15)",
@@ -5552,6 +7385,11 @@ local tbl =
 							actionID = 7531,
 							conditions = 
 							{
+								
+								{
+									"e4439921-31a5-dc94-a023-cc510e550a80",
+									true,
+								},
 								
 								{
 									"892a7fa8-df27-f751-aeb6-cd8968c61f57",
@@ -5604,6 +7442,11 @@ local tbl =
 							{
 								
 								{
+									"e4439921-31a5-dc94-a023-cc510e550a80",
+									true,
+								},
+								
+								{
 									"892a7fa8-df27-f751-aeb6-cd8968c61f57",
 									true,
 								},
@@ -5652,6 +7495,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "e4439921-31a5-dc94-a023-cc510e550a80",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -5659,7 +7515,7 @@ local tbl =
 							uuid = "892a7fa8-df27-f751-aeb6-cd8968c61f57",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -5673,7 +7529,19 @@ local tbl =
 							uuid = "a785eb4d-aaf7-a96b-9ffb-6a9ae0e1da3e",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "61a489a9-94cb-0c08-acd5-08b30eff4ec3",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -5697,18 +7565,6 @@ local tbl =
 							uuid = "86ff93c7-f1b2-8712-8979-c8eec98a0815",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "61a489a9-94cb-0c08-acd5-08b30eff4ec3",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -5756,6 +7612,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 408.642,
 				name = "Rampart (20)",
@@ -5783,6 +7640,11 @@ local tbl =
 							{
 								
 								{
+									"bafdca31-4183-07c4-8498-7285deb3813f",
+									true,
+								},
+								
+								{
 									"ea710ea3-65ac-9003-96c6-7f801da0e7d5",
 									true,
 								},
@@ -5833,6 +7695,11 @@ local tbl =
 							{
 								
 								{
+									"bafdca31-4183-07c4-8498-7285deb3813f",
+									true,
+								},
+								
+								{
 									"ea710ea3-65ac-9003-96c6-7f801da0e7d5",
 									true,
 								},
@@ -5881,6 +7748,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "bafdca31-4183-07c4-8498-7285deb3813f",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -5888,7 +7768,7 @@ local tbl =
 							uuid = "ea710ea3-65ac-9003-96c6-7f801da0e7d5",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -5902,7 +7782,19 @@ local tbl =
 							uuid = "61966f63-8d22-9d7c-8019-9653a67e4e35",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "c8f12501-d004-5bb7-b879-4e0e59e35764",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -5926,18 +7818,6 @@ local tbl =
 							uuid = "0e35af4d-6a68-c664-afc7-591fde06b2ea",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "c8f12501-d004-5bb7-b879-4e0e59e35764",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -5985,6 +7865,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				eventType = 3,
 				mechanicTime = 408.642,
@@ -6012,6 +7893,11 @@ local tbl =
 							{
 								
 								{
+									"f6d21bc3-0627-2ba6-b882-cd199dc9fca7",
+									true,
+								},
+								
+								{
 									"e5fd6ea9-1258-ebcb-a0dc-ca2cfa0af501",
 									true,
 								},
@@ -6062,6 +7948,11 @@ local tbl =
 							{
 								
 								{
+									"f6d21bc3-0627-2ba6-b882-cd199dc9fca7",
+									true,
+								},
+								
+								{
 									"e5fd6ea9-1258-ebcb-a0dc-ca2cfa0af501",
 									true,
 								},
@@ -6110,6 +8001,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "f6d21bc3-0627-2ba6-b882-cd199dc9fca7",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -6117,7 +8021,7 @@ local tbl =
 							uuid = "e5fd6ea9-1258-ebcb-a0dc-ca2cfa0af501",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -6131,7 +8035,7 @@ local tbl =
 							uuid = "7d869205-a6c7-97c4-b50b-5e9056ac689f",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -6144,18 +8048,7 @@ local tbl =
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 							version = 3,
 						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "24e4607d-a91e-f83e-831d-e5c80069d985",
-							version = 3,
-						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -6167,7 +8060,18 @@ local tbl =
 							uuid = "762dc511-973c-ca3f-bb11-3a32885401b2",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "24e4607d-a91e-f83e-831d-e5c80069d985",
+							version = 3,
+						},
 					},
 					
 					{
@@ -6215,6 +8119,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 408.642,
 				name = "Bulwalk (Block)",
@@ -6237,6 +8142,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "PLD",
 				mechanicTime = 408.642,
 				name = "_________",
 				timelineIndex = 99,
@@ -6258,6 +8164,11 @@ local tbl =
 							actionID = 30,
 							conditions = 
 							{
+								
+								{
+									"e49cd800-5105-2d17-bc8e-afcad8374fd6",
+									true,
+								},
 								
 								{
 									"f244302c-4bc2-5574-832a-33c135096340",
@@ -6308,6 +8219,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "e49cd800-5105-2d17-bc8e-afcad8374fd6",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -6315,7 +8239,7 @@ local tbl =
 							uuid = "f244302c-4bc2-5574-832a-33c135096340",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -6329,7 +8253,19 @@ local tbl =
 							uuid = "6c7e1ccd-74dd-26b7-95e4-b3275efcf433",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "e6282624-eafb-8fcb-845f-c3dbf59459b6",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -6353,18 +8289,6 @@ local tbl =
 							uuid = "a49c012c-cf18-5f9c-918a-da6b407f8722",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "e6282624-eafb-8fcb-845f-c3dbf59459b6",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -6412,6 +8336,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				eventType = 3,
 				mechanicTime = 408.642,
@@ -6439,6 +8364,11 @@ local tbl =
 							{
 								
 								{
+									"ac9170ba-7640-c1c5-8ab1-b8274ad43eba",
+									true,
+								},
+								
+								{
 									"c751f31a-9bef-b4fa-80db-8e7b66908cd0",
 									true,
 								},
@@ -6483,6 +8413,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "ac9170ba-7640-c1c5-8ab1-b8274ad43eba",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -6490,7 +8433,7 @@ local tbl =
 							uuid = "c751f31a-9bef-b4fa-80db-8e7b66908cd0",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -6504,18 +8447,7 @@ local tbl =
 							uuid = "d5104633-b0e7-33a1-b86e-6d9654f4490b",
 							version = 3,
 						},
-						inheritedIndex = 2,
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 6,
-							gaugeValue = 50,
-							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 3,
-						},
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -6527,7 +8459,7 @@ local tbl =
 							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -6539,7 +8471,18 @@ local tbl =
 							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 6,
+							gaugeValue = 50,
+							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
+							version = 3,
+						},
 					},
 					
 					{
@@ -6602,6 +8545,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 408.642,
 				name = "interven ST (15)",
@@ -6620,6 +8564,27 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "7e2d3891-7186-ef2d-75b9-9d47c10a8b21",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "161d3f03-749f-a7d4-8ea6-c89ac56adad8",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -6629,6 +8594,11 @@ local tbl =
 							actionID = 25746,
 							conditions = 
 							{
+								
+								{
+									"ce14ad96-1dec-091e-8d98-edd338e1909d",
+									true,
+								},
 								
 								{
 									"27f119dd-8f3f-4455-85de-1b1940cdad99",
@@ -6681,6 +8651,11 @@ local tbl =
 							{
 								
 								{
+									"ce14ad96-1dec-091e-8d98-edd338e1909d",
+									true,
+								},
+								
+								{
 									"27f119dd-8f3f-4455-85de-1b1940cdad99",
 									true,
 								},
@@ -6729,6 +8704,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "ce14ad96-1dec-091e-8d98-edd338e1909d",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -6736,7 +8724,7 @@ local tbl =
 							uuid = "27f119dd-8f3f-4455-85de-1b1940cdad99",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -6750,7 +8738,19 @@ local tbl =
 							uuid = "df6d1e7e-3ed5-049f-bda5-c98037d046ee",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "67d10d27-7cc7-3942-b06d-850f234ecaf7",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -6773,18 +8773,6 @@ local tbl =
 							uuid = "35a1b1f0-9bdc-3684-b272-3868034e0aae",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "67d10d27-7cc7-3942-b06d-850f234ecaf7",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -6832,6 +8820,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 415.438,
 				name = "sheltron (15)",
@@ -6856,6 +8845,11 @@ local tbl =
 							actionID = 7531,
 							conditions = 
 							{
+								
+								{
+									"21772c39-de87-fa92-bda5-2e2e39f48164",
+									true,
+								},
 								
 								{
 									"892a7fa8-df27-f751-aeb6-cd8968c61f57",
@@ -6908,6 +8902,11 @@ local tbl =
 							{
 								
 								{
+									"21772c39-de87-fa92-bda5-2e2e39f48164",
+									true,
+								},
+								
+								{
 									"892a7fa8-df27-f751-aeb6-cd8968c61f57",
 									true,
 								},
@@ -6956,6 +8955,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "21772c39-de87-fa92-bda5-2e2e39f48164",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -6963,7 +8975,7 @@ local tbl =
 							uuid = "892a7fa8-df27-f751-aeb6-cd8968c61f57",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -6977,7 +8989,19 @@ local tbl =
 							uuid = "a785eb4d-aaf7-a96b-9ffb-6a9ae0e1da3e",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "61a489a9-94cb-0c08-acd5-08b30eff4ec3",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -7001,18 +9025,6 @@ local tbl =
 							uuid = "86ff93c7-f1b2-8712-8979-c8eec98a0815",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "61a489a9-94cb-0c08-acd5-08b30eff4ec3",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -7060,6 +9072,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 415.438,
 				name = "Rampart (20)",
@@ -7087,6 +9100,11 @@ local tbl =
 							{
 								
 								{
+									"d9ac7155-a672-bd17-b062-2d90dba44f37",
+									true,
+								},
+								
+								{
 									"ea710ea3-65ac-9003-96c6-7f801da0e7d5",
 									true,
 								},
@@ -7137,6 +9155,11 @@ local tbl =
 							{
 								
 								{
+									"d9ac7155-a672-bd17-b062-2d90dba44f37",
+									true,
+								},
+								
+								{
 									"ea710ea3-65ac-9003-96c6-7f801da0e7d5",
 									true,
 								},
@@ -7185,6 +9208,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "d9ac7155-a672-bd17-b062-2d90dba44f37",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -7192,7 +9228,7 @@ local tbl =
 							uuid = "ea710ea3-65ac-9003-96c6-7f801da0e7d5",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -7206,7 +9242,19 @@ local tbl =
 							uuid = "61966f63-8d22-9d7c-8019-9653a67e4e35",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "c8f12501-d004-5bb7-b879-4e0e59e35764",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -7230,18 +9278,6 @@ local tbl =
 							uuid = "0e35af4d-6a68-c664-afc7-591fde06b2ea",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "c8f12501-d004-5bb7-b879-4e0e59e35764",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -7289,6 +9325,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				eventType = 3,
 				mechanicTime = 415.438,
@@ -7316,6 +9353,11 @@ local tbl =
 							{
 								
 								{
+									"75033def-1069-65c8-9124-c9e9dfe28b1b",
+									true,
+								},
+								
+								{
 									"e5fd6ea9-1258-ebcb-a0dc-ca2cfa0af501",
 									true,
 								},
@@ -7366,6 +9408,11 @@ local tbl =
 							{
 								
 								{
+									"75033def-1069-65c8-9124-c9e9dfe28b1b",
+									true,
+								},
+								
+								{
 									"e5fd6ea9-1258-ebcb-a0dc-ca2cfa0af501",
 									true,
 								},
@@ -7414,6 +9461,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "75033def-1069-65c8-9124-c9e9dfe28b1b",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -7421,7 +9481,7 @@ local tbl =
 							uuid = "e5fd6ea9-1258-ebcb-a0dc-ca2cfa0af501",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -7435,7 +9495,7 @@ local tbl =
 							uuid = "7d869205-a6c7-97c4-b50b-5e9056ac689f",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -7448,18 +9508,7 @@ local tbl =
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 							version = 3,
 						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "24e4607d-a91e-f83e-831d-e5c80069d985",
-							version = 3,
-						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -7471,7 +9520,18 @@ local tbl =
 							uuid = "762dc511-973c-ca3f-bb11-3a32885401b2",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "24e4607d-a91e-f83e-831d-e5c80069d985",
+							version = 3,
+						},
 					},
 					
 					{
@@ -7519,6 +9579,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 415.438,
 				name = "Bulwalk (Block)",
@@ -7541,6 +9602,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "PLD",
 				mechanicTime = 415.438,
 				name = "_________",
 				timelineIndex = 103,
@@ -7562,6 +9624,11 @@ local tbl =
 							actionID = 30,
 							conditions = 
 							{
+								
+								{
+									"50017f5e-7c01-3266-b853-a560ce50a171",
+									true,
+								},
 								
 								{
 									"f244302c-4bc2-5574-832a-33c135096340",
@@ -7612,6 +9679,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "50017f5e-7c01-3266-b853-a560ce50a171",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -7619,7 +9699,7 @@ local tbl =
 							uuid = "f244302c-4bc2-5574-832a-33c135096340",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -7633,7 +9713,19 @@ local tbl =
 							uuid = "6c7e1ccd-74dd-26b7-95e4-b3275efcf433",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "e6282624-eafb-8fcb-845f-c3dbf59459b6",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -7657,18 +9749,6 @@ local tbl =
 							uuid = "a49c012c-cf18-5f9c-918a-da6b407f8722",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "e6282624-eafb-8fcb-845f-c3dbf59459b6",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -7716,6 +9796,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				eventType = 3,
 				mechanicTime = 415.438,
@@ -7743,6 +9824,11 @@ local tbl =
 							{
 								
 								{
+									"8cf3fbc2-bbd6-df4a-b3be-27ff59db293c",
+									true,
+								},
+								
+								{
 									"c751f31a-9bef-b4fa-80db-8e7b66908cd0",
 									true,
 								},
@@ -7787,6 +9873,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "8cf3fbc2-bbd6-df4a-b3be-27ff59db293c",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -7794,7 +9893,7 @@ local tbl =
 							uuid = "c751f31a-9bef-b4fa-80db-8e7b66908cd0",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -7808,18 +9907,7 @@ local tbl =
 							uuid = "d5104633-b0e7-33a1-b86e-6d9654f4490b",
 							version = 3,
 						},
-						inheritedIndex = 2,
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 6,
-							gaugeValue = 50,
-							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 3,
-						},
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -7831,7 +9919,7 @@ local tbl =
 							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -7843,7 +9931,18 @@ local tbl =
 							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 6,
+							gaugeValue = 50,
+							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
+							version = 3,
+						},
 					},
 					
 					{
@@ -7906,6 +10005,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 415.438,
 				name = "interven ST (15)",
@@ -7924,6 +10024,27 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "1b7a5d01-2964-115d-e6db-20a3ca9aa8d1",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "1ef457b3-84e2-f3d3-b800-255b17bed278",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -7933,6 +10054,11 @@ local tbl =
 							actionID = 25746,
 							conditions = 
 							{
+								
+								{
+									"00b9e699-f2ad-05d8-9520-8cf5ef70edc5",
+									true,
+								},
 								
 								{
 									"27f119dd-8f3f-4455-85de-1b1940cdad99",
@@ -7985,6 +10111,11 @@ local tbl =
 							{
 								
 								{
+									"00b9e699-f2ad-05d8-9520-8cf5ef70edc5",
+									true,
+								},
+								
+								{
 									"27f119dd-8f3f-4455-85de-1b1940cdad99",
 									true,
 								},
@@ -8033,6 +10164,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "00b9e699-f2ad-05d8-9520-8cf5ef70edc5",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -8040,7 +10184,7 @@ local tbl =
 							uuid = "27f119dd-8f3f-4455-85de-1b1940cdad99",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -8054,7 +10198,19 @@ local tbl =
 							uuid = "df6d1e7e-3ed5-049f-bda5-c98037d046ee",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "67d10d27-7cc7-3942-b06d-850f234ecaf7",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -8077,18 +10233,6 @@ local tbl =
 							uuid = "35a1b1f0-9bdc-3684-b272-3868034e0aae",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "67d10d27-7cc7-3942-b06d-850f234ecaf7",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -8136,6 +10280,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 430.281,
 				name = "sheltron (15)",
@@ -8160,6 +10305,11 @@ local tbl =
 							actionID = 7531,
 							conditions = 
 							{
+								
+								{
+									"e0e91c35-7c76-672d-88d9-220a6b6c3c60",
+									true,
+								},
 								
 								{
 									"892a7fa8-df27-f751-aeb6-cd8968c61f57",
@@ -8212,6 +10362,11 @@ local tbl =
 							{
 								
 								{
+									"e0e91c35-7c76-672d-88d9-220a6b6c3c60",
+									true,
+								},
+								
+								{
 									"892a7fa8-df27-f751-aeb6-cd8968c61f57",
 									true,
 								},
@@ -8260,6 +10415,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "e0e91c35-7c76-672d-88d9-220a6b6c3c60",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -8267,7 +10435,7 @@ local tbl =
 							uuid = "892a7fa8-df27-f751-aeb6-cd8968c61f57",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -8281,7 +10449,19 @@ local tbl =
 							uuid = "a785eb4d-aaf7-a96b-9ffb-6a9ae0e1da3e",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "61a489a9-94cb-0c08-acd5-08b30eff4ec3",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -8305,18 +10485,6 @@ local tbl =
 							uuid = "86ff93c7-f1b2-8712-8979-c8eec98a0815",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "61a489a9-94cb-0c08-acd5-08b30eff4ec3",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -8364,6 +10532,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 430.281,
 				name = "Rampart (20)",
@@ -8391,6 +10560,11 @@ local tbl =
 							{
 								
 								{
+									"939f8496-9a0f-6ddb-b2dd-137ffc1765c3",
+									true,
+								},
+								
+								{
 									"ea710ea3-65ac-9003-96c6-7f801da0e7d5",
 									true,
 								},
@@ -8441,6 +10615,11 @@ local tbl =
 							{
 								
 								{
+									"939f8496-9a0f-6ddb-b2dd-137ffc1765c3",
+									true,
+								},
+								
+								{
 									"ea710ea3-65ac-9003-96c6-7f801da0e7d5",
 									true,
 								},
@@ -8489,6 +10668,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "939f8496-9a0f-6ddb-b2dd-137ffc1765c3",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -8496,7 +10688,7 @@ local tbl =
 							uuid = "ea710ea3-65ac-9003-96c6-7f801da0e7d5",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -8510,7 +10702,19 @@ local tbl =
 							uuid = "61966f63-8d22-9d7c-8019-9653a67e4e35",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "c8f12501-d004-5bb7-b879-4e0e59e35764",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -8534,18 +10738,6 @@ local tbl =
 							uuid = "0e35af4d-6a68-c664-afc7-591fde06b2ea",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "c8f12501-d004-5bb7-b879-4e0e59e35764",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -8593,6 +10785,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				eventType = 3,
 				mechanicTime = 430.281,
@@ -8618,6 +10811,11 @@ local tbl =
 							actionID = 22,
 							conditions = 
 							{
+								
+								{
+									"a1d7768b-77cb-8a41-9900-9cf0c754960f",
+									true,
+								},
 								
 								{
 									"e5fd6ea9-1258-ebcb-a0dc-ca2cfa0af501",
@@ -8670,6 +10868,11 @@ local tbl =
 							{
 								
 								{
+									"a1d7768b-77cb-8a41-9900-9cf0c754960f",
+									true,
+								},
+								
+								{
 									"e5fd6ea9-1258-ebcb-a0dc-ca2cfa0af501",
 									true,
 								},
@@ -8718,6 +10921,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "a1d7768b-77cb-8a41-9900-9cf0c754960f",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -8725,7 +10941,7 @@ local tbl =
 							uuid = "e5fd6ea9-1258-ebcb-a0dc-ca2cfa0af501",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -8739,7 +10955,7 @@ local tbl =
 							uuid = "7d869205-a6c7-97c4-b50b-5e9056ac689f",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -8752,18 +10968,7 @@ local tbl =
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 							version = 3,
 						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "24e4607d-a91e-f83e-831d-e5c80069d985",
-							version = 3,
-						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -8775,7 +10980,18 @@ local tbl =
 							uuid = "762dc511-973c-ca3f-bb11-3a32885401b2",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "24e4607d-a91e-f83e-831d-e5c80069d985",
+							version = 3,
+						},
 					},
 					
 					{
@@ -8823,6 +11039,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 430.281,
 				name = "Bulwalk (Block)",
@@ -8845,6 +11062,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "PLD",
 				mechanicTime = 430.281,
 				name = "_________",
 				timelineIndex = 110,
@@ -8866,6 +11084,11 @@ local tbl =
 							actionID = 30,
 							conditions = 
 							{
+								
+								{
+									"badaa988-20a3-6691-9863-65f1dd7454a2",
+									true,
+								},
 								
 								{
 									"f244302c-4bc2-5574-832a-33c135096340",
@@ -8916,6 +11139,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "badaa988-20a3-6691-9863-65f1dd7454a2",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -8923,7 +11159,7 @@ local tbl =
 							uuid = "f244302c-4bc2-5574-832a-33c135096340",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -8937,7 +11173,19 @@ local tbl =
 							uuid = "6c7e1ccd-74dd-26b7-95e4-b3275efcf433",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "e6282624-eafb-8fcb-845f-c3dbf59459b6",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -8961,18 +11209,6 @@ local tbl =
 							uuid = "a49c012c-cf18-5f9c-918a-da6b407f8722",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "e6282624-eafb-8fcb-845f-c3dbf59459b6",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -9020,6 +11256,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				eventType = 3,
 				mechanicTime = 430.281,
@@ -9045,6 +11282,11 @@ local tbl =
 							actionID = 7382,
 							conditions = 
 							{
+								
+								{
+									"a75716e9-12d7-f1e6-bd62-1170c8c2a561",
+									true,
+								},
 								
 								{
 									"c751f31a-9bef-b4fa-80db-8e7b66908cd0",
@@ -9091,6 +11333,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "a75716e9-12d7-f1e6-bd62-1170c8c2a561",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -9098,7 +11353,7 @@ local tbl =
 							uuid = "c751f31a-9bef-b4fa-80db-8e7b66908cd0",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -9112,18 +11367,7 @@ local tbl =
 							uuid = "d5104633-b0e7-33a1-b86e-6d9654f4490b",
 							version = 3,
 						},
-						inheritedIndex = 2,
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 6,
-							gaugeValue = 50,
-							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 3,
-						},
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -9135,7 +11379,7 @@ local tbl =
 							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -9147,7 +11391,18 @@ local tbl =
 							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 6,
+							gaugeValue = 50,
+							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
+							version = 3,
+						},
 					},
 					
 					{
@@ -9210,6 +11465,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 430.281,
 				name = "interven ST (15)",
@@ -9228,6 +11484,27 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "2c65d3b4-e599-2918-328a-c1e69ec613c4",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "c2cdb2fc-9754-5cb0-9722-a6b32cf61d1f",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -9237,6 +11514,11 @@ local tbl =
 							actionID = 25746,
 							conditions = 
 							{
+								
+								{
+									"0ce26bb1-8792-765e-aea5-3fc86ef41d0c",
+									true,
+								},
 								
 								{
 									"27f119dd-8f3f-4455-85de-1b1940cdad99",
@@ -9289,6 +11571,11 @@ local tbl =
 							{
 								
 								{
+									"0ce26bb1-8792-765e-aea5-3fc86ef41d0c",
+									true,
+								},
+								
+								{
 									"27f119dd-8f3f-4455-85de-1b1940cdad99",
 									true,
 								},
@@ -9337,6 +11624,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "0ce26bb1-8792-765e-aea5-3fc86ef41d0c",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -9344,7 +11644,7 @@ local tbl =
 							uuid = "27f119dd-8f3f-4455-85de-1b1940cdad99",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -9358,7 +11658,19 @@ local tbl =
 							uuid = "df6d1e7e-3ed5-049f-bda5-c98037d046ee",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "67d10d27-7cc7-3942-b06d-850f234ecaf7",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -9381,18 +11693,6 @@ local tbl =
 							uuid = "35a1b1f0-9bdc-3684-b272-3868034e0aae",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "67d10d27-7cc7-3942-b06d-850f234ecaf7",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -9440,6 +11740,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 437.078,
 				name = "sheltron (15)",
@@ -9464,6 +11765,11 @@ local tbl =
 							actionID = 7531,
 							conditions = 
 							{
+								
+								{
+									"722fefa0-f269-3231-87f2-4889af208040",
+									true,
+								},
 								
 								{
 									"892a7fa8-df27-f751-aeb6-cd8968c61f57",
@@ -9516,6 +11822,11 @@ local tbl =
 							{
 								
 								{
+									"722fefa0-f269-3231-87f2-4889af208040",
+									true,
+								},
+								
+								{
 									"892a7fa8-df27-f751-aeb6-cd8968c61f57",
 									true,
 								},
@@ -9564,6 +11875,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "722fefa0-f269-3231-87f2-4889af208040",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -9571,7 +11895,7 @@ local tbl =
 							uuid = "892a7fa8-df27-f751-aeb6-cd8968c61f57",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -9585,7 +11909,19 @@ local tbl =
 							uuid = "a785eb4d-aaf7-a96b-9ffb-6a9ae0e1da3e",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "61a489a9-94cb-0c08-acd5-08b30eff4ec3",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -9609,18 +11945,6 @@ local tbl =
 							uuid = "86ff93c7-f1b2-8712-8979-c8eec98a0815",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "61a489a9-94cb-0c08-acd5-08b30eff4ec3",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -9668,6 +11992,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 437.078,
 				name = "Rampart (20)",
@@ -9693,6 +12018,11 @@ local tbl =
 							actionID = 36920,
 							conditions = 
 							{
+								
+								{
+									"e76773f0-cde4-88d2-b4e6-f25575487d5e",
+									true,
+								},
 								
 								{
 									"ea710ea3-65ac-9003-96c6-7f801da0e7d5",
@@ -9745,6 +12075,11 @@ local tbl =
 							{
 								
 								{
+									"e76773f0-cde4-88d2-b4e6-f25575487d5e",
+									true,
+								},
+								
+								{
 									"ea710ea3-65ac-9003-96c6-7f801da0e7d5",
 									true,
 								},
@@ -9793,6 +12128,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "e76773f0-cde4-88d2-b4e6-f25575487d5e",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -9800,7 +12148,7 @@ local tbl =
 							uuid = "ea710ea3-65ac-9003-96c6-7f801da0e7d5",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -9814,7 +12162,19 @@ local tbl =
 							uuid = "61966f63-8d22-9d7c-8019-9653a67e4e35",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "c8f12501-d004-5bb7-b879-4e0e59e35764",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -9838,18 +12198,6 @@ local tbl =
 							uuid = "0e35af4d-6a68-c664-afc7-591fde06b2ea",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "c8f12501-d004-5bb7-b879-4e0e59e35764",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -9897,6 +12245,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				eventType = 3,
 				mechanicTime = 437.078,
@@ -9922,6 +12271,11 @@ local tbl =
 							actionID = 22,
 							conditions = 
 							{
+								
+								{
+									"d81d6385-6e7d-de54-a0fe-1fed69fb866d",
+									true,
+								},
 								
 								{
 									"e5fd6ea9-1258-ebcb-a0dc-ca2cfa0af501",
@@ -9974,6 +12328,11 @@ local tbl =
 							{
 								
 								{
+									"d81d6385-6e7d-de54-a0fe-1fed69fb866d",
+									true,
+								},
+								
+								{
 									"e5fd6ea9-1258-ebcb-a0dc-ca2cfa0af501",
 									true,
 								},
@@ -10022,6 +12381,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "d81d6385-6e7d-de54-a0fe-1fed69fb866d",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -10029,7 +12401,7 @@ local tbl =
 							uuid = "e5fd6ea9-1258-ebcb-a0dc-ca2cfa0af501",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -10043,7 +12415,7 @@ local tbl =
 							uuid = "7d869205-a6c7-97c4-b50b-5e9056ac689f",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -10056,18 +12428,7 @@ local tbl =
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 							version = 3,
 						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "24e4607d-a91e-f83e-831d-e5c80069d985",
-							version = 3,
-						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -10079,7 +12440,18 @@ local tbl =
 							uuid = "762dc511-973c-ca3f-bb11-3a32885401b2",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "24e4607d-a91e-f83e-831d-e5c80069d985",
+							version = 3,
+						},
 					},
 					
 					{
@@ -10127,6 +12499,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 437.078,
 				name = "Bulwalk (Block)",
@@ -10149,6 +12522,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "PLD",
 				mechanicTime = 437.078,
 				name = "_________",
 				timelineIndex = 115,
@@ -10170,6 +12544,11 @@ local tbl =
 							actionID = 30,
 							conditions = 
 							{
+								
+								{
+									"620e9c57-0628-2f0f-ad3f-60274c8d9e8d",
+									true,
+								},
 								
 								{
 									"f244302c-4bc2-5574-832a-33c135096340",
@@ -10220,6 +12599,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "620e9c57-0628-2f0f-ad3f-60274c8d9e8d",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -10227,7 +12619,7 @@ local tbl =
 							uuid = "f244302c-4bc2-5574-832a-33c135096340",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -10241,7 +12633,19 @@ local tbl =
 							uuid = "6c7e1ccd-74dd-26b7-95e4-b3275efcf433",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "e6282624-eafb-8fcb-845f-c3dbf59459b6",
+							version = 3,
+						},
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -10265,18 +12669,6 @@ local tbl =
 							uuid = "a49c012c-cf18-5f9c-918a-da6b407f8722",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "e6282624-eafb-8fcb-845f-c3dbf59459b6",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -10324,6 +12716,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				eventType = 3,
 				mechanicTime = 437.078,
@@ -10349,6 +12742,11 @@ local tbl =
 							actionID = 7382,
 							conditions = 
 							{
+								
+								{
+									"6d799e18-789b-acfd-b3fe-8f05ad7f51d7",
+									true,
+								},
 								
 								{
 									"c751f31a-9bef-b4fa-80db-8e7b66908cd0",
@@ -10395,6 +12793,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "6d799e18-789b-acfd-b3fe-8f05ad7f51d7",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Event",
 							eventArgType = 2,
 							eventSpellID = 45980,
@@ -10402,7 +12813,7 @@ local tbl =
 							uuid = "c751f31a-9bef-b4fa-80db-8e7b66908cd0",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -10416,18 +12827,7 @@ local tbl =
 							uuid = "d5104633-b0e7-33a1-b86e-6d9654f4490b",
 							version = 3,
 						},
-						inheritedIndex = 2,
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 6,
-							gaugeValue = 50,
-							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
-							version = 3,
-						},
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -10439,7 +12839,7 @@ local tbl =
 							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -10451,7 +12851,18 @@ local tbl =
 							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 6,
+							gaugeValue = 50,
+							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
+							version = 3,
+						},
 					},
 					
 					{
@@ -10514,6 +12925,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				eventType = 3,
 				mechanicTime = 437.078,
 				name = "interven ST (15)",
@@ -10526,8 +12938,96 @@ local tbl =
 			inheritedIndex = 7,
 		},
 	},
+	[118] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "03cf9dfd-2ee6-94b1-1f9a-c697aecd698d",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[119] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-Guide",
+				uuid = "1c10b6db-4e23-725f-1ea6-bb1500eb1f2b",
+			},
+			inheritanceRoot = "Tank\\M9S-Guide",
+			objectType = "folder",
+		},
+	},
+	[120] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "83c6c924-c44f-8d78-8c41-927251cf1bf4",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[142] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "6b36d9fc-abbf-04d0-22df-62baf63c9d0c",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\core",
+				uuid = "91f32766-93be-652a-6995-d2a060ccae96",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "38a43688-7956-a644-6598-d0fedf598f58",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[143] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "bfb58187-1784-922e-a483-5b4d833a2a76",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -10538,36 +13038,15 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 25746,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"a0c32fff-2645-ca70-a05a-0325df47bc64",
-									true,
-								},
-								
-								{
-									"d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
-							ignoreWeaveRules = true,
-							uuid = "ca8e3c49-672f-7f30-b556-8666222d88cf",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
 							actionID = 7382,
 							atomicPriority = true,
 							conditions = 
 							{
+								
+								{
+									"05f85b9d-b325-2369-9f00-22b211159091",
+									true,
+								},
 								
 								{
 									"a0c32fff-2645-ca70-a05a-0325df47bc64",
@@ -10588,9 +13067,53 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
+					
+					{
+						data = 
+						{
+							actionID = 25746,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"05f85b9d-b325-2369-9f00-22b211159091",
+									true,
+								},
+								
+								{
+									"a0c32fff-2645-ca70-a05a-0325df47bc64",
+									true,
+								},
+								
+								{
+									"d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_CD",
+							ignoreWeaveRules = true,
+							uuid = "ca8e3c49-672f-7f30-b556-8666222d88cf",
+							version = 2.1,
+						},
+					},
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "05f85b9d-b325-2369-9f00-22b211159091",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -10612,7 +13135,7 @@ local tbl =
 							uuid = "d6b34358-010d-4fbd-a8fe-a4b4840e2b03",
 							version = 3,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -10624,9 +13147,10 @@ local tbl =
 							uuid = "c6af8a32-e26e-40fa-8bc1-49438507827f",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 497.062,
 				name = "Sheltron/Interven",
 				timeRange = true,
@@ -10638,8 +13162,82 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[144] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "5300c336-ce9e-deaa-7b25-b61058fe42c6",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[149] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\core",
+				uuid = "6f8f035f-1da4-a793-ce6c-1f65e0d692cf",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "b2cc02f3-c87d-732f-5f84-7abd9a785043",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[150] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "17387c95-3c25-cde9-fe30-cd1fde13e2e5",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+	},
 	[155] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "11ab4970-9cb1-947c-e067-ffeaebf3bcc0",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "PLD",
+				uuid = "57d2938d-4d5f-45fd-a050-d2294b2f0d7c",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -10653,6 +13251,11 @@ local tbl =
 							actionID = 25746,
 							conditions = 
 							{
+								
+								{
+									"ab1b4e69-f5b1-7830-ba6c-b63f51d58815",
+									true,
+								},
 								
 								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
@@ -10685,6 +13288,11 @@ local tbl =
 							{
 								
 								{
+									"ab1b4e69-f5b1-7830-ba6c-b63f51d58815",
+									true,
+								},
+								
+								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
 									true,
 								},
@@ -10709,6 +13317,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "ab1b4e69-f5b1-7830-ba6c-b63f51d58815",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -10741,7 +13362,7 @@ local tbl =
 							uuid = "67d10d27-7cc7-3942-b06d-850f234ecaf7",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -10755,6 +13376,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 536.578,
 				name = "sheltron (15)",
 				timeRange = true,
@@ -10778,6 +13400,11 @@ local tbl =
 							actionID = 7531,
 							conditions = 
 							{
+								
+								{
+									"e89c2d31-e829-1ec2-baed-c1c96c37e474",
+									true,
+								},
 								
 								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
@@ -10810,6 +13437,11 @@ local tbl =
 							{
 								
 								{
+									"e89c2d31-e829-1ec2-baed-c1c96c37e474",
+									true,
+								},
+								
+								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
 									true,
 								},
@@ -10834,6 +13466,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "e89c2d31-e829-1ec2-baed-c1c96c37e474",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -10867,7 +13512,7 @@ local tbl =
 							uuid = "61a489a9-94cb-0c08-acd5-08b30eff4ec3",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -10881,6 +13526,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 536.578,
 				name = "Rampart (20)",
@@ -10906,6 +13552,11 @@ local tbl =
 							actionID = 36920,
 							conditions = 
 							{
+								
+								{
+									"37c2369d-2a53-759b-8e07-2015d566f3c4",
+									true,
+								},
 								
 								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
@@ -10938,6 +13589,11 @@ local tbl =
 							{
 								
 								{
+									"37c2369d-2a53-759b-8e07-2015d566f3c4",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -10962,6 +13618,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "37c2369d-2a53-759b-8e07-2015d566f3c4",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -10995,7 +13664,7 @@ local tbl =
 							uuid = "c8f12501-d004-5bb7-b879-4e0e59e35764",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -11009,6 +13678,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 536.578,
 				name = "Guardian (40)",
 				timeRange = true,
@@ -11032,6 +13702,11 @@ local tbl =
 							actionID = 22,
 							conditions = 
 							{
+								
+								{
+									"cebd82d0-7e68-245e-ac24-d5ff8ad95d2f",
+									true,
+								},
 								
 								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
@@ -11064,6 +13739,11 @@ local tbl =
 							{
 								
 								{
+									"cebd82d0-7e68-245e-ac24-d5ff8ad95d2f",
+									true,
+								},
+								
+								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 									true,
 								},
@@ -11092,6 +13772,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "cebd82d0-7e68-245e-ac24-d5ff8ad95d2f",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							actionID = 22,
 							category = "Self",
 							comparator = 2,
@@ -11099,7 +13792,7 @@ local tbl =
 							uuid = "dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 					
 					{
@@ -11122,7 +13815,7 @@ local tbl =
 							uuid = "762dc511-973c-ca3f-bb11-3a32885401b2",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -11136,6 +13829,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 536.578,
 				name = "Bulwalk (Block)",
@@ -11158,6 +13852,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "PLD",
 				mechanicTime = 536.578,
 				name = "_________",
 				timelineIndex = 155,
@@ -11179,6 +13874,11 @@ local tbl =
 							actionID = 30,
 							conditions = 
 							{
+								
+								{
+									"1f8cd803-6a79-a633-875d-7a6963f90e6e",
+									true,
+								},
 								
 								{
 									"e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
@@ -11205,6 +13905,19 @@ local tbl =
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "1f8cd803-6a79-a633-875d-7a6963f90e6e",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
 					
 					{
 						data = 
@@ -11238,7 +13951,7 @@ local tbl =
 							uuid = "e6282624-eafb-8fcb-845f-c3dbf59459b6",
 							version = 3,
 						},
-						inheritedIndex = 3,
+						inheritedIndex = 4,
 					},
 					
 					{
@@ -11252,6 +13965,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 536.578,
 				name = "Hollowed Ground (Invinsible)",
@@ -11276,6 +13990,11 @@ local tbl =
 							actionID = 7382,
 							conditions = 
 							{
+								
+								{
+									"549bf2ef-b2b9-8431-8501-d0a367f119dc",
+									true,
+								},
 								
 								{
 									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
@@ -11313,35 +14032,24 @@ local tbl =
 						data = 
 						{
 							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "549bf2ef-b2b9-8431-8501-d0a367f119dc",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
 							conditionType = 6,
 							gaugeValue = 50,
 							uuid = "d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
-							version = 3,
-						},
-						inheritedIndex = 3,
 					},
 					
 					{
@@ -11363,6 +14071,30 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "952bfc34-0459-d2e8-aeae-5dac2b7c313b",
+							version = 3,
+						},
+						inheritedIndex = 4,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "9d917f8c-8e76-6886-97b9-2daf19cfa24d",
+							version = 3,
+						},
+						inheritedIndex = 5,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "dc3d9b5f-7540-1b40-8101-38c42576be99",
@@ -11370,6 +14102,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				mechanicTime = 536.578,
 				name = "interven ST (15)",
 				timeRange = true,
@@ -11396,6 +14129,11 @@ local tbl =
 							{
 								
 								{
+									"d6e36c7f-435d-2dc7-ba36-442dd790a788",
+									true,
+								},
+								
+								{
 									"9e5bce63-d85f-2627-845c-28f5adab22b4",
 									true,
 								},
@@ -11412,6 +14150,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "d6e36c7f-435d-2dc7-ba36-442dd790a788",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
@@ -11420,6 +14171,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 536.578,
 				name = "Gauge ON",
@@ -11447,6 +14199,11 @@ local tbl =
 							{
 								
 								{
+									"347581a1-256c-5e71-8457-7cb6789dcc4b",
+									true,
+								},
+								
+								{
 									"d6a01341-179d-42ed-a194-d4a0a62dd445",
 									true,
 								},
@@ -11464,6 +14221,19 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "347581a1-256c-5e71-8457-7cb6789dcc4b",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
 							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
@@ -11472,6 +14242,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "PLD",
 				enabled = false,
 				mechanicTime = 536.578,
 				name = "Gauge OFF",
@@ -11484,12 +14255,80 @@ local tbl =
 			},
 		},
 	},
+	[156] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "ed29e91b-873e-7a17-0a20-68f1a35f5ceb",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+	},
+	[157] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
+				uuid = "f91769e6-9c79-b71a-b7e4-7a8c088323f6",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[169] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "04f9f5d5-561e-0929-abd3-04d379735125",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+	},
+	[170] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "1779d1fb-ca88-8f5f-71d2-2fa946d6c4cb",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+				uuid = "4f0dd529-0bf7-691d-f64b-326f091252b9",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
 	inheritedProfiles = 
 	{
 		"Tank\\M9S-TANKGENERAL-New",
 		"store\\anyone\\savage6\\m9s\\modules\\core",
 		"store\\anyone\\savage6\\m9s\\modules\\draws",
 		"store\\anyone\\savage6\\m9s\\modules\\optimization",
+		"Tank\\M9S-Guide",
 	},
 	timelineName = "r9s",
 	version = "1.5.0",
