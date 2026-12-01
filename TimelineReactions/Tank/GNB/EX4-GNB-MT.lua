@@ -6,6 +6,27 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "89fed174-0dc0-eb50-0087-da4ac49a8a64",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "5ea2cf78-df14-8e62-ba37-ba27de605199",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -41,10 +62,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 11.4,
 				name = "HoC (15)",
 				timeRange = true,
@@ -56,9 +78,41 @@ local tbl =
 			},
 			inheritedIndex = 2,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\core",
+				uuid = "80afd97e-b04a-63ba-9c59-335c2e71006e",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "cd932e20-e639-a7f4-8b2e-fb82492caef0",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
 	}, 
 	[6] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "c01ed740-0a71-fa5f-99f2-be77b5d600ec",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -97,10 +151,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "b0a6c0ff-c966-c1fe-bedc-2d9d7afd0ff6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 44.7,
 				name = "Camou (10)",
 				timeRange = true,
@@ -151,10 +206,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 44.7,
 				name = "HoC (15)",
 				timeRange = true,
@@ -204,10 +260,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 44.7,
 				name = "Rampart (20)",
@@ -219,57 +276,6 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 3,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 36935,
-							conditions = 
-							{
-								
-								{
-									"30f02147-8e47-399f-99c5-279582aa248d",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuGNB3_CD",
-							ignoreWeaveRules = true,
-							uuid = "d00db0ec-8fe2-c41e-8ee5-1c53101aa3bb",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 36935,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 44.7,
-				name = "Great Nebula (40)",
-				timeRange = true,
-				timelineIndex = 6,
-				timerStartOffset = -5,
-				uuid = "74b35467-8bdd-bd7a-bcd5-958b07770906",
-				version = 2,
-			},
 		},
 		
 		{
@@ -295,6 +301,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 44.7,
 				name = "Aurora (regen) self",
 				timeRange = true,
@@ -347,10 +354,11 @@ local tbl =
 							hpValue = 95,
 							partyTargetType = "Main Tank",
 							uuid = "7ea95bcb-8a32-aac2-883a-7834a0254830",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 44.7,
 				name = "Aurora (regen) ST",
 				timeRange = true,
@@ -372,6 +380,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 44.7,
 				name = "_________________",
 				timelineIndex = 6,
@@ -423,7 +432,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -435,10 +444,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 10,
 							uuid = "a355fbe3-5bc8-8bc6-8d1f-ff28c8315d52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 44.7,
 				name = "Superbolide (Invinsible)",
 				timeRange = true,
@@ -495,7 +505,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -512,10 +522,11 @@ local tbl =
 							},
 							partyTargetType = "Other Tank",
 							uuid = "3be97c22-de98-4c67-9910-2772098e56eb",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 44.7,
 				name = "HoC (15) ST",
@@ -526,11 +537,109 @@ local tbl =
 				uuid = "e8fb6002-b9d9-a50f-97f9-544e5d38495e",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 9,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 36935,
+							conditions = 
+							{
+								
+								{
+									"30f02147-8e47-399f-99c5-279582aa248d",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_CD",
+							ignoreWeaveRules = true,
+							uuid = "d00db0ec-8fe2-c41e-8ee5-1c53101aa3bb",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 36935,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "GNB",
+				mechanicTime = 44.7,
+				name = "Great Nebula (40)",
+				timeRange = true,
+				timelineIndex = 6,
+				timerStartOffset = -5,
+				uuid = "74b35467-8bdd-bd7a-bcd5-958b07770906",
+				version = 2,
+			},
+		},
+	},
+	[8] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "ce44f583-e546-fc47-8538-b905dd43c153",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
 		},
 	},
 	[13] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "67ec83bd-2e2b-6981-991e-4d4b9242b42d",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "63481715-89d8-8841-fa62-612f72418d65",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "0281a799-9a88-05a3-8ddb-237328b33f73",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -602,7 +711,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -616,7 +725,7 @@ local tbl =
 							name = "SELF HP < 98",
 							partyTargetType = "Other Tank",
 							uuid = "cf0b1d58-4318-8a5e-b5d9-400c18a30ae5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -629,10 +738,11 @@ local tbl =
 							name = "SELF HP > 98",
 							partyTargetType = "Other Tank",
 							uuid = "cc8fe0d2-b154-77ec-88d8-5cca880267f1",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 83.4,
 				name = "HoC (15) SELForLowestHP",
 				timeRange = true,
@@ -642,11 +752,60 @@ local tbl =
 				uuid = "72527abf-ef15-f5fe-84a6-237dcdb3b20e",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 9,
+		},
+	},
+	[16] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "0b4109ee-076d-f3d2-742c-2d8832bfe73e",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[23] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "d5075c46-b27a-d26a-82e5-57e8d5175136",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
 		},
 	},
 	[30] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "55e5b776-f0cb-971a-0fbe-11cc288f5ae6",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "69abb45c-c8ef-1194-976d-483397131ac9",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -718,7 +877,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -732,7 +891,7 @@ local tbl =
 							name = "Other Tank HP < 98",
 							partyTargetType = "Other Tank",
 							uuid = "cf0b1d58-4318-8a5e-b5d9-400c18a30ae5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -746,10 +905,11 @@ local tbl =
 							name = "Other Tank HP > 98",
 							partyTargetType = "Other Tank",
 							uuid = "cc8fe0d2-b154-77ec-88d8-5cca880267f1",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 207,
 				name = "HoC (15) SELForLowestHP",
 				timeRange = true,
@@ -759,11 +919,49 @@ local tbl =
 				uuid = "49b362ae-5b36-79d4-a34b-7a9d59d73913",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 7,
+		},
+	},
+	[34] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "424685b2-a803-dd46-6da4-7b44ea9589c2",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[35] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "904d048d-aacc-2ea1-8bbd-5acfaeae3e9d",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
 		},
 	},
 	[42] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "49f17cc4-e6f3-ce63-bfce-aa188f6f354b",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -802,10 +1000,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "b0a6c0ff-c966-c1fe-bedc-2d9d7afd0ff6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 242.3,
 				name = "Camou (10)",
 				timeRange = true,
@@ -856,10 +1055,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 242.3,
 				name = "HoC (15)",
 				timeRange = true,
@@ -909,10 +1109,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 242.3,
 				name = "Rampart (20)",
@@ -924,57 +1125,6 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 3,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 36935,
-							conditions = 
-							{
-								
-								{
-									"30f02147-8e47-399f-99c5-279582aa248d",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuGNB3_CD",
-							ignoreWeaveRules = true,
-							uuid = "d00db0ec-8fe2-c41e-8ee5-1c53101aa3bb",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 36935,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 242.3,
-				name = "Great Nebula (40)",
-				timeRange = true,
-				timelineIndex = 42,
-				timerStartOffset = -5,
-				uuid = "35649ea1-3ab8-48ef-883d-2e762fa00cdf",
-				version = 2,
-			},
 		},
 		
 		{
@@ -1000,6 +1150,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 242.3,
 				name = "Aurora (regen) self",
 				timeRange = true,
@@ -1052,10 +1203,11 @@ local tbl =
 							hpValue = 95,
 							partyTargetType = "Main Tank",
 							uuid = "7ea95bcb-8a32-aac2-883a-7834a0254830",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 242.3,
 				name = "Aurora (regen) ST",
 				timeRange = true,
@@ -1077,6 +1229,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 242.3,
 				name = "_________________",
 				timelineIndex = 42,
@@ -1128,7 +1281,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1140,10 +1293,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 10,
 							uuid = "a355fbe3-5bc8-8bc6-8d1f-ff28c8315d52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 242.3,
 				name = "Superbolide (Invinsible)",
 				timeRange = true,
@@ -1200,7 +1354,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1217,10 +1371,11 @@ local tbl =
 							},
 							partyTargetType = "Other Tank",
 							uuid = "3be97c22-de98-4c67-9910-2772098e56eb",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 242.3,
 				name = "HoC (15) ST",
@@ -1231,11 +1386,98 @@ local tbl =
 				uuid = "5a443304-ac67-95cc-a6f0-78e69bcb6073",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 9,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 36935,
+							conditions = 
+							{
+								
+								{
+									"30f02147-8e47-399f-99c5-279582aa248d",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_CD",
+							ignoreWeaveRules = true,
+							uuid = "d00db0ec-8fe2-c41e-8ee5-1c53101aa3bb",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 36935,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "GNB",
+				mechanicTime = 242.3,
+				name = "Great Nebula (40)",
+				timeRange = true,
+				timelineIndex = 42,
+				timerStartOffset = -5,
+				uuid = "35649ea1-3ab8-48ef-883d-2e762fa00cdf",
+				version = 2,
+			},
+		},
+	},
+	[48] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "9900c205-431d-aa69-1513-e243703f3215",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
 		},
 	},
 	[51] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "618b12af-3ee3-debb-5d96-8e596d37addf",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "f02a1228-bccd-7a82-b59e-a8010147a2e8",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1307,7 +1549,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1321,7 +1563,7 @@ local tbl =
 							name = "Other Tank HP < 98",
 							partyTargetType = "Other Tank",
 							uuid = "cf0b1d58-4318-8a5e-b5d9-400c18a30ae5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1335,10 +1577,11 @@ local tbl =
 							name = "Other Tank HP > 98",
 							partyTargetType = "Other Tank",
 							uuid = "cc8fe0d2-b154-77ec-88d8-5cca880267f1",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 286.2,
 				name = "HoC (15) SELForLowestHP",
 				timeRange = true,
@@ -1348,11 +1591,71 @@ local tbl =
 				uuid = "d9b3e088-6917-58e1-b403-5e6382641cb8",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 7,
+		},
+	},
+	[55] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "8769b133-3df7-6317-2ab8-401d19e714a3",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
+	[57] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "27357165-7447-6471-e86b-e177f59dbe75",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
 		},
 	},
 	[62] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "e0ddaddd-f3f8-7429-f45f-1727f7aec44d",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "5cc8ad35-aad8-d159-3cf9-6ad335d7d185",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "7b2c8b80-087b-b0dd-8146-be8d81defec7",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1424,7 +1727,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1438,7 +1741,7 @@ local tbl =
 							name = "SELF HP < 98",
 							partyTargetType = "Other Tank",
 							uuid = "cf0b1d58-4318-8a5e-b5d9-400c18a30ae5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1451,10 +1754,11 @@ local tbl =
 							name = "SELF HP > 98",
 							partyTargetType = "Other Tank",
 							uuid = "cc8fe0d2-b154-77ec-88d8-5cca880267f1",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 339,
 				name = "HoC (15) SELForLowestHP",
 				timeRange = true,
@@ -1464,11 +1768,60 @@ local tbl =
 				uuid = "7f08ceae-d37f-9b5c-a0cf-a3d6062da978",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 9,
+		},
+	},
+	[66] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "a71936a9-0f67-2b65-3877-622f0ce657f9",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[70] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "4e8165ca-e70e-3a8e-114c-4df43feba59a",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
 		},
 	},
 	[72] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "2e8017a8-da41-3464-cf29-fc8a3f9b5b18",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "990463cd-d51b-ef07-b87a-825f6944ba9f",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1540,7 +1893,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1554,7 +1907,7 @@ local tbl =
 							name = "Other Tank HP < 98",
 							partyTargetType = "Other Tank",
 							uuid = "cf0b1d58-4318-8a5e-b5d9-400c18a30ae5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1568,10 +1921,11 @@ local tbl =
 							name = "Other Tank HP > 98",
 							partyTargetType = "Other Tank",
 							uuid = "cc8fe0d2-b154-77ec-88d8-5cca880267f1",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 390.1,
 				name = "HoC (15) SELForLowestHP",
 				timeRange = true,
@@ -1581,11 +1935,57 @@ local tbl =
 				uuid = "01bf4a17-6b8e-4afb-9378-9bcb06ebcea1",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 7,
+		},
+	},
+	[76] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "1c504280-7356-f20c-d10f-929617e77410",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
 		},
 	},
 	[82] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "9c4b7387-aef2-ac1b-b482-a5fd565ed277",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "7b7c0033-a695-839f-cffd-1ed58ceca183",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "5db2f6e5-9b76-5499-b59d-005376a4ec17",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1657,7 +2057,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1671,7 +2071,7 @@ local tbl =
 							name = "SELF HP < 98",
 							partyTargetType = "Other Tank",
 							uuid = "cf0b1d58-4318-8a5e-b5d9-400c18a30ae5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1684,10 +2084,11 @@ local tbl =
 							name = "SELF HP > 98",
 							partyTargetType = "Other Tank",
 							uuid = "cc8fe0d2-b154-77ec-88d8-5cca880267f1",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 436.9,
 				name = "HoC (15) SELForLowestHP",
 				timeRange = true,
@@ -1697,11 +2098,63 @@ local tbl =
 				uuid = "0420ef0f-6347-bf68-aaa8-9314340f61d5",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 9,
+		},
+	},
+	[86] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "2b4ffdab-4e84-9df7-ee33-01b9b6cce09b",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+	},
+	[88] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "bc7e5389-bd9c-37e5-c9d2-5bcfcf9e3259",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[89] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "cd2c08ee-46c6-e96a-abb9-7c44f4aae63e",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
 		},
 	},
 	[97] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "6c98212f-f43e-9c36-a9fc-0800fa1d49e3",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1740,10 +2193,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "b0a6c0ff-c966-c1fe-bedc-2d9d7afd0ff6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 484.4,
 				name = "Camou (10)",
 				timeRange = true,
@@ -1794,10 +2248,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 484.4,
 				name = "HoC (15)",
 				timeRange = true,
@@ -1847,10 +2302,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 484.4,
 				name = "Rampart (20)",
@@ -1862,57 +2318,6 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 3,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 36935,
-							conditions = 
-							{
-								
-								{
-									"30f02147-8e47-399f-99c5-279582aa248d",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuGNB3_CD",
-							ignoreWeaveRules = true,
-							uuid = "d00db0ec-8fe2-c41e-8ee5-1c53101aa3bb",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 36935,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 484.4,
-				name = "Great Nebula (40)",
-				timeRange = true,
-				timelineIndex = 97,
-				timerStartOffset = -5,
-				uuid = "17b40830-fd04-23bc-bfb1-8b55b95d7869",
-				version = 2,
-			},
 		},
 		
 		{
@@ -1938,6 +2343,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 484.4,
 				name = "Aurora (regen) self",
 				timeRange = true,
@@ -1990,10 +2396,11 @@ local tbl =
 							hpValue = 95,
 							partyTargetType = "Main Tank",
 							uuid = "7ea95bcb-8a32-aac2-883a-7834a0254830",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 484.4,
 				name = "Aurora (regen) ST",
 				timeRange = true,
@@ -2015,6 +2422,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 484.4,
 				name = "_________________",
 				timelineIndex = 97,
@@ -2066,7 +2474,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2078,10 +2486,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 10,
 							uuid = "a355fbe3-5bc8-8bc6-8d1f-ff28c8315d52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 484.4,
 				name = "Superbolide (Invinsible)",
 				timeRange = true,
@@ -2138,7 +2547,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2155,10 +2564,11 @@ local tbl =
 							},
 							partyTargetType = "Other Tank",
 							uuid = "3be97c22-de98-4c67-9910-2772098e56eb",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 484.4,
 				name = "HoC (15) ST",
@@ -2169,11 +2579,115 @@ local tbl =
 				uuid = "3effd376-81c3-97b7-bb16-30686a6eb3dc",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 9,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 36935,
+							conditions = 
+							{
+								
+								{
+									"30f02147-8e47-399f-99c5-279582aa248d",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_CD",
+							ignoreWeaveRules = true,
+							uuid = "d00db0ec-8fe2-c41e-8ee5-1c53101aa3bb",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 36935,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "GNB",
+				mechanicTime = 484.4,
+				name = "Great Nebula (40)",
+				timeRange = true,
+				timelineIndex = 97,
+				timerStartOffset = -5,
+				uuid = "17b40830-fd04-23bc-bfb1-8b55b95d7869",
+				version = 2,
+			},
+		},
+	},
+	[103] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "7947a149-6fc2-e22d-4efa-189f9fab6e59",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[105] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+				uuid = "3a0d79d7-54e1-7eb3-16a9-875160dc2a67",
+			},
+			inheritanceRoot = "store\\anyone\\extremes\\zelenia\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[115] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "53741af6-90c2-018a-133d-74cc23aa2726",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
 		},
 	},
 	[116] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "590cbb9d-a9ce-0b91-98d8-3d9ddc159556",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2212,10 +2726,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "b0a6c0ff-c966-c1fe-bedc-2d9d7afd0ff6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 580.8,
 				name = "Camou (10)",
 				timeRange = true,
@@ -2266,10 +2781,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 580.8,
 				name = "HoC (15)",
 				timeRange = true,
@@ -2319,10 +2835,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 580.8,
 				name = "Rampart (20)",
@@ -2334,57 +2851,6 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 3,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 36935,
-							conditions = 
-							{
-								
-								{
-									"30f02147-8e47-399f-99c5-279582aa248d",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuGNB3_CD",
-							ignoreWeaveRules = true,
-							uuid = "d00db0ec-8fe2-c41e-8ee5-1c53101aa3bb",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 36935,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 580.8,
-				name = "Great Nebula (40)",
-				timeRange = true,
-				timelineIndex = 116,
-				timerStartOffset = -5,
-				uuid = "c9023bd1-66e1-9a12-be47-eb03fd3492bb",
-				version = 2,
-			},
 		},
 		
 		{
@@ -2410,6 +2876,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 580.8,
 				name = "Aurora (regen) self",
 				timeRange = true,
@@ -2462,10 +2929,11 @@ local tbl =
 							hpValue = 95,
 							partyTargetType = "Main Tank",
 							uuid = "7ea95bcb-8a32-aac2-883a-7834a0254830",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 580.8,
 				name = "Aurora (regen) ST",
 				timeRange = true,
@@ -2487,6 +2955,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 580.8,
 				name = "_________________",
 				timelineIndex = 116,
@@ -2538,7 +3007,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2550,10 +3019,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 10,
 							uuid = "a355fbe3-5bc8-8bc6-8d1f-ff28c8315d52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 580.8,
 				name = "Superbolide (Invinsible)",
 				timeRange = true,
@@ -2610,7 +3080,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2627,10 +3097,11 @@ local tbl =
 							},
 							partyTargetType = "Other Tank",
 							uuid = "3be97c22-de98-4c67-9910-2772098e56eb",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 580.8,
 				name = "HoC (15) ST",
@@ -2641,11 +3112,98 @@ local tbl =
 				uuid = "f630bb92-c9d6-2277-968f-915cd2045ee1",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 9,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 36935,
+							conditions = 
+							{
+								
+								{
+									"30f02147-8e47-399f-99c5-279582aa248d",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_CD",
+							ignoreWeaveRules = true,
+							uuid = "d00db0ec-8fe2-c41e-8ee5-1c53101aa3bb",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 36935,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "GNB",
+				mechanicTime = 580.8,
+				name = "Great Nebula (40)",
+				timeRange = true,
+				timelineIndex = 116,
+				timerStartOffset = -5,
+				uuid = "c9023bd1-66e1-9a12-be47-eb03fd3492bb",
+				version = 2,
+			},
+		},
+	},
+	[118] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "718eb69d-5510-4e09-827a-c4032fb32bcd",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
 		},
 	},
 	[119] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "c5bc3612-45d4-05fe-7aa6-7b98f28c1742",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "ecec19d0-5265-8132-85b6-ef98af295c16",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2717,7 +3275,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2731,7 +3289,7 @@ local tbl =
 							name = "SELF HP < 98",
 							partyTargetType = "Other Tank",
 							uuid = "cf0b1d58-4318-8a5e-b5d9-400c18a30ae5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2744,10 +3302,11 @@ local tbl =
 							name = "SELF HP > 98",
 							partyTargetType = "Other Tank",
 							uuid = "cc8fe0d2-b154-77ec-88d8-5cca880267f1",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 607.4,
 				name = "HoC (15) SELForLowestHP",
 				timeRange = true,
@@ -2757,11 +3316,32 @@ local tbl =
 				uuid = "b9d8fc68-dffa-1e93-9766-16bd97053371",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 7,
 		},
 	},
 	[120] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX4-TANKGENERAL-MTorST",
+				uuid = "193fd1d2-1929-e1be-6496-7e9c197d5b02",
+			},
+			inheritanceRoot = "Tank\\EX4-TANKGENERAL-MTorST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "c65d6c93-4e02-de57-87c0-76a0d27eca4c",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2833,7 +3413,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2847,7 +3427,7 @@ local tbl =
 							name = "SELF HP < 98",
 							partyTargetType = "Other Tank",
 							uuid = "cf0b1d58-4318-8a5e-b5d9-400c18a30ae5",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2860,10 +3440,11 @@ local tbl =
 							name = "SELF HP > 98",
 							partyTargetType = "Other Tank",
 							uuid = "cc8fe0d2-b154-77ec-88d8-5cca880267f1",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 620.5,
 				name = "HoC (15) SELForLowestHP",
 				timeRange = true,
@@ -2873,7 +3454,7 @@ local tbl =
 				uuid = "ae709747-7351-cdd8-8a2b-0bba9ddd72f9",
 				version = 2,
 			},
-			inheritedIndex = 10,
+			inheritedIndex = 7,
 		},
 	},
 	inheritedProfiles = 
@@ -2882,8 +3463,8 @@ local tbl =
 		"store\\anyone\\extremes\\zelenia\\modules\\core",
 		"store\\anyone\\extremes\\zelenia\\modules\\draws",
 	},
-	mapID = 1271,
-	version = 1,
+	timelineName = "zelenia-ex",
+	version = "1.0.1",
 }
 
 

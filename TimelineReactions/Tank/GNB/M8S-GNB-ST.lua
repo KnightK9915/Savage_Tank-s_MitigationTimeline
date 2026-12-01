@@ -6,6 +6,16 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "58095a01-a9bb-0217-ad45-147d29ca63c2",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -42,10 +52,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 11.2,
 				name = "HoC (15)",
 				timeRange = true,
@@ -57,9 +68,135 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "8b91d136-0b20-5422-e347-46d8e3828d46",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "ed8f4d95-ea30-5d21-f093-2d6b1b0dfe65",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "2940ba0d-d0aa-6da1-f82b-dcc7025687bd",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+				uuid = "687624bf-329e-4f4b-ab13-622989d35d2f",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+			objectType = "folder",
+		},
 	}, 
+	[3] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "ee2c6810-32f5-f5ac-5acf-d63e42ee4a20",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "f17d9b23-4b64-7b2f-333f-559dddef91f3",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "b532fc5f-112a-3923-2fb1-b17537b7ef0f",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[4] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "696da0b9-8e1c-a75d-07ea-f583f3e58fc9",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "0022539e-9732-bf12-88bc-bd74992263ae",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "7d8283c0-7976-9a8c-8e13-df5afe6b2330",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[8] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "7fc786be-7ac0-a378-91c9-1ed23386feca",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -98,10 +235,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "b0a6c0ff-c966-c1fe-bedc-2d9d7afd0ff6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 43.3,
 				name = "Camou (10)",
 				timeRange = true,
@@ -152,10 +290,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 43.3,
 				name = "HoC (15)",
 				timeRange = true,
@@ -205,10 +344,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 43.3,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -258,10 +398,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 43.3,
 				name = "Great Nebula (40)",
@@ -319,7 +460,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 90,
 							uuid = "306b76dc-ee6e-e3dc-a1e0-8c60894dc919",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -330,10 +471,11 @@ local tbl =
 							buffID = 1835,
 							category = "Self",
 							uuid = "20ee6c50-934e-7100-920d-3ed7873ff42b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 43.3,
 				name = "Aurora (regen) self",
@@ -392,7 +534,7 @@ local tbl =
 							hpValue = 70,
 							partyTargetType = "Main Tank",
 							uuid = "7ea95bcb-8a32-aac2-883a-7834a0254830",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -404,10 +546,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "b445afdb-5c04-2e5e-9c9f-ab41daded937",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 43.3,
 				name = "Aurora (regen) ST",
 				timeRange = true,
@@ -428,6 +571,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 43.3,
 				name = "_________________",
 				timelineIndex = 8,
@@ -474,29 +618,30 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 16152,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
 							channelCheckTimeRemain = 5,
 							channelCheckType = 3,
 							comparator = 2,
 							conditionType = 7,
 							eventArgType = 2,
 							uuid = "4dc99f81-838e-252a-a65f-43f58ae4695f",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
-					
-					{
-						data = 
-						{
-							actionID = 16152,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
-							version = 2,
-						},
-					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 43.3,
 				name = "Superbolide (Invinsible)",
@@ -550,10 +695,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 43.3,
 				name = "HoC (15) ST",
@@ -566,9 +712,113 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "459a3c25-aed1-a6e1-5902-b1ffba00c9b5",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "2c975b3a-7dee-c206-9125-4fe087d4bd0a",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+	},
+	[9] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "c58d4dbe-ea6d-e2ea-836e-f09001d920ce",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[12] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "4c8dec16-7a06-340a-f40c-023057f5f0e6",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "cd5daaf5-3e95-e2a9-b707-d9c373f88305",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "eedf0bed-6137-2769-f488-0b7f87c3fbdd",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+				uuid = "a205421f-1a1a-2ca3-9c1a-685192bc05cf",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+			objectType = "folder",
+		},
 	},
 	[13] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "b57a020c-2c26-d648-0b4f-d3de02fab73c",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "bb5c3c47-4ae4-3bc3-891d-637a0599a746",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -616,7 +866,7 @@ local tbl =
 							hpValue = 70,
 							partyTargetType = "Main Tank",
 							uuid = "7ea95bcb-8a32-aac2-883a-7834a0254830",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -628,10 +878,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "b445afdb-5c04-2e5e-9c9f-ab41daded937",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 75.2,
 				name = "Aurora (regen) ST",
 				timeRange = true,
@@ -640,7 +891,7 @@ local tbl =
 				uuid = "7e70a45f-ec2d-0f42-8237-6fef2f7d65ef",
 				version = 2,
 			},
-			inheritedIndex = 6,
+			inheritedIndex = 3,
 		},
 	},
 	[14] = 
@@ -690,7 +941,7 @@ local tbl =
 							eventMarkerID = 376,
 							name = "Gust Marker",
 							uuid = "195c3228-4c6e-eb63-875a-e07bfe5ecae4",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -705,7 +956,7 @@ local tbl =
 							name = "Has Gust Marker",
 							partyTargetType = "Event Entity",
 							uuid = "3f7ab2b5-2abf-8740-b2f7-62ed352a7013",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -719,6 +970,16 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "b9d873d2-eee7-08ed-b9ac-4f362902f8aa",
+			},
+			objectType = "folder",
 		},
 		
 		{
@@ -765,7 +1026,7 @@ local tbl =
 							dequeueIfLuaFalse = true,
 							name = "Check Gust Marker",
 							uuid = "b377ef99-b1b8-8a40-9ae8-dc3b6cf2a58d",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -779,10 +1040,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 75.6,
 				name = "HoC (15)",
 				timeRange = true,
@@ -792,7 +1054,7 @@ local tbl =
 				uuid = "b50087e5-3de5-33bf-a3e5-aa884bbb12a0",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 2,
 		},
 	},
 	[17] = 
@@ -842,7 +1104,7 @@ local tbl =
 							eventMarkerID = 376,
 							name = "Gust Marker",
 							uuid = "195c3228-4c6e-eb63-875a-e07bfe5ecae4",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -857,7 +1119,7 @@ local tbl =
 							name = "Has Gust Marker",
 							partyTargetType = "Event Entity",
 							uuid = "3f7ab2b5-2abf-8740-b2f7-62ed352a7013",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -871,6 +1133,16 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "40dcf797-b135-dee7-a25c-d675497d5c8c",
+			},
+			objectType = "folder",
 		},
 		
 		{
@@ -917,7 +1189,7 @@ local tbl =
 							dequeueIfLuaFalse = true,
 							name = "Check Gust Marker",
 							uuid = "b377ef99-b1b8-8a40-9ae8-dc3b6cf2a58d",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 1,
 					},
@@ -931,10 +1203,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 80.6,
 				name = "HoC (15)",
 				timeRange = true,
@@ -944,11 +1217,93 @@ local tbl =
 				uuid = "8da813d2-1b7c-44f8-87c1-d26bc27cfc1c",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 2,
+		},
+	},
+	[19] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "5965f0c8-3612-8c8c-b6b7-75dadacd2918",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "e37dff86-3cfd-f392-f464-be942e7d3b36",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[20] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "8ce0a5bc-32d7-8780-fe24-1d1aa48e914c",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "a4295c62-5a83-5b5e-faac-29d46cb30d52",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
 		},
 	},
 	[23] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "3f2acef2-0c81-5156-1eba-a938232a6f02",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "86e8a591-4678-fdad-74cd-ed2763423601",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "eeeac470-a806-9215-ac8c-5b3050e1d30a",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -995,7 +1350,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1012,10 +1367,11 @@ local tbl =
 							name = "Other Tank is PLD/GNB",
 							partyTargetType = "Main Tank",
 							uuid = "084faeb3-bd1b-754e-aab2-a4d0a52ed969",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 97.3,
 				name = "HoC (15) ST",
 				timeRange = true,
@@ -1025,11 +1381,35 @@ local tbl =
 				uuid = "59b9cf8f-463a-146f-8b71-b429b57a6fba",
 				version = 2,
 			},
-			inheritedIndex = 9,
+			inheritedIndex = 5,
+		},
+	},
+	[24] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "425cd3af-5010-2b7b-0002-87e1fe8f393f",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
 		},
 	},
 	[25] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "03c41d00-16df-227a-9ca4-b4c841bf5a6f",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1073,7 +1453,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "b0a6c0ff-c966-c1fe-bedc-2d9d7afd0ff6",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1084,10 +1464,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "a2404e54-e7b2-25ef-a153-2ee99d5f259e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 119.9,
 				name = "Camou (10)",
@@ -1144,7 +1525,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1155,10 +1536,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "6087396c-c70f-deca-8349-665c8437cc87",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 119.9,
 				name = "HoC (15)",
 				timeRange = true,
@@ -1213,7 +1595,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1224,10 +1606,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "b74a8bd6-38c6-e265-8409-6089b2c801e8",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 119.9,
 				name = "Rampart (20)",
@@ -1283,7 +1666,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1294,10 +1677,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "4b79966a-02d3-d01d-a532-d292491b880b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 119.9,
 				name = "Great Nebula (40)",
 				timeRange = true,
@@ -1354,7 +1738,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 90,
 							uuid = "306b76dc-ee6e-e3dc-a1e0-8c60894dc919",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1365,10 +1749,11 @@ local tbl =
 							buffID = 1835,
 							category = "Self",
 							uuid = "20ee6c50-934e-7100-920d-3ed7873ff42b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 119.9,
 				name = "Aurora (regen) self",
 				timeRange = true,
@@ -1426,7 +1811,7 @@ local tbl =
 							hpValue = 70,
 							partyTargetType = "Main Tank",
 							uuid = "7ea95bcb-8a32-aac2-883a-7834a0254830",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1438,10 +1823,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "b445afdb-5c04-2e5e-9c9f-ab41daded937",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 119.9,
 				name = "Aurora (regen) ST",
 				timeRange = true,
@@ -1462,6 +1848,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 119.9,
 				name = "_________________",
 				timelineIndex = 25,
@@ -1513,7 +1900,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1524,10 +1911,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "22b921c9-064e-ef40-8a0d-8133bd378eae",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 119.9,
 				name = "Superbolide (Invinsible)",
 				timeRange = true,
@@ -1590,7 +1978,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1601,7 +1989,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "c09de54f-9f93-97eb-80f7-bfd0110a8ebc",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
@@ -1609,7 +1997,7 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								82,
@@ -1618,10 +2006,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "64f824b6-ef30-56dc-ab6f-4e707c076937",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 119.9,
 				name = "HoC (15) ST",
 				timeRange = true,
@@ -1633,9 +2022,66 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "8b714880-7ddd-4e6c-3b9e-c3eab70addd0",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[33] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "9d86b487-cf9c-7f4b-a37d-0015c818f717",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "604e9ae8-12a5-1e7c-8bce-186ae8fd6db8",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "8a74b626-a4b1-ba22-9049-f584e1fe7556",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[37] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "73371cfd-6108-609b-a51e-181f46d3f62a",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1674,10 +2120,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "b0a6c0ff-c966-c1fe-bedc-2d9d7afd0ff6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 162.4,
 				name = "Camou (10)",
 				timeRange = true,
@@ -1728,10 +2175,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 162.4,
 				name = "HoC (15)",
 				timeRange = true,
@@ -1781,10 +2229,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 162.4,
 				name = "Rampart (20)",
@@ -1835,10 +2284,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 162.4,
 				name = "Great Nebula (40)",
@@ -1896,7 +2346,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 90,
 							uuid = "306b76dc-ee6e-e3dc-a1e0-8c60894dc919",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1907,10 +2357,11 @@ local tbl =
 							buffID = 1835,
 							category = "Self",
 							uuid = "20ee6c50-934e-7100-920d-3ed7873ff42b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 162.4,
 				name = "Aurora (regen) self",
@@ -1969,7 +2420,7 @@ local tbl =
 							hpValue = 70,
 							partyTargetType = "Main Tank",
 							uuid = "7ea95bcb-8a32-aac2-883a-7834a0254830",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1981,10 +2432,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "b445afdb-5c04-2e5e-9c9f-ab41daded937",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 162.4,
 				name = "Aurora (regen) ST",
@@ -2006,6 +2458,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 162.4,
 				name = "_________________",
 				timelineIndex = 37,
@@ -2052,29 +2505,30 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 16152,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
 							channelCheckTimeRemain = 5,
 							channelCheckType = 3,
 							comparator = 2,
 							conditionType = 7,
 							eventArgType = 2,
 							uuid = "4dc99f81-838e-252a-a65f-43f58ae4695f",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
-					
-					{
-						data = 
-						{
-							actionID = 16152,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
-							version = 2,
-						},
-					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 162.4,
 				name = "Superbolide (Invinsible)",
@@ -2128,10 +2582,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 162.4,
 				name = "HoC (15) ST",
@@ -2144,9 +2599,113 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "482f4383-20a5-92ef-00e6-4231926b0e13",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "ee0c5b74-0a7a-47d0-0cac-4d1691142ec4",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+	},
+	[40] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "6f18fa51-802e-122d-9ab0-c1973db36e61",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+				uuid = "b5a09fac-6cb2-d2a8-dd6e-bc520e7fb05c",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[42] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "25c99f4a-ac1f-5f0e-1911-bd64149cc23a",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[43] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "5291d084-5b4b-56c0-af1d-030e0cf84fd4",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "16ef4947-81a6-b813-4612-42adaf646317",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+				uuid = "f87c6a25-a2f4-3201-bc8a-ff479224e055",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "15b61c9f-9a48-986c-be78-9a355c1545a1",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2193,7 +2752,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 90,
 							uuid = "306b76dc-ee6e-e3dc-a1e0-8c60894dc919",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2204,10 +2763,11 @@ local tbl =
 							buffID = 1835,
 							category = "Self",
 							uuid = "20ee6c50-934e-7100-920d-3ed7873ff42b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				loop = true,
 				mechanicTime = 185.7,
 				name = "Aurora (regen) self",
@@ -2222,6 +2782,27 @@ local tbl =
 	},
 	[44] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "8e1b5024-12c4-7550-c703-a08a12c49954",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "1e961ec0-4923-7ed7-a812-d9bf94cd35ef",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2261,10 +2842,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 193.8,
 				name = "HoC (15)",
 				timeRange = true,
@@ -2283,6 +2865,17 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "d825fc4e-be13-8432-fe3a-c244613e5b9e",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				name = "Reprisal",
 				uuid = "d87a4ead-d179-8f02-8faa-f284d0d9319d",
 				version = 2,
@@ -2292,6 +2885,16 @@ local tbl =
 			{
 				enabled = false,
 			},
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "02f1e77e-ea16-2a0a-aa36-a80b6b5881ae",
+			},
+			objectType = "folder",
 		},
 		
 		{
@@ -2331,10 +2934,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 207.8,
 				name = "Great Nebula (40)",
 				timeRange = true,
@@ -2348,6 +2952,27 @@ local tbl =
 	},
 	[46] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "f4163bd7-bf53-ce4b-cdd8-13111dc7ede7",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "9f680509-fbdb-400f-8bb1-3bebbd06ab53",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2387,10 +3012,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 221.8,
 				name = "HoC (15)",
 				timeRange = true,
@@ -2440,10 +3066,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 221.8,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -2456,8 +3083,210 @@ local tbl =
 			inheritedIndex = 3,
 		},
 	},
+	[47] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "1a02d73b-a0bf-5dbf-a4d8-63b9d3f7adcb",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+				uuid = "e054c959-1f6e-f34d-2c0f-b153689ae589",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[49] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+				uuid = "d139ee9b-3ecd-cda7-4fc2-c2a1726fbacb",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[50] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "cd7dda94-f7ef-a5d0-4be7-74ea05c83564",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[53] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "408080c6-d977-3272-2348-44549315cf96",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "a1284d68-4173-f76c-b22c-3dba08788258",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[54] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "b384e40b-5086-778f-353b-8b7d9629b09b",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "3aadf5e7-f1e9-fa03-6fba-e5d56f7718d7",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[55] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "ad9948c6-a3ce-2552-b054-14d49f791c76",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[56] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "8969303d-2a10-8e01-18a5-744bafdf274d",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "311a0d95-9a5d-4e01-2a75-d8279156cc05",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[57] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+				uuid = "3719c2f0-7f18-dac4-3a60-59c249d74e60",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[58] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "ea5799ec-0685-2818-6c99-e622311272bc",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "1de195ef-61a2-a12b-a8ab-9f212c77baff",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "ac1c1ee3-4cca-ff87-acb3-53a1595d9113",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[62] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "4f76196b-ae29-e45c-b46e-f7d138ddd73c",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2496,10 +3325,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "b0a6c0ff-c966-c1fe-bedc-2d9d7afd0ff6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 365.9,
 				name = "Camou (10)",
 				timeRange = true,
@@ -2550,10 +3380,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 365.9,
 				name = "HoC (15)",
 				timeRange = true,
@@ -2603,10 +3434,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 365.9,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -2656,10 +3488,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 365.9,
 				name = "Great Nebula (40)",
@@ -2717,7 +3550,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 90,
 							uuid = "306b76dc-ee6e-e3dc-a1e0-8c60894dc919",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2728,10 +3561,11 @@ local tbl =
 							buffID = 1835,
 							category = "Self",
 							uuid = "20ee6c50-934e-7100-920d-3ed7873ff42b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 365.9,
 				name = "Aurora (regen) self",
 				timeRange = true,
@@ -2789,7 +3623,7 @@ local tbl =
 							hpValue = 70,
 							partyTargetType = "Main Tank",
 							uuid = "7ea95bcb-8a32-aac2-883a-7834a0254830",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -2801,10 +3635,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "b445afdb-5c04-2e5e-9c9f-ab41daded937",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 365.9,
 				name = "Aurora (regen) ST",
 				timeRange = true,
@@ -2825,6 +3660,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 365.9,
 				name = "_________________",
 				timelineIndex = 62,
@@ -2871,29 +3707,30 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 16152,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
 							channelCheckTimeRemain = 5,
 							channelCheckType = 3,
 							comparator = 2,
 							conditionType = 7,
 							eventArgType = 2,
 							uuid = "4dc99f81-838e-252a-a65f-43f58ae4695f",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
-					
-					{
-						data = 
-						{
-							actionID = 16152,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
-							version = 2,
-						},
-					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 365.9,
 				name = "Superbolide (Invinsible)",
@@ -2947,10 +3784,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 365.9,
 				name = "HoC (15) ST",
@@ -2963,9 +3801,41 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "7a0da53d-0bfb-c189-5106-d0cb9a0ff40d",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "ca872272-370d-0eee-5c74-13fc45cf00c2",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
 	},
 	[65] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "88fa1ee8-44b1-dc1d-b297-10951177d7e6",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3009,7 +3879,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "b0a6c0ff-c966-c1fe-bedc-2d9d7afd0ff6",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3020,10 +3890,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "fa27561a-a903-b4bc-a54d-069446662ea5",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 379.4,
 				name = "Camou (10)",
@@ -3080,7 +3951,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3091,10 +3962,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "0bb40d0a-09a1-b13c-bea5-46cee57f3cc1",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 379.4,
 				name = "HoC (15)",
 				timeRange = true,
@@ -3149,7 +4021,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3160,10 +4032,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "7ad5d395-3938-c8b0-a91f-e58f1ad7ea47",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 379.4,
 				name = "Rampart (20)",
@@ -3219,7 +4092,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3230,10 +4103,11 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"Manual\")) or false\n",
 							name = "RoleMit Manual",
 							uuid = "f1067f76-e937-c6b7-b2bc-253ab1aab04d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 379.4,
 				name = "Great Nebula (40)",
 				timeRange = true,
@@ -3290,7 +4164,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 90,
 							uuid = "306b76dc-ee6e-e3dc-a1e0-8c60894dc919",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3301,10 +4175,11 @@ local tbl =
 							buffID = 1835,
 							category = "Self",
 							uuid = "20ee6c50-934e-7100-920d-3ed7873ff42b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 379.4,
 				name = "Aurora (regen) self",
 				timeRange = true,
@@ -3362,7 +4237,7 @@ local tbl =
 							hpValue = 70,
 							partyTargetType = "Main Tank",
 							uuid = "7ea95bcb-8a32-aac2-883a-7834a0254830",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3374,10 +4249,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "b445afdb-5c04-2e5e-9c9f-ab41daded937",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 379.4,
 				name = "Aurora (regen) ST",
 				timeRange = true,
@@ -3398,6 +4274,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 379.4,
 				name = "_________________",
 				timelineIndex = 65,
@@ -3449,7 +4326,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3460,11 +4337,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e677c42e-37c8-afd5-af7c-d0adffa6bdcc",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 379.4,
 				name = "Superbolide (Invinsible)",
 				timeRange = true,
@@ -3527,7 +4405,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3538,7 +4416,7 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "7cf17fd6-e1d8-5d05-a0d1-40e3660aa26d",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
@@ -3546,7 +4424,7 @@ local tbl =
 					{
 						data = 
 						{
-							buffCheckType = 5,
+							buffCheckType = 6,
 							buffIDList = 
 							{
 								82,
@@ -3555,10 +4433,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "869c8613-ba69-92de-b29b-8f94c382279f",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 379.4,
 				name = "HoC (15) ST",
 				timeRange = true,
@@ -3570,9 +4449,230 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "b10c608c-5395-41e0-2a8d-bb66952a34dc",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[67] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "1b207e01-2ad2-e2a5-968c-f693d8cd43d1",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "16741e01-bf0d-b6fd-1e31-d02fa729fc31",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[68] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "342fb8a8-c0db-b6c4-847e-56d6b2239178",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+	},
+	[69] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "52b2912b-d0d2-6307-659f-eb198010efbb",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "c8e1cf87-7c6e-079b-b033-19796d325e77",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[70] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "a3612652-a223-239e-3911-f30cb10bafe2",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "1b3ab411-2055-4cfd-656c-b60f720b0c61",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "23372271-0946-8255-585e-5d83b3774be1",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[73] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "945e18c2-1d0f-1a86-62d3-a480fe356cb2",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[74] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "e7d14c06-ba34-726a-89a2-a850cb9c8956",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "3b2486fd-4340-9cc9-fac0-591f0f5de5ad",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[75] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "ee3799cd-7e98-3661-d127-03bff7532e1d",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[79] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "45d28091-5de3-36dd-ede1-48433aa0eba1",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "f94d09f6-40c7-c292-2587-87b4a68e9946",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "9169cc38-ef0b-1d0c-0588-5a9ac958dee8",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+				uuid = "4de6ac6c-7f4d-b1b8-2e57-1f5ef942b21c",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\optimization",
+			objectType = "folder",
+		},
 	},
 	[80] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "4a0ad2e2-486f-5ccd-81c1-6f81ba2d412d",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3612,10 +4712,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 530,
 				name = "HoC (15)",
 				timeRange = true,
@@ -3627,9 +4728,66 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "57f99a05-6e00-d0c9-23f4-ba8bdc65e1d5",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "c5f68154-c67c-3e30-d8df-04e296b24ac4",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[81] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "11653cfd-d3ac-14d1-daf6-ef7fa7f4070d",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "855d5255-93ec-ff31-8b9d-36932df4bfc5",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[82] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "e31f17a4-c538-01ef-9ffc-711225da48af",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3668,10 +4826,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "b0a6c0ff-c966-c1fe-bedc-2d9d7afd0ff6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 553,
 				name = "Camou (10)",
@@ -3723,10 +4882,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 553,
 				name = "HoC (15)",
 				timeRange = true,
@@ -3776,10 +4936,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 553,
 				name = "Rampart (20)",
@@ -3830,10 +4991,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 553,
 				name = "Great Nebula (40)",
 				timeRange = true,
@@ -3890,7 +5052,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 90,
 							uuid = "306b76dc-ee6e-e3dc-a1e0-8c60894dc919",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3901,10 +5063,11 @@ local tbl =
 							buffID = 1835,
 							category = "Self",
 							uuid = "20ee6c50-934e-7100-920d-3ed7873ff42b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 553,
 				name = "Aurora (regen) self",
 				timeRange = true,
@@ -3962,7 +5125,7 @@ local tbl =
 							hpValue = 70,
 							partyTargetType = "Main Tank",
 							uuid = "7ea95bcb-8a32-aac2-883a-7834a0254830",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -3974,10 +5137,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "b445afdb-5c04-2e5e-9c9f-ab41daded937",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 553,
 				name = "Aurora (regen) ST",
 				timeRange = true,
@@ -3998,6 +5162,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 553,
 				name = "_________________",
 				timelineIndex = 82,
@@ -4044,10 +5209,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 553,
 				name = "Superbolide (Invinsible)",
@@ -4101,10 +5267,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 553,
 				name = "HoC (15) ST",
@@ -4118,8 +5285,68 @@ local tbl =
 			inheritedIndex = 9,
 		},
 	},
+	[83] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "401844a7-e8db-1b33-bb9e-4e11479c9697",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[84] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "1893b586-40ad-d1c2-fef9-87900ae7d956",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "4f69bd28-5ef7-e61c-9f64-90ced14ac618",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[85] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "c3e1e26a-5d9d-ce46-032e-2a0029f98efa",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "a097eb4b-6847-70b0-a273-b9bc6ac5c568",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4159,10 +5386,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 586.2,
 				name = "HoC (15)",
 				timeRange = true,
@@ -4174,9 +5402,56 @@ local tbl =
 			},
 			inheritedIndex = 2,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "bf576cc9-ca67-a2bd-c7e2-6a6fc84b88f9",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[86] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "c7ceaa3a-f994-a0ee-d902-e2fc79c373ea",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[87] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "578a87d4-bd09-8b20-f0c1-a526513bc8a4",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "6e53978b-ffc9-0a0f-7098-4f9d736b977b",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4212,7 +5487,7 @@ local tbl =
 							uuid = "08223bfd-5bf6-6938-8c37-b67cddd359ec",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 					
 					{
@@ -4257,7 +5532,7 @@ local tbl =
 							eventArgType = 2,
 							eventMarkerID = 23,
 							uuid = "bf2d5893-2b7c-47a3-ad8b-cd55378c3028",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4270,7 +5545,7 @@ local tbl =
 							name = "marker on ST",
 							partyTargetType = "Event Entity",
 							uuid = "c2cb9d3b-196d-fc9d-b9a5-682ed76f4bf6",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
@@ -4280,11 +5555,10 @@ local tbl =
 						{
 							category = "Party",
 							conditionType = 10,
-							inGroupTargetType = "Self",
 							name = "marker on Self",
 							partyTargetType = "Event Entity",
 							uuid = "d73a437b-daee-5b25-9e29-bfcac45843c2",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 3,
 					},
@@ -4303,6 +5577,16 @@ local tbl =
 	},
 	[88] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "5887cb0d-26ca-09e7-b7c7-69c3d1f106e5",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4347,7 +5631,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4358,10 +5642,11 @@ local tbl =
 							conditionLua = "return data.otherMarked",
 							name = "if other marked",
 							uuid = "adaa26d2-4c78-87fb-927f-1c83190e20e6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 610.5,
 				name = "HoC (15)",
 				timeRange = true,
@@ -4371,7 +5656,7 @@ local tbl =
 				uuid = "c2c23158-e22a-2538-ac31-1bcd4ab073b5",
 				version = 2,
 			},
-			inheritedIndex = 6,
+			inheritedIndex = 1,
 		},
 		
 		{
@@ -4411,10 +5696,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 610.5,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -4424,11 +5710,21 @@ local tbl =
 				uuid = "f732f875-b60c-578f-8cc1-56037efc2bd8",
 				version = 2,
 			},
-			inheritedIndex = 7,
+			inheritedIndex = 2,
 		},
 	},
 	[89] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "385c0679-9f1e-9776-a6ef-9416c682ea98",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4473,7 +5769,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4484,10 +5780,11 @@ local tbl =
 							conditionLua = "return data.selfMarked",
 							name = "if self marked",
 							uuid = "219dd81c-d27f-2f6e-94f3-d116d0e31343",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 611.5,
 				name = "HoC (15)",
 				timeRange = true,
@@ -4497,11 +5794,160 @@ local tbl =
 				uuid = "c302bbbb-6852-cb6c-9cfa-813329293c0d",
 				version = 2,
 			},
-			inheritedIndex = 6,
+			inheritedIndex = 1,
+		},
+	},
+	[92] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "d0b69f4d-6ce9-dd61-aea1-d0ebaeb5225d",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "4488b405-a03a-4ee1-a937-3f479b68c035",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[93] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "5b944d04-8f20-ba60-bf2a-5ea6477637b4",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[94] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "505a6d64-82ea-61b0-eb27-d48ab50cdc34",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "9d373cbb-f963-7dff-5c5b-b4e97707f16b",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[95] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "3ac2e32a-102b-465e-274b-63c81da0ca1a",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[96] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "acdfcdba-1cca-0256-4d60-477444ba2c4a",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "1ae21439-fc20-e8ad-6e87-fd2bb8eda029",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[98] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "f1460853-af71-70d7-febc-459563a86f63",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "48d4acef-0faf-1e4b-330b-220d12d8c89f",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
 		},
 	},
 	[103] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "8dd94967-ffa3-37e3-6ce1-bdfde03a5a37",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "b32ab2e7-147d-2018-b7ec-6245ce13e404",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4541,10 +5987,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 708.9,
 				name = "HoC (15)",
 				timeRange = true,
@@ -4556,9 +6003,55 @@ local tbl =
 			},
 			inheritedIndex = 2,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "166b0906-0c8d-8cba-d44e-c7aca0ce6076",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[104] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "4000db09-eb22-607d-9a7a-84cfafb8bcd9",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "3c9c8b49-ca1c-34d5-d78e-464369057039",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[105] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "77e98bf4-a2d5-939a-974f-21876e64863f",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4597,10 +6090,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "b0a6c0ff-c966-c1fe-bedc-2d9d7afd0ff6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 733.9,
 				name = "Camou (10)",
@@ -4652,10 +6146,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 733.9,
 				name = "HoC (15)",
 				timeRange = true,
@@ -4705,10 +6200,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 733.9,
 				name = "Rampart (20)",
@@ -4759,10 +6255,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 733.9,
 				name = "Great Nebula (40)",
 				timeRange = true,
@@ -4819,7 +6316,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 90,
 							uuid = "306b76dc-ee6e-e3dc-a1e0-8c60894dc919",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4830,10 +6327,11 @@ local tbl =
 							buffID = 1835,
 							category = "Self",
 							uuid = "20ee6c50-934e-7100-920d-3ed7873ff42b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 733.9,
 				name = "Aurora (regen) self",
 				timeRange = true,
@@ -4891,7 +6389,7 @@ local tbl =
 							hpValue = 70,
 							partyTargetType = "Main Tank",
 							uuid = "7ea95bcb-8a32-aac2-883a-7834a0254830",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -4903,10 +6401,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "b445afdb-5c04-2e5e-9c9f-ab41daded937",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 733.9,
 				name = "Aurora (regen) ST",
 				timeRange = true,
@@ -4927,6 +6426,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 733.9,
 				name = "_________________",
 				timelineIndex = 105,
@@ -4973,10 +6473,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 733.9,
 				name = "Superbolide (Invinsible)",
@@ -5030,10 +6531,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 733.9,
 				name = "HoC (15) ST",
@@ -5047,8 +6549,54 @@ local tbl =
 			inheritedIndex = 9,
 		},
 	},
+	[107] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "4a656d54-fe3a-5d48-9f05-561e359a7f64",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "4513c8ba-dde4-cd06-1cdf-734088e63f2a",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[108] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\core",
+				uuid = "e3686b75-5e92-7421-3c57-db6bcf7e5a45",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "6257394a-3ffe-428c-9c0e-b4cb20635bd0",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -5093,7 +6641,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5105,10 +6653,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 70,
 							uuid = "b3e7e566-84f7-b0f4-9afd-f528fa8d790d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 764.2,
 				name = "HoC (15)",
 				timeRange = true,
@@ -5166,7 +6715,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 60,
 							uuid = "306b76dc-ee6e-e3dc-a1e0-8c60894dc919",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5177,10 +6726,11 @@ local tbl =
 							buffID = 1835,
 							category = "Self",
 							uuid = "20ee6c50-934e-7100-920d-3ed7873ff42b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 764.2,
 				name = "Aurora (regen) self",
 				timeRange = true,
@@ -5192,9 +6742,58 @@ local tbl =
 			},
 			inheritedIndex = 5,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "21cc156d-0714-a2a1-3ec9-c6c73fadee1d",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[109] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "8d0fca5d-3882-b419-ae26-44876731caed",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
+		},
+	},
+	[110] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r8s\\modules\\draws",
+				uuid = "11a33742-d9ef-3fd6-6e95-6a7cd36404f2",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r8s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[111] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "cdd1b456-1e38-ffa0-8cd0-e505b79ce6f3",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -5239,7 +6838,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5251,10 +6850,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 70,
 							uuid = "b3e7e566-84f7-b0f4-9afd-f528fa8d790d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 794.5,
 				name = "HoC (15)",
 				timeRange = true,
@@ -5264,11 +6864,35 @@ local tbl =
 				uuid = "74050fa9-75db-c854-b2ce-08d3dc95bd11",
 				version = 2,
 			},
-			inheritedIndex = 2,
+			inheritedIndex = 1,
+		},
+	},
+	[112] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "3b285509-b0d3-1ef5-52fc-63af0d5bd899",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
 		},
 	},
 	[114] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "980aba4c-de7d-9558-b93a-c4c2160e2b04",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -5312,7 +6936,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5323,11 +6947,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "0be1dd03-46bc-c3bd-97e6-953becfd8559",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 829.2,
 				name = "Superbolide (Invinsible)",
 				timeRange = true,
@@ -5337,7 +6962,7 @@ local tbl =
 				uuid = "f294fcf9-ff7c-59ef-8c76-b533e55d7c35",
 				version = 2,
 			},
-			inheritedIndex = 8,
+			inheritedIndex = 1,
 		},
 		
 		{
@@ -5385,7 +7010,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5396,11 +7021,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "c84dfe6e-0b7d-8dd5-a9a2-5d0caccbdc05",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 829.2,
 				name = "HoC (15) ST",
 				timeRange = true,
@@ -5410,7 +7036,7 @@ local tbl =
 				uuid = "25df224f-8f53-5932-97cf-570ccef070a6",
 				version = 2,
 			},
-			inheritedIndex = 7,
+			inheritedIndex = 2,
 		},
 		
 		{
@@ -5463,18 +7089,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 90,
 							uuid = "306b76dc-ee6e-e3dc-a1e0-8c60894dc919",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 2,
-							buffID = 1835,
-							category = "Self",
-							uuid = "20ee6c50-934e-7100-920d-3ed7873ff42b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5485,11 +7100,23 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "f60e6d3e-c744-d2ab-aca9-72ed1432a0ff",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 2,
+							buffID = 1835,
+							category = "Self",
+							uuid = "20ee6c50-934e-7100-920d-3ed7873ff42b",
+							version = 3,
+						},
+					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 829.2,
 				name = "Aurora (regen) self",
 				timeRange = true,
@@ -5498,11 +7125,21 @@ local tbl =
 				uuid = "f36acf6b-33c2-9c02-83d8-e3093974eaf7",
 				version = 2,
 			},
-			inheritedIndex = 5,
+			inheritedIndex = 3,
 		},
 	},
 	[116] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "658204ca-7820-6059-8da3-09777f958111",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -5546,7 +7183,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "7e0d26db-790b-1b75-bfca-ad4daf3ae049",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5557,11 +7194,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "e9c605fd-a7b8-8ea0-907d-04c6d055041f",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 848.7,
 				name = "Superbolide (Invinsible)",
 				timeRange = true,
@@ -5571,7 +7209,7 @@ local tbl =
 				uuid = "b09f0c95-db9e-ed30-94cb-bcb7462c3846",
 				version = 2,
 			},
-			inheritedIndex = 6,
+			inheritedIndex = 1,
 		},
 		
 		{
@@ -5619,7 +7257,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5630,11 +7268,12 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
 							name = "RoleMit MT",
 							uuid = "ec8cbeb3-46a6-e026-93a9-80126bd6a5cb",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 848.7,
 				name = "HoC (15) ST",
 				timeRange = true,
@@ -5644,7 +7283,7 @@ local tbl =
 				uuid = "036ef30d-f522-1bdc-8b58-6b1dd8440b37",
 				version = 2,
 			},
-			inheritedIndex = 9,
+			inheritedIndex = 2,
 		},
 		
 		{
@@ -5697,18 +7336,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 90,
 							uuid = "306b76dc-ee6e-e3dc-a1e0-8c60894dc919",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 2,
-							buffID = 1835,
-							category = "Self",
-							uuid = "20ee6c50-934e-7100-920d-3ed7873ff42b",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5719,11 +7347,23 @@ local tbl =
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "6b4861e0-924d-1ea2-b687-3bf6ab1df223",
-							version = 2,
+							version = 3,
 						},
 						inheritedIndex = 2,
 					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 2,
+							buffID = 1835,
+							category = "Self",
+							uuid = "20ee6c50-934e-7100-920d-3ed7873ff42b",
+							version = 3,
+						},
+					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 848.7,
 				name = "Aurora (regen) self",
 				timeRange = true,
@@ -5732,11 +7372,21 @@ local tbl =
 				uuid = "d2238528-22df-009f-a6a7-5747fbf30af9",
 				version = 2,
 			},
-			inheritedIndex = 5,
+			inheritedIndex = 3,
 		},
 	},
 	[118] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "7b5a8c0e-8ae6-f459-9622-3dd1f8b2937d",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -5775,10 +7425,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "b0a6c0ff-c966-c1fe-bedc-2d9d7afd0ff6",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 868.2,
 				name = "Camou (10)",
 				timeRange = true,
@@ -5834,7 +7485,7 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -5846,10 +7497,11 @@ local tbl =
 							conditionType = 2,
 							hpValue = 70,
 							uuid = "b3e7e566-84f7-b0f4-9afd-f528fa8d790d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 868.2,
 				name = "HoC (15)",
 				timeRange = true,
@@ -5899,10 +7551,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "1465472a-0137-2f48-b9fc-aa7b9991077a",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 868.2,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -5952,10 +7605,11 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "30f02147-8e47-399f-99c5-279582aa248d",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 868.2,
 				name = "Great Nebula (40)",
 				timeRange = true,
@@ -6012,7 +7666,7 @@ local tbl =
 							conditionType = 2,
 							hpValue = 90,
 							uuid = "306b76dc-ee6e-e3dc-a1e0-8c60894dc919",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6023,10 +7677,11 @@ local tbl =
 							buffID = 1835,
 							category = "Self",
 							uuid = "20ee6c50-934e-7100-920d-3ed7873ff42b",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 868.2,
 				name = "Aurora (regen) self",
 				timeRange = true,
@@ -6084,7 +7739,7 @@ local tbl =
 							hpValue = 70,
 							partyTargetType = "Main Tank",
 							uuid = "7ea95bcb-8a32-aac2-883a-7834a0254830",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -6096,10 +7751,11 @@ local tbl =
 							category = "Party",
 							partyTargetType = "Other Tank",
 							uuid = "b445afdb-5c04-2e5e-9c9f-ab41daded937",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 868.2,
 				name = "Aurora (regen) ST",
 				timeRange = true,
@@ -6120,6 +7776,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 868.2,
 				name = "_________________",
 				timelineIndex = 118,
@@ -6169,10 +7826,11 @@ local tbl =
 							conditionType = 4,
 							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 868.2,
 				name = "HoC (15) ST",
@@ -6183,7 +7841,21 @@ local tbl =
 				uuid = "5c660fdb-b141-7b10-b5d3-fa97b8e371ac",
 				version = 2,
 			},
-			inheritedIndex = 9,
+			inheritedIndex = 8,
+		},
+	},
+	[120] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M8S-TANKGENERAL-ST",
+				uuid = "271c3950-cb00-100c-617a-3d5e4c0f85e0",
+			},
+			inheritanceRoot = "Tank\\M8S-TANKGENERAL-ST",
+			objectType = "folder",
 		},
 	},
 	inheritedProfiles = 
@@ -6193,8 +7865,8 @@ local tbl =
 		"store\\anyone\\savage5\\r8s\\modules\\draws",
 		"store\\anyone\\savage5\\r8s\\modules\\optimization",
 	},
-	mapID = 1263,
-	version = 2,
+	timelineName = "r8s",
+	version = "1.0.2",
 }
 
 

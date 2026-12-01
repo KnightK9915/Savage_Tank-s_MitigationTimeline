@@ -1,7 +1,78 @@
 local tbl = 
 {
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "5bed5444-ca8e-c790-1a9c-12ce0d027214",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "500e04a3-2e0f-e18f-92da-92a9ff2496b3",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+				uuid = "3d0c0131-0151-037d-2444-dca3b02086a1",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-Guide",
+				uuid = "8a98cfe1-09d7-5b35-bab5-672724404091",
+			},
+			inheritanceRoot = "Tank\\M11S-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "898e7162-2b8e-b996-71c1-ac28f77826d2",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	}, 
 	[4] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "0078c402-2877-cfc1-853e-00016461b461",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -89,23 +160,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -119,6 +190,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 24.531,
 				name = "HoC (15)",
 				timeRange = true,
@@ -246,6 +318,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 24.531,
 				name = "Camou (10)",
 				timeRange = true,
@@ -287,7 +360,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "58943ae5-203f-2351-8cec-638b59deaa88",
 							version = 2.1,
@@ -317,7 +390,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "4ddd74fb-3ef4-3898-ad02-3709125898ae",
 							version = 2.1,
@@ -343,23 +416,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "af877f18-bc99-0b88-acc5-4be623604890",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
+							version = 3,
+						},
 					},
 					
 					{
@@ -373,6 +446,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 24.531,
 				name = "Rampart (20)",
@@ -472,23 +546,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dfaad91e-209f-d416-94b3-90aae5141977",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
+							version = 3,
+						},
 					},
 					
 					{
@@ -502,6 +576,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 24.531,
 				name = "Great Nebula (40)",
 				timeRange = true,
@@ -588,6 +663,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 24.531,
 				name = "Aurora (regen) self",
 				throttleTime = 500,
@@ -662,6 +738,18 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
 							buffCheckType = 2,
 							buffID = 1835,
 							category = "Party",
@@ -681,19 +769,8 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
-							version = 3,
-						},
-						inheritedIndex = 2,
-					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 24.531,
 				name = "Aurora (regen) ST",
 				throttleTime = 500,
@@ -715,6 +792,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 24.531,
 				name = "_________________",
 				timelineIndex = 4,
@@ -809,6 +887,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 24.531,
 				name = "Superbolide (Invinsible)",
@@ -920,6 +999,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 24.531,
 				name = "HoC (15) ST",
@@ -933,8 +1013,44 @@ local tbl =
 			inheritedIndex = 9,
 		},
 	},
+	[5] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "70b36f2f-de45-7a83-4c77-204d6351bfff",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "cc745523-115d-9c3f-1493-c705b2937013",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[6] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "3e11bd81-071f-3055-1f73-d5b74c731751",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -946,8 +1062,8 @@ local tbl =
 						data = 
 						{
 							aType = "Lua",
-							actionLua = "data.RKM11SWeapon3 = {\n    ids = {},\n    entities = {},\n    ordered = {},\n}\n\nlocal IsSameDirection = function(angle1, angle2, tolerance)\n    tolerance = tolerance or 0.05\n    angle1 = angle1 % (2 * math.pi)\n    if angle1 < 0 then\n        angle1 = angle1 + 2 * math.pi\n    end\n    angle2 = angle2 % (2 * math.pi)\n    if angle2 < 0 then\n        angle2 = angle2 + 2 * math.pi\n    end\n    local diff = math.abs(angle1 - angle2)\n    if diff > math.pi then\n        diff = 2 * math.pi - diff\n    end\n    return diff <= tolerance\nend\n\nfor _, ent in pairs(TensorCore.entityList(\"contentid=108\")) do\n    if Argus.isEntityVisible(ent) and not table.contains(data.RKM11SWeapon3.ids, ent.id) then\n        local md = Argus.getEntityModel(ent.id)\n        if (md == 19184 or md == 19185 or md == 19186)\n        then\n            table.insert(data.RKM11SWeapon3.ids, ent.id)\n            table.insert(data.RKM11SWeapon3.entities, ent)\n        end\n    end\nend\n\nif table.size(data.RKM11SWeapon3.ids) == 3 then\n    local first\n    for _, ent in pairs(data.RKM11SWeapon3.entities) do\n        local curHeading = TensorCore.getHeadingToTarget({ x = 100, y = 0, z = 100 }, ent.pos)\n        if IsSameDirection(ent.pos.h, curHeading, 0.1) then\n            table.insert(data.RKM11SWeapon3.ordered, ent)\n            first = ent\n            break\n        end\n    end\n    local second\n    for _, ent in pairs(data.RKM11SWeapon3.entities) do\n        if ent.id ~= first.id then\n            local curHeading = TensorCore.getHeadingToTarget(first.pos, ent.pos)\n            if IsSameDirection(ent.pos.h, curHeading, 0.1) then\n                table.insert(data.RKM11SWeapon3.ordered, ent)\n                second = ent\n                break\n            end\n        end\n    end\n    for _, ent in pairs(data.RKM11SWeapon3.entities) do\n        if ent.id ~= first.id and ent.id ~= second.id then\n            table.insert(data.RKM11SWeapon3.ordered, ent)\n            break\n        end\n    end\nend\n\nself.used = true",
-							gVar = "ACR_RikuDRK3_CD",
+							actionLua = "data.RKM11SWeapon3 = {\n    ids = {},\n    entities = {},\n    ordered = {},\n}\n\nlocal IsSameDirection = function(angle1, angle2, tolerance)\n    tolerance = tolerance or 0.05\n    angle1 = angle1 % (2 * math.pi)\n    if angle1 < 0 then\n        angle1 = angle1 + 2 * math.pi\n    end\n    angle2 = angle2 % (2 * math.pi)\n    if angle2 < 0 then\n        angle2 = angle2 + 2 * math.pi\n    end\n    local diff = math.abs(angle1 - angle2)\n    if diff > math.pi then\n        diff = 2 * math.pi - diff\n    end\n    return diff <= tolerance\nend\n\nfor _, ent in pairs(TensorCore.entityList(\"contentid=108\")) do\n    if Argus.isEntityVisible(ent) and not table.contains(data.RKM11SWeapon3.ids, ent.id) then\n        local md = Argus.getEntityModel(ent.id)\n        if (md == 19184 or md == 19185 or md == 19186)\n        then\n            table.insert(data.RKM11SWeapon3.ids, ent.id)\n            table.insert(data.RKM11SWeapon3.entities, ent)\n        end\n    end\nend\n\nif table.size(data.RKM11SWeapon3.ids) == 3 then\n    local first\n    for _, ent in pairs(data.RKM11SWeapon3.entities) do\n        local curHeading = TensorCore.getHeadingToTarget({ x = 100, y = 0, z = 100 }, ent.pos)\n        if IsSameDirection(ent.pos.h, curHeading, 0.1) then\n            table.insert(data.RKM11SWeapon3.ordered, ent)\n            first = ent\n            break\n        end\n    end\n    if not first then return end\n    local second\n    for _, ent in pairs(data.RKM11SWeapon3.entities) do\n        if ent.id ~= first.id then\n            local curHeading = TensorCore.getHeadingToTarget(first.pos, ent.pos)\n            if IsSameDirection(ent.pos.h, curHeading, 0.1) then\n                table.insert(data.RKM11SWeapon3.ordered, ent)\n                second = ent\n                break\n            end\n        end\n    end\n    if not second then return end\n    for _, ent in pairs(data.RKM11SWeapon3.entities) do\n        if ent.id ~= first.id and ent.id ~= second.id then\n            table.insert(data.RKM11SWeapon3.ordered, ent)\n            break\n        end\n    end\nend\n\nself.used = true",
+							gVar = "ACR_RikuGNB3_CD",
 							uuid = "514f2484-c377-88cb-9138-d24d99f6ebfc",
 							version = 2.1,
 						},
@@ -973,6 +1089,16 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "f0551c9c-f965-2064-8b53-a66410613f9a",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -1067,23 +1193,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -1101,13 +1227,14 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return Argus.getEntityModel(data.RKM11SWeapon3.ordered[1]) == 19185",
+							conditionLua = "return data.RKM11SWeapon3 ~= nil and data.RKM11SWeapon3.ordered ~= nil and data.RKM11SWeapon3.ordered[1] ~= nil and Argus.getEntityModel(data.RKM11SWeapon3.ordered[1]) == 19185",
 							name = "Get weapon model",
 							uuid = "28c6e666-84f1-a533-9e57-acdacff520ee",
 							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 49.609,
 				name = "HoC (15)",
 				timeRange = true,
@@ -1119,9 +1246,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "c0e4d617-2bb9-73c3-8a65-1921c5aa2de7",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[10] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "87455bcc-2021-2350-a915-09db2e3d925d",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1220,23 +1368,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -1254,13 +1402,14 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return Argus.getEntityModel(data.RKM11SWeapon3.ordered[2]) == 19185",
+							conditionLua = "return data.RKM11SWeapon3 ~= nil and data.RKM11SWeapon3.ordered ~= nil and data.RKM11SWeapon3.ordered[2] ~= nil and Argus.getEntityModel(data.RKM11SWeapon3.ordered[2]) == 19185",
 							name = "Get weapon model",
 							uuid = "28c6e666-84f1-a533-9e57-acdacff520ee",
 							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 54.64,
 				name = "HoC (15)",
 				timeRange = true,
@@ -1272,9 +1421,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "c96319ba-6b6a-efae-77d6-3ed8957bf6ca",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[12] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "02078bb7-a419-59da-9179-1c0cd1bc6aab",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1373,23 +1543,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -1407,13 +1577,14 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return Argus.getEntityModel(data.RKM11SWeapon3.ordered[3]) == 19185",
+							conditionLua = "return data.RKM11SWeapon3 ~= nil and data.RKM11SWeapon3.ordered ~= nil and data.RKM11SWeapon3.ordered[3] ~= nil and Argus.getEntityModel(data.RKM11SWeapon3.ordered[3]) == 19185",
 							name = "Get weapon model",
 							uuid = "28c6e666-84f1-a533-9e57-acdacff520ee",
 							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 59.656,
 				name = "HoC (15)",
 				timeRange = true,
@@ -1424,6 +1595,81 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "c290b624-f5a4-1558-ed9d-192e70e196b4",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[13] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "6e6fab22-d80d-d3e6-44ab-6c90f933f1f2",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "dd5b41fc-14a1-c408-5670-0fceb7956dec",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[14] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "445d69c6-3fc3-8a02-c341-a76cf6f7d856",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "9fdb4f31-1b27-c765-b37c-b15753d40fa1",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[15] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-OtherFuncs",
+				uuid = "d9b668ae-c81b-317a-2660-d0b473dad89e",
+			},
+			inheritanceRoot = "Tank\\M11S-OtherFuncs",
+			objectType = "folder",
 		},
 	},
 	[18] = 
@@ -1549,6 +1795,16 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "def3f896-778e-76c7-a0e7-2a18d43b17f6",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -1641,6 +1897,18 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
 							actionID = 25758,
 							category = "Self",
 							comparator = 2,
@@ -1666,18 +1934,6 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
-							version = 3,
-						},
-						inheritedIndex = 2,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "5eeeb9eb-0dfb-f416-a771-4100c284e9dc",
@@ -1685,6 +1941,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 88.983,
 				name = "HoC (15)",
 				timeRange = true,
@@ -1696,9 +1953,53 @@ local tbl =
 			},
 			inheritedIndex = 3,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "56cb5162-1c05-8766-90b2-a4b01722f7b2",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "83c94d8d-c80e-c371-44f4-2faf27f8f69d",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "beb2bb45-c217-cc51-6e63-5ea36fea2475",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[19] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "138c9d1d-708f-c181-a778-b3bba366e82d",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1710,8 +2011,8 @@ local tbl =
 						data = 
 						{
 							aType = "Lua",
-							actionLua = "data.RKM11SWeapon3 = {\n    ids = {},\n    entities = {},\n    ordered = {},\n}\n\nlocal IsSameDirection = function(angle1, angle2, tolerance)\n    tolerance = tolerance or 0.05\n    angle1 = angle1 % (2 * math.pi)\n    if angle1 < 0 then\n        angle1 = angle1 + 2 * math.pi\n    end\n    angle2 = angle2 % (2 * math.pi)\n    if angle2 < 0 then\n        angle2 = angle2 + 2 * math.pi\n    end\n    local diff = math.abs(angle1 - angle2)\n    if diff > math.pi then\n        diff = 2 * math.pi - diff\n    end\n    return diff <= tolerance\nend\n\nfor _, ent in pairs(TensorCore.entityList(\"contentid=108\")) do\n    if Argus.isEntityVisible(ent) and not table.contains(data.RKM11SWeapon3.ids, ent.id) then\n        local md = Argus.getEntityModel(ent.id)\n        if (md == 19184 or md == 19185 or md == 19186)\n        then\n            table.insert(data.RKM11SWeapon3.ids, ent.id)\n            table.insert(data.RKM11SWeapon3.entities, ent)\n        end\n    end\nend\n\nif table.size(data.RKM11SWeapon3.ids) == 3 then\n    local first\n    for _, ent in pairs(data.RKM11SWeapon3.entities) do\n        local curHeading = TensorCore.getHeadingToTarget({ x = 100, y = 0, z = 100 }, ent.pos)\n        if IsSameDirection(ent.pos.h, curHeading, 0.1) then\n            table.insert(data.RKM11SWeapon3.ordered, ent)\n            first = ent\n            break\n        end\n    end\n    local second\n    for _, ent in pairs(data.RKM11SWeapon3.entities) do\n        if ent.id ~= first.id then\n            local curHeading = TensorCore.getHeadingToTarget(first.pos, ent.pos)\n            if IsSameDirection(ent.pos.h, curHeading, 0.1) then\n                table.insert(data.RKM11SWeapon3.ordered, ent)\n                second = ent\n                break\n            end\n        end\n    end\n    for _, ent in pairs(data.RKM11SWeapon3.entities) do\n        if ent.id ~= first.id and ent.id ~= second.id then\n            table.insert(data.RKM11SWeapon3.ordered, ent)\n            break\n        end\n    end\nend\n\nself.used = true",
-							gVar = "ACR_RikuDRK3_CD",
+							actionLua = "data.RKM11SWeapon3 = {\n    ids = {},\n    entities = {},\n    ordered = {},\n}\n\nlocal IsSameDirection = function(angle1, angle2, tolerance)\n    tolerance = tolerance or 0.05\n    angle1 = angle1 % (2 * math.pi)\n    if angle1 < 0 then\n        angle1 = angle1 + 2 * math.pi\n    end\n    angle2 = angle2 % (2 * math.pi)\n    if angle2 < 0 then\n        angle2 = angle2 + 2 * math.pi\n    end\n    local diff = math.abs(angle1 - angle2)\n    if diff > math.pi then\n        diff = 2 * math.pi - diff\n    end\n    return diff <= tolerance\nend\n\nfor _, ent in pairs(TensorCore.entityList(\"contentid=108\")) do\n    if Argus.isEntityVisible(ent) and not table.contains(data.RKM11SWeapon3.ids, ent.id) then\n        local md = Argus.getEntityModel(ent.id)\n        if (md == 19184 or md == 19185 or md == 19186)\n        then\n            table.insert(data.RKM11SWeapon3.ids, ent.id)\n            table.insert(data.RKM11SWeapon3.entities, ent)\n        end\n    end\nend\n\nif table.size(data.RKM11SWeapon3.ids) == 3 then\n    local first\n    for _, ent in pairs(data.RKM11SWeapon3.entities) do\n        local curHeading = TensorCore.getHeadingToTarget({ x = 100, y = 0, z = 100 }, ent.pos)\n        if IsSameDirection(ent.pos.h, curHeading, 0.1) then\n            table.insert(data.RKM11SWeapon3.ordered, ent)\n            first = ent\n            break\n        end\n    end\n    if not first then return end\n    local second\n    for _, ent in pairs(data.RKM11SWeapon3.entities) do\n        if ent.id ~= first.id then\n            local curHeading = TensorCore.getHeadingToTarget(first.pos, ent.pos)\n            if IsSameDirection(ent.pos.h, curHeading, 0.1) then\n                table.insert(data.RKM11SWeapon3.ordered, ent)\n                second = ent\n                break\n            end\n        end\n    end\n    if not second then return end\n    for _, ent in pairs(data.RKM11SWeapon3.entities) do\n        if ent.id ~= first.id and ent.id ~= second.id then\n            table.insert(data.RKM11SWeapon3.ordered, ent)\n            break\n        end\n    end\nend\n\nself.used = true",
+							gVar = "ACR_RikuGNB3_CD",
 							uuid = "4c3d31ab-6f0a-f977-972d-51486104e1fc",
 							version = 2.1,
 						},
@@ -1737,6 +2038,16 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "fb182399-7625-c734-8ff8-ea684b3ce153",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -1831,23 +2142,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -1865,13 +2176,14 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return Argus.getEntityModel(data.RKM11SWeapon3.ordered[1]) == 19185",
+							conditionLua = "return data.RKM11SWeapon3 ~= nil and data.RKM11SWeapon3.ordered ~= nil and data.RKM11SWeapon3.ordered[1] ~= nil and Argus.getEntityModel(data.RKM11SWeapon3.ordered[1]) == 19185",
 							name = "Get weapon model",
 							uuid = "28c6e666-84f1-a533-9e57-acdacff520ee",
 							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 94.248,
 				name = "HoC (15)",
 				timeRange = true,
@@ -1883,9 +2195,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "d0fe97b6-3057-12fa-e9ec-a1207f8d6906",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[23] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "c91e1688-6bf8-f13d-950d-c8306aa8b892",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1984,23 +2317,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -2018,13 +2351,14 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return Argus.getEntityModel(data.RKM11SWeapon3.ordered[2]) == 19185",
+							conditionLua = "return data.RKM11SWeapon3 ~= nil and data.RKM11SWeapon3.ordered ~= nil and data.RKM11SWeapon3.ordered[2] ~= nil and Argus.getEntityModel(data.RKM11SWeapon3.ordered[2]) == 19185",
 							name = "Get weapon model",
 							uuid = "28c6e666-84f1-a533-9e57-acdacff520ee",
 							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 99.263,
 				name = "HoC (15)",
 				timeRange = true,
@@ -2036,9 +2370,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "ea213ec0-5e5c-3764-389a-4196b0d0c2d0",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[25] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "0e62f554-94f3-d3d9-b2ee-73e02b7a0fa6",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2137,23 +2492,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -2171,13 +2526,15 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return Argus.getEntityModel(data.RKM11SWeapon3.ordered[3]) == 19185",
+							conditionLua = "return data.RKM11SWeapon3 ~= nil and data.RKM11SWeapon3.ordered ~= nil and data.RKM11SWeapon3.ordered[3] ~= nil and Argus.getEntityModel(data.RKM11SWeapon3.ordered[3]) == 19185",
 							name = "Get weapon model",
 							uuid = "28c6e666-84f1-a533-9e57-acdacff520ee",
 							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
+				enabled = false,
 				mechanicTime = 104.247,
 				name = "HoC (15)",
 				timeRange = true,
@@ -2188,6 +2545,75 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "185440aa-461f-9c06-6f4a-49f469c4dffa",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "c5a259e5-e317-f911-1861-2413b67f5a75",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "09e2923d-c48a-c171-ff35-70af6ee6526d",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[26] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "e6b715bf-3fa9-3d5b-84f2-5da501dc52cf",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "9f0e48cc-2109-0830-3dac-d832fbb36f3c",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-OtherFuncs",
+				uuid = "947318bc-f909-b608-798b-0582d07684ac",
+			},
+			inheritanceRoot = "Tank\\M11S-OtherFuncs",
+			objectType = "folder",
 		},
 	},
 	[29] = 
@@ -2313,6 +2739,16 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "b6e5d80b-3fa0-6c2b-b2a8-6417b386a469",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 					
@@ -2405,6 +2841,18 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
 							actionID = 25758,
 							category = "Self",
 							comparator = 2,
@@ -2430,18 +2878,6 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
-							version = 3,
-						},
-						inheritedIndex = 2,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
 							uuid = "5eeeb9eb-0dfb-f416-a771-4100c284e9dc",
@@ -2449,6 +2885,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 115.387,
 				name = "HoC (15)",
 				timeRange = true,
@@ -2460,9 +2897,136 @@ local tbl =
 			},
 			inheritedIndex = 3,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "005df53e-a520-69a2-53c7-66081172f44e",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[30] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "9d9d11ec-8af7-5500-6a01-ff4605c0367c",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[39] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "bbb3321c-c39f-f1f8-a9e1-34ae6cb0a70c",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[40] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "ba3f0e13-5be8-e8ff-cc10-6ee906a70023",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[41] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-Guide",
+				uuid = "c754cf58-7698-076c-1f60-cd9627a61848",
+			},
+			inheritanceRoot = "Tank\\M11S-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+				uuid = "fdd91c15-0163-0961-e083-0d232861b105",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[43] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-Guide",
+				uuid = "87ff9b46-8db1-31fa-8628-5a2835af82b6",
+			},
+			inheritanceRoot = "Tank\\M11S-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "68fcfb99-0fbb-1d7d-2297-501b2c3e8a89",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[44] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "2d2a4a24-8c8f-7f40-6e59-16fa8fe332d4",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[45] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "cd441a53-37c6-a5c1-b6b7-65f9d91d1498",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2550,23 +3114,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -2580,6 +3144,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 162.981,
 				name = "HoC (15)",
 				timeRange = true,
@@ -2707,6 +3272,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 162.981,
 				name = "Camou (10)",
@@ -2749,7 +3315,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "58943ae5-203f-2351-8cec-638b59deaa88",
 							version = 2.1,
@@ -2779,7 +3345,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "4ddd74fb-3ef4-3898-ad02-3709125898ae",
 							version = 2.1,
@@ -2805,23 +3371,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "af877f18-bc99-0b88-acc5-4be623604890",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
+							version = 3,
+						},
 					},
 					
 					{
@@ -2835,6 +3401,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 162.981,
 				name = "Rampart (20)",
@@ -2934,23 +3501,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dfaad91e-209f-d416-94b3-90aae5141977",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
+							version = 3,
+						},
 					},
 					
 					{
@@ -2964,6 +3531,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 162.981,
 				name = "Great Nebula (40)",
 				timeRange = true,
@@ -3050,6 +3618,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 162.981,
 				name = "Aurora (regen) self",
@@ -3125,6 +3694,18 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
 							buffCheckType = 2,
 							buffID = 1835,
 							category = "Party",
@@ -3144,19 +3725,8 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
-							version = 3,
-						},
-						inheritedIndex = 2,
-					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 162.981,
 				name = "Aurora (regen) ST",
@@ -3179,6 +3749,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 162.981,
 				name = "_________________",
 				timelineIndex = 45,
@@ -3273,6 +3844,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 162.981,
 				name = "Superbolide (Invinsible)",
@@ -3384,6 +3956,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 162.981,
 				name = "HoC (15) ST",
@@ -3397,8 +3970,68 @@ local tbl =
 			inheritedIndex = 9,
 		},
 	},
+	[48] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "b88573fe-dea3-03aa-a8e7-bd389175d9ce",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "32d565a0-df3c-29c4-7fd9-9bd6f60e56d0",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[49] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "4506bd60-6f8f-607c-5229-5506d9a02570",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "9f74751f-605d-3feb-5cea-f4112d3a266f",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+	},
 	[50] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "01739297-aa1c-dd56-b5b3-e08ff868aea6",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3497,23 +4130,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -3531,13 +4164,14 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return Argus.getEntityModel(data.RKM11SWeapon6.entities[1]) == 19185",
+							conditionLua = "return data.RKM11SWeapon6 ~= nil and data.RKM11SWeapon6.entities ~= nil and data.RKM11SWeapon6.entities[1] ~= nil and Argus.getEntityModel(data.RKM11SWeapon6.entities[1]) == 19185",
 							name = "get weapon model",
 							uuid = "64876738-d4ca-4f98-80b1-dab84d623a50",
 							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 194.012,
 				name = "HoC (15)",
 				timeRange = true,
@@ -3549,9 +4183,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "1b2d53ce-a864-4b9a-7413-bd04dffc4f1e",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[52] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "b1ddc469-f43c-060f-8242-b5c7d061c1b3",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3650,23 +4305,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -3684,13 +4339,14 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return Argus.getEntityModel(data.RKM11SWeapon6.entities[2]) == 19185",
+							conditionLua = "return data.RKM11SWeapon6 ~= nil and data.RKM11SWeapon6.entities ~= nil and data.RKM11SWeapon6.entities[2] ~= nil and Argus.getEntityModel(data.RKM11SWeapon6.entities[2]) == 19185",
 							name = "get weapon model",
 							uuid = "64876738-d4ca-4f98-80b1-dab84d623a50",
 							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 199.059,
 				name = "HoC (15)",
 				timeRange = true,
@@ -3702,9 +4358,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "0e9d0178-f1e1-9384-2a96-751a67c61288",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[54] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "55a003e4-0213-3337-a682-98ea382a9dbf",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3803,23 +4480,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -3837,13 +4514,14 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return Argus.getEntityModel(data.RKM11SWeapon6.entities[3]) == 19185",
+							conditionLua = "return data.RKM11SWeapon6 ~= nil and data.RKM11SWeapon6.entities ~= nil and data.RKM11SWeapon6.entities[3] ~= nil and Argus.getEntityModel(data.RKM11SWeapon6.entities[3]) == 19185",
 							name = "get weapon model",
 							uuid = "64876738-d4ca-4f98-80b1-dab84d623a50",
 							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 204.012,
 				name = "HoC (15)",
 				timeRange = true,
@@ -3855,9 +4533,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "e8489622-66a4-46a6-c5a1-78f0fb042072",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[56] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "cab5f4bb-4198-0b7a-bf02-e0d85a48fd31",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3956,23 +4655,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -3990,13 +4689,14 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return Argus.getEntityModel(data.RKM11SWeapon6.entities[4]) == 19185",
+							conditionLua = "return data.RKM11SWeapon6 ~= nil and data.RKM11SWeapon6.entities ~= nil and data.RKM11SWeapon6.entities[4] ~= nil and Argus.getEntityModel(data.RKM11SWeapon6.entities[4]) == 19185",
 							name = "get weapon model",
 							uuid = "64876738-d4ca-4f98-80b1-dab84d623a50",
 							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 208.933,
 				name = "HoC (15)",
 				timeRange = true,
@@ -4008,9 +4708,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "029c5e0c-436f-4f70-e8d6-7026efc42b9c",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[58] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "a4f003f3-5e30-eeea-ac9e-ab7c3b8efdf4",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4109,23 +4830,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -4143,13 +4864,14 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return Argus.getEntityModel(data.RKM11SWeapon6.entities[5]) == 19185",
+							conditionLua = "return data.RKM11SWeapon6 ~= nil and data.RKM11SWeapon6.entities ~= nil and data.RKM11SWeapon6.entities[5] ~= nil and Argus.getEntityModel(data.RKM11SWeapon6.entities[5]) == 19185",
 							name = "get weapon model",
 							uuid = "64876738-d4ca-4f98-80b1-dab84d623a50",
 							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 213.856,
 				name = "HoC (15)",
 				timeRange = true,
@@ -4161,9 +4883,30 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "8947c886-4a96-5542-b21e-63ac4c98ee16",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[60] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "05919bae-5e70-4145-9b9d-d649e451004e",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4262,23 +5005,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -4296,13 +5039,14 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return Argus.getEntityModel(data.RKM11SWeapon6.entities[6]) == 19185",
+							conditionLua = "return data.RKM11SWeapon6 ~= nil and data.RKM11SWeapon6.entities ~= nil and data.RKM11SWeapon6.entities[6] ~= nil and Argus.getEntityModel(data.RKM11SWeapon6.entities[6]) == 19185",
 							name = "get weapon model",
 							uuid = "64876738-d4ca-4f98-80b1-dab84d623a50",
 							version = 3,
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 218.871,
 				name = "HoC (15)",
 				timeRange = true,
@@ -4314,9 +5058,94 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "a29a94b5-88fe-ecb1-18d1-fa97c5ac95c5",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[61] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "61b4e89a-b668-1816-667e-9e6c6b5cea2a",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "8e02c30d-ed8d-c361-bc25-c05781a377bd",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[62] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+				uuid = "3b524448-411d-f424-9451-e89edf6583f8",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[64] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "590c61c1-02c0-3425-88bb-4f6329fb2351",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+				uuid = "00db49f2-f1a5-7606-8124-713c90df9622",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+			objectType = "folder",
+		},
 	},
 	[66] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "bf0e5ae9-5ea9-45ae-af82-37b467b8553a",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4374,23 +5203,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -4404,6 +5233,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 251.683,
 				name = "HoC (15)",
@@ -4502,6 +5332,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 251.683,
 				name = "Camou (10)",
@@ -4544,7 +5375,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "58943ae5-203f-2351-8cec-638b59deaa88",
 							version = 2.1,
@@ -4570,23 +5401,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "af877f18-bc99-0b88-acc5-4be623604890",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
+							version = 3,
+						},
 					},
 					
 					{
@@ -4600,6 +5431,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 251.683,
 				name = "Rampart (20)",
@@ -4668,23 +5500,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dfaad91e-209f-d416-94b3-90aae5141977",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
+							version = 3,
+						},
 					},
 					
 					{
@@ -4698,6 +5530,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 251.683,
 				name = "Great Nebula (40)",
@@ -4785,6 +5618,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 251.683,
 				name = "Aurora (regen) self",
 				throttleTime = 500,
@@ -4859,6 +5693,18 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
 							buffCheckType = 2,
 							buffID = 1835,
 							category = "Party",
@@ -4878,19 +5724,8 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
-							version = 3,
-						},
-						inheritedIndex = 2,
-					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 251.683,
 				name = "Aurora (regen) ST",
 				throttleTime = 500,
@@ -4912,6 +5747,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 251.683,
 				name = "_________________",
 				timelineIndex = 66,
@@ -5006,6 +5842,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 251.683,
 				name = "Superbolide (Invinsible)",
 				timeRange = true,
@@ -5116,6 +5953,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 251.683,
 				name = "HoC (15) ST",
@@ -5138,6 +5976,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 251.683,
 				name = "_________________",
 				timelineIndex = 66,
@@ -5254,6 +6093,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 251.683,
 				name = "Superbolide (Invinsible)",
 				timeRange = true,
@@ -5265,9 +6105,41 @@ local tbl =
 			},
 			inheritedIndex = 11,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "eb1b047b-a510-869f-78ca-0d49f9a9d50b",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-OtherFuncs",
+				uuid = "774fefe8-dbae-c45c-7cb5-c1b690eb4318",
+			},
+			inheritanceRoot = "Tank\\M11S-OtherFuncs",
+			objectType = "folder",
+		},
 	},
 	[68] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "7f27efc1-ecc2-6c75-990b-b7acb4c51045",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -5301,6 +6173,10 @@ local tbl =
 									"49324302-26ab-e148-a94e-0ecdde44caac",
 									true,
 								},
+								{
+									"e3c494ff-79a5-4e8f-b072-91e77555822e",
+									true,
+								},
 							},
 							endIfUsed = true,
 							gVar = "ACR_RikuGNB3_CD",
@@ -5330,23 +6206,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -5368,6 +6244,8 @@ local tbl =
 							buffIDList = 
 							{
 								810,
+								811,
+								3255,
 								409,
 								1836,
 								82,
@@ -5380,7 +6258,22 @@ local tbl =
 							version = 3,
 						},
 					},
+					{
+						data =
+						{
+							category = "Self",
+							buffCheckType = 6,
+							buffDuration = 2,
+							buffIDList = { 810, 811, 3255, 409, 1836, 82 },
+							matchAnyBuff = true,
+							comparator = 2,
+							name = "Self not invulning",
+							uuid = "e3c494ff-79a5-4e8f-b072-91e77555822e",
+							version = 3,
+						},
+					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 254.886,
 				name = "HoC (15)",
 				timeRange = true,
@@ -5423,6 +6316,10 @@ local tbl =
 								
 								{
 									"e70a6727-93fa-55bc-9094-21c7f2be3f2f",
+									true,
+								},
+								{
+									"fbd89222-bbf1-4b38-9897-b9b37c5ee52e",
 									true,
 								},
 							},
@@ -5491,6 +6388,8 @@ local tbl =
 							buffIDList = 
 							{
 								810,
+								811,
+								3255,
 								409,
 								1836,
 								82,
@@ -5503,14 +6402,28 @@ local tbl =
 							version = 3,
 						},
 					},
+					{
+						data =
+						{
+							category = "Self",
+							buffCheckType = 6,
+							buffDuration = 2,
+							buffIDList = { 810, 811, 3255, 409, 1836, 82 },
+							matchAnyBuff = true,
+							comparator = 2,
+							name = "Self not invulning",
+							uuid = "fbd89222-bbf1-4b38-9897-b9b37c5ee52e",
+							version = 3,
+						},
+					},
 				},
-				enabled = false,
+				displayPath = "GNB",
+				timerEndOffset = -0.2,
 				mechanicTime = 254.886,
 				name = "Camou (10)",
 				timeRange = true,
 				timelineIndex = 68,
-				timerOffset = -10,
-				timerStartOffset = -5,
+				timerStartOffset = -1.5,
 				uuid = "b4df34fe-37ab-ebe9-a712-4e3f004cb184",
 				version = 2,
 			},
@@ -5551,7 +6464,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "4ddd74fb-3ef4-3898-ad02-3709125898ae",
 							version = 2.1,
@@ -5577,23 +6490,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "af877f18-bc99-0b88-acc5-4be623604890",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
+							version = 3,
+						},
 					},
 					
 					{
@@ -5615,6 +6528,8 @@ local tbl =
 							buffIDList = 
 							{
 								810,
+								811,
+								3255,
 								409,
 								1836,
 								82,
@@ -5628,6 +6543,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 254.886,
 				name = "Rampart (20)",
@@ -5680,7 +6596,7 @@ local tbl =
 							uuid = "011236d3-94f8-0ef9-9126-40a50792fbd8",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 				},
 				conditions = 
@@ -5702,23 +6618,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dfaad91e-209f-d416-94b3-90aae5141977",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
+							version = 3,
+						},
 					},
 					
 					{
@@ -5740,6 +6656,8 @@ local tbl =
 							buffIDList = 
 							{
 								810,
+								811,
+								3255,
 								409,
 								1836,
 								82,
@@ -5753,6 +6671,8 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
+				enabled = false,
 				mechanicTime = 254.886,
 				name = "Great Nebula (40)",
 				timeRange = true,
@@ -5839,6 +6759,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 254.886,
 				name = "Aurora (regen) self",
 				throttleTime = 500,
@@ -5913,6 +6834,18 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
 							buffCheckType = 2,
 							buffID = 1835,
 							category = "Party",
@@ -5932,19 +6865,8 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
-							version = 3,
-						},
-						inheritedIndex = 2,
-					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 254.886,
 				name = "Aurora (regen) ST",
 				throttleTime = 500,
@@ -5966,6 +6888,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 254.886,
 				name = "_________________",
 				timelineIndex = 68,
@@ -6060,6 +6983,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 254.886,
 				name = "Superbolide (Invinsible)",
@@ -6171,6 +7095,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 254.886,
 				name = "HoC (15) ST",
@@ -6184,8 +7109,338 @@ local tbl =
 			inheritedIndex = 9,
 		},
 	},
+	[72] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "59e24de1-c6f2-518d-de0a-764b9da6b3f1",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "2b536861-7844-0745-e877-fe27804765d1",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[79] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "16e99818-96ec-8dfc-5fb8-01f2d2d15d88",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[81] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "7b87da4c-5ea1-99e0-9244-a63aedc6acdc",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7531,
+							conditions = 
+							{
+								
+								{
+									"8a97d5ef-d6b6-48fd-9c8f-d9a6d579b826",
+									true,
+								},
+								
+								{
+									"689f9b4c-7216-42f0-9556-4e418ede2399",
+									true,
+								},
+								
+								{
+									"af61c2f5-b6dc-4ed0-969d-e9fb4f3beaed",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_CD",
+							ignoreWeaveRules = true,
+							uuid = "3a787e63-f4d3-464a-b9f8-479878ef7d57",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 7531,
+							conditions = 
+							{
+								
+								{
+									"8a97d5ef-d6b6-48fd-9c8f-d9a6d579b826",
+									true,
+								},
+								
+								{
+									"1c94d440-6f69-4e44-bf4a-abfde789028b",
+									true,
+								},
+								
+								{
+									"af61c2f5-b6dc-4ed0-969d-e9fb4f3beaed",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_CD",
+							ignoreWeaveRules = true,
+							uuid = "c792f0d4-410b-489a-aeb6-002f36568443",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7531,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "8a97d5ef-d6b6-48fd-9c8f-d9a6d579b826",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "1c94d440-6f69-4e44-bf4a-abfde789028b",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "689f9b4c-7216-42f0-9556-4e418ede2399",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "af61c2f5-b6dc-4ed0-969d-e9fb4f3beaed",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "GNB",
+				timerEndOffset = -2.5,
+				mechanicTime = 299.027,
+				name = "Rampart (20)",
+				timeRange = true,
+				timelineIndex = 81,
+				timerStartOffset = -4.5,
+				uuid = "da27c8d3-b002-4ada-8ad7-b9fa89b654f4",
+				version = 2,
+			},
+		},
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 25758,
+							conditions = 
+							{
+								
+								{
+									"5c6c0f3f-20ac-466b-840f-9bda3e78dfab",
+									true,
+								},
+								
+								{
+									"6981cc23-c545-44c1-968e-7ac3ec962ba3",
+									true,
+								},
+								
+								{
+									"c0e2df5a-dc64-4337-9509-b9f1b1702536",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_CD",
+							ignoreWeaveRules = true,
+							uuid = "7c902b57-77a7-4f53-b721-9139867e74d3",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 25758,
+							conditions = 
+							{
+								
+								{
+									"5c6c0f3f-20ac-466b-840f-9bda3e78dfab",
+									true,
+								},
+								
+								{
+									"0cfa3fdb-dfa4-49fc-8bf6-6f83f36b4e18",
+									true,
+								},
+								
+								{
+									"c0e2df5a-dc64-4337-9509-b9f1b1702536",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_CD",
+							ignoreWeaveRules = true,
+							uuid = "1620ae11-8705-459a-a9b8-890c36ec9a3e",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 25758,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							dequeueIfLuaFalse = true,
+							uuid = "5c6c0f3f-20ac-466b-840f-9bda3e78dfab",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "0cfa3fdb-dfa4-49fc-8bf6-6f83f36b4e18",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "6981cc23-c545-44c1-968e-7ac3ec962ba3",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "c0e2df5a-dc64-4337-9509-b9f1b1702536",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "GNB",
+				timerEndOffset = -0.3,
+				mechanicTime = 299.027,
+				name = "HoC (15)",
+				timeRange = true,
+				timelineIndex = 81,
+				timerStartOffset = -2,
+				uuid = "71241639-f6e7-40e6-8203-f6f8d826476b",
+				version = 2,
+			},
+		},
+	},
+	[82] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+				uuid = "5315b5fe-b2e9-b942-b51c-69e84ecb336e",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
 	[83] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "c4eeed17-4c6c-ca7e-a446-eff9f4932a6c",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -6273,23 +7528,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -6303,6 +7558,8 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
+				enabled = false,
 				mechanicTime = 308.246,
 				name = "HoC (15)",
 				timeRange = true,
@@ -6430,6 +7687,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 308.246,
 				name = "Camou (10)",
@@ -6472,7 +7730,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "58943ae5-203f-2351-8cec-638b59deaa88",
 							version = 2.1,
@@ -6502,7 +7760,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "4ddd74fb-3ef4-3898-ad02-3709125898ae",
 							version = 2.1,
@@ -6528,23 +7786,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "af877f18-bc99-0b88-acc5-4be623604890",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
+							version = 3,
+						},
 					},
 					
 					{
@@ -6558,6 +7816,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 308.246,
 				name = "Rampart (20)",
@@ -6657,23 +7916,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dfaad91e-209f-d416-94b3-90aae5141977",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
+							version = 3,
+						},
 					},
 					
 					{
@@ -6687,6 +7946,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 308.246,
 				name = "Great Nebula (40)",
@@ -6774,6 +8034,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 308.246,
 				name = "Aurora (regen) self",
 				throttleTime = 500,
@@ -6848,6 +8109,18 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
 							buffCheckType = 2,
 							buffID = 1835,
 							category = "Party",
@@ -6867,19 +8140,8 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
-							version = 3,
-						},
-						inheritedIndex = 2,
-					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 308.246,
 				name = "Aurora (regen) ST",
 				throttleTime = 500,
@@ -6901,6 +8163,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 308.246,
 				name = "_________________",
 				timelineIndex = 83,
@@ -6995,6 +8258,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 308.246,
 				name = "Superbolide (Invinsible)",
@@ -7106,6 +8370,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 308.246,
 				name = "HoC (15) ST",
@@ -7118,9 +8383,30 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "b38e5a62-1a4d-1456-8b72-42a473e600b2",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[88] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "7249e67d-172d-585b-bd92-983e963ff035",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -7208,23 +8494,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -7238,6 +8524,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 318.199,
 				name = "HoC (15)",
@@ -7366,6 +8653,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 318.199,
 				name = "Camou (10)",
@@ -7408,7 +8696,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "58943ae5-203f-2351-8cec-638b59deaa88",
 							version = 2.1,
@@ -7438,7 +8726,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "4ddd74fb-3ef4-3898-ad02-3709125898ae",
 							version = 2.1,
@@ -7464,23 +8752,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "af877f18-bc99-0b88-acc5-4be623604890",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
+							version = 3,
+						},
 					},
 					
 					{
@@ -7494,6 +8782,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 318.199,
 				name = "Rampart (20)",
@@ -7593,23 +8882,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dfaad91e-209f-d416-94b3-90aae5141977",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
+							version = 3,
+						},
 					},
 					
 					{
@@ -7623,11 +8912,13 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
+				timerEndOffset = -0.5,
 				mechanicTime = 318.199,
 				name = "Great Nebula (40)",
 				timeRange = true,
 				timelineIndex = 88,
-				timerStartOffset = -13.5,
+				timerStartOffset = -2.5,
 				uuid = "396cff30-e01a-1b4b-a8e8-bbaa227892f5",
 				version = 2,
 			},
@@ -7709,6 +9000,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 318.199,
 				name = "Aurora (regen) self",
 				throttleTime = 500,
@@ -7783,6 +9075,18 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
 							buffCheckType = 2,
 							buffID = 1835,
 							category = "Party",
@@ -7802,19 +9106,8 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
-							version = 3,
-						},
-						inheritedIndex = 2,
-					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 318.199,
 				name = "Aurora (regen) ST",
 				throttleTime = 500,
@@ -7836,6 +9129,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 318.199,
 				name = "_________________",
 				timelineIndex = 88,
@@ -7930,6 +9224,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 318.199,
 				name = "Superbolide (Invinsible)",
@@ -8041,6 +9336,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 318.199,
 				name = "HoC (15) ST",
@@ -8053,9 +9349,30 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "671c368f-d3d9-ea93-dc6e-299df1b39bdf",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[93] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "d15950d5-e7f4-a041-8d66-d378cddc3ac8",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -8143,23 +9460,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -8173,6 +9490,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 328.152,
 				name = "HoC (15)",
@@ -8301,6 +9619,8 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
+				enabled = false,
 				mechanicTime = 328.152,
 				name = "Camou (10)",
 				timeRange = true,
@@ -8342,7 +9662,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "58943ae5-203f-2351-8cec-638b59deaa88",
 							version = 2.1,
@@ -8372,7 +9692,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "4ddd74fb-3ef4-3898-ad02-3709125898ae",
 							version = 2.1,
@@ -8398,23 +9718,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "af877f18-bc99-0b88-acc5-4be623604890",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
+							version = 3,
+						},
 					},
 					
 					{
@@ -8428,6 +9748,8 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
+				enabled = false,
 				mechanicTime = 328.152,
 				name = "Rampart (20)",
 				timeRange = true,
@@ -8526,23 +9848,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dfaad91e-209f-d416-94b3-90aae5141977",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
+							version = 3,
+						},
 					},
 					
 					{
@@ -8556,6 +9878,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 328.152,
 				name = "Great Nebula (40)",
@@ -8643,6 +9966,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 328.152,
 				name = "Aurora (regen) self",
 				throttleTime = 500,
@@ -8717,6 +10041,18 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
 							buffCheckType = 2,
 							buffID = 1835,
 							category = "Party",
@@ -8736,19 +10072,8 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
-							version = 3,
-						},
-						inheritedIndex = 2,
-					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 328.152,
 				name = "Aurora (regen) ST",
 				throttleTime = 500,
@@ -8770,6 +10095,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 328.152,
 				name = "_________________",
 				timelineIndex = 93,
@@ -8864,6 +10190,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 328.152,
 				name = "Superbolide (Invinsible)",
@@ -8975,6 +10302,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 328.152,
 				name = "HoC (15) ST",
@@ -8987,9 +10315,177 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "acec9967-9c6c-465b-9fd4-0651730dc037",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[100] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+				uuid = "d0234519-6440-7525-98f5-fd7b4efe2e49",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[101] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-Guide",
+				uuid = "c91ad363-86f7-0d67-9e95-cb15b9590953",
+			},
+			inheritanceRoot = "Tank\\M11S-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+				uuid = "0fda80d0-4e44-7e9c-748c-4e72b4dcf4c0",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[102] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "0c44388d-14c6-88e9-4772-9fef0d80a8dd",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "9832ac45-7e87-21a9-1b6e-dce355cd7bb5",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+				uuid = "efe99027-991c-55e3-1b9a-80dde0f0f817",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[103] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "1df72654-7fb7-d870-abae-534e320e2064",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "537a03ba-51b1-912e-bcf5-9b50f2ecb22a",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+				uuid = "cd48b5fe-4ae9-c91a-5108-c494a0cb33ae",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[104] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "fbc193b8-54ab-2f4c-afcf-921a3f715a08",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "6c6b6547-1dc1-79fb-4d05-b51511a18397",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "e64599db-80ef-16b7-f0a5-a88de15bd90b",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[105] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "76568e8f-5df5-e4db-bd46-7ccae5b468e8",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -9077,23 +10573,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -9107,6 +10603,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 399.308,
 				name = "HoC (15)",
 				timeRange = true,
@@ -9118,9 +10615,80 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "26a7c6c6-4ef0-ccba-89c0-ef7cf419a8d6",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "f0fb7f68-a630-f2f4-257b-bd226ab46c98",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[109] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "f6ea9622-ab46-996e-1284-ead025e83732",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+	},
+	[110] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "91d089b1-c34b-bbed-9a4f-864b0d97e241",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "eba6eb46-ac52-faaa-2cf8-09c0d21a7176",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[111] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "008976f3-8140-5fd5-a5ed-13276bb70e1e",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -9208,23 +10776,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -9238,6 +10806,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 431.354,
 				name = "HoC (15)",
 				timeRange = true,
@@ -9249,9 +10818,55 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "2cb54de1-27b0-8e5d-42d6-a93fa500e631",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+	},
+	[115] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "aa957745-2725-4df9-084f-a6f38faf6a15",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "2510951d-5be1-6fd9-ecf8-fe0fe1cd978d",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
 	},
 	[116] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "2c7d29ab-9c3f-851c-aa6f-ccbd6ba7d46b",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -9339,23 +10954,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -9369,6 +10984,8 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
+				enabled = false,
 				mechanicTime = 445.683,
 				name = "HoC (15)",
 				timeRange = true,
@@ -9381,8 +10998,32 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[120] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "b135e89a-f918-38a6-fa5b-3d38b44bce6a",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
 	[121] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "174a144a-cec8-338b-86aa-21af65271cf7",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -9470,23 +11111,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -9500,6 +11141,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 458.261,
 				name = "HoC (15)",
 				timeRange = true,
@@ -9511,9 +11153,66 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "f21b94b5-322f-b6c1-8735-35436b9a7c05",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "a501d7a2-8b80-b9f6-7175-64e8c7ed4512",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[127] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "3a9c047b-3111-d16f-be6a-4f9d00c05d4b",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+				uuid = "578ac014-71e5-b348-c6c6-ba7e2e0e9484",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+			objectType = "folder",
+		},
 	},
 	[129] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "abc7359e-3df4-4f0d-9e6f-df2cdd384b56",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -9571,23 +11270,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -9601,6 +11300,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 490.182,
 				name = "HoC (15)",
 				timeRange = true,
@@ -9698,6 +11398,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 490.182,
 				name = "Camou (10)",
@@ -9740,7 +11441,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "58943ae5-203f-2351-8cec-638b59deaa88",
 							version = 2.1,
@@ -9766,23 +11467,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "af877f18-bc99-0b88-acc5-4be623604890",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
+							version = 3,
+						},
 					},
 					
 					{
@@ -9796,6 +11497,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 490.182,
 				name = "Rampart (20)",
@@ -9864,23 +11566,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dfaad91e-209f-d416-94b3-90aae5141977",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
+							version = 3,
+						},
 					},
 					
 					{
@@ -9894,6 +11596,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 490.182,
 				name = "Great Nebula (40)",
 				timeRange = true,
@@ -9980,6 +11683,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 490.182,
 				name = "Aurora (regen) self",
 				throttleTime = 500,
@@ -10054,6 +11758,18 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
 							buffCheckType = 2,
 							buffID = 1835,
 							category = "Party",
@@ -10073,19 +11789,8 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
-							version = 3,
-						},
-						inheritedIndex = 2,
-					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 490.182,
 				name = "Aurora (regen) ST",
 				throttleTime = 500,
@@ -10107,6 +11812,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 490.182,
 				name = "_________________",
 				timelineIndex = 129,
@@ -10201,6 +11907,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 490.182,
 				name = "Superbolide (Invinsible)",
@@ -10312,6 +12019,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 490.182,
 				name = "HoC (15) ST",
@@ -10327,6 +12035,16 @@ local tbl =
 	},
 	[133] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "59833881-7ff3-ead4-a3cc-05f48b262fb9",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -10389,23 +12107,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -10427,6 +12145,8 @@ local tbl =
 							buffIDList = 
 							{
 								810,
+								811,
+								3255,
 								409,
 								1836,
 								82,
@@ -10440,6 +12160,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 494.058,
 				name = "HoC (15)",
 				timeRange = true,
@@ -10550,6 +12271,8 @@ local tbl =
 							buffIDList = 
 							{
 								810,
+								811,
+								3255,
 								409,
 								1836,
 								82,
@@ -10563,6 +12286,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 494.058,
 				name = "Camou (10)",
@@ -10610,7 +12334,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "4ddd74fb-3ef4-3898-ad02-3709125898ae",
 							version = 2.1,
@@ -10636,23 +12360,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "af877f18-bc99-0b88-acc5-4be623604890",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
+							version = 3,
+						},
 					},
 					
 					{
@@ -10674,6 +12398,8 @@ local tbl =
 							buffIDList = 
 							{
 								810,
+								811,
+								3255,
 								409,
 								1836,
 								82,
@@ -10687,6 +12413,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 494.058,
 				name = "Rampart (20)",
@@ -10739,7 +12466,7 @@ local tbl =
 							uuid = "011236d3-94f8-0ef9-9126-40a50792fbd8",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+						inheritedIndex = 1,
 					},
 				},
 				conditions = 
@@ -10761,23 +12488,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dfaad91e-209f-d416-94b3-90aae5141977",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
+							version = 3,
+						},
 					},
 					
 					{
@@ -10799,6 +12526,8 @@ local tbl =
 							buffIDList = 
 							{
 								810,
+								811,
+								3255,
 								409,
 								1836,
 								82,
@@ -10812,6 +12541,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 494.058,
 				name = "Great Nebula (40)",
 				timeRange = true,
@@ -10898,6 +12628,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 494.058,
 				name = "Aurora (regen) self",
 				throttleTime = 500,
@@ -10972,6 +12703,18 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
 							buffCheckType = 2,
 							buffID = 1835,
 							category = "Party",
@@ -10991,19 +12734,8 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
-							version = 3,
-						},
-						inheritedIndex = 2,
-					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 494.058,
 				name = "Aurora (regen) ST",
 				throttleTime = 500,
@@ -11025,6 +12757,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 494.058,
 				name = "_________________",
 				timelineIndex = 133,
@@ -11119,6 +12852,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 494.058,
 				name = "Superbolide (Invinsible)",
@@ -11230,6 +12964,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 494.058,
 				name = "HoC (15) ST",
@@ -11243,8 +12978,110 @@ local tbl =
 			inheritedIndex = 9,
 		},
 	},
+	[137] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "97398c41-2ff9-6825-cef7-ce973a2f9e91",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "425e4941-5ab1-df7d-f033-ea0b5ec449f1",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[144] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "7a2369d4-ad13-ded0-4e78-9ebecc3854e4",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[145] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "aa74f70c-74a8-d930-63e9-ef7eab1993bc",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[146] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "ac0456ea-7bd0-8506-f6aa-83289e33307a",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-OtherFuncs",
+				uuid = "ca4572f7-125f-1133-2d51-a9654825fae7",
+			},
+			inheritanceRoot = "Tank\\M11S-OtherFuncs",
+			objectType = "folder",
+		},
+	},
+	[151] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "acaaa26d-3449-ae49-df09-ee377dc50fdd",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[156] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "4afc25f6-d4d0-9d74-9c9f-db95bc947549",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -11332,23 +13169,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -11362,6 +13199,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 557.386,
 				name = "HoC (15)",
 				timeRange = true,
@@ -11489,6 +13327,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 557.386,
 				name = "Camou (10)",
@@ -11531,7 +13370,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "58943ae5-203f-2351-8cec-638b59deaa88",
 							version = 2.1,
@@ -11561,7 +13400,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "4ddd74fb-3ef4-3898-ad02-3709125898ae",
 							version = 2.1,
@@ -11587,23 +13426,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "af877f18-bc99-0b88-acc5-4be623604890",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
+							version = 3,
+						},
 					},
 					
 					{
@@ -11617,12 +13456,13 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
+				timerEndOffset = -6,
 				mechanicTime = 557.386,
 				name = "Rampart (20)",
 				timeRange = true,
 				timelineIndex = 156,
-				timerOffset = -15,
-				timerStartOffset = -19,
+				timerStartOffset = -8,
 				uuid = "254f5eaf-531e-a945-a9e8-3525691ae7fc",
 				version = 2,
 			},
@@ -11715,23 +13555,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dfaad91e-209f-d416-94b3-90aae5141977",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
+							version = 3,
+						},
 					},
 					
 					{
@@ -11745,6 +13585,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 557.386,
 				name = "Great Nebula (40)",
@@ -11832,6 +13673,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 557.386,
 				name = "Aurora (regen) self",
 				throttleTime = 500,
@@ -11906,6 +13748,18 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
 							buffCheckType = 2,
 							buffID = 1835,
 							category = "Party",
@@ -11925,19 +13779,8 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
-							version = 3,
-						},
-						inheritedIndex = 2,
-					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 557.386,
 				name = "Aurora (regen) ST",
 				throttleTime = 500,
@@ -11959,6 +13802,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 557.386,
 				name = "_________________",
 				timelineIndex = 156,
@@ -12053,6 +13897,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 557.386,
 				name = "Superbolide (Invinsible)",
@@ -12164,6 +14009,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 557.386,
 				name = "HoC (15) ST",
@@ -12176,9 +14022,133 @@ local tbl =
 			},
 			inheritedIndex = 9,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "40f7ad30-b2e0-8894-afcc-68ae62a57ea0",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[158] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\core",
+				uuid = "866ad794-6cb7-1098-c606-9fa26a97a4a4",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "c7269afa-61b4-a9b6-3ffe-277cb367196a",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[159] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\draws",
+				uuid = "6f8bf485-15b7-9d51-b952-68bf1f5048f5",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[160] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "743c8cae-ba01-8112-0904-74e411ac7ebe",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[161] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "5c2c89c9-7efc-f18d-7316-c34f3a999519",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[166] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "49e11aec-81b3-2ea8-f0c7-d986afaaf5bc",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
 	},
 	[167] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "fc347717-dc8a-b373-f276-6b21617819e7",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-OtherFuncs",
+				uuid = "e599bf34-c102-1ba0-0d96-046e5f739124",
+			},
+			inheritanceRoot = "Tank\\M11S-OtherFuncs",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "4a6d01ad-99dd-401b-a3b3-8b9abe4894ab",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -12253,6 +14223,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 611.901,
 				name = "[MT] Superbolide (Invinsible)",
 				timeRange = true,
@@ -12262,7 +14233,7 @@ local tbl =
 				uuid = "6ab9864c-6d71-f0f8-8298-888ebe9b001c",
 				version = 2,
 			},
-			inheritedIndex = 8,
+			inheritedIndex = 5,
 		},
 		
 		{
@@ -12325,6 +14296,17 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "df505c51-c9e6-b149-a5a7-a408517c9afa",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "c3ce7c7f-52b6-73ea-b52a-7e2512159ff8",
@@ -12336,22 +14318,13 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "df505c51-c9e6-b149-a5a7-a408517c9afa",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 7,
 							buffDuration = 5,
 							buffIDList = 
 							{
 								810,
+								811,
+								3255,
 								409,
 								1836,
 								82,
@@ -12366,6 +14339,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 611.901,
 				name = "[ST] Superbolide (Invinsible)",
 				timeRange = true,
@@ -12375,11 +14349,32 @@ local tbl =
 				uuid = "4b6bca56-74a0-97f6-b960-d2c6c49a1e8f",
 				version = 2,
 			},
-			inheritedIndex = 8,
+			inheritedIndex = 6,
 		},
 	},
 	[174] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "fc6d9967-b57a-d7c3-4695-02bd5c070b77",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "GNB",
+				uuid = "f378ac3e-6b86-7a18-8a66-4ff01ebd9ade",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -12477,23 +14472,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
+							version = 3,
+						},
 					},
 					
 					{
@@ -12519,6 +14514,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 633.026,
 				name = "HoC (15)",
 				timeRange = true,
@@ -12646,6 +14642,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 633.026,
 				name = "Camou (10)",
 				timeRange = true,
@@ -12687,7 +14684,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "58943ae5-203f-2351-8cec-638b59deaa88",
 							version = 2.1,
@@ -12717,7 +14714,7 @@ local tbl =
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuGNB3_CD",
 							ignoreWeaveRules = true,
 							uuid = "4ddd74fb-3ef4-3898-ad02-3709125898ae",
 							version = 2.1,
@@ -12743,23 +14740,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "af877f18-bc99-0b88-acc5-4be623604890",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "c126c18a-5ef1-ca16-b6a3-7843a540a0e3",
+							version = 3,
+						},
 					},
 					
 					{
@@ -12773,12 +14770,13 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
+				timerEndOffset = 12,
 				mechanicTime = 633.026,
 				name = "Rampart (20)",
 				timeRange = true,
 				timelineIndex = 174,
-				timerOffset = -15,
-				timerStartOffset = -3,
+				timerStartOffset = -2,
 				uuid = "aac77fab-0b6f-0274-b190-3b65d6d272e5",
 				version = 2,
 			},
@@ -12871,23 +14869,23 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
-							name = "RoleMit MT",
-							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
 							name = "RoleMit ST",
 							uuid = "dfaad91e-209f-d416-94b3-90aae5141977",
 							version = 3,
 						},
 						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
+							version = 3,
+						},
 					},
 					
 					{
@@ -12901,11 +14899,13 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
+				timerStartOffset = -1,
 				mechanicTime = 633.026,
 				name = "Great Nebula (40)",
 				timeRange = true,
 				timelineIndex = 174,
-				timerEndOffset = 5,
+				timerEndOffset = 0.5,
 				uuid = "b6a180be-9874-c7f4-aa5e-dabc4770f6d7",
 				version = 2,
 			},
@@ -12987,6 +14987,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 633.026,
 				name = "Aurora (regen) self",
 				throttleTime = 500,
@@ -13061,6 +15062,18 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
 							buffCheckType = 2,
 							buffID = 1835,
 							category = "Party",
@@ -13080,19 +15093,8 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
-							version = 3,
-						},
-						inheritedIndex = 2,
-					},
 				},
+				displayPath = "GNB",
 				mechanicTime = 633.026,
 				name = "Aurora (regen) ST",
 				throttleTime = 500,
@@ -13114,6 +15116,7 @@ local tbl =
 				conditions = 
 				{
 				},
+				displayPath = "GNB",
 				mechanicTime = 633.026,
 				name = "_________________",
 				timelineIndex = 174,
@@ -13208,6 +15211,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 633.026,
 				name = "Superbolide (Invinsible)",
@@ -13319,6 +15323,7 @@ local tbl =
 						},
 					},
 				},
+				displayPath = "GNB",
 				enabled = false,
 				mechanicTime = 633.026,
 				name = "HoC (15) ST",
@@ -13331,6 +15336,31 @@ local tbl =
 			},
 			inheritedIndex = 10,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+				uuid = "416c56e0-886a-339c-f278-2f9e3063da50",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[182] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+				uuid = "d36aa6ff-eb1d-f70b-1fd6-3d657d4676af",
+			},
+			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\optimization",
+			objectType = "folder",
+		},
 	},
 	inheritedProfiles = 
 	{
@@ -13339,6 +15369,7 @@ local tbl =
 		"store\\anyone\\savage6\\m11s\\modules\\draws",
 		"store\\anyone\\savage6\\m11s\\modules\\optimization",
 		"Tank\\M11S-OtherFuncs",
+		"Tank\\M11S-Guide",
 	},
 	timelineName = "r11s",
 	version = "1.5.0",
