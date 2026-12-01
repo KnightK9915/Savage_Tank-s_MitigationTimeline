@@ -264,18 +264,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
-							name = "RoleMit ST",
-							uuid = "a3466279-65ee-a6d3-8407-478930a1dd65",
-							version = 3,
-						},
-						inheritedIndex = 2,
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 7,
 							buffDuration = 5,
 							buffIDList = 
@@ -293,6 +281,18 @@ local tbl =
 							uuid = "ddd2100c-0591-2653-abdd-e4c8ff151182",
 							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "a3466279-65ee-a6d3-8407-478930a1dd65",
+							version = 3,
+						},
+						inheritedIndex = 2,
 					},
 				},
 				mechanicTime = 611.901,

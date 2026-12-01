@@ -107,99 +107,6 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 16160,
-							conditions = 
-							{
-								
-								{
-									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-									true,
-								},
-								
-								{
-									"115eca71-8e25-2c76-be17-c29c66dcf324",
-									true,
-								},
-								
-								{
-									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_CD",
-							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16160,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								37,
-							},
-							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1894,
-								1362,
-							},
-							category = "Self",
-							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
-							version = 3,
-						},
-					},
-				},
-				enabled = false,
-				mechanicTime = 11.3,
-				name = "HoL",
-				timeRange = true,
-				timelineIndex = 1,
-				timerStartOffset = -5,
-				uuid = "4ee5575f-cec0-19d5-ab89-40250cbd0623",
-				version = 2,
-			},
-			inheritedIndex = 4,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
 							actionID = 16471,
 							conditions = 
 							{
@@ -376,6 +283,99 @@ local tbl =
 				uuid = "3ecd6437-460f-9586-a892-4db22fdd8962",
 				version = 2,
 			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							conditions = 
+							{
+								
+								{
+									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+									true,
+								},
+								
+								{
+									"115eca71-8e25-2c76-be17-c29c66dcf324",
+									true,
+								},
+								
+								{
+									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_CD",
+							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								37,
+							},
+							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1894,
+								1362,
+							},
+							category = "Self",
+							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
+							version = 3,
+						},
+					},
+				},
+				enabled = false,
+				mechanicTime = 11.3,
+				name = "HoL",
+				timeRange = true,
+				timelineIndex = 1,
+				timerStartOffset = -5,
+				uuid = "4ee5575f-cec0-19d5-ab89-40250cbd0623",
+				version = 2,
+			},
+			inheritedIndex = 4,
 		},
 		
 		{
@@ -1471,99 +1471,6 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 16160,
-							conditions = 
-							{
-								
-								{
-									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-									true,
-								},
-								
-								{
-									"115eca71-8e25-2c76-be17-c29c66dcf324",
-									true,
-								},
-								
-								{
-									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16160,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								37,
-							},
-							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1894,
-								1362,
-							},
-							category = "Self",
-							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 70.6,
-				name = "HoL",
-				timeRange = true,
-				timelineIndex = 11,
-				timerStartOffset = -5,
-				uuid = "8a4edf5e-2667-ce06-805d-7a73313b09b8",
-				version = 2,
-			},
-			inheritedIndex = 4,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
 							actionID = 16471,
 							conditions = 
 							{
@@ -1738,6 +1645,99 @@ local tbl =
 				uuid = "f74ad309-a1b7-d183-b3f7-593a46c0d02e",
 				version = 2,
 			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							conditions = 
+							{
+								
+								{
+									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+									true,
+								},
+								
+								{
+									"115eca71-8e25-2c76-be17-c29c66dcf324",
+									true,
+								},
+								
+								{
+									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								37,
+							},
+							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1894,
+								1362,
+							},
+							category = "Self",
+							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 70.6,
+				name = "HoL",
+				timeRange = true,
+				timelineIndex = 11,
+				timerStartOffset = -5,
+				uuid = "8a4edf5e-2667-ce06-805d-7a73313b09b8",
+				version = 2,
+			},
+			inheritedIndex = 4,
 		},
 		
 		{
@@ -2418,7 +2418,7 @@ local tbl =
 				uuid = "65bbd40c-5924-8698-bb8d-85ce7e6f03cd",
 				version = 2,
 			},
-			inheritedIndex = 8,
+			inheritedIndex = 1,
 		},
 		
 		{
@@ -2487,7 +2487,7 @@ local tbl =
 				uuid = "0676efe8-7212-94e8-94a1-8075a6385941",
 				version = 2,
 			},
-			inheritedIndex = 11,
+			inheritedIndex = 2,
 		},
 	},
 	[17] = 
@@ -2976,7 +2976,7 @@ local tbl =
 				uuid = "d86930aa-b687-3690-a07a-b6b6e591fe3e",
 				version = 2,
 			},
-			inheritedIndex = 1,
+			inheritedIndex = 3,
 		},
 		
 		{
@@ -3060,7 +3060,7 @@ local tbl =
 				uuid = "b233bcd7-7117-33dd-a280-ef89d9620f55",
 				version = 2,
 			},
-			inheritedIndex = 11,
+			inheritedIndex = 4,
 		},
 	},
 	[28] = 
@@ -3549,98 +3549,6 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 16160,
-							conditions = 
-							{
-								
-								{
-									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-									true,
-								},
-								
-								{
-									"115eca71-8e25-2c76-be17-c29c66dcf324",
-									true,
-								},
-								
-								{
-									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_CD",
-							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16160,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								37,
-							},
-							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1894,
-								1362,
-							},
-							category = "Self",
-							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 199,
-				name = "HoL",
-				timeRange = true,
-				timelineIndex = 31,
-				timerStartOffset = -5,
-				uuid = "e266021d-e84d-ce7a-a682-81b0198bf948",
-				version = 2,
-			},
-			inheritedIndex = 4,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
 							actionID = 16471,
 							conditions = 
 							{
@@ -3815,6 +3723,98 @@ local tbl =
 				uuid = "0b7b0f8a-cd72-3503-97df-168c10733d7c",
 				version = 2,
 			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							conditions = 
+							{
+								
+								{
+									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+									true,
+								},
+								
+								{
+									"115eca71-8e25-2c76-be17-c29c66dcf324",
+									true,
+								},
+								
+								{
+									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_CD",
+							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								37,
+							},
+							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1894,
+								1362,
+							},
+							category = "Self",
+							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 199,
+				name = "HoL",
+				timeRange = true,
+				timelineIndex = 31,
+				timerStartOffset = -5,
+				uuid = "e266021d-e84d-ce7a-a682-81b0198bf948",
+				version = 2,
+			},
+			inheritedIndex = 4,
 		},
 		
 		{
@@ -4188,7 +4188,7 @@ local tbl =
 				uuid = "8a82d87a-74eb-da93-a506-b8b97563af2c",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 2,
 		},
 	},
 	[35] = 
@@ -4203,45 +4203,110 @@ local tbl =
 					{
 						data = 
 						{
-							aType = "Alert",
-							alertDuration = 29000,
-							alertScale = 2,
-							alertTTS = true,
-							alertText = "Wave 1",
+							aType = "ACR",
+							actionID = 16142,
 							conditions = 
 							{
 								
 								{
-									"afa66b64-5b4f-22b9-b0d5-2520bf0d0bf7",
+									"e7cd7de2-db26-53a7-b6a0-86996ef443d1",
+									true,
+								},
+								
+								{
+									"0e6720b3-7c86-6b1b-bc4f-bc65e07f8616",
 									true,
 								},
 							},
-							gVar = "ACR_RikuGNB3_CD",
-							uuid = "5b6abe02-a682-7696-9234-78ffebec1e87",
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_AOE",
+							gVarValue = 2,
+							ignoreWeaveRules = true,
+							uuid = "834ffe62-a24a-c99d-a9b4-506439136125",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
 					},
 					
 					{
 						data = 
 						{
-							aType = "Lua",
-							actionLua = "SendTextCommand(\"/e Wave1: ST担当:西ヤーン(AA素受け8万ダメージ) <se.1>\")\nself.used = true",
+							aType = "ACR",
+							actionID = 28,
 							conditions = 
 							{
 								
 								{
-									"afa66b64-5b4f-22b9-b0d5-2520bf0d0bf7",
+									"3a2858d5-a3c7-b675-b541-ba378b3eeccd",
+									true,
+								},
+								
+								{
+									"0e6720b3-7c86-6b1b-bc4f-bc65e07f8616",
 									true,
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuGNB3_CD",
-							uuid = "a2d6ae9b-4802-0a35-81d5-8f91f078e785",
+							gVar = "ACR_RikuPLD3_AOE",
+							gVarValue = 2,
+							ignoreWeaveRules = true,
+							uuid = "55a4a24f-43e3-f1d7-8fa3-11b0499575f7",
 							version = 2.1,
 						},
-						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							actionID = 3629,
+							conditions = 
+							{
+								
+								{
+									"231b6a98-9a2f-8a76-bdab-236bd5622569",
+									true,
+								},
+								
+								{
+									"0e6720b3-7c86-6b1b-bc4f-bc65e07f8616",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_AOE",
+							gVarValue = 2,
+							ignoreWeaveRules = true,
+							uuid = "5d680dd7-cd37-efa2-a548-be62cbd29b69",
+							version = 2.1,
+						},
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							actionID = 48,
+							conditions = 
+							{
+								
+								{
+									"bc680113-345f-6d33-add6-1f151475b614",
+									true,
+								},
+								
+								{
+									"0e6720b3-7c86-6b1b-bc4f-bc65e07f8616",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuWAR3_AOE",
+							gVarValue = 2,
+							ignoreWeaveRules = true,
+							uuid = "4c1dbb9d-e716-2992-b5b6-d37cce030e16",
+							version = 2.1,
+						},
 					},
 				},
 				conditions = 
@@ -4250,21 +4315,69 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "GUNBREAKER",
+							name = "GNB Job",
+							uuid = "e7cd7de2-db26-53a7-b6a0-86996ef443d1",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "3a2858d5-a3c7-b675-b541-ba378b3eeccd",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "DARKKNIGHT",
+							name = "DRK Job",
+							uuid = "231b6a98-9a2f-8a76-bdab-236bd5622569",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							conditionType = 9,
+							jobValue = "WARRIOR",
+							name = "WAR Job",
+							uuid = "bc680113-345f-6d33-add6-1f151475b614",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
 							name = "GroupMit ST",
-							uuid = "afa66b64-5b4f-22b9-b0d5-2520bf0d0bf7",
+							uuid = "0e6720b3-7c86-6b1b-bc4f-bc65e07f8616",
 							version = 3,
 						},
 					},
 				},
 				mechanicTime = 224.3,
-				name = "[ST] ST-Step-Reminder W1",
+				name = "[ST] AoE OFF",
 				timelineIndex = 35,
-				uuid = "6386d8fd-79bc-b785-ac6b-b4db7bf8977b",
+				timerStartOffset = -10,
+				uuid = "4df7a6c1-9404-6494-914d-e0a55ad01ee8",
 				version = 2,
 			},
-			inheritedIndex = 3,
 		},
 		
 		{
@@ -4463,110 +4576,45 @@ local tbl =
 					{
 						data = 
 						{
-							aType = "ACR",
-							actionID = 16142,
+							aType = "Alert",
+							alertDuration = 29000,
+							alertScale = 2,
+							alertTTS = true,
+							alertText = "Wave 1",
 							conditions = 
 							{
 								
 								{
-									"e7cd7de2-db26-53a7-b6a0-86996ef443d1",
-									true,
-								},
-								
-								{
-									"0e6720b3-7c86-6b1b-bc4f-bc65e07f8616",
+									"afa66b64-5b4f-22b9-b0d5-2520bf0d0bf7",
 									true,
 								},
 							},
-							endIfUsed = true,
-							gVar = "ACR_RikuGNB3_AOE",
-							gVarValue = 2,
-							ignoreWeaveRules = true,
-							uuid = "834ffe62-a24a-c99d-a9b4-506439136125",
+							gVar = "ACR_RikuGNB3_CD",
+							uuid = "5b6abe02-a682-7696-9234-78ffebec1e87",
 							version = 2.1,
 						},
+						inheritedIndex = 1,
 					},
 					
 					{
 						data = 
 						{
-							aType = "ACR",
-							actionID = 28,
+							aType = "Lua",
+							actionLua = "SendTextCommand(\"/e Wave1: ST担当:西ヤーン(AA素受け8万ダメージ) <se.1>\")\nself.used = true",
 							conditions = 
 							{
 								
 								{
-									"3a2858d5-a3c7-b675-b541-ba378b3eeccd",
-									true,
-								},
-								
-								{
-									"0e6720b3-7c86-6b1b-bc4f-bc65e07f8616",
+									"afa66b64-5b4f-22b9-b0d5-2520bf0d0bf7",
 									true,
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_AOE",
-							gVarValue = 2,
-							ignoreWeaveRules = true,
-							uuid = "55a4a24f-43e3-f1d7-8fa3-11b0499575f7",
+							gVar = "ACR_RikuGNB3_CD",
+							uuid = "a2d6ae9b-4802-0a35-81d5-8f91f078e785",
 							version = 2.1,
 						},
-					},
-					
-					{
-						data = 
-						{
-							aType = "ACR",
-							actionID = 3629,
-							conditions = 
-							{
-								
-								{
-									"231b6a98-9a2f-8a76-bdab-236bd5622569",
-									true,
-								},
-								
-								{
-									"0e6720b3-7c86-6b1b-bc4f-bc65e07f8616",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_AOE",
-							gVarValue = 2,
-							ignoreWeaveRules = true,
-							uuid = "5d680dd7-cd37-efa2-a548-be62cbd29b69",
-							version = 2.1,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							aType = "ACR",
-							actionID = 48,
-							conditions = 
-							{
-								
-								{
-									"bc680113-345f-6d33-add6-1f151475b614",
-									true,
-								},
-								
-								{
-									"0e6720b3-7c86-6b1b-bc4f-bc65e07f8616",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuWAR3_AOE",
-							gVarValue = 2,
-							ignoreWeaveRules = true,
-							uuid = "4c1dbb9d-e716-2992-b5b6-d37cce030e16",
-							version = 2.1,
-						},
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -4575,69 +4623,21 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "GUNBREAKER",
-							name = "GNB Job",
-							uuid = "e7cd7de2-db26-53a7-b6a0-86996ef443d1",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "PALADIN",
-							name = "PLD Job",
-							uuid = "3a2858d5-a3c7-b675-b541-ba378b3eeccd",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "DARKKNIGHT",
-							name = "DRK Job",
-							uuid = "231b6a98-9a2f-8a76-bdab-236bd5622569",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							conditionType = 9,
-							jobValue = "WARRIOR",
-							name = "WAR Job",
-							uuid = "bc680113-345f-6d33-add6-1f151475b614",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
 							name = "GroupMit ST",
-							uuid = "0e6720b3-7c86-6b1b-bc4f-bc65e07f8616",
+							uuid = "afa66b64-5b4f-22b9-b0d5-2520bf0d0bf7",
 							version = 3,
 						},
 					},
 				},
 				mechanicTime = 224.3,
-				name = "[ST] AoE OFF",
+				name = "[ST] ST-Step-Reminder W1",
 				timelineIndex = 35,
-				timerStartOffset = -10,
-				uuid = "4df7a6c1-9404-6494-914d-e0a55ad01ee8",
+				uuid = "6386d8fd-79bc-b785-ac6b-b4db7bf8977b",
 				version = 2,
 			},
+			inheritedIndex = 3,
 		},
 		
 		{
@@ -4929,7 +4929,7 @@ local tbl =
 				uuid = "4307c8a1-868c-5ad2-be22-137cbe1cfbe2",
 				version = 2,
 			},
-			inheritedIndex = 4,
+			inheritedIndex = 5,
 		},
 		
 		{
@@ -5001,7 +5001,7 @@ local tbl =
 				uuid = "9efdefcb-3305-8e7a-af28-aa6d714ab65f",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 6,
 		},
 		
 		{
@@ -5188,7 +5188,7 @@ local tbl =
 				uuid = "c77009e4-6348-e3af-9296-87c499ebeeb7",
 				version = 2,
 			},
-			inheritedIndex = 2,
+			inheritedIndex = 7,
 		},
 		
 		{
@@ -5376,7 +5376,112 @@ local tbl =
 				uuid = "a1d9c9ff-7c9b-be98-b313-c51bdef4cb3e",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 8,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "local range = 7.5\nlocal fallbackID = 13822\nlocal priorityList = {13833, 13835, 13834, 13831, 13832}\nlocal currentTarget = Player:GetTarget()\n\nlocal function isValidInRange(entity)\n    return entity.alive and entity.targetable and entity.distance <= range\nend\n\nlocal function anyAlive(cid)\n    local list = EntityList(\"type=2,targetable,contentid=\" .. cid)\n    if table.valid(list) then\n        for _, v in pairs(list) do\n            if v.alive then\n                return true\n            end\n        end\n    end\n    return false\nend\n\nfor _, cid in ipairs(priorityList) do\n    local candidates = EntityList(\"type=2,targetable,contentid=\" .. cid)\n    if table.valid(candidates) then\n        for _, entity in pairs(candidates) do\n            if isValidInRange(entity) then\n                if currentTarget == nil or currentTarget.id ~= entity.id then\n                    Player:SetTarget(entity.id)\n                end\n                return\n            end\n        end\n    end\nend\n\nlocal fallbackList = EntityList(\"type=2,targetable,contentid=\" .. fallbackID)\nif table.valid(fallbackList) then\n    for _, entity in pairs(fallbackList) do\n        if entity.alive then\n            if currentTarget == nil or currentTarget.id ~= entity.id then\n                Player:SetTarget(entity.id)\n            end\n            return\n        end\n    end\nend",
+							conditions = 
+							{
+								
+								{
+									"3b44759c-dbcc-c14e-8c61-0cc978b17661",
+									true,
+								},
+								
+								{
+									"3bfa16c2-c57c-04e9-8bef-2b3d52c7e1ec",
+									true,
+								},
+							},
+							gVar = "ACR_RikuGNB3_CD",
+							uuid = "b24c16e7-dd34-a612-9fce-c907f6e8c5ce",
+							version = 2.1,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "local lowestHP = nil\nlocal minHPPercent = 101\nlocal range = 7.5\nlocal mainID = 13831\nlocal fallbackID = 18322\n\nlocal mainList = EntityList(\"type=2,targetable,contentid=\" .. mainID)\nif table.valid(mainList) then\n    for _, entity in pairs(mainList) do\n        if entity.alive and entity.distance <= range and entity.hp.percent < minHPPercent then\n            lowestHP = entity\n            minHPPercent = entity.hp.percent\n        end\n    end\nend\n\nif lowestHP then\n    if Player:GetTarget() == nil or Player:GetTarget().id ~= lowestHP.id then\n        Player:SetTarget(lowestHP.id)\n    end\n    return\nend\n\nlocal fallbackList = EntityList(\"type=2,targetable,contentid=\" .. fallbackID)\nif table.valid(fallbackList) then\n    for _, v in pairs(fallbackList) do\n        if v.alive then\n            if Player:GetTarget() == nil or Player:GetTarget().id ~= v.id then\n                Player:SetTarget(v.id)\n            end\n            return\n        end\n    end\nend",
+							conditions = 
+							{
+								
+								{
+									"8e6e476c-c6ec-33b8-b8f1-40b51c68e6f3",
+									true,
+								},
+								
+								{
+									"3bfa16c2-c57c-04e9-8bef-2b3d52c7e1ec",
+									true,
+								},
+							},
+							gVar = "ACR_RikuGNB3_CD",
+							uuid = "7fe609f5-2b2f-e487-ad80-fbd15aceb16a",
+							version = 2.1,
+						},
+						inheritedIndex = 2,
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return data.string_SelectionDR[\"Prioritize Cat\"].bool\n",
+							uuid = "3b44759c-dbcc-c14e-8c61-0cc978b17661",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return data.string_SelectionDR[\"LowestHP Mu\"].bool\n",
+							uuid = "8e6e476c-c6ec-33b8-b8f1-40b51c68e6f3",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"MTgroup\")) or false",
+							name = "GroupMit MT",
+							uuid = "3bfa16c2-c57c-04e9-8bef-2b3d52c7e1ec",
+							version = 3,
+						},
+					},
+				},
+				enabled = false,
+				eventType = 12,
+				mechanicTime = 224.3,
+				name = "[MT] AutoTarget:Cat",
+				timeRange = true,
+				timelineIndex = 35,
+				timerEndOffset = 186.60000610352,
+				uuid = "4c5542b0-a68d-eeec-a4e9-cb188233fed8",
+				version = 2,
+			},
+			inheritedIndex = 9,
 		},
 		
 		{
@@ -5563,111 +5668,6 @@ local tbl =
 				uuid = "d26e3502-0326-4756-a6fd-233e53499626",
 				version = 2,
 			},
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							aType = "Lua",
-							actionLua = "local range = 7.5\nlocal fallbackID = 13822\nlocal priorityList = {13833, 13835, 13834, 13831, 13832}\nlocal currentTarget = Player:GetTarget()\n\nlocal function isValidInRange(entity)\n    return entity.alive and entity.targetable and entity.distance <= range\nend\n\nlocal function anyAlive(cid)\n    local list = EntityList(\"type=2,targetable,contentid=\" .. cid)\n    if table.valid(list) then\n        for _, v in pairs(list) do\n            if v.alive then\n                return true\n            end\n        end\n    end\n    return false\nend\n\nfor _, cid in ipairs(priorityList) do\n    local candidates = EntityList(\"type=2,targetable,contentid=\" .. cid)\n    if table.valid(candidates) then\n        for _, entity in pairs(candidates) do\n            if isValidInRange(entity) then\n                if currentTarget == nil or currentTarget.id ~= entity.id then\n                    Player:SetTarget(entity.id)\n                end\n                return\n            end\n        end\n    end\nend\n\nlocal fallbackList = EntityList(\"type=2,targetable,contentid=\" .. fallbackID)\nif table.valid(fallbackList) then\n    for _, entity in pairs(fallbackList) do\n        if entity.alive then\n            if currentTarget == nil or currentTarget.id ~= entity.id then\n                Player:SetTarget(entity.id)\n            end\n            return\n        end\n    end\nend",
-							conditions = 
-							{
-								
-								{
-									"3b44759c-dbcc-c14e-8c61-0cc978b17661",
-									true,
-								},
-								
-								{
-									"3bfa16c2-c57c-04e9-8bef-2b3d52c7e1ec",
-									true,
-								},
-							},
-							gVar = "ACR_RikuGNB3_CD",
-							uuid = "b24c16e7-dd34-a612-9fce-c907f6e8c5ce",
-							version = 2.1,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							aType = "Lua",
-							actionLua = "local lowestHP = nil\nlocal minHPPercent = 101\nlocal range = 7.5\nlocal mainID = 13831\nlocal fallbackID = 18322\n\nlocal mainList = EntityList(\"type=2,targetable,contentid=\" .. mainID)\nif table.valid(mainList) then\n    for _, entity in pairs(mainList) do\n        if entity.alive and entity.distance <= range and entity.hp.percent < minHPPercent then\n            lowestHP = entity\n            minHPPercent = entity.hp.percent\n        end\n    end\nend\n\nif lowestHP then\n    if Player:GetTarget() == nil or Player:GetTarget().id ~= lowestHP.id then\n        Player:SetTarget(lowestHP.id)\n    end\n    return\nend\n\nlocal fallbackList = EntityList(\"type=2,targetable,contentid=\" .. fallbackID)\nif table.valid(fallbackList) then\n    for _, v in pairs(fallbackList) do\n        if v.alive then\n            if Player:GetTarget() == nil or Player:GetTarget().id ~= v.id then\n                Player:SetTarget(v.id)\n            end\n            return\n        end\n    end\nend",
-							conditions = 
-							{
-								
-								{
-									"8e6e476c-c6ec-33b8-b8f1-40b51c68e6f3",
-									true,
-								},
-								
-								{
-									"3bfa16c2-c57c-04e9-8bef-2b3d52c7e1ec",
-									true,
-								},
-							},
-							gVar = "ACR_RikuGNB3_CD",
-							uuid = "7fe609f5-2b2f-e487-ad80-fbd15aceb16a",
-							version = 2.1,
-						},
-						inheritedIndex = 2,
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.string_SelectionDR[\"Prioritize Cat\"].bool\n",
-							uuid = "3b44759c-dbcc-c14e-8c61-0cc978b17661",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.string_SelectionDR[\"LowestHP Mu\"].bool\n",
-							uuid = "8e6e476c-c6ec-33b8-b8f1-40b51c68e6f3",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"MTgroup\")) or false",
-							name = "GroupMit MT",
-							uuid = "3bfa16c2-c57c-04e9-8bef-2b3d52c7e1ec",
-							version = 3,
-						},
-					},
-				},
-				enabled = false,
-				eventType = 12,
-				mechanicTime = 224.3,
-				name = "[MT] AutoTarget:Cat",
-				timeRange = true,
-				timelineIndex = 35,
-				timerEndOffset = 186.60000610352,
-				uuid = "4c5542b0-a68d-eeec-a4e9-cb188233fed8",
-				version = 2,
-			},
-			inheritedIndex = 3,
 		},
 	},
 	[36] = 
@@ -5997,7 +5997,7 @@ local tbl =
 				uuid = "0ebfd134-30f3-d78f-8ee0-082c557a2422",
 				version = 2,
 			},
-			inheritedIndex = 1,
+			inheritedIndex = 2,
 		},
 	},
 	[37] = 
@@ -6246,42 +6246,104 @@ local tbl =
 					{
 						data = 
 						{
-							aType = "Alert",
-							alertDuration = 22000,
-							alertScale = 2,
-							alertTTS = true,
-							alertText = "Wave 2",
+							aType = "ACR",
+							actionID = 16142,
 							conditions = 
 							{
 								
 								{
-									"6c7cef47-413b-96ff-8456-65bec4876dae",
+									"e7cd7de2-db26-53a7-b6a0-86996ef443d1",
 									true,
 								},
-							},
-							gVar = "ACR_RikuGNB3_CD",
-							uuid = "5b6abe02-a682-7696-9234-78ffebec1e87",
-							version = 2.1,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							aType = "Lua",
-							actionLua = "SendTextCommand(\"/e Wave2: MTと合流して範囲攻撃に参加します <se.1>\")\nself.used = true",
-							conditions = 
-							{
 								
 								{
-									"6c7cef47-413b-96ff-8456-65bec4876dae",
+									"c797d4d9-a05b-5299-bf91-a3b878ceb2c6",
 									true,
 								},
 							},
 							endIfUsed = true,
 							gVar = "ACR_RikuGNB3_CD",
-							uuid = "a2d6ae9b-4802-0a35-81d5-8f91f078e785",
+							ignoreWeaveRules = true,
+							uuid = "834ffe62-a24a-c99d-a9b4-506439136125",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							actionID = 28,
+							conditions = 
+							{
+								
+								{
+									"3a2858d5-a3c7-b675-b541-ba378b3eeccd",
+									true,
+								},
+								
+								{
+									"c797d4d9-a05b-5299-bf91-a3b878ceb2c6",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_CD",
+							ignoreWeaveRules = true,
+							uuid = "55a4a24f-43e3-f1d7-8fa3-11b0499575f7",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							actionID = 3629,
+							conditions = 
+							{
+								
+								{
+									"231b6a98-9a2f-8a76-bdab-236bd5622569",
+									true,
+								},
+								
+								{
+									"c797d4d9-a05b-5299-bf91-a3b878ceb2c6",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "5d680dd7-cd37-efa2-a548-be62cbd29b69",
+							version = 2.1,
+						},
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							actionID = 48,
+							conditions = 
+							{
+								
+								{
+									"bc680113-345f-6d33-add6-1f151475b614",
+									true,
+								},
+								
+								{
+									"c797d4d9-a05b-5299-bf91-a3b878ceb2c6",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuWAR3_CD",
+							ignoreWeaveRules = true,
+							uuid = "4c1dbb9d-e716-2992-b5b6-d37cce030e16",
 							version = 2.1,
 						},
 					},
@@ -6292,21 +6354,69 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "GUNBREAKER",
+							name = "GNB Job",
+							uuid = "e7cd7de2-db26-53a7-b6a0-86996ef443d1",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "3a2858d5-a3c7-b675-b541-ba378b3eeccd",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "DARKKNIGHT",
+							name = "DRK Job",
+							uuid = "231b6a98-9a2f-8a76-bdab-236bd5622569",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							conditionType = 9,
+							jobValue = "WARRIOR",
+							name = "WAR Job",
+							uuid = "bc680113-345f-6d33-add6-1f151475b614",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
-							name = "GroupMit ST",
-							uuid = "6c7cef47-413b-96ff-8456-65bec4876dae",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"MTgroup\")) or false",
+							name = "GroupMit MT",
+							uuid = "c797d4d9-a05b-5299-bf91-a3b878ceb2c6",
 							version = 3,
 						},
 					},
 				},
 				mechanicTime = 253.4,
-				name = "[ST] ST-Step-Reminder W2",
+				name = "[MT] CD ON",
 				timelineIndex = 39,
-				uuid = "59223b55-1440-f88a-b422-a090eb418c1c",
+				timerStartOffset = -10,
+				uuid = "2d83b91d-e2ec-5ed8-bb0e-95b33b89f806",
 				version = 2,
 			},
-			inheritedIndex = 3,
 		},
 		
 		{
@@ -6558,6 +6668,78 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 2,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Alert",
+							alertDuration = 22000,
+							alertScale = 2,
+							alertTTS = true,
+							alertText = "Wave 2",
+							conditions = 
+							{
+								
+								{
+									"6c7cef47-413b-96ff-8456-65bec4876dae",
+									true,
+								},
+							},
+							gVar = "ACR_RikuGNB3_CD",
+							uuid = "5b6abe02-a682-7696-9234-78ffebec1e87",
+							version = 2.1,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "SendTextCommand(\"/e Wave2: MTと合流して範囲攻撃に参加します <se.1>\")\nself.used = true",
+							conditions = 
+							{
+								
+								{
+									"6c7cef47-413b-96ff-8456-65bec4876dae",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_CD",
+							uuid = "a2d6ae9b-4802-0a35-81d5-8f91f078e785",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
+							name = "GroupMit ST",
+							uuid = "6c7cef47-413b-96ff-8456-65bec4876dae",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 253.4,
+				name = "[ST] ST-Step-Reminder W2",
+				timelineIndex = 39,
+				uuid = "59223b55-1440-f88a-b422-a090eb418c1c",
+				version = 2,
+			},
+			inheritedIndex = 3,
 		},
 		
 		{
@@ -7179,189 +7361,7 @@ local tbl =
 				uuid = "fd669ec6-71d0-bb83-876c-4abc88266649",
 				version = 2,
 			},
-			inheritedIndex = 2,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							aType = "ACR",
-							actionID = 16142,
-							conditions = 
-							{
-								
-								{
-									"e7cd7de2-db26-53a7-b6a0-86996ef443d1",
-									true,
-								},
-								
-								{
-									"c797d4d9-a05b-5299-bf91-a3b878ceb2c6",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuGNB3_CD",
-							ignoreWeaveRules = true,
-							uuid = "834ffe62-a24a-c99d-a9b4-506439136125",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							aType = "ACR",
-							actionID = 28,
-							conditions = 
-							{
-								
-								{
-									"3a2858d5-a3c7-b675-b541-ba378b3eeccd",
-									true,
-								},
-								
-								{
-									"c797d4d9-a05b-5299-bf91-a3b878ceb2c6",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
-							ignoreWeaveRules = true,
-							uuid = "55a4a24f-43e3-f1d7-8fa3-11b0499575f7",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							aType = "ACR",
-							actionID = 3629,
-							conditions = 
-							{
-								
-								{
-									"231b6a98-9a2f-8a76-bdab-236bd5622569",
-									true,
-								},
-								
-								{
-									"c797d4d9-a05b-5299-bf91-a3b878ceb2c6",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "5d680dd7-cd37-efa2-a548-be62cbd29b69",
-							version = 2.1,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							aType = "ACR",
-							actionID = 48,
-							conditions = 
-							{
-								
-								{
-									"bc680113-345f-6d33-add6-1f151475b614",
-									true,
-								},
-								
-								{
-									"c797d4d9-a05b-5299-bf91-a3b878ceb2c6",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuWAR3_CD",
-							ignoreWeaveRules = true,
-							uuid = "4c1dbb9d-e716-2992-b5b6-d37cce030e16",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "GUNBREAKER",
-							name = "GNB Job",
-							uuid = "e7cd7de2-db26-53a7-b6a0-86996ef443d1",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "PALADIN",
-							name = "PLD Job",
-							uuid = "3a2858d5-a3c7-b675-b541-ba378b3eeccd",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "DARKKNIGHT",
-							name = "DRK Job",
-							uuid = "231b6a98-9a2f-8a76-bdab-236bd5622569",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							conditionType = 9,
-							jobValue = "WARRIOR",
-							name = "WAR Job",
-							uuid = "bc680113-345f-6d33-add6-1f151475b614",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"MTgroup\")) or false",
-							name = "GroupMit MT",
-							uuid = "c797d4d9-a05b-5299-bf91-a3b878ceb2c6",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 253.4,
-				name = "[MT] CD ON",
-				timelineIndex = 39,
-				timerStartOffset = -10,
-				uuid = "2d83b91d-e2ec-5ed8-bb0e-95b33b89f806",
-				version = 2,
-			},
+			inheritedIndex = 7,
 		},
 		
 		{
@@ -7544,7 +7544,7 @@ local tbl =
 				uuid = "e9266adf-aeb2-4f36-b102-fc8454e72ae8",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 8,
 		},
 		
 		{
@@ -7727,7 +7727,7 @@ local tbl =
 				uuid = "a27f32f8-e110-d4f5-8560-edc1fd9c4a70",
 				version = 2,
 			},
-			inheritedIndex = 5,
+			inheritedIndex = 9,
 		},
 	},
 	[40] = 
@@ -7910,43 +7910,6 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 36926,
-							allowInterrupt = true,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"8b0fa312-5d84-c1d1-a3ba-11aa8f759630",
-									true,
-								},
-								
-								{
-									"058998a0-28fc-7f7e-b215-5d374c803274",
-									true,
-								},
-								
-								{
-									"1b564b35-638f-3e37-8800-9fb551bfe6d2",
-									true,
-								},
-								
-								{
-									"78e27cb3-1096-80c0-afc1-6607f56bd845",
-									true,
-								},
-							},
-							gVar = "ACR_TensorWeeb3_CD",
-							ignoreWeaveRules = true,
-							targetType = "Current Target",
-							uuid = "c7be4aad-5362-c644-8cd3-e1700a519ae1",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
 							actionID = 36934,
 							allowInterrupt = true,
 							atomicPriority = true,
@@ -7980,6 +7943,43 @@ local tbl =
 							version = 2.1,
 						},
 						inheritedIndex = 4,
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36926,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"8b0fa312-5d84-c1d1-a3ba-11aa8f759630",
+									true,
+								},
+								
+								{
+									"058998a0-28fc-7f7e-b215-5d374c803274",
+									true,
+								},
+								
+								{
+									"1b564b35-638f-3e37-8800-9fb551bfe6d2",
+									true,
+								},
+								
+								{
+									"78e27cb3-1096-80c0-afc1-6607f56bd845",
+									true,
+								},
+							},
+							gVar = "ACR_TensorWeeb3_CD",
+							ignoreWeaveRules = true,
+							targetType = "Current Target",
+							uuid = "c7be4aad-5362-c644-8cd3-e1700a519ae1",
+							version = 2.1,
+						},
 					},
 				},
 				conditions = 
@@ -8204,7 +8204,7 @@ local tbl =
 				uuid = "08bd55cb-4149-e9fb-8558-b3dfda933d5e",
 				version = 2,
 			},
-			inheritedIndex = 1,
+			inheritedIndex = 3,
 		},
 	},
 	[41] = 
@@ -8453,42 +8453,108 @@ local tbl =
 					{
 						data = 
 						{
-							aType = "Alert",
-							alertDuration = 39000,
-							alertScale = 2,
-							alertTTS = true,
-							alertText = "Wave 3",
+							aType = "ACR",
+							actionID = 16142,
 							conditions = 
 							{
 								
 								{
-									"621559cd-2d92-7275-8f96-45987a6dbb50",
+									"e7cd7de2-db26-53a7-b6a0-86996ef443d1",
+									true,
+								},
+								
+								{
+									"96b6c49c-5f4b-e963-9663-55c305b81e6f",
 									true,
 								},
 							},
-							gVar = "ACR_RikuGNB3_CD",
-							uuid = "5b6abe02-a682-7696-9234-78ffebec1e87",
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_AOE",
+							gVarValue = 2,
+							ignoreWeaveRules = true,
+							uuid = "834ffe62-a24a-c99d-a9b4-506439136125",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
 					},
 					
 					{
 						data = 
 						{
-							aType = "Lua",
-							actionLua = "SendTextCommand(\"/e Wave3: ST担当:北ヤーン(AA素受け8万ダメージ) <se.1>\")\nself.used = true",
+							aType = "ACR",
+							actionID = 28,
 							conditions = 
 							{
 								
 								{
-									"621559cd-2d92-7275-8f96-45987a6dbb50",
+									"3a2858d5-a3c7-b675-b541-ba378b3eeccd",
+									true,
+								},
+								
+								{
+									"96b6c49c-5f4b-e963-9663-55c305b81e6f",
 									true,
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuGNB3_CD",
-							uuid = "a2d6ae9b-4802-0a35-81d5-8f91f078e785",
+							gVar = "ACR_RikuPLD3_AOE",
+							gVarValue = 2,
+							ignoreWeaveRules = true,
+							uuid = "55a4a24f-43e3-f1d7-8fa3-11b0499575f7",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							actionID = 3629,
+							conditions = 
+							{
+								
+								{
+									"231b6a98-9a2f-8a76-bdab-236bd5622569",
+									true,
+								},
+								
+								{
+									"96b6c49c-5f4b-e963-9663-55c305b81e6f",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_AOE",
+							gVarValue = 2,
+							ignoreWeaveRules = true,
+							uuid = "5d680dd7-cd37-efa2-a548-be62cbd29b69",
+							version = 2.1,
+						},
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							actionID = 48,
+							conditions = 
+							{
+								
+								{
+									"bc680113-345f-6d33-add6-1f151475b614",
+									true,
+								},
+								
+								{
+									"96b6c49c-5f4b-e963-9663-55c305b81e6f",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuWAR3_AOE",
+							gVarValue = 2,
+							ignoreWeaveRules = true,
+							uuid = "4c1dbb9d-e716-2992-b5b6-d37cce030e16",
 							version = 2.1,
 						},
 					},
@@ -8499,21 +8565,69 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "GUNBREAKER",
+							name = "GNB Job",
+							uuid = "e7cd7de2-db26-53a7-b6a0-86996ef443d1",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "3a2858d5-a3c7-b675-b541-ba378b3eeccd",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "DARKKNIGHT",
+							name = "DRK Job",
+							uuid = "231b6a98-9a2f-8a76-bdab-236bd5622569",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							conditionType = 9,
+							jobValue = "WARRIOR",
+							name = "WAR Job",
+							uuid = "bc680113-345f-6d33-add6-1f151475b614",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
 							name = "GroupMit ST",
-							uuid = "621559cd-2d92-7275-8f96-45987a6dbb50",
+							uuid = "96b6c49c-5f4b-e963-9663-55c305b81e6f",
 							version = 3,
 						},
 					},
 				},
 				mechanicTime = 275.5,
-				name = "[ST] ST-Step-Reminder W3",
+				name = "[ST] AoE OFF",
 				timelineIndex = 42,
-				uuid = "f552cd85-552d-6f8b-bfc0-5d69ba19c013",
+				timerStartOffset = -10,
+				uuid = "1fe0e194-0e0d-2a5e-b219-b7f8790647fe",
 				version = 2,
 			},
-			inheritedIndex = 3,
 		},
 		
 		{
@@ -8781,6 +8895,78 @@ local tbl =
 					{
 						data = 
 						{
+							aType = "Alert",
+							alertDuration = 39000,
+							alertScale = 2,
+							alertTTS = true,
+							alertText = "Wave 3",
+							conditions = 
+							{
+								
+								{
+									"621559cd-2d92-7275-8f96-45987a6dbb50",
+									true,
+								},
+							},
+							gVar = "ACR_RikuGNB3_CD",
+							uuid = "5b6abe02-a682-7696-9234-78ffebec1e87",
+							version = 2.1,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "SendTextCommand(\"/e Wave3: ST担当:北ヤーン(AA素受け8万ダメージ) <se.1>\")\nself.used = true",
+							conditions = 
+							{
+								
+								{
+									"621559cd-2d92-7275-8f96-45987a6dbb50",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_CD",
+							uuid = "a2d6ae9b-4802-0a35-81d5-8f91f078e785",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
+							name = "GroupMit ST",
+							uuid = "621559cd-2d92-7275-8f96-45987a6dbb50",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 275.5,
+				name = "[ST] ST-Step-Reminder W3",
+				timelineIndex = 42,
+				uuid = "f552cd85-552d-6f8b-bfc0-5d69ba19c013",
+				version = 2,
+			},
+			inheritedIndex = 3,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
 							aType = "ACR",
 							actionID = 16142,
 							conditions = 
@@ -8968,108 +9154,42 @@ local tbl =
 					{
 						data = 
 						{
-							aType = "ACR",
-							actionID = 16142,
+							aType = "Alert",
+							alertDuration = 39000,
+							alertScale = 2,
+							alertTTS = true,
+							alertText = "Wave 3",
 							conditions = 
 							{
 								
 								{
-									"e7cd7de2-db26-53a7-b6a0-86996ef443d1",
-									true,
-								},
-								
-								{
-									"96b6c49c-5f4b-e963-9663-55c305b81e6f",
+									"b08429e0-4d05-ad69-a0fd-70c6c85c86f8",
 									true,
 								},
 							},
-							endIfUsed = true,
-							gVar = "ACR_RikuGNB3_AOE",
-							gVarValue = 2,
-							ignoreWeaveRules = true,
-							uuid = "834ffe62-a24a-c99d-a9b4-506439136125",
+							gVar = "ACR_RikuGNB3_CD",
+							uuid = "5b6abe02-a682-7696-9234-78ffebec1e87",
 							version = 2.1,
 						},
+						inheritedIndex = 1,
 					},
 					
 					{
 						data = 
 						{
-							aType = "ACR",
-							actionID = 28,
+							aType = "Lua",
+							actionLua = "SendTextCommand(\"/e Wave3: MTはジャバの進行に合わせてムーを引き連れて範囲焼きできるようにする <se.1>\")\nself.used = true",
 							conditions = 
 							{
 								
 								{
-									"3a2858d5-a3c7-b675-b541-ba378b3eeccd",
-									true,
-								},
-								
-								{
-									"96b6c49c-5f4b-e963-9663-55c305b81e6f",
+									"b08429e0-4d05-ad69-a0fd-70c6c85c86f8",
 									true,
 								},
 							},
 							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_AOE",
-							gVarValue = 2,
-							ignoreWeaveRules = true,
-							uuid = "55a4a24f-43e3-f1d7-8fa3-11b0499575f7",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							aType = "ACR",
-							actionID = 3629,
-							conditions = 
-							{
-								
-								{
-									"231b6a98-9a2f-8a76-bdab-236bd5622569",
-									true,
-								},
-								
-								{
-									"96b6c49c-5f4b-e963-9663-55c305b81e6f",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_AOE",
-							gVarValue = 2,
-							ignoreWeaveRules = true,
-							uuid = "5d680dd7-cd37-efa2-a548-be62cbd29b69",
-							version = 2.1,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							aType = "ACR",
-							actionID = 48,
-							conditions = 
-							{
-								
-								{
-									"bc680113-345f-6d33-add6-1f151475b614",
-									true,
-								},
-								
-								{
-									"96b6c49c-5f4b-e963-9663-55c305b81e6f",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuWAR3_AOE",
-							gVarValue = 2,
-							ignoreWeaveRules = true,
-							uuid = "4c1dbb9d-e716-2992-b5b6-d37cce030e16",
+							gVar = "ACR_RikuGNB3_CD",
+							uuid = "a2d6ae9b-4802-0a35-81d5-8f91f078e785",
 							version = 2.1,
 						},
 					},
@@ -9080,69 +9200,21 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "GUNBREAKER",
-							name = "GNB Job",
-							uuid = "e7cd7de2-db26-53a7-b6a0-86996ef443d1",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "PALADIN",
-							name = "PLD Job",
-							uuid = "3a2858d5-a3c7-b675-b541-ba378b3eeccd",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "DARKKNIGHT",
-							name = "DRK Job",
-							uuid = "231b6a98-9a2f-8a76-bdab-236bd5622569",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							conditionType = 9,
-							jobValue = "WARRIOR",
-							name = "WAR Job",
-							uuid = "bc680113-345f-6d33-add6-1f151475b614",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
-							name = "GroupMit ST",
-							uuid = "96b6c49c-5f4b-e963-9663-55c305b81e6f",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"MTgroup\")) or false",
+							name = "GroupMit MT",
+							uuid = "b08429e0-4d05-ad69-a0fd-70c6c85c86f8",
 							version = 3,
 						},
 					},
 				},
 				mechanicTime = 275.5,
-				name = "[ST] AoE OFF",
+				name = "[MT] MT-Step-Reminder W3",
 				timelineIndex = 42,
-				timerStartOffset = -10,
-				uuid = "1fe0e194-0e0d-2a5e-b219-b7f8790647fe",
+				uuid = "5be0b0d2-9dad-2ae7-a651-52fc383dafc4",
 				version = 2,
 			},
+			inheritedIndex = 5,
 		},
 		
 		{
@@ -9341,181 +9413,6 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 7537,
-							conditions = 
-							{
-								
-								{
-									"53bdd55d-86da-d1c3-95ac-3711665df07d",
-									true,
-								},
-							},
-							gVar = "ACR_RikuPLD3_Hotbar_ShirkOT",
-							ignoreWeaveRules = true,
-							targetType = "Other Tank",
-							uuid = "5081694c-978d-1724-a1f2-f6c6f17dc2bf",
-							variableTogglesType = 2,
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
-							name = "GroupMit ST",
-							uuid = "53bdd55d-86da-d1c3-95ac-3711665df07d",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 275.5,
-				name = "[ST] Shirk OT",
-				timeRange = true,
-				timelineIndex = 42,
-				timerEndOffset = 2,
-				timerStartOffset = -2,
-				uuid = "00cfbbca-10a6-eefb-abba-6847872b3e9f",
-				version = 2,
-			},
-			inheritedIndex = 11,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							aType = "Misc",
-							conditions = 
-							{
-								
-								{
-									"2cc2471b-4442-0c57-95f4-64bfe5617fb4",
-									true,
-								},
-							},
-							gVar = "ACR_RikuPLD3_CD",
-							untarget = true,
-							uuid = "e10d64ca-4f50-9708-beb5-8aef1eea180f",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
-							name = "GroupMit ST",
-							uuid = "2cc2471b-4442-0c57-95f4-64bfe5617fb4",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 275.5,
-				name = "[ST] Target OFF",
-				timeRange = true,
-				timelineIndex = 42,
-				timerEndOffset = 1,
-				timerStartOffset = -2,
-				uuid = "17f4fde8-89f5-91df-b2f1-462ad4b96f21",
-				version = 2,
-			},
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							aType = "Alert",
-							alertDuration = 39000,
-							alertScale = 2,
-							alertTTS = true,
-							alertText = "Wave 3",
-							conditions = 
-							{
-								
-								{
-									"b08429e0-4d05-ad69-a0fd-70c6c85c86f8",
-									true,
-								},
-							},
-							gVar = "ACR_RikuGNB3_CD",
-							uuid = "5b6abe02-a682-7696-9234-78ffebec1e87",
-							version = 2.1,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							aType = "Lua",
-							actionLua = "SendTextCommand(\"/e Wave3: MTはジャバの進行に合わせてムーを引き連れて範囲焼きできるようにする <se.1>\")\nself.used = true",
-							conditions = 
-							{
-								
-								{
-									"b08429e0-4d05-ad69-a0fd-70c6c85c86f8",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuGNB3_CD",
-							uuid = "a2d6ae9b-4802-0a35-81d5-8f91f078e785",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"MTgroup\")) or false",
-							name = "GroupMit MT",
-							uuid = "b08429e0-4d05-ad69-a0fd-70c6c85c86f8",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 275.5,
-				name = "[MT] MT-Step-Reminder W3",
-				timelineIndex = 42,
-				uuid = "5be0b0d2-9dad-2ae7-a651-52fc383dafc4",
-				version = 2,
-			},
-			inheritedIndex = 2,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
 							aType = "ACR",
 							actionID = 16142,
 							conditions = 
@@ -9691,7 +9588,7 @@ local tbl =
 				uuid = "8c3a3e7d-4522-ee3b-9daa-67e57ce6a1d8",
 				version = 2,
 			},
-			inheritedIndex = 2,
+			inheritedIndex = 7,
 		},
 		
 		{
@@ -9879,7 +9776,7 @@ local tbl =
 				uuid = "45a1eab3-cd5d-7568-a3ff-87b89e4ce378",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 8,
 		},
 		
 		{
@@ -10067,7 +9964,110 @@ local tbl =
 				uuid = "c282850f-23f5-8d5f-af0e-32dcf0fab278",
 				version = 2,
 			},
-			inheritedIndex = 5,
+			inheritedIndex = 9,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Misc",
+							conditions = 
+							{
+								
+								{
+									"2cc2471b-4442-0c57-95f4-64bfe5617fb4",
+									true,
+								},
+							},
+							gVar = "ACR_RikuPLD3_CD",
+							untarget = true,
+							uuid = "e10d64ca-4f50-9708-beb5-8aef1eea180f",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
+							name = "GroupMit ST",
+							uuid = "2cc2471b-4442-0c57-95f4-64bfe5617fb4",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 275.5,
+				name = "[ST] Target OFF",
+				timeRange = true,
+				timelineIndex = 42,
+				timerEndOffset = 1,
+				timerStartOffset = -2,
+				uuid = "17f4fde8-89f5-91df-b2f1-462ad4b96f21",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7537,
+							conditions = 
+							{
+								
+								{
+									"53bdd55d-86da-d1c3-95ac-3711665df07d",
+									true,
+								},
+							},
+							gVar = "ACR_RikuPLD3_Hotbar_ShirkOT",
+							ignoreWeaveRules = true,
+							targetType = "Other Tank",
+							uuid = "5081694c-978d-1724-a1f2-f6c6f17dc2bf",
+							variableTogglesType = 2,
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
+							name = "GroupMit ST",
+							uuid = "53bdd55d-86da-d1c3-95ac-3711665df07d",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 275.5,
+				name = "[ST] Shirk OT",
+				timeRange = true,
+				timelineIndex = 42,
+				timerEndOffset = 2,
+				timerStartOffset = -2,
+				uuid = "00cfbbca-10a6-eefb-abba-6847872b3e9f",
+				version = 2,
+			},
+			inheritedIndex = 11,
 		},
 	},
 	[43] = 
@@ -10124,7 +10124,7 @@ local tbl =
 							uuid = "60473b1b-0a58-1c84-8e34-d67d1014a4df",
 							version = 2.1,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 2,
 					},
 				},
 				conditions = 
@@ -10259,17 +10259,6 @@ local tbl =
 					{
 						data = 
 						{
-							conditionType = 2,
-							contentid = 13833,
-							uuid = "877de244-ea71-0cb1-a3cf-3f1febd4e668",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffIDList = 
 							{
@@ -10278,6 +10267,17 @@ local tbl =
 							uuid = "f2b157f7-3ea2-a37e-a871-a8fa2ae83fd1",
 							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							conditionType = 2,
+							contentid = 13833,
+							uuid = "877de244-ea71-0cb1-a3cf-3f1febd4e668",
+							version = 3,
+						},
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -10403,7 +10403,7 @@ local tbl =
 				uuid = "e9745896-9c25-51a9-a3fe-ddd9b93ec3c8",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 2,
 		},
 	},
 	[46] = 
@@ -10501,98 +10501,6 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16160,
-							conditions = 
-							{
-								
-								{
-									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-									true,
-								},
-								
-								{
-									"115eca71-8e25-2c76-be17-c29c66dcf324",
-									true,
-								},
-								
-								{
-									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_CD",
-							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16160,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								37,
-							},
-							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1894,
-								1362,
-							},
-							category = "Self",
-							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 305.5,
-				name = "HoL",
-				timeRange = true,
-				timelineIndex = 46,
-				timerStartOffset = -3,
-				uuid = "f963561e-005a-e608-b987-989d8706c02f",
-				version = 2,
-			},
-			inheritedIndex = 4,
 		},
 		
 		{
@@ -10789,6 +10697,98 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 16160,
+							conditions = 
+							{
+								
+								{
+									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+									true,
+								},
+								
+								{
+									"115eca71-8e25-2c76-be17-c29c66dcf324",
+									true,
+								},
+								
+								{
+									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_CD",
+							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								37,
+							},
+							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1894,
+								1362,
+							},
+							category = "Self",
+							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 305.5,
+				name = "HoL",
+				timeRange = true,
+				timelineIndex = 46,
+				timerStartOffset = -3,
+				uuid = "f963561e-005a-e608-b987-989d8706c02f",
+				version = 2,
+			},
+			inheritedIndex = 4,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
 							actionID = 7535,
 							conditions = 
 							{
@@ -10935,370 +10935,6 @@ local tbl =
 					{
 						data = 
 						{
-							aType = "ACR",
-							actionID = 16142,
-							conditions = 
-							{
-								
-								{
-									"e7cd7de2-db26-53a7-b6a0-86996ef443d1",
-									true,
-								},
-								
-								{
-									"b216f492-a281-a8ac-8f34-38bc723e55e0",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuGNB3_CD",
-							ignoreWeaveRules = true,
-							uuid = "834ffe62-a24a-c99d-a9b4-506439136125",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							aType = "ACR",
-							actionID = 28,
-							conditions = 
-							{
-								
-								{
-									"3a2858d5-a3c7-b675-b541-ba378b3eeccd",
-									true,
-								},
-								
-								{
-									"b216f492-a281-a8ac-8f34-38bc723e55e0",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
-							ignoreWeaveRules = true,
-							uuid = "55a4a24f-43e3-f1d7-8fa3-11b0499575f7",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							aType = "ACR",
-							actionID = 3629,
-							conditions = 
-							{
-								
-								{
-									"231b6a98-9a2f-8a76-bdab-236bd5622569",
-									true,
-								},
-								
-								{
-									"b216f492-a281-a8ac-8f34-38bc723e55e0",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "5d680dd7-cd37-efa2-a548-be62cbd29b69",
-							version = 2.1,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							aType = "ACR",
-							actionID = 48,
-							conditions = 
-							{
-								
-								{
-									"bc680113-345f-6d33-add6-1f151475b614",
-									true,
-								},
-								
-								{
-									"b216f492-a281-a8ac-8f34-38bc723e55e0",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuWAR3_CD",
-							ignoreWeaveRules = true,
-							uuid = "4c1dbb9d-e716-2992-b5b6-d37cce030e16",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "GUNBREAKER",
-							name = "GNB Job",
-							uuid = "e7cd7de2-db26-53a7-b6a0-86996ef443d1",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "PALADIN",
-							name = "PLD Job",
-							uuid = "3a2858d5-a3c7-b675-b541-ba378b3eeccd",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "DARKKNIGHT",
-							name = "DRK Job",
-							uuid = "231b6a98-9a2f-8a76-bdab-236bd5622569",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							conditionType = 9,
-							jobValue = "WARRIOR",
-							name = "WAR Job",
-							uuid = "bc680113-345f-6d33-add6-1f151475b614",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
-							name = "GroupMit ST",
-							uuid = "b216f492-a281-a8ac-8f34-38bc723e55e0",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 314.6,
-				name = "[ST] CD ON",
-				timelineIndex = 47,
-				timerStartOffset = -10,
-				uuid = "02565f2d-f51f-578c-bf4c-5bb841021807",
-				version = 2,
-			},
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							aType = "ACR",
-							actionID = 16142,
-							conditions = 
-							{
-								
-								{
-									"e7cd7de2-db26-53a7-b6a0-86996ef443d1",
-									true,
-								},
-								
-								{
-									"06523473-e30f-904d-8142-3f9b0b30d5f6",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuGNB3_Potion",
-							ignoreWeaveRules = true,
-							uuid = "834ffe62-a24a-c99d-a9b4-506439136125",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							aType = "ACR",
-							actionID = 28,
-							conditions = 
-							{
-								
-								{
-									"3a2858d5-a3c7-b675-b541-ba378b3eeccd",
-									true,
-								},
-								
-								{
-									"06523473-e30f-904d-8142-3f9b0b30d5f6",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_Potion",
-							ignoreWeaveRules = true,
-							uuid = "55a4a24f-43e3-f1d7-8fa3-11b0499575f7",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							aType = "ACR",
-							actionID = 3629,
-							conditions = 
-							{
-								
-								{
-									"231b6a98-9a2f-8a76-bdab-236bd5622569",
-									true,
-								},
-								
-								{
-									"06523473-e30f-904d-8142-3f9b0b30d5f6",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_Potion",
-							ignoreWeaveRules = true,
-							uuid = "5d680dd7-cd37-efa2-a548-be62cbd29b69",
-							version = 2.1,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							aType = "ACR",
-							actionID = 48,
-							conditions = 
-							{
-								
-								{
-									"bc680113-345f-6d33-add6-1f151475b614",
-									true,
-								},
-								
-								{
-									"06523473-e30f-904d-8142-3f9b0b30d5f6",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuWAR3_Potion",
-							ignoreWeaveRules = true,
-							uuid = "4c1dbb9d-e716-2992-b5b6-d37cce030e16",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "GUNBREAKER",
-							name = "GNB Job",
-							uuid = "e7cd7de2-db26-53a7-b6a0-86996ef443d1",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "PALADIN",
-							name = "PLD Job",
-							uuid = "3a2858d5-a3c7-b675-b541-ba378b3eeccd",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "DARKKNIGHT",
-							name = "DRK Job",
-							uuid = "231b6a98-9a2f-8a76-bdab-236bd5622569",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							conditionType = 9,
-							jobValue = "WARRIOR",
-							name = "WAR Job",
-							uuid = "bc680113-345f-6d33-add6-1f151475b614",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
-							name = "GroupMit ST",
-							uuid = "06523473-e30f-904d-8142-3f9b0b30d5f6",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 314.6,
-				name = "[ST] Potion ON",
-				timelineIndex = 47,
-				timerStartOffset = -10,
-				uuid = "7c52282d-7b8e-a4d5-8705-5755c0eaa3d6",
-				version = 2,
-			},
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
 							aType = "Alert",
 							alertDuration = 104000,
 							alertScale = 2,
@@ -11359,7 +10995,7 @@ local tbl =
 				uuid = "5a3d45a9-174c-64c1-b0d4-23ed46eac321",
 				version = 2,
 			},
-			inheritedIndex = 1,
+			inheritedIndex = 2,
 		},
 		
 		{
@@ -11542,7 +11178,7 @@ local tbl =
 				uuid = "e8d2d585-7d8c-1f1f-8640-67c11ae75bcf",
 				version = 2,
 			},
-			inheritedIndex = 2,
+			inheritedIndex = 3,
 		},
 		
 		{
@@ -11726,7 +11362,7 @@ local tbl =
 				uuid = "f6d545c5-d31a-99d2-970c-4ace5bc3e855",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 4,
 		},
 		
 		{
@@ -12097,7 +11733,7 @@ local tbl =
 				uuid = "4497b659-c674-ae55-bd70-64aab18e1e1a",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 6,
 		},
 		
 		{
@@ -12285,7 +11921,371 @@ local tbl =
 				uuid = "7c5b7c58-31bd-238d-90b9-54120e1dd6ea",
 				version = 2,
 			},
-			inheritedIndex = 5,
+			inheritedIndex = 7,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							actionID = 16142,
+							conditions = 
+							{
+								
+								{
+									"e7cd7de2-db26-53a7-b6a0-86996ef443d1",
+									true,
+								},
+								
+								{
+									"b216f492-a281-a8ac-8f34-38bc723e55e0",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_CD",
+							ignoreWeaveRules = true,
+							uuid = "834ffe62-a24a-c99d-a9b4-506439136125",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							actionID = 28,
+							conditions = 
+							{
+								
+								{
+									"3a2858d5-a3c7-b675-b541-ba378b3eeccd",
+									true,
+								},
+								
+								{
+									"b216f492-a281-a8ac-8f34-38bc723e55e0",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_CD",
+							ignoreWeaveRules = true,
+							uuid = "55a4a24f-43e3-f1d7-8fa3-11b0499575f7",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							actionID = 3629,
+							conditions = 
+							{
+								
+								{
+									"231b6a98-9a2f-8a76-bdab-236bd5622569",
+									true,
+								},
+								
+								{
+									"b216f492-a281-a8ac-8f34-38bc723e55e0",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "5d680dd7-cd37-efa2-a548-be62cbd29b69",
+							version = 2.1,
+						},
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							actionID = 48,
+							conditions = 
+							{
+								
+								{
+									"bc680113-345f-6d33-add6-1f151475b614",
+									true,
+								},
+								
+								{
+									"b216f492-a281-a8ac-8f34-38bc723e55e0",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuWAR3_CD",
+							ignoreWeaveRules = true,
+							uuid = "4c1dbb9d-e716-2992-b5b6-d37cce030e16",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "GUNBREAKER",
+							name = "GNB Job",
+							uuid = "e7cd7de2-db26-53a7-b6a0-86996ef443d1",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "3a2858d5-a3c7-b675-b541-ba378b3eeccd",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "DARKKNIGHT",
+							name = "DRK Job",
+							uuid = "231b6a98-9a2f-8a76-bdab-236bd5622569",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							conditionType = 9,
+							jobValue = "WARRIOR",
+							name = "WAR Job",
+							uuid = "bc680113-345f-6d33-add6-1f151475b614",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
+							name = "GroupMit ST",
+							uuid = "b216f492-a281-a8ac-8f34-38bc723e55e0",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 314.6,
+				name = "[ST] CD ON",
+				timelineIndex = 47,
+				timerStartOffset = -10,
+				uuid = "02565f2d-f51f-578c-bf4c-5bb841021807",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							actionID = 16142,
+							conditions = 
+							{
+								
+								{
+									"e7cd7de2-db26-53a7-b6a0-86996ef443d1",
+									true,
+								},
+								
+								{
+									"06523473-e30f-904d-8142-3f9b0b30d5f6",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_Potion",
+							ignoreWeaveRules = true,
+							uuid = "834ffe62-a24a-c99d-a9b4-506439136125",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							actionID = 28,
+							conditions = 
+							{
+								
+								{
+									"3a2858d5-a3c7-b675-b541-ba378b3eeccd",
+									true,
+								},
+								
+								{
+									"06523473-e30f-904d-8142-3f9b0b30d5f6",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_Potion",
+							ignoreWeaveRules = true,
+							uuid = "55a4a24f-43e3-f1d7-8fa3-11b0499575f7",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							actionID = 3629,
+							conditions = 
+							{
+								
+								{
+									"231b6a98-9a2f-8a76-bdab-236bd5622569",
+									true,
+								},
+								
+								{
+									"06523473-e30f-904d-8142-3f9b0b30d5f6",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_Potion",
+							ignoreWeaveRules = true,
+							uuid = "5d680dd7-cd37-efa2-a548-be62cbd29b69",
+							version = 2.1,
+						},
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							actionID = 48,
+							conditions = 
+							{
+								
+								{
+									"bc680113-345f-6d33-add6-1f151475b614",
+									true,
+								},
+								
+								{
+									"06523473-e30f-904d-8142-3f9b0b30d5f6",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuWAR3_Potion",
+							ignoreWeaveRules = true,
+							uuid = "4c1dbb9d-e716-2992-b5b6-d37cce030e16",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "GUNBREAKER",
+							name = "GNB Job",
+							uuid = "e7cd7de2-db26-53a7-b6a0-86996ef443d1",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "3a2858d5-a3c7-b675-b541-ba378b3eeccd",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "DARKKNIGHT",
+							name = "DRK Job",
+							uuid = "231b6a98-9a2f-8a76-bdab-236bd5622569",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							conditionType = 9,
+							jobValue = "WARRIOR",
+							name = "WAR Job",
+							uuid = "bc680113-345f-6d33-add6-1f151475b614",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
+							name = "GroupMit ST",
+							uuid = "06523473-e30f-904d-8142-3f9b0b30d5f6",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 314.6,
+				name = "[ST] Potion ON",
+				timelineIndex = 47,
+				timerStartOffset = -10,
+				uuid = "7c52282d-7b8e-a4d5-8705-5755c0eaa3d6",
+				version = 2,
+			},
 		},
 		
 		{
@@ -12761,43 +12761,6 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 36926,
-							allowInterrupt = true,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"8b0fa312-5d84-c1d1-a3ba-11aa8f759630",
-									true,
-								},
-								
-								{
-									"058998a0-28fc-7f7e-b215-5d374c803274",
-									true,
-								},
-								
-								{
-									"1b564b35-638f-3e37-8800-9fb551bfe6d2",
-									true,
-								},
-								
-								{
-									"78e27cb3-1096-80c0-afc1-6607f56bd845",
-									true,
-								},
-							},
-							gVar = "ACR_TensorWeeb3_CD",
-							ignoreWeaveRules = true,
-							targetType = "Current Target",
-							uuid = "c7be4aad-5362-c644-8cd3-e1700a519ae1",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
 							actionID = 36934,
 							allowInterrupt = true,
 							atomicPriority = true,
@@ -12831,6 +12794,43 @@ local tbl =
 							version = 2.1,
 						},
 						inheritedIndex = 4,
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36926,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"8b0fa312-5d84-c1d1-a3ba-11aa8f759630",
+									true,
+								},
+								
+								{
+									"058998a0-28fc-7f7e-b215-5d374c803274",
+									true,
+								},
+								
+								{
+									"1b564b35-638f-3e37-8800-9fb551bfe6d2",
+									true,
+								},
+								
+								{
+									"78e27cb3-1096-80c0-afc1-6607f56bd845",
+									true,
+								},
+							},
+							gVar = "ACR_TensorWeeb3_CD",
+							ignoreWeaveRules = true,
+							targetType = "Current Target",
+							uuid = "c7be4aad-5362-c644-8cd3-e1700a519ae1",
+							version = 2.1,
+						},
 					},
 				},
 				conditions = 
@@ -13055,7 +13055,7 @@ local tbl =
 				uuid = "504dc3c9-c0b2-03a3-8c4d-8e69dd084671",
 				version = 2,
 			},
-			inheritedIndex = 1,
+			inheritedIndex = 3,
 		},
 	},
 	[50] = 
@@ -13399,17 +13399,6 @@ local tbl =
 					{
 						data = 
 						{
-							conditionType = 2,
-							contentid = 13833,
-							uuid = "877de244-ea71-0cb1-a3cf-3f1febd4e668",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffIDList = 
 							{
@@ -13418,6 +13407,17 @@ local tbl =
 							uuid = "f2b157f7-3ea2-a37e-a871-a8fa2ae83fd1",
 							version = 3,
 						},
+					},
+					
+					{
+						data = 
+						{
+							conditionType = 2,
+							contentid = 13833,
+							uuid = "877de244-ea71-0cb1-a3cf-3f1febd4e668",
+							version = 3,
+						},
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -13542,7 +13542,7 @@ local tbl =
 				uuid = "b06ec228-d0fc-56b7-8d52-10d2c98ae151",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 2,
 		},
 	},
 	[53] = 
@@ -13640,98 +13640,6 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16160,
-							conditions = 
-							{
-								
-								{
-									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-									true,
-								},
-								
-								{
-									"115eca71-8e25-2c76-be17-c29c66dcf324",
-									true,
-								},
-								
-								{
-									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_CD",
-							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16160,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								37,
-							},
-							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1894,
-								1362,
-							},
-							category = "Self",
-							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 388.7,
-				name = "HoL",
-				timeRange = true,
-				timelineIndex = 53,
-				timerStartOffset = -3,
-				uuid = "d2508629-882a-5cfb-a1e9-126ac8dd6264",
-				version = 2,
-			},
-			inheritedIndex = 4,
 		},
 		
 		{
@@ -13917,6 +13825,98 @@ local tbl =
 				uuid = "f8792e51-90b7-4ce1-bda7-bc970630f330",
 				version = 2,
 			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							conditions = 
+							{
+								
+								{
+									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+									true,
+								},
+								
+								{
+									"115eca71-8e25-2c76-be17-c29c66dcf324",
+									true,
+								},
+								
+								{
+									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_CD",
+							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								37,
+							},
+							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1894,
+								1362,
+							},
+							category = "Self",
+							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 388.7,
+				name = "HoL",
+				timeRange = true,
+				timelineIndex = 53,
+				timerStartOffset = -3,
+				uuid = "d2508629-882a-5cfb-a1e9-126ac8dd6264",
+				version = 2,
+			},
+			inheritedIndex = 4,
 		},
 		
 		{
@@ -14171,6 +14171,220 @@ local tbl =
 	},
 	[56] = 
 	{
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7386,
+							conditions = 
+							{
+								
+								{
+									"aae77abe-fb05-50a4-9346-c8aa68b5e213",
+									true,
+								},
+								
+								{
+									"1a3e8829-f1ed-0b28-b3c3-e42677a4fc1d",
+									true,
+								},
+								
+								{
+									"d65d00ec-0105-268d-ace7-2d367b431eea",
+									true,
+								},
+							},
+							gVar = "ACR_TensorWeeb3_CD",
+							ignoreWeaveRules = true,
+							targetType = "Current Target",
+							uuid = "2d012730-d487-9fb8-81b6-66af39a29bba",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16461,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"aae77abe-fb05-50a4-9346-c8aa68b5e213",
+									true,
+								},
+								
+								{
+									"1a3e8829-f1ed-0b28-b3c3-e42677a4fc1d",
+									true,
+								},
+								
+								{
+									"141bab94-d7aa-79e7-9987-f20285c48bb1",
+									true,
+								},
+							},
+							gVar = "ACR_TensorWeeb3_CD",
+							ignoreWeaveRules = true,
+							targetType = "Current Target",
+							uuid = "4ba76f6c-741d-feab-b500-b08ad7b97c5b",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36926,
+							conditions = 
+							{
+								
+								{
+									"aae77abe-fb05-50a4-9346-c8aa68b5e213",
+									true,
+								},
+								
+								{
+									"1a3e8829-f1ed-0b28-b3c3-e42677a4fc1d",
+									true,
+								},
+								
+								{
+									"058998a0-28fc-7f7e-b215-5d374c803274",
+									true,
+								},
+							},
+							gVar = "ACR_TensorWeeb3_CD",
+							ignoreWeaveRules = true,
+							targetType = "Current Target",
+							uuid = "c7be4aad-5362-c644-8cd3-e1700a519ae1",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36934,
+							conditions = 
+							{
+								
+								{
+									"aae77abe-fb05-50a4-9346-c8aa68b5e213",
+									true,
+								},
+								
+								{
+									"1a3e8829-f1ed-0b28-b3c3-e42677a4fc1d",
+									true,
+								},
+								
+								{
+									"d9dbed19-25f5-7a0e-b7fa-ec367904db22",
+									true,
+								},
+							},
+							gVar = "ACR_TensorWeeb3_CD",
+							ignoreWeaveRules = true,
+							targetType = "Current Target",
+							uuid = "cf600fc3-8a2b-2639-ae39-fdaa4595eb7f",
+							version = 2.1,
+						},
+						inheritedIndex = 4,
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							conditionType = 6,
+							inRangeValue = 6,
+							uuid = "aae77abe-fb05-50a4-9346-c8aa68b5e213",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							comparator = 2,
+							conditionType = 2,
+							hpValue = 80,
+							uuid = "1a3e8829-f1ed-0b28-b3c3-e42677a4fc1d",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "WARRIOR",
+							name = "Warrior",
+							uuid = "d65d00ec-0105-268d-ace7-2d367b431eea",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "Paladin",
+							uuid = "141bab94-d7aa-79e7-9987-f20285c48bb1",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "DARKKNIGHT",
+							name = "Darkknight",
+							uuid = "058998a0-28fc-7f7e-b215-5d374c803274",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "GUNBREAKER",
+							name = "Gunbreaker",
+							uuid = "d9dbed19-25f5-7a0e-b7fa-ec367904db22",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 410.9,
+				name = "Instant Dash",
+				timeRange = true,
+				timelineIndex = 56,
+				timerEndOffset = 5,
+				timerStartOffset = 1,
+				uuid = "c4ae0f41-8afb-3e5d-9fc0-167816b2ad97",
+				version = 2,
+			},
+		},
 		
 		{
 			data = 
@@ -14467,221 +14681,7 @@ local tbl =
 				uuid = "29f3250e-895a-75d2-a15d-d6ad5c17d9d8",
 				version = 2,
 			},
-			inheritedIndex = 5,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7386,
-							conditions = 
-							{
-								
-								{
-									"aae77abe-fb05-50a4-9346-c8aa68b5e213",
-									true,
-								},
-								
-								{
-									"1a3e8829-f1ed-0b28-b3c3-e42677a4fc1d",
-									true,
-								},
-								
-								{
-									"d65d00ec-0105-268d-ace7-2d367b431eea",
-									true,
-								},
-							},
-							gVar = "ACR_TensorWeeb3_CD",
-							ignoreWeaveRules = true,
-							targetType = "Current Target",
-							uuid = "2d012730-d487-9fb8-81b6-66af39a29bba",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16461,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"aae77abe-fb05-50a4-9346-c8aa68b5e213",
-									true,
-								},
-								
-								{
-									"1a3e8829-f1ed-0b28-b3c3-e42677a4fc1d",
-									true,
-								},
-								
-								{
-									"141bab94-d7aa-79e7-9987-f20285c48bb1",
-									true,
-								},
-							},
-							gVar = "ACR_TensorWeeb3_CD",
-							ignoreWeaveRules = true,
-							targetType = "Current Target",
-							uuid = "4ba76f6c-741d-feab-b500-b08ad7b97c5b",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionID = 36926,
-							conditions = 
-							{
-								
-								{
-									"aae77abe-fb05-50a4-9346-c8aa68b5e213",
-									true,
-								},
-								
-								{
-									"1a3e8829-f1ed-0b28-b3c3-e42677a4fc1d",
-									true,
-								},
-								
-								{
-									"058998a0-28fc-7f7e-b215-5d374c803274",
-									true,
-								},
-							},
-							gVar = "ACR_TensorWeeb3_CD",
-							ignoreWeaveRules = true,
-							targetType = "Current Target",
-							uuid = "c7be4aad-5362-c644-8cd3-e1700a519ae1",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionID = 36934,
-							conditions = 
-							{
-								
-								{
-									"aae77abe-fb05-50a4-9346-c8aa68b5e213",
-									true,
-								},
-								
-								{
-									"1a3e8829-f1ed-0b28-b3c3-e42677a4fc1d",
-									true,
-								},
-								
-								{
-									"d9dbed19-25f5-7a0e-b7fa-ec367904db22",
-									true,
-								},
-							},
-							gVar = "ACR_TensorWeeb3_CD",
-							ignoreWeaveRules = true,
-							targetType = "Current Target",
-							uuid = "cf600fc3-8a2b-2639-ae39-fdaa4595eb7f",
-							version = 2.1,
-						},
-						inheritedIndex = 4,
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							conditionType = 6,
-							inRangeValue = 6,
-							uuid = "aae77abe-fb05-50a4-9346-c8aa68b5e213",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							comparator = 2,
-							conditionType = 2,
-							hpValue = 80,
-							uuid = "1a3e8829-f1ed-0b28-b3c3-e42677a4fc1d",
-							version = 3,
-						},
-						inheritedIndex = 2,
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "WARRIOR",
-							name = "Warrior",
-							uuid = "d65d00ec-0105-268d-ace7-2d367b431eea",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "PALADIN",
-							name = "Paladin",
-							uuid = "141bab94-d7aa-79e7-9987-f20285c48bb1",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "DARKKNIGHT",
-							name = "Darkknight",
-							uuid = "058998a0-28fc-7f7e-b215-5d374c803274",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 13,
-							jobValue = "GUNBREAKER",
-							name = "Gunbreaker",
-							uuid = "d9dbed19-25f5-7a0e-b7fa-ec367904db22",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 410.9,
-				name = "Instant Dash",
-				timeRange = true,
-				timelineIndex = 56,
-				timerEndOffset = 5,
-				timerStartOffset = 1,
-				uuid = "c4ae0f41-8afb-3e5d-9fc0-167816b2ad97",
-				version = 2,
-			},
+			inheritedIndex = 3,
 		},
 	},
 	[58] = 
@@ -14779,98 +14779,6 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16160,
-							conditions = 
-							{
-								
-								{
-									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-									true,
-								},
-								
-								{
-									"115eca71-8e25-2c76-be17-c29c66dcf324",
-									true,
-								},
-								
-								{
-									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_CD",
-							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16160,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								37,
-							},
-							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1894,
-								1362,
-							},
-							category = "Self",
-							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 418.9,
-				name = "HoL",
-				timeRange = true,
-				timelineIndex = 58,
-				timerStartOffset = -5,
-				uuid = "949b09d3-83c8-f40f-85bd-91c30295e1e0",
-				version = 2,
-			},
-			inheritedIndex = 4,
 		},
 		
 		{
@@ -15067,6 +14975,98 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 16160,
+							conditions = 
+							{
+								
+								{
+									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+									true,
+								},
+								
+								{
+									"115eca71-8e25-2c76-be17-c29c66dcf324",
+									true,
+								},
+								
+								{
+									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_CD",
+							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								37,
+							},
+							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1894,
+								1362,
+							},
+							category = "Self",
+							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 418.9,
+				name = "HoL",
+				timeRange = true,
+				timelineIndex = 58,
+				timerStartOffset = -5,
+				uuid = "949b09d3-83c8-f40f-85bd-91c30295e1e0",
+				version = 2,
+			},
+			inheritedIndex = 4,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
 							actionID = 7535,
 							conditions = 
 							{
@@ -15223,98 +15223,6 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16160,
-							conditions = 
-							{
-								
-								{
-									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-									true,
-								},
-								
-								{
-									"115eca71-8e25-2c76-be17-c29c66dcf324",
-									true,
-								},
-								
-								{
-									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_CD",
-							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16160,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								37,
-							},
-							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1894,
-								1362,
-							},
-							category = "Self",
-							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 452.5,
-				name = "HoL",
-				timeRange = true,
-				timelineIndex = 62,
-				timerStartOffset = -5,
-				uuid = "a3bfe94c-a31f-6f73-8613-dca13f243b8e",
-				version = 2,
-			},
-			inheritedIndex = 4,
 		},
 		
 		{
@@ -15500,6 +15408,98 @@ local tbl =
 				uuid = "d9812526-0aad-50b9-9bfd-e44dafaa667a",
 				version = 2,
 			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							conditions = 
+							{
+								
+								{
+									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+									true,
+								},
+								
+								{
+									"115eca71-8e25-2c76-be17-c29c66dcf324",
+									true,
+								},
+								
+								{
+									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_CD",
+							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								37,
+							},
+							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1894,
+								1362,
+							},
+							category = "Self",
+							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 452.5,
+				name = "HoL",
+				timeRange = true,
+				timelineIndex = 62,
+				timerStartOffset = -5,
+				uuid = "a3bfe94c-a31f-6f73-8613-dca13f243b8e",
+				version = 2,
+			},
+			inheritedIndex = 4,
 		},
 		
 		{
@@ -15724,7 +15724,7 @@ local tbl =
 				uuid = "31e36434-ea09-d517-aed0-b9bf4793a4ae",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 1,
 		},
 	},
 	[65] = 
@@ -15839,7 +15839,6 @@ local tbl =
 						{
 							category = "Party",
 							conditionType = 10,
-							inGroupTargetType = "Self",
 							partyTargetType = "Event Entity",
 							uuid = "d73a437b-daee-5b25-9e29-bfcac45843c2",
 							version = 3,
@@ -16149,98 +16148,6 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 16160,
-							conditions = 
-							{
-								
-								{
-									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-									true,
-								},
-								
-								{
-									"115eca71-8e25-2c76-be17-c29c66dcf324",
-									true,
-								},
-								
-								{
-									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_CD",
-							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16160,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								37,
-							},
-							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1894,
-								1362,
-							},
-							category = "Self",
-							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 515.9,
-				name = "HoL",
-				timeRange = true,
-				timelineIndex = 74,
-				timerStartOffset = -5,
-				uuid = "9c1e9161-4fb3-86cc-8414-83c4f201de12",
-				version = 2,
-			},
-			inheritedIndex = 5,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
 							actionID = 16471,
 							conditions = 
 							{
@@ -16415,6 +16322,98 @@ local tbl =
 				uuid = "af05ccd1-d60a-2e5f-a280-818a1ab1e0c2",
 				version = 2,
 			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							conditions = 
+							{
+								
+								{
+									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+									true,
+								},
+								
+								{
+									"115eca71-8e25-2c76-be17-c29c66dcf324",
+									true,
+								},
+								
+								{
+									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_CD",
+							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								37,
+							},
+							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1894,
+								1362,
+							},
+							category = "Self",
+							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 515.9,
+				name = "HoL",
+				timeRange = true,
+				timelineIndex = 74,
+				timerStartOffset = -5,
+				uuid = "9c1e9161-4fb3-86cc-8414-83c4f201de12",
+				version = 2,
+			},
+			inheritedIndex = 5,
 		},
 		
 		{
@@ -16661,7 +16660,7 @@ local tbl =
 							uuid = "e7cd7de2-db26-53a7-b6a0-86996ef443d1",
 							version = 3,
 						},
-						inheritedIndex = 1,
+						inheritedIndex = 3,
 					},
 					
 					{
@@ -16716,6 +16715,18 @@ local tbl =
 						data = 
 						{
 							buffCheckType = 2,
+							buffID = 91,
+							name = "WAR Buff",
+							uuid = "bb75180f-cd7a-d34c-99ee-b9d5b9b385d5",
+							version = 3,
+						},
+						inheritedIndex = 8,
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 2,
 							name = "DRK Buff",
 							uuid = "18f1b609-641e-ed19-9e7e-897be06b8984",
 							version = 3,
@@ -16731,18 +16742,6 @@ local tbl =
 							uuid = "bc680113-345f-6d33-add6-1f151475b614",
 							version = 3,
 						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 2,
-							buffID = 91,
-							name = "WAR Buff",
-							uuid = "bb75180f-cd7a-d34c-99ee-b9d5b9b385d5",
-							version = 3,
-						},
-						inheritedIndex = 8,
 					},
 				},
 				mechanicTime = 515.9,
@@ -17033,98 +17032,6 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 16160,
-							conditions = 
-							{
-								
-								{
-									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-									true,
-								},
-								
-								{
-									"115eca71-8e25-2c76-be17-c29c66dcf324",
-									true,
-								},
-								
-								{
-									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_CD",
-							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16160,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								37,
-							},
-							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1894,
-								1362,
-							},
-							category = "Self",
-							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 596.3,
-				name = "HoL",
-				timeRange = true,
-				timelineIndex = 88,
-				timerStartOffset = -5,
-				uuid = "9be143be-fe70-cf27-803b-30f647403bd9",
-				version = 2,
-			},
-			inheritedIndex = 4,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
 							actionID = 16471,
 							conditions = 
 							{
@@ -17310,6 +17217,98 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 16160,
+							conditions = 
+							{
+								
+								{
+									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+									true,
+								},
+								
+								{
+									"115eca71-8e25-2c76-be17-c29c66dcf324",
+									true,
+								},
+								
+								{
+									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_CD",
+							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								37,
+							},
+							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1894,
+								1362,
+							},
+							category = "Self",
+							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 596.3,
+				name = "HoL",
+				timeRange = true,
+				timelineIndex = 88,
+				timerStartOffset = -5,
+				uuid = "9be143be-fe70-cf27-803b-30f647403bd9",
+				version = 2,
+			},
+			inheritedIndex = 4,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
 							actionID = 7535,
 							conditions = 
 							{
@@ -17466,98 +17465,6 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16160,
-							conditions = 
-							{
-								
-								{
-									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-									true,
-								},
-								
-								{
-									"115eca71-8e25-2c76-be17-c29c66dcf324",
-									true,
-								},
-								
-								{
-									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuDRK3_CD",
-							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16160,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								37,
-							},
-							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1894,
-								1362,
-							},
-							category = "Self",
-							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 607.3,
-				name = "HoL",
-				timeRange = true,
-				timelineIndex = 90,
-				timerStartOffset = -5,
-				uuid = "41382953-1717-abe0-9f1f-f68653c10ff9",
-				version = 2,
-			},
-			inheritedIndex = 4,
 		},
 		
 		{
@@ -17743,6 +17650,98 @@ local tbl =
 				uuid = "ced0a4c0-4cb9-0336-8bd0-329a5e68f4d7",
 				version = 2,
 			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							conditions = 
+							{
+								
+								{
+									"a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+									true,
+								},
+								
+								{
+									"115eca71-8e25-2c76-be17-c29c66dcf324",
+									true,
+								},
+								
+								{
+									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuDRK3_CD",
+							uuid = "dbc99f8f-e1c5-f477-89e0-30fa7efeda14",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16160,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								37,
+							},
+							uuid = "115eca71-8e25-2c76-be17-c29c66dcf324",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1894,
+								1362,
+							},
+							category = "Self",
+							uuid = "a6929435-5dcb-3407-8d89-b38a0596d1ac",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 607.3,
+				name = "HoL",
+				timeRange = true,
+				timelineIndex = 90,
+				timerStartOffset = -5,
+				uuid = "41382953-1717-abe0-9f1f-f68653c10ff9",
+				version = 2,
+			},
+			inheritedIndex = 4,
 		},
 		
 		{

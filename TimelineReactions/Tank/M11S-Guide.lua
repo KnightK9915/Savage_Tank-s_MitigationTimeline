@@ -1,0 +1,4872 @@
+local tbl = 
+{
+	[2] = 
+	{
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "-- Game8 JP navigation. Event IDs corroborated by cactbot r11s and Splatoon M11S.\n-- https://game8.jp/ff14/755154\n-- https://github.com/PunishXIV/Splatoon/blob/main/Presets/Dawntrail/Raids/The%20Arcadion%2011%20Savage.md\n-- https://github.com/OverlayPlugin/cactbot/blob/main/ui/raidboss/data/07-dt/raid/r11s.ts\n-- Tower geometry: Splatoon M11S Fixed Stampede.cs; assignments below use Game8 DXA.\n-- EffectRange: Cometite/Comet 6, Atomic 5, Majestic 6, towers/kick 4, Fire Stream width 6.\nif data.m11sRoutes then self.used=true;return end\nlocal N=data.m11sNavigation\nlocal R=RikuduoGadget and RikuduoGadget.Roster\nif not (N and R and TensorCore.getBuff) then return end\nlocal s={mode=nil,serial=0,last={},fireCount=0,kickCount=0}\ndata.m11sRoutes=s\ns.order={\"T1\",\"T2\",\"H1\",\"H2\",\"M1\",\"M2\",\"R1\",\"R2\"}\ns.g1={T1=true,H1=true,M1=true,R1=true}\ns.angles={T1=0,R2=45,H2=90,M2=135,T2=180,M1=225,H1=270,R1=315}\ns.invulns={810,811,3255,409,1836,82}\nfunction s.once(key,ms)\n    local now=Now()\n    if s.last[key] and now-s.last[key]<ms then return false end\n    s.last[key]=now;return true\nend\nfunction s.clearPoint() s.x,s.z,s.nx,s.nz=nil,nil,nil,nil end\nfunction s.stop() s.mode=nil;s.clearPoint() end\nfunction s.begin(mode,duration)\n    s.serial=s.serial+1;s.mode=mode;s.deadline=Now()+duration;s.clearPoint()\nend\nfunction s.hint(key,text) N.say(\"jp-routes\",s.serial..\":\"..key,text) end\nfunction s.point(x,z,r,key,text,nx,nz)\n    s.x,s.z,s.radius,s.nx,s.nz=x,z,r,nx,nz\n    s.hint(key,text)\nend\nfunction s.invuln(id)\n    if not id then return 0 end\n    local remaining=0\n    for i=1,#s.invulns do\n        local b=TensorCore.getBuff(id,s.invulns[i])\n        if b and b.duration>remaining then remaining=b.duration end\n    end\n    return remaining\nend\nfunction s.boss(id)\n    local e=id and TensorCore.mGetEntity(id)\n    if e and e.pos then return e end\nend\nfunction s.quadrant(x,z) return x>100 and (z>100 and 2 or 1) or (z>100 and 3 or 4) end\nfunction s.bearing(x,z) return math.atan2(x-100,100-z)%(2*math.pi) end\nfunction s.startComet(id,second)\n    s.begin(\"comet\",45000)\n    s.comet={boss=id,step=1,locks=0,hits=0,pools={},round=second and 2 or 1,stage=\"bait\",markers={},kind=second and (s.firstComet==\"spread\" and \"stack\" or \"spread\") or nil}\n    local b=s.boss(id)\n    if b then s.comet.cx,s.comet.cz,s.comet.h,s.comet.face=b.pos.x,b.pos.z,second and b.pos.h or 0,b.pos.h end\nend\nfunction s.channel(id,source,target,duration)\n    local b=s.boss(source)\n    if not b and (id==46123 or id==46173 or\n        id==46099 and s.mode==\"comet\" or id==46131 and s.mode==\"orbital\" or\n        (id==46163 or id==46166 or id==46167) and s.mode==\"stampede\") then\n        return false -- Keep this queued event eligible while its actor is loading.\n    end\n    if id==46098 then\n        if s.once(\"comet-start\",1000) then s.startComet(source,false) end\n    elseif id==46099 and s.mode==\"comet\" and s.comet.stage~=\"weapons\" then\n        local c=s.comet\n        if b and duration and duration>0 then c.pools[source]={x=b.pos.x,z=b.pos.z,expires=Now()+duration*1000+150} end\n        if s.once(\"comet-lock\",500) then\n            c.locks=c.locks+1;c.step=math.max(c.locks,c.hits)+1\n            if c.step>3 then c.stage=\"finish\" end\n        end\n    elseif id==46101 and s.mode==\"comet\" then s.comet.kind=\"stack\"\n    elseif id==46123 and s.once(\"fire-start\",1000) then\n        s.fireCount=s.fireCount+1;s.begin(\"fire\",20000)\n        s.fire={boss=source,h=b and b.pos.h or nil,hits=0,explosions=0,target=target}\n    elseif id==46130 and s.once(\"orbital-start\",1000) then\n        s.begin(\"orbital\",25000);s.orb={boss=source,beams={},waves=0,fire=false,planned=false}\n    elseif id==46131 and s.mode==\"orbital\" and b and duration and duration>0 then\n        if not s.orb.beams[source] then\n            s.orb.beams[source]={id=source,x=b.pos.x,z=b.pos.z,h=b.pos.h,start=Now(),due=Now()+duration*1000}\n        end\n    elseif id==46162 and s.once(\"stampede-start\",1000) then\n        s.begin(\"stampede\",60000)\n        s.stamp={boss=source,marked={},count=0,main=0,mainLocks=0,mainHits=0,atomic=0,towers={},meteors={},had={},lines={},towerDone=false,lineDone=false}\n    elseif id==46163 and s.mode==\"stampede\" and b then s.stamp.meteors[source]={x=b.pos.x,z=b.pos.z}\n    elseif id==46165 and s.mode==\"stampede\" and s.once(\"stamp-main-lock\",500) then\n        s.stamp.mainLocks=math.min(6,s.stamp.mainLocks+1)\n        s.stamp.main=math.max(s.stamp.mainLocks,s.stamp.mainHits)\n    elseif (id==46166 or id==46167) and s.mode==\"stampede\" and b then\n        s.stamp.towers[source]={id=source,x=b.pos.x,z=b.pos.z,kind=id,due=Now()+(duration or 5)*1000}\n    elseif (id==46170 or id==47037) and s.mode==\"stampede\" then s.stamp.final=id\n    elseif id==46173 and s.once(\"kick-start\",1000) then\n        s.kickCount=s.kickCount+1;s.begin(\"kick\",22000)\n        s.kick={hits=0,cx=b and b.pos.x or 100,cz=b and b.pos.z or 100,handoff=false}\n    elseif id==46152 then\n        s.begin(\"islandStack\",12000);s.island={hits=0}\n    end\nend\nfunction s.marker(id,target)\n    if not R.ready() or not R.slot(target) then return end\n    if s.mode==\"comet\" then\n        if id==139 then s.comet.kind=\"spread\"\n        elseif id==161 then s.comet.kind=\"stack\";s.comet.markers[target]=true end\n    elseif s.mode==\"stampede\" and id==30 then\n        if not s.stamp.marked[target] then s.stamp.marked[target]=true;s.stamp.count=s.stamp.count+1 end\n    end\nend\nfunction s.vfx(path,target)\n    if path==\"vfx/lockon/eff/m0017trg_a0c.avfx\" then s.marker(30,target) end\nend\nfunction s.effect(id,source,target,heading,hitTargets)\n    if s.mode==\"comet\" then\n        local c=s.comet\n        if id==46099 and c.stage~=\"weapons\" and s.once(\"comet-drop\",500) then\n            c.hits=c.hits+1;c.step=math.max(c.locks,c.hits)+1\n            if c.step>3 then c.stage=\"finish\" end\n        elseif (id==46100 or id==46101) and c.stage==\"finish\" then\n            s.firstComet=s.firstComet or (id==46100 and \"spread\" or \"stack\")\n            if c.round==1 then c.stage=\"weapons\";c.weapons=0;s.clearPoint()\n            else s.stop() end\n        elseif (id==46107 or id==46108 or id==46109) and c.stage==\"weapons\" and s.once(\"comet-weapon\",1500) then\n            c.weapons=c.weapons+1\n            if c.weapons==3 then s.startComet(c.boss,true) end\n        end\n    elseif s.mode==\"fire\" then\n        if id==46124 and s.once(\"fire-hit\",500) then\n            s.fire.hits=s.fire.hits+1\n        elseif id==46126 and s.once(\"fire-explosion\",500) then\n            s.fire.explosions=s.fire.explosions+1\n            if s.fire.explosions>=2 then s.stop() end\n        end\n    elseif s.mode==\"orbital\" then\n        if (id==46128 or id==46129) then s.orb.fire=true\n        elseif id==46131 and s.once(\"orbital-wave\",700) then\n            s.orb.waves=s.orb.waves+1\n            if s.orb.waves>=4 then s.stop() end\n        end\n    elseif s.mode==\"stampede\" then\n        local a=s.stamp\n        if id==46165 and s.once(\"stamp-main\",500) then\n            a.mainHits=math.min(6,a.mainHits+1);a.main=math.max(a.mainLocks,a.mainHits)\n        elseif id==46164 and s.once(\"stamp-atomic\",500) then a.atomic=math.min(6,a.atomic+1)\n        elseif id==46166 or id==46167 or id==46169 then\n            local me=TensorCore.mGetPlayer();local hit=me and target==me.id\n            if me and hitTargets then for _,pid in ipairs(hitTargets) do if pid==me.id then hit=true end end end\n            if id==46169 then\n                local l=me and a.lines[me.id]\n                if not l or hit or source==l.source then a.lineDone=true end\n            elseif hit or source==a.ownTower then a.towerDone=true end\n        elseif id==46171 or id==47038 then s.stop() end\n    elseif s.mode==\"kick\" and id==46174 and s.once(\"kick-hit\",700) then\n        s.kick.hits=s.kick.hits+1\n        if s.kick.hits>=s.kickCount+4 then s.stop() end\n    elseif s.mode==\"islandStack\" and id==46153 and s.once(\"island-stack\",500) then\n        s.island.hits=s.island.hits+1\n        if s.island.hits>=5 then s.stop() end\n    end\n    if id==46120 then s.begin(\"heal\",7000) end\nend\nfunction s.aoe(a)\n    if s.mode~=\"orbital\" or a.aoeID~=46131 then return end\n    local old=s.orb.beams[a.entityID]\n    if not old then\n        if type(a.startTime)~=\"number\" or type(a.duration)~=\"number\" then return end\n        old={id=a.entityID,start=a.startTime,due=a.startTime+a.duration*1000};s.orb.beams[a.entityID]=old\n    end\n    old.x,old.z,old.h=a.x,a.z,a.heading\nend\nfunction s.tether(source,kind,target)\n    if s.mode~=\"stampede\" or not R.ready() or not (kind==57 or kind==249) or not R.slot(target) then return end\n    local e=s.boss(source)\n    if not e then return false end\n    local dx,dz=e.pos.x-100,e.pos.z-100\n    if dx*dx+dz*dz<400 then return true end\n    local h=TensorCore.getHeadingToTarget2(e.pos.x,0,e.pos.z,100,0,100)\n    -- Splatoon preset: actor-relative offX=19, offY=44, portal facing arena center.\n    local c,sn=math.cos(-h),math.sin(-h)\n    local x,z=e.pos.x-19*c-44*sn,e.pos.z-19*sn+44*c\n    s.stamp.had[target]=true;s.stamp.lines[target]={source=source,x=x,z=z}\n    return true\nend\nfunction s.cometUpdate(me,slot)\n    local c=s.comet\n    if not c.cx then\n        local b=s.boss(c.boss);if not b then return end\n        c.cx,c.cz,c.h,c.face=b.pos.x,b.pos.z,c.round==1 and 0 or b.pos.h,b.pos.h\n    end\n    if c.stage==\"weapons\" then return end\n    local function safeGoal(angle,distance,r)\n        for id,pool in pairs(c.pools) do if Now()>pool.expires then c.pools[id]=nil end end\n        while distance<=15 do\n            local x,z=c.cx+distance*math.sin(angle),c.cz+distance*math.cos(angle)\n            local safe=true\n            for _,pool in pairs(c.pools) do\n                if (x-pool.x)^2+(z-pool.z)^2<(6+r+0.2)^2 then safe=false;break end\n            end\n            if safe then return x,z end\n            distance=distance+0.5\n        end\n    end\n    local h=c.h\n    if c.stage==\"bait\" then\n        local a=h+math.pi+(c.step-1)*math.pi/2\n        local nextA=a+math.pi/2\n        local x,z=safeGoal(a,5,0.45)\n        if not x then s.hint(\"comet-pool-wait\",\"等待中的火圈挡住站位：先避开实际红圈\");return end\n        s.point(x,z,0.45,\"comet-bait-\"..c.round..\":\"..c.step,\n            \"放圈 \"..c.step..\"/3：去绿区；圈锁定、绿区换位就走，不要等伤害\",\n            c.step<3 and c.cx+5*math.sin(nextA) or nil,c.step<3 and c.cz+5*math.cos(nextA) or nil)\n    elseif c.kind==\"spread\" then\n        local a=c.face-s.angles[slot]*math.pi/180\n        local x,z=safeGoal(a,10,0.45)\n        if x then s.point(x,z,0.45,\"comet-spread-\"..c.round,\"三次圈已锁定：按绿区八方散开，别跟着别人\") end\n    elseif c.kind==\"stack\" then\n        local count=0;local chosen\n        for id in pairs(c.markers) do\n            count=count+1\n            local other=R.slot(id)\n            if other and (s.g1[other]==true)==(s.g1[slot]==true) then\n                if chosen then chosen=false;break end\n                chosen=id\n            end\n        end\n        if count<=1 then\n            local x,z=safeGoal(c.face+math.pi,4,0.6)\n            if x then s.point(x,z,0.6,\"comet-stack-\"..c.round,\"三次圈已锁定：回 Boss 背后绿区集合头割\") end\n        elseif chosen then\n            local e=s.boss(chosen)\n            if e then s.point(e.pos.x,e.pos.z,0.5,\"comet-group-stack-\"..c.round,\"去自己组的头割标记处，和标记重合\") end\n        else s.hint(\"comet-stack-unknown\",\"头割分组尚未唯一确认：先看实际标记\") end\n    else\n        local x,z=safeGoal(h+math.pi/2,5,0.45)\n        if x then s.point(x,z,0.45,\"comet-marker-wait\",\"三次圈已锁定：先去绿区躲开最后一圈，等头割/散开标记\") end\n    end\nend\nfunction s.fireUpdate(me,slot)\n    local f=s.fire;local b=s.boss(f.boss);if not b or not f.h then return end\n    local t1,t2=R.id(\"T1\"),R.id(\"T2\")\n    if f.hits==0 then\n        local owner=R.slot(f.target) and f.target or b.targetid\n        if owner==t1 or owner==t2 then f.owner=owner end\n        if s.fireCount==1 then\n            if s.invuln(t1)>0 then f.owner=t1 elseif s.invuln(t2)>0 then f.owner=t2 end\n        end\n    end\n    local h=f.h\n    if f.hits>=2 then\n        local a=h+5*math.pi/4\n        s.point(b.pos.x+8*math.sin(a),b.pos.z+8*math.cos(a),0.5,\"fire-out\",\"两发结束：去绿区避开两条残留直线，等爆炸结束\")\n    elseif s.fireCount==1 then\n        if not f.owner then s.hint(\"fire-owner\",\"等当前仇恨目标确认；本轮无敌坦克单吃，其他人避开直线\");return end\n        local a=me.id==f.owner and h+f.hits*math.pi/2 or h-math.pi/4\n        s.point(b.pos.x+8*math.sin(a),b.pos.z+8*math.cos(a),0.5,\"fire-solo-\"..f.hits,\n            me.id==f.owner and \"无敌坦克：去绿区单吃；第一发打完横移到下一处绿区\" or \"无敌坦克单吃：去侧面绿区避让，不进直线\")\n    else\n        local a=h+f.hits*math.pi/2\n        local front=f.hits==0 and slot==\"T1\" or f.hits==1 and slot==\"T2\"\n        local tank=slot==\"T1\" or slot==\"T2\"\n        local distance=front and 8 or tank and 6 or 4\n        s.point(b.pos.x+distance*math.sin(a),b.pos.z+distance*math.cos(a),0.4,\"fire-share-\"..f.hits..\":\"..slot,\n            front and \"你站最前吃强攻：去绿区；这一发结束全队横移\" or \"去绿区站在先头坦克后面；第一发后横移，另一坦克接先头\")\n    end\nend\nfunction s.intersection(a,b)\n    local ax,az=math.sin(a.h),math.cos(a.h)\n    local bx,bz=math.sin(b.h),math.cos(b.h)\n    local det=ax*bz-az*bx\n    if math.abs(det)<0.9 then return end\n    local dx,dz=b.x-a.x,b.z-a.z\n    local t=(dx*bz-dz*bx)/det\n    return a.x+ax*t,a.z+az*t\nend\nfunction s.inBeam(x,z,b,margin)\n    local ux,uz=math.sin(b.h),math.cos(b.h)\n    local dx,dz=x-b.x,z-b.z\n    local along=dx*ux+dz*uz\n    return along>=5-margin and along<=65+margin and math.abs(dx*uz-dz*ux)<=5+margin\nend\nfunction s.orbitalPlan(me)\n    local o=s.orb;local all={}\n    o.planned=false\n    for _,a in pairs(Argus.getCurrentDirectionalAOEs() or {}) do\n        if a.aoeID==46131 then s.aoe(a) end\n    end\n    for _,beam in pairs(o.beams) do all[#all+1]=beam end\n    table.sort(all,function(a,b) return a.due<b.due end)\n    if #all<4 or Now()-all[1].start<2700 then return end\n    local groups={}\n    for i=1,#all do\n        local g=groups[#groups]\n        if not g or all[i].due-g.due>600 then g={due=all[i].due};groups[#groups+1]=g end\n        g[#g+1]=all[i]\n    end\n    if not groups[1] or #groups[1]~=2 or not groups[2] or #groups[2]~=2 then return end\n    local cx,cz=s.intersection(groups[2][1],groups[2][2]);if not cx then return end\n    local tx,tz=s.intersection(groups[1][1],groups[1][2]);if not tx then return end\n    if math.abs(cx-100)>10 or math.abs(cz-100)>10 then return end\n    if math.abs(math.abs(tx-cx)-10)>1 or math.abs(math.abs(tz-cz)-10)>1 then return end\n    if tx<77 or tx>123 or tz<77 or tz>123 then return end\n    local boss=s.boss(o.boss);if not boss then return end\n    -- Cross near the common corner at the boss, not between cell centers:\n    -- a 14y cell-center route cannot fit the fire -> wave-2 timing.\n    local kx,kz=(cx+tx)/2,(cz+tz)/2\n    if math.abs(kx-boss.pos.x)>1 or math.abs(kz-boss.pos.z)>1 then return end\n    local sx,sz=cx<tx and -1 or 1,cz<tz and -1 or 1\n    local bx,bz=kx+sx*1.6,kz+sz*0.6\n    tx,tz=kx-sx*0.75,kz-sz*0.75\n    local dx,dz=bx-boss.pos.x,bz-boss.pos.z\n    local along=dx*math.sin(boss.pos.h)+dz*math.cos(boss.pos.h)\n    local across=dx*math.cos(boss.pos.h)-dz*math.sin(boss.pos.h)\n    if math.abs(across)-math.abs(along)<0.7 then return end\n    for i=1,2 do\n        if s.inBeam(bx,bz,groups[1][i],0.55) or s.inBeam(tx,tz,groups[2][i],0.55) then return end\n    end\n    for i=3,#groups do\n        for j=1,#groups[i] do if s.inBeam(bx,bz,groups[i][j],0.55) then return end end\n    end\n    o.bx,o.bz,o.tx,o.tz,o.planned=bx,bz,tx,tz,true\nend\nfunction s.orbitalUpdate(me)\n    local o=s.orb\n    if not o.fire or not o.planned then s.orbitalPlan(me) end\n    if not o.planned then s.hint(\"orbital-wait\",\"等第二轮光线交点确认；先去 Boss 侧面，保持北向固定\");return end\n    if o.waves>=2 then\n        s.point(o.bx,o.bz,0.3,\"orbital-return\",\"第二轮光线已结算：现在回原格，站住等剩余光线结束\")\n    elseif o.fire then\n        s.point(o.tx,o.tz,0.3,\"orbital-cross\",\"火尾已结算：现在斜穿一格！绿区换回原格后立刻返回\",o.bx,o.bz)\n    else\n        s.point(o.bx,o.bz,0.3,\"orbital-hold\",\"去绿区等火尾；先别追紫圈，火尾打完才斜穿\",o.tx,o.tz)\n    end\nend\nfunction s.markedSide(a,id)\n    local north={H1=true,R1=true};local slot=R.slot(id)\n    if not slot then return end\n    local side=north[slot] and -1 or 1\n    local same=0\n    for pid in pairs(a.marked) do if (north[R.slot(pid)]==true)==(side==-1) then same=same+1 end end\n    if same==2 and (slot==\"R1\" or slot==\"R2\") then side=-side end\n    return side\nend\nfunction s.towerChoice(a,kind,start,cw)\n    local best,delta,n=nil,nil,0\n    for _,t in pairs(a.towers) do\n        if t.kind==kind then\n            n=n+1\n            local angle=s.bearing(t.x,t.z)\n            local d=(cw and angle-start or start-angle)%(2*math.pi)\n            if not delta or d<delta then best,delta=t,d end\n        end\n    end\n    if n~=2 then return end\n    return best\nend\nfunction s.stampUpdate(me,slot)\n    local a=s.stamp\n    local tank=slot==\"T1\" or slot==\"T2\"\n    local melee=slot==\"M1\" or slot==\"M2\"\n    if a.count~=2 then\n        local z=(tank or melee) and 100 or (slot==\"H1\" or slot==\"R1\") and 90 or 110\n        s.point(100,z,0.6,\"stamp-prep\",\"冲锋准备：去绿区等点名；绿区换位后再走\")\n        return\n    end\n    local marked=a.marked[me.id]\n    local steps=marked and a.atomic or a.main\n    if steps<6 then\n        local x,z,nx,nz\n        if marked then\n            local side=s.markedSide(a,me.id)\n            if not side then return end\n            if not a.atomicStart then\n                local far\n                for _,m in pairs(a.meteors) do\n                    if (m.z<100)==(side==-1) then\n                        local sx=m.x>100 and -1 or 1\n                        far=sx\n                    end\n                end\n                if far then a.atomicStart=a.atomicStart or {};a.atomicStart[side]=far end\n            end\n            -- Each marked player's north/south route starts away from its nearby proximity meteor.\n            local direction=a.atomicStart and a.atomicStart[side]\n            if not direction then\n                for _,m in pairs(a.meteors) do if (m.z<100)==(side==-1) then\n                    direction=m.x>100 and -1 or 1\n                    a.atomicStart=a.atomicStart or {};a.atomicStart[side]=direction\n                end end\n            end\n            if not direction then s.hint(\"stamp-proximity\",\"等距离衰减位置确认，准备去远离陨石的一侧\");return end\n            local function point(n)\n                -- Splatoon preset's published four-outside/two-inside placement points.\n                local across={-10.5,-4,3,10.5,7,-0.5}\n                return 100-direction*across[n],100+side*(n<=4 and 19 or n==5 and 14.5 or 15)\n            end\n            x,z=point(steps+1);if steps<5 then nx,nz=point(steps+2) end\n        else\n            local function point(n)\n                if n==1 then return 100,100 end\n                local angle=(n-2)*math.pi/3\n                return 100+13*math.sin(angle),100-13*math.cos(angle)\n            end\n            x,z=point(steps+1);if steps<5 then nx,nz=point(steps+2) end\n        end\n        s.point(x,z,marked and 0.25 or 0.4,\"stamp-puddles-\"..tostring(marked)..\":\"..steps,\n            (marked and \"点名放圈 \" or \"六人组放圈 \")..(steps+1)..\"/6：去绿区，绿区换位就走；别提前追紫圈\",nx,nz)\n        return\n    end\n    if a.had[me.id] and not a.lineDone then\n        local l=a.lines[me.id]\n        if l then s.point(l.x,l.z,0.5,\"stamp-stretch\",\"你有线：去绿区把线拉长；等线攻击结算后才能回头割\") end\n        return\n    end\n    if not marked and not a.towerDone then\n        local cw=tank and slot==\"T1\" or melee\n        local t=s.towerChoice(a,tank and 46166 or 46167,cw and 7*math.pi/4 or 5*math.pi/4,cw)\n        local opposite=s.towerChoice(a,tank and 46166 or 46167,cw and 5*math.pi/4 or 7*math.pi/4,not cw)\n        if t and opposite and t.id==opposite.id then\n            s.hint(\"stamp-tower-ambiguous\",\"塔位排序尚未唯一确认：按实际塔处理，暂不画落点\")\n            return\n        end\n        if t then a.ownTower=t.id;s.point(t.x,t.z,0.6,\"stamp-tower\",\"放圈结束：去绿区踩自己的塔；先别去头割\")\n        else s.hint(\"stamp-tower-wait\",\"放圈结束，等自己的塔实际出现；不要抢别组的塔\") end\n        return\n    end\n    local quad,lead\n    if a.had[me.id] then\n        local l=a.lines[me.id];if not l then return end\n        quad=s.quadrant(l.x,l.z);lead=false\n    elseif marked then quad=s.markedSide(a,me.id)==-1 and 4 or 2;lead=true\n    elseif melee then quad=1;lead=true\n    else quad=3;lead=true end\n    if not a.final then\n        local x=(quad==1 or quad==2) and 105 or 95\n        local z=(quad==1 or quad==4) and 95 or 105\n        s.point(x,z,0.5,\"stamp-final-wait\",\"去绿区等二向/四向判定；有线的人先等拉线攻击结束\")\n    elseif a.final==46170 then\n        local offset=lead and 2.5 or 5\n        local x=100+((quad==1 or quad==2) and offset or -offset)\n        local z=100+((quad==1 or quad==4) and -offset or offset)\n        s.point(x,z,0.45,\"stamp-four-\"..tostring(lead),lead and \"四向：你到绿区站内侧诱导，搭档在你后面\" or \"四向：去绿区站搭档后面，不要抢先头\")\n    else\n        local east=quad==1 or quad==2\n        local inner=not marked and not a.had[me.id]\n        local distance=inner and 4 or a.had[me.id] and 10 or 7\n        s.point(100+(east and distance or -distance),100,0.45,\"stamp-two-\"..tostring(inner),\n            inner and \"二向：你去绿区站最前诱导，其他三人在你后面\" or \"二向：去绿区站诱导者后面，四人重合头割\")\n    end\nend\nfunction s.kickUpdate(me,slot)\n    local k=s.kick\n    local tank=slot==\"T1\" or slot==\"T2\"\n    local inside=s.kickCount==1 or s.kickCount==3 and tank\n    local key=\"kick-\"..s.kickCount..\":\"..k.hits\n    local text\n    if s.kickCount==2 then\n        local mt,st=R.id(\"T1\"),R.id(\"T2\")\n        local stBuff=s.invuln(st)\n        if stBuff>0 and s.invuln(mt)<=5 then\n            k.pending=true\n            local e=s.boss(st)\n            if e and (e.pos.x-k.cx)^2+(e.pos.z-k.cz)^2<=9 then k.handoff=true end\n        end\n        inside=slot==\"T1\" and not k.handoff or slot==\"T2\" and (k.handoff or k.pending)\n        key=key..\":\"..tostring(k.handoff)..\":\"..tostring(k.pending)\n        if slot==\"T1\" then text=k.handoff and \"ST 已无敌进塔：MT 现在去绿区出塔\" or \"MT 在绿区无敌顶塔，等 ST 无敌到位后再出\"\n        elseif slot==\"T2\" then text=inside and \"ST 现在去绿区接班顶塔，保持无敌\" or \"ST 在塔外绿区等；无敌生效后按新绿区接班\"\n        else text=\"这一轮双坦无敌：留在塔外绿区，别进塔分伤\" end\n    elseif s.kickCount==1 then text=\"第一轮八人进塔：去绿区集合，全部五下打完再出\"\n    elseif tank then text=\"第三轮双坦减伤顶塔：去绿区集合，七下打完再出\"\n    else text=\"第三轮双坦顶塔：留在塔外绿区，不要进塔\" end\n    text=text..\"（已结算 \"..k.hits..\"/\"..(s.kickCount+4)..\"）\"\n    s.point(k.cx+(inside and 0 or 8),k.cz,inside and 0.8 or 0.5,key,text)\nend\nfunction s.update()\n    s.clearPoint()\n    if not s.mode then return end\n    if Now()>s.deadline then s.stop();return end\n    if not R.ready() then s.hint(\"roster\",\"先在 Slots 配好八人槽位，才能画个人路线\");return end\n    local me=TensorCore.mGetPlayer();local slot=R.mySlot()\n    if not (me and me.pos and slot) then return end\n    if s.mode==\"comet\" then s.cometUpdate(me,slot)\n    elseif s.mode==\"fire\" then s.fireUpdate(me,slot)\n    elseif s.mode==\"orbital\" then s.orbitalUpdate(me)\n    elseif s.mode==\"stampede\" then s.stampUpdate(me,slot)\n    elseif s.mode==\"kick\" then s.kickUpdate(me,slot)\n    elseif s.mode==\"heal\" then s.point(100,100,1,\"heal\",\"HP 归一后回场心绿区，集合等治疗\")\n    elseif s.mode==\"islandStack\" then\n        s.point(me.pos.x>100 and 116 or 84,100,0.8,\"island-stack-\"..s.island.hits,\n            \"同岛去绿区集合头割（已结算 \"..s.island.hits..\"/5），打完再踩最终塔\")\n    end\nend\nfunction s.draw()\n    if not (s.mode and s.x and Now()<=s.deadline and R.ready()) then return end\n    N.point(s.x,0,s.z,s.radius)\n    N.nextPoint(s.nx,0,s.nz)\nend\nself.used=true\n",
+							name = "Create JP Navigation",
+							uuid = "75f3b58e-c4b2-4c24-8eeb-1586c649dac2",
+							version = 2.1,
+							conditions = {},
+						},
+					},
+				},
+				conditions = {},
+				eventType = 1,
+				loop = false,
+				mechanicTime = 17.25,
+				name = "[Draw] JP Routes - Initialize",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "7c69e3b1-60c7-4c14-891a-152663aac96b",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.channel(46098,eventArgs.entityID,eventArgs.targetID,eventArgs.channelTimeMax)\nif ok~=false then self.used=true end\n",
+							name = "46098",
+							uuid = "d2994005-d739-4cf8-808a-69e754babe28",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "d1ccde1b-47d1-44be-b390-3b47bd8b8dd3",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "c993448d-f9e5-45a8-9f18-5e1657c06453",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[2] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.channel(46099,eventArgs.entityID,eventArgs.targetID,eventArgs.channelTimeMax)\nif ok~=false then self.used=true end\n",
+							name = "46099",
+							uuid = "1984e785-2d1a-4a39-aa99-e6a7282cf6af",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "d1ccde1b-47d1-44be-b390-3b47bd8b8dd3",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "bfcae3f1-0b06-4044-85a4-b32c7df385d4",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[3] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.channel(46101,eventArgs.entityID,eventArgs.targetID,eventArgs.channelTimeMax)\nif ok~=false then self.used=true end\n",
+							name = "46101",
+							uuid = "5ab8a4ef-9091-4d0f-97fe-06e1099afc1c",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "d1ccde1b-47d1-44be-b390-3b47bd8b8dd3",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "8110ccdd-9120-4042-8d85-b0976e91859c",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes ~= nil",
+							name = "JP Routes Ready",
+							uuid = "d1ccde1b-47d1-44be-b390-3b47bd8b8dd3",
+							version = 3,
+						},
+					},
+					[2] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46098,
+							dequeueIfLuaFalse = true,
+							name = "46098",
+							uuid = "c993448d-f9e5-45a8-9f18-5e1657c06453",
+							version = 3,
+						},
+					},
+					[3] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46099,
+							dequeueIfLuaFalse = true,
+							name = "46099",
+							uuid = "bfcae3f1-0b06-4044-85a4-b32c7df385d4",
+							version = 3,
+						},
+					},
+					[4] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46101,
+							dequeueIfLuaFalse = true,
+							name = "46101",
+							uuid = "8110ccdd-9120-4042-8d85-b0976e91859c",
+							version = 3,
+						},
+					},
+				},
+				eventType = 3,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Comet - Cast Starts",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "e47506cd-21f7-4037-a1b2-d303358ca32a",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46099,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46099",
+							uuid = "127f14bc-7602-4c88-89c8-fb5193382c12",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "1efa7277-daca-416d-892f-24e62834eddf",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "bb223a1b-d8f8-443f-b39e-687c6a011a11",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[2] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46100,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46100",
+							uuid = "145ef95b-82f8-4483-8ef3-be0648d4d829",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "1efa7277-daca-416d-892f-24e62834eddf",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "4c5f0991-4299-4b33-ab4d-a4f9d8f74e2c",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[3] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46101,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46101",
+							uuid = "b95d7c33-5d2f-4de9-bd30-43059fb38e67",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "1efa7277-daca-416d-892f-24e62834eddf",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "8a6c6499-d8eb-492b-b888-4cd33ca4a76c",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[4] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46107,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46107",
+							uuid = "6ed1f01c-8125-419b-8878-3ded5e55ae35",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "1efa7277-daca-416d-892f-24e62834eddf",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "d7aeb16f-7d66-4bf1-b717-4eb2e78ae089",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[5] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46108,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46108",
+							uuid = "b33fecd4-b801-4615-a8db-450914143aa4",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "1efa7277-daca-416d-892f-24e62834eddf",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "202d58d1-8d18-4b62-a617-04a547c36625",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[6] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46109,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46109",
+							uuid = "8a3a87cd-e816-49ae-8cff-83c915a02939",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "1efa7277-daca-416d-892f-24e62834eddf",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "7dd0badd-c340-47ba-8b00-dcbb10149a47",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes ~= nil",
+							name = "JP Routes Ready",
+							uuid = "1efa7277-daca-416d-892f-24e62834eddf",
+							version = 3,
+						},
+					},
+					[2] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46099,
+							dequeueIfLuaFalse = true,
+							name = "46099",
+							uuid = "bb223a1b-d8f8-443f-b39e-687c6a011a11",
+							version = 3,
+						},
+					},
+					[3] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46100,
+							dequeueIfLuaFalse = true,
+							name = "46100",
+							uuid = "4c5f0991-4299-4b33-ab4d-a4f9d8f74e2c",
+							version = 3,
+						},
+					},
+					[4] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46101,
+							dequeueIfLuaFalse = true,
+							name = "46101",
+							uuid = "8a6c6499-d8eb-492b-b888-4cd33ca4a76c",
+							version = 3,
+						},
+					},
+					[5] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46107,
+							dequeueIfLuaFalse = true,
+							name = "46107",
+							uuid = "d7aeb16f-7d66-4bf1-b717-4eb2e78ae089",
+							version = 3,
+						},
+					},
+					[6] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46108,
+							dequeueIfLuaFalse = true,
+							name = "46108",
+							uuid = "202d58d1-8d18-4b62-a617-04a547c36625",
+							version = 3,
+						},
+					},
+					[7] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46109,
+							dequeueIfLuaFalse = true,
+							name = "46109",
+							uuid = "7dd0badd-c340-47ba-8b00-dcbb10149a47",
+							version = 3,
+						},
+					},
+				},
+				eventType = 2,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Comet - Resolves",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "0935c926-4668-4ce1-a435-7757a5c75ef4",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.channel(46123,eventArgs.entityID,eventArgs.targetID,eventArgs.channelTimeMax)\nif ok~=false then self.used=true end\n",
+							name = "46123",
+							uuid = "47032033-36fa-4b2c-bc8d-f87337f8f75f",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "d21d80e5-fcc8-4772-86f6-49d04d7c7f35",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "608f7ee0-7d1c-414a-afd2-d5d41dafed32",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes ~= nil",
+							name = "JP Routes Ready",
+							uuid = "d21d80e5-fcc8-4772-86f6-49d04d7c7f35",
+							version = 3,
+						},
+					},
+					[2] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46123,
+							dequeueIfLuaFalse = true,
+							name = "46123",
+							uuid = "608f7ee0-7d1c-414a-afd2-d5d41dafed32",
+							version = 3,
+						},
+					},
+				},
+				eventType = 3,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Fire Stream - Cast Starts",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "ac7acdf9-98ac-4b42-85a1-580f12815aab",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46124,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46124",
+							uuid = "66b27afa-f5df-4a2c-a0e2-a62d67e540d7",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "9e5acece-9dd0-43e4-8161-74d26c9c26e0",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "36e596b5-96a4-45e0-b6d3-0a1fe4e332ae",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[2] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46126,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46126",
+							uuid = "d9b51824-5550-41c1-a34b-415632f75bfd",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "9e5acece-9dd0-43e4-8161-74d26c9c26e0",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "6486e5f2-222c-4d1c-bb84-c7232238faab",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes ~= nil",
+							name = "JP Routes Ready",
+							uuid = "9e5acece-9dd0-43e4-8161-74d26c9c26e0",
+							version = 3,
+						},
+					},
+					[2] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46124,
+							dequeueIfLuaFalse = true,
+							name = "46124",
+							uuid = "36e596b5-96a4-45e0-b6d3-0a1fe4e332ae",
+							version = 3,
+						},
+					},
+					[3] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46126,
+							dequeueIfLuaFalse = true,
+							name = "46126",
+							uuid = "6486e5f2-222c-4d1c-bb84-c7232238faab",
+							version = 3,
+						},
+					},
+				},
+				eventType = 2,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Fire Stream - Resolves",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "6bec4e89-bedf-4b53-b2ce-c7b37e38e903",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.channel(46130,eventArgs.entityID,eventArgs.targetID,eventArgs.channelTimeMax)\nif ok~=false then self.used=true end\n",
+							name = "46130",
+							uuid = "66b5a5fd-10a6-4c2c-8bef-3c9932dfed22",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "c7e7aba1-6d20-49ff-8cbd-c659276546c9",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "19e8f648-d30a-4418-85ee-89f857e91a02",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[2] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.channel(46131,eventArgs.entityID,eventArgs.targetID,eventArgs.channelTimeMax)\nif ok~=false then self.used=true end\n",
+							name = "46131",
+							uuid = "582d8d6a-d801-418b-bffa-c3caf4315541",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "c7e7aba1-6d20-49ff-8cbd-c659276546c9",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "5a667693-7e8f-4f61-a2c0-98157eabad0f",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes ~= nil",
+							name = "JP Routes Ready",
+							uuid = "c7e7aba1-6d20-49ff-8cbd-c659276546c9",
+							version = 3,
+						},
+					},
+					[2] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46130,
+							dequeueIfLuaFalse = true,
+							name = "46130",
+							uuid = "19e8f648-d30a-4418-85ee-89f857e91a02",
+							version = 3,
+						},
+					},
+					[3] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46131,
+							dequeueIfLuaFalse = true,
+							name = "46131",
+							uuid = "5a667693-7e8f-4f61-a2c0-98157eabad0f",
+							version = 3,
+						},
+					},
+				},
+				eventType = 3,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Orbital - Cast Starts",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "aade55e5-abed-472c-a8c7-96780b7a848d",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46128,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46128",
+							uuid = "80ed48af-25d3-45db-b704-297414b1997e",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "5bc063e9-7442-4c09-b4e7-322574f3e926",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "17a393b1-17dc-438b-8ef9-8e722bd01a7a",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[2] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46129,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46129",
+							uuid = "aaafb6b9-7a30-44aa-bc79-cf899aa34bef",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "5bc063e9-7442-4c09-b4e7-322574f3e926",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "7b61b87e-1818-481a-8425-bb7e0c1aa412",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[3] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46131,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46131",
+							uuid = "e4a9347c-7a78-4cc3-bed9-a0cf72755a09",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "5bc063e9-7442-4c09-b4e7-322574f3e926",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "54ddd514-4bda-49ed-a399-84dc767cda87",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes ~= nil",
+							name = "JP Routes Ready",
+							uuid = "5bc063e9-7442-4c09-b4e7-322574f3e926",
+							version = 3,
+						},
+					},
+					[2] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46128,
+							dequeueIfLuaFalse = true,
+							name = "46128",
+							uuid = "17a393b1-17dc-438b-8ef9-8e722bd01a7a",
+							version = 3,
+						},
+					},
+					[3] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46129,
+							dequeueIfLuaFalse = true,
+							name = "46129",
+							uuid = "7b61b87e-1818-481a-8425-bb7e0c1aa412",
+							version = 3,
+						},
+					},
+					[4] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46131,
+							dequeueIfLuaFalse = true,
+							name = "46131",
+							uuid = "54ddd514-4bda-49ed-a399-84dc767cda87",
+							version = 3,
+						},
+					},
+				},
+				eventType = 2,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Orbital - Resolves",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "2d119048-d4c0-4d7e-bb39-400d83d669f7",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.channel(46162,eventArgs.entityID,eventArgs.targetID,eventArgs.channelTimeMax)\nif ok~=false then self.used=true end\n",
+							name = "46162",
+							uuid = "536a0ced-6902-4202-aae1-23855c02dca2",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "2e3aa4d7-a29a-4cab-9f7a-1091111eb0e6",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "c8a57b3f-42cc-47a1-990b-d9de1f3640e2",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[2] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.channel(46163,eventArgs.entityID,eventArgs.targetID,eventArgs.channelTimeMax)\nif ok~=false then self.used=true end\n",
+							name = "46163",
+							uuid = "54d517b0-a90a-4b93-b48c-17a529753294",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "2e3aa4d7-a29a-4cab-9f7a-1091111eb0e6",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "e0f78bd9-7275-482a-b4a4-01f083d94b99",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[3] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.channel(46165,eventArgs.entityID,eventArgs.targetID,eventArgs.channelTimeMax)\nif ok~=false then self.used=true end\n",
+							name = "46165",
+							uuid = "65bf68ec-3d71-405b-a260-bf91a7e4974b",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "2e3aa4d7-a29a-4cab-9f7a-1091111eb0e6",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "10031166-1f8b-42f2-a220-816cba947af0",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[4] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.channel(46166,eventArgs.entityID,eventArgs.targetID,eventArgs.channelTimeMax)\nif ok~=false then self.used=true end\n",
+							name = "46166",
+							uuid = "111fe571-6145-4b36-bd03-c2717a64ded0",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "2e3aa4d7-a29a-4cab-9f7a-1091111eb0e6",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "c0de608e-6cae-479f-ae19-99a857be9820",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[5] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.channel(46167,eventArgs.entityID,eventArgs.targetID,eventArgs.channelTimeMax)\nif ok~=false then self.used=true end\n",
+							name = "46167",
+							uuid = "0a199132-0767-40c4-a1c7-f9f0ef041d52",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "2e3aa4d7-a29a-4cab-9f7a-1091111eb0e6",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "f01f1359-bb32-4653-ba23-62d5951bb9db",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[6] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.channel(46170,eventArgs.entityID,eventArgs.targetID,eventArgs.channelTimeMax)\nif ok~=false then self.used=true end\n",
+							name = "46170",
+							uuid = "56b7f3c4-f941-496c-9758-966b12b3d8d0",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "2e3aa4d7-a29a-4cab-9f7a-1091111eb0e6",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "5880a38f-0366-4a61-87fa-e838d1aff13b",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[7] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.channel(47037,eventArgs.entityID,eventArgs.targetID,eventArgs.channelTimeMax)\nif ok~=false then self.used=true end\n",
+							name = "47037",
+							uuid = "30451042-9897-4c19-829d-b7be3cb3eff5",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "2e3aa4d7-a29a-4cab-9f7a-1091111eb0e6",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "d3cff7a5-bcc3-40c8-9cb8-0ee25ccb0252",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes ~= nil",
+							name = "JP Routes Ready",
+							uuid = "2e3aa4d7-a29a-4cab-9f7a-1091111eb0e6",
+							version = 3,
+						},
+					},
+					[2] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46162,
+							dequeueIfLuaFalse = true,
+							name = "46162",
+							uuid = "c8a57b3f-42cc-47a1-990b-d9de1f3640e2",
+							version = 3,
+						},
+					},
+					[3] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46163,
+							dequeueIfLuaFalse = true,
+							name = "46163",
+							uuid = "e0f78bd9-7275-482a-b4a4-01f083d94b99",
+							version = 3,
+						},
+					},
+					[4] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46165,
+							dequeueIfLuaFalse = true,
+							name = "46165",
+							uuid = "10031166-1f8b-42f2-a220-816cba947af0",
+							version = 3,
+						},
+					},
+					[5] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46166,
+							dequeueIfLuaFalse = true,
+							name = "46166",
+							uuid = "c0de608e-6cae-479f-ae19-99a857be9820",
+							version = 3,
+						},
+					},
+					[6] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46167,
+							dequeueIfLuaFalse = true,
+							name = "46167",
+							uuid = "f01f1359-bb32-4653-ba23-62d5951bb9db",
+							version = 3,
+						},
+					},
+					[7] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46170,
+							dequeueIfLuaFalse = true,
+							name = "46170",
+							uuid = "5880a38f-0366-4a61-87fa-e838d1aff13b",
+							version = 3,
+						},
+					},
+					[8] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 47037,
+							dequeueIfLuaFalse = true,
+							name = "47037",
+							uuid = "d3cff7a5-bcc3-40c8-9cb8-0ee25ccb0252",
+							version = 3,
+						},
+					},
+				},
+				eventType = 3,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Stampede - Cast Starts",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "5750770f-20e4-4e66-9ddc-f34c4a1ea3a6",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46164,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46164",
+							uuid = "9f57e103-7895-4ca3-a4b3-1255aa00fba3",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "6bb7a001-baa9-4dd2-ab48-7178b9ea16b1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "bde7841e-9e33-4b81-84fc-1085ffa429ee",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[2] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46165,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46165",
+							uuid = "8ae02e8d-7da5-48e6-95c3-dd6952cb430d",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "6bb7a001-baa9-4dd2-ab48-7178b9ea16b1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "eb6c789a-4911-4db2-8111-3978e7273c38",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[3] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46166,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46166",
+							uuid = "b7ad4336-a1c0-47d4-89fa-eeb9b5aaa808",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "6bb7a001-baa9-4dd2-ab48-7178b9ea16b1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "4b78f122-d4f1-4506-9432-7cf48231641a",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[4] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46167,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46167",
+							uuid = "c368997c-15a0-4970-9b67-e98faf34d2f5",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "6bb7a001-baa9-4dd2-ab48-7178b9ea16b1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "4c957765-9214-4da7-81e2-b76eb93a276a",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[5] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46169,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46169",
+							uuid = "7936da8d-68eb-466d-9188-a2dbe027d03f",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "6bb7a001-baa9-4dd2-ab48-7178b9ea16b1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "f8414d53-5506-4837-a26b-c1c3f745d935",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[6] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46171,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46171",
+							uuid = "0de210dd-97e5-42b0-9963-80aecfd17c60",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "6bb7a001-baa9-4dd2-ab48-7178b9ea16b1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "b5580a83-78d4-4f57-8bc2-451b31ae3cd4",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[7] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(47038,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "47038",
+							uuid = "ff2dfc1e-5486-4333-873a-1009dbbd6e70",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "6bb7a001-baa9-4dd2-ab48-7178b9ea16b1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "1e068fb4-6ff8-426f-825a-c222a6c08898",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes ~= nil",
+							name = "JP Routes Ready",
+							uuid = "6bb7a001-baa9-4dd2-ab48-7178b9ea16b1",
+							version = 3,
+						},
+					},
+					[2] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46164,
+							dequeueIfLuaFalse = true,
+							name = "46164",
+							uuid = "bde7841e-9e33-4b81-84fc-1085ffa429ee",
+							version = 3,
+						},
+					},
+					[3] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46165,
+							dequeueIfLuaFalse = true,
+							name = "46165",
+							uuid = "eb6c789a-4911-4db2-8111-3978e7273c38",
+							version = 3,
+						},
+					},
+					[4] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46166,
+							dequeueIfLuaFalse = true,
+							name = "46166",
+							uuid = "4b78f122-d4f1-4506-9432-7cf48231641a",
+							version = 3,
+						},
+					},
+					[5] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46167,
+							dequeueIfLuaFalse = true,
+							name = "46167",
+							uuid = "4c957765-9214-4da7-81e2-b76eb93a276a",
+							version = 3,
+						},
+					},
+					[6] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46169,
+							dequeueIfLuaFalse = true,
+							name = "46169",
+							uuid = "f8414d53-5506-4837-a26b-c1c3f745d935",
+							version = 3,
+						},
+					},
+					[7] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46171,
+							dequeueIfLuaFalse = true,
+							name = "46171",
+							uuid = "b5580a83-78d4-4f57-8bc2-451b31ae3cd4",
+							version = 3,
+						},
+					},
+					[8] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 47038,
+							dequeueIfLuaFalse = true,
+							name = "47038",
+							uuid = "1e068fb4-6ff8-426f-825a-c222a6c08898",
+							version = 3,
+						},
+					},
+				},
+				eventType = 2,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Stampede - Resolves",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "03653755-fc8f-49ff-8db2-bea30813be34",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.channel(46173,eventArgs.entityID,eventArgs.targetID,eventArgs.channelTimeMax)\nif ok~=false then self.used=true end\n",
+							name = "46173",
+							uuid = "7abf70a1-c501-4f36-a73f-a3196bb1dac0",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "c72ead3b-09eb-4d5b-9d12-462645f2c73a",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "2993d6d0-f095-4ce6-aec8-534b897eb9dc",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes ~= nil",
+							name = "JP Routes Ready",
+							uuid = "c72ead3b-09eb-4d5b-9d12-462645f2c73a",
+							version = 3,
+						},
+					},
+					[2] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46173,
+							dequeueIfLuaFalse = true,
+							name = "46173",
+							uuid = "2993d6d0-f095-4ce6-aec8-534b897eb9dc",
+							version = 3,
+						},
+					},
+				},
+				eventType = 3,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Kick - Cast Starts",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "7ae617db-34d0-44c2-96c2-7c850dac70d5",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46174,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46174",
+							uuid = "ae73a324-cf7f-42a5-a818-f7402c192801",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "fc0a3901-54df-4fb6-8f4a-7b64acd3941d",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "923a0a8b-528f-4422-bf0d-f1a1797c6251",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes ~= nil",
+							name = "JP Routes Ready",
+							uuid = "fc0a3901-54df-4fb6-8f4a-7b64acd3941d",
+							version = 3,
+						},
+					},
+					[2] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46174,
+							dequeueIfLuaFalse = true,
+							name = "46174",
+							uuid = "923a0a8b-528f-4422-bf0d-f1a1797c6251",
+							version = 3,
+						},
+					},
+				},
+				eventType = 2,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Kick - Resolves",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "07085269-7770-4851-84e6-830587ae40e7",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.channel(46152,eventArgs.entityID,eventArgs.targetID,eventArgs.channelTimeMax)\nif ok~=false then self.used=true end\n",
+							name = "46152",
+							uuid = "858a6c5b-7bfb-4081-9103-5ae0c9c70b51",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "d4d4c88b-b247-4d05-99a8-01e31eb38de1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "c7c5b52b-b06f-40bb-a4b1-4112fafb497e",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes ~= nil",
+							name = "JP Routes Ready",
+							uuid = "d4d4c88b-b247-4d05-99a8-01e31eb38de1",
+							version = 3,
+						},
+					},
+					[2] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46152,
+							dequeueIfLuaFalse = true,
+							name = "46152",
+							uuid = "c7c5b52b-b06f-40bb-a4b1-4112fafb497e",
+							version = 3,
+						},
+					},
+				},
+				eventType = 3,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Recovery - Cast Starts",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "aaf8372d-53e0-4aca-9b40-237348188860",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46153,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46153",
+							uuid = "91bc4c38-e27f-442d-9492-c8d201f3ee3a",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "74e143d7-5da3-4d11-a223-dedabc0d04b1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "4c6ff115-8c41-4ab0-8552-ab0b8b0a592b",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[2] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.effect(46120,eventArgs.entityID,eventArgs.targetID,eventArgs.heading,eventArgs.hitTargets)\nself.used=true\n",
+							name = "46120",
+							uuid = "027c4db5-9518-43f6-a1bd-32fb67a0f461",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "74e143d7-5da3-4d11-a223-dedabc0d04b1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "47a4e9ff-170d-44e5-a0e6-326bd166bea0",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes ~= nil",
+							name = "JP Routes Ready",
+							uuid = "74e143d7-5da3-4d11-a223-dedabc0d04b1",
+							version = 3,
+						},
+					},
+					[2] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46153,
+							dequeueIfLuaFalse = true,
+							name = "46153",
+							uuid = "4c6ff115-8c41-4ab0-8552-ab0b8b0a592b",
+							version = 3,
+						},
+					},
+					[3] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46120,
+							dequeueIfLuaFalse = true,
+							name = "46120",
+							uuid = "47a4e9ff-170d-44e5-a0e6-326bd166bea0",
+							version = 3,
+						},
+					},
+				},
+				eventType = 2,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Recovery - Resolves",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "445d54ad-6ca9-4809-8d90-e2ba2f3df960",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.marker(eventArgs.markerID,eventArgs.entityID)\nself.used=true\n",
+							name = "Collect Assigned Marker",
+							uuid = "d4bca2bc-58aa-44ec-8dd9-ce740301d29d",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "f475b274-1f49-452d-8a06-8b02114166a9",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes ~= nil",
+							name = "JP Routes Ready",
+							uuid = "f475b274-1f49-452d-8a06-8b02114166a9",
+							version = 3,
+						},
+					},
+				},
+				eventType = 4,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] JP Routes - Headmarkers",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "22e44eef-b221-4ebd-90c0-da8d8b6f12f0",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.vfx(eventArgs.vfxName,eventArgs.primaryEntityID)\nself.used=true\n",
+							name = "Collect Atomic Marker",
+							uuid = "2ec702d2-eb93-44e6-ade3-711b122ea5fa",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "93706cd1-2445-4b07-9824-3f92e8e6ae42",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes ~= nil",
+							name = "JP Routes Ready",
+							uuid = "93706cd1-2445-4b07-9824-3f92e8e6ae42",
+							version = 3,
+						},
+					},
+				},
+				eventType = 27,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Stampede - Marker VFX",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "84648832-5325-4d67-aede-0bff900fe2cf",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local ok=data.m11sRoutes.tether(eventArgs.sourceEntityID,eventArgs.newTetherID,eventArgs.newTargetID)\nif ok~=false then self.used=true end\n",
+							name = "Assign Live Portal",
+							uuid = "6e7d741f-c52f-4a5a-a520-6a0b2ec9686e",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "f088da43-f805-4154-ad04-7d08de5519a7",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes ~= nil",
+							name = "JP Routes Ready",
+							uuid = "f088da43-f805-4154-ad04-7d08de5519a7",
+							version = 3,
+						},
+					},
+				},
+				eventType = 15,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Stampede - Tethers",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "0416671f-5a3a-44d6-85bd-19cb7cf61bf6",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.update()\nself.used=true\n",
+							name = "Advance Current Step",
+							uuid = "49019ab0-a0d8-4748-85e0-0849a50130f8",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "26d91791-a2f0-4f66-8d12-49d69ea35ea7",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sRoutes and data.m11sRoutes.mode~=nil or false",
+							name = "JP Route Active",
+							uuid = "26d91791-a2f0-4f66-8d12-49d69ea35ea7",
+							version = 3,
+						},
+					},
+				},
+				eventType = 1,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] JP Routes - Positions",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "0b9ae897-9463-411e-8526-439cb89f77e0",
+				version = 2,
+				throttleTime = 100,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sRoutes.draw()\n",
+							name = "Draw Current and Next",
+							uuid = "bf432518-1fb1-496a-a5f3-384e88f07d20",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "0155dad7-52fb-4282-9489-5fcaa9e05ecf",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					[1] = {
+						data = {
+							category = "Lua",
+							conditionLua = "local s=data.m11sRoutes\nreturn s and s.mode and s.x~=nil or false",
+							name = "JP Route Has Point",
+							uuid = "0155dad7-52fb-4282-9489-5fcaa9e05ecf",
+							version = 3,
+						},
+					},
+				},
+				eventType = 12,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] JP Routes - Safe Zone and Line",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "56957ef2-2852-4376-8d04-0c962b8d1548",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					[1] = {
+						data = {
+							aType = "Lua",
+							actionLua = "local old=eventArgs.oldData\nlocal s=old and old.m11sRoutes\nif s then s.stop() end\nself.used=true\n",
+							name = "Clear Previous Route",
+							uuid = "f2513077-97ae-4ab1-95f5-e1fe60458b48",
+							version = 2.1,
+							conditions = {},
+						},
+					},
+				},
+				conditions = {},
+				eventType = 9,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] JP Routes - Wipe Cleanup",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "0ca4a19c-decc-480b-8583-3286a98a2b06",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "-- Pull-scoped world navigation. Green = current personal position;\n-- violet outline = a later position; amber = landmark only; white = knockback preview.\nif data.m11sNavigation then self.used=true;return end\nif not (TensorCore and TensorCore.getCachedDrawer and TensorCore.mGetPlayer\n    and GUI and GUI.ColorConvertFloat4ToU32) then return end\nlocal s={towers={},lastHints={}}\ndata.m11sNavigation=s\nlocal function drawer(r,g,b,a,outline)\n    local fill=GUI:ColorConvertFloat4ToU32(r,g,b,a)\n    local edge=GUI:ColorConvertFloat4ToU32(r,g,b,outline or 1)\n    local d=TensorCore.getCachedDrawer(fill,fill,fill,edge,2)\n    d.gradientDistance,d.gradientMinOpacity,d.gradientIntensity=0,0,0\n    return d\nend\ns.safe=drawer(0.1,1,0.35,0.18)\ns.line=drawer(0.1,1,0.35,0.85)\ns.center=drawer(1,1,1,0.9)\ns.future=drawer(0.75,0.35,1,0.65)\ns.landmark=drawer(1,0.65,0,0.9)\ns.preview=drawer(1,1,1,0.85)\nfunction s.say(channel,key,text)\n    if key==s.lastHints[channel] then return end\n    s.lastHints[channel]=key\n    TensorCore.addAlertText(2500,text,1.3,2)\nend\nfunction s.point(x,y,z,r)\n    local me=TensorCore.mGetPlayer()\n    if not (x and z and me and me.pos) then return end\n    local p=me.pos\n    y=y or p.y\n    s.safe:addCircle(x,y,z,r)\n    s.center:addCircle(x,y,z,0.18)\n    s.line:addLine(p.x,p.y,p.z,x,y,z,2,2)\n    local dx,dz=x-p.x,z-p.z\n    local distance=math.sqrt(dx*dx+dz*dz)\n    if distance>r+1 then\n        local h=TensorCore.getHeadingToTarget2(p.x,p.y,p.z,x,y,z)\n        local length=math.min(2,distance-r-0.5)\n        s.line:addArrow(p.x,p.y,p.z,h,length,0.3,0.65,0.9)\n    elseif distance<=r then\n        s.line:addDonut(p.x,p.y,p.z,0.3,0.4)\n    end\nend\nfunction s.nextPoint(x,y,z)\n    if x and z then s.future:addDonut(x,y or 0,z,0.65,0.85) end\nend\nfunction s.tower(id,duration)\n    if type(duration)~=\"number\" or duration<=0 or duration>15 then return end\n    s.towers[id]={expires=Now()+duration*1000}\nend\nfunction s.drawTower()\n    local me=TensorCore.mGetPlayer()\n    if not (me and me.pos) then return end\n    local p=me.pos\n    local chosen,nearest=nil,25\n    for id,record in pairs(s.towers) do\n        local e=TensorCore.mGetEntity(id)\n        if Now()>=record.expires then\n            s.towers[id]=nil\n        elseif e and e.pos then\n            local ci=e.castinginfo\n            if not ci or ci.castingid~=46148 then\n                s.towers[id]=nil\n            else\n                local dx,dz=p.x-e.pos.x,p.z-e.pos.z\n                local distance=dx*dx+dz*dz\n                if distance<nearest then chosen=e;nearest=distance end\n            end\n        end\n    end\n    if not chosen then return end\n    local c=chosen.pos\n    s.landmark:addDonut(c.x,c.y,c.z,0.8,1)\n    if nearest<0.04 then\n        s.say(\"tower\",\"center-\"..chosen.id,\"别站塔心：稍微挪开，白线才会显示击退方向\")\n        return\n    end\n    local scale=25/math.sqrt(nearest)\n    local x,z=p.x+(p.x-c.x)*scale,p.z+(p.z-c.z)*scale\n    s.preview:addLine(p.x,p.y,p.z,x,p.y,z,2,2)\n    s.preview:addDonut(x,p.y,z,0.5,0.7)\n    local h=TensorCore.getHeadingToTarget2(p.x,p.y,p.z,x,p.y,z)\n    s.preview:addArrow(x-math.sin(h)*2,p.y,z-math.cos(h)*2,h,1.2,0.3,0.8,1)\n    s.say(\"tower\",\"preview-\"..chosen.id,\"塔内站定；白线预览击退落点，确认不会飞出场外\")\nend\nself.used=true\n",
+							name = "Navigation - Initialize",
+							uuid = "3c4f00ed-2d09-410d-ace4-38983f73be3c",
+							version = 2.1,
+							conditions = {},
+						},
+					},
+				},
+				conditions = {},
+				eventType = 1,
+				loop = false,
+				mechanicTime = 17.25,
+				name = "[Draw] Navigation - Initialize",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "084ab06e-b2c6-48af-a22c-e5e201af5921",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "_G.TRGuide=nil\nlocal old=eventArgs.oldData\nlocal s=old and old.m11sNavigation\nif s then for id in pairs(s.towers) do s.towers[id]=nil end end\nself.used=true\n",
+							name = "Navigation - Wipe Reset",
+							uuid = "a9ea8158-82f4-4599-a3bb-cf1aca778f6b",
+							version = 2.1,
+							conditions = {},
+						},
+					},
+				},
+				conditions = {},
+				eventType = 9,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Navigation - Wipe Reset",
+				timelineIndex = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+				uuid = "54d31827-2bc8-49bf-b1e8-30eb9d322519",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+				},
+				conditions = 
+				{
+				},
+				execute = "-- Position comes from the General reaction [Role] Mit Control (RikuduoGadget)\nlocal RG = _G.RikuduoGadget\nif not RG then return end\nlocal TANK = { [19]=true, [21]=true, [32]=true, [37]=true }\nlocal HEAL = { [24]=true, [28]=true, [33]=true, [40]=true }\nlocal job = Player.job\n-- Prefer the shared party assignment; keep the existing solo selector fallback.\nlocal R=RG.Roster\nlocal slot=R and R.ready() and R.mySlot()\nlocal alias={T1=\"MT\",T2=\"ST\",H1=\"H1\",H2=\"H2\",M1=\"D1\",M2=\"D2\",R1=\"D3\",R2=\"D4\"}\nlocal ROLE=slot and alias[slot]\nif not ROLE then\n    if TANK[job] then ROLE=RG.selection()\n    elseif HEAL[job] then ROLE=RG.healer_selection()\n    elseif RG.GetDps then ROLE=RG.GetDps() end\nend\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- Manual or unknown position: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- the Tyrant = 14305\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do return e end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.castingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    local r = (ci.casttime or 0) - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Spot relative to the boss, recomputed every frame (follows the boss's facing);\n-- the OnDraw reaction \"Guide Spot Draw\" draws circle + line from me to it.\nlocal function mark(ms, boss, offX, offY, add, label)\n    local id = boss.id\n    _G.TRGuide = {\n        expire = Now() + ms,\n        label=label, role=ROLE, sourceID=id,\n        drawer = TensorCore.getStaticDrawer(0x6000FF00, 2),\n        fn = function()\n            local e = TensorCore.mGetEntity(id)\n            if e then return rotOff(e, offX, offY, add) end\n        end,\n    }\n    local N=data.m11sNavigation\n    if N then\n        local text\n        if label==\"Axe spread\" then\n            text=(ROLE==\"MT\" or ROLE==\"ST\") and \"斧强攻：双坦去绿区重合分摊，其他人别靠近\" or \"斧散开：去自己的绿区，远离其他人\"\n        elseif label==\"Scythe spread\" then\n            text=(ROLE==\"MT\" or ROLE==\"ST\") and \"镰刀强攻：去自己的绿区，避开队友开减伤\" or \"镰刀：六人在绿区头割，不要跟坦克\"\n        elseif label==\"Explosion spread\" then text=\"双人头割：去自己的绿区，和搭档重合；伤害打完再走\"\n        elseif label==\"Flatliner split\" then text=myGroup==\"MT\" and \"分岛：去西侧绿区，等场地分开\" or \"分岛：去东侧绿区，等场地分开\" end\n        if text then N.say(\"legacy\",label..\":\".._G.TRGuide.expire,text) end\n    else\n        TensorCore.addAlertText(math.min(ms,3000),ROLE..\" \"..label,1.5,1)\n    end\nend\n\n-- Raw Steel Trophy: axe 46114 / scythe 46115 spread spots around the Tyrant (14305)\n-- Shown from cast start; the spot tracks the boss's facing every frame.\nlocal boss = getBoss(14305)\nif not boss or not boss.targetable then return end\nlocal cid = castId(boss)\nif cid ~= 46114 and cid ~= 46115 then return end\nlocal t = boss.castinginfo.channeltime or 0\nlocal offX, offY, add, label, endT\nif cid == 46114 then\n    local SPOT = { MT={0,5}, ST={0,5}, H1={-12,0}, H2={12,0}, D1={-5.4,-5.34}, D2={5.4,-5.34}, D3={-12,-16}, D4={12,-16} }\n    offX, offY, add = SPOT[ROLE][1], SPOT[ROLE][2], 0\n    label, endT = \"Axe spread\", 8\nelse\n    local ADD = { MT=5.497787, ST=0.7853982 }\n    offX, offY, add = 0, 5, ADD[ROLE] or 3.1415927\n    label, endT = \"Scythe spread\", 9\nend\nlocal ms = (endT - t) * 1000\nif ms < 1000 then ms = 1000 end\nmark(ms, boss, offX, offY, add, label)\nself.used = true\n",
+				executeType = 2,
+				mechanicTime = 17.25,
+				name = "Raw Steel Trophy Spread",
+				timeRange = true,
+				timelineIndex = 2,
+				timerEndOffset = 5,
+				timerStartOffset = -10,
+				uuid = "eaabf7af-cf2b-cb69-b6d7-9574ecc07b0f",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+				},
+				conditions = 
+				{
+				},
+				eventType = 13,
+				execute = "local g=_G.TRGuide\nlocal N=data.m11sNavigation\nif not (g and N) or Now()>g.expire then return end\nlocal x,z\nif g.fn then x,z=g.fn()\nelseif g.ent then\n    local e=TensorCore.mGetEntity(g.ent)\n    if e and e.pos then x,z=e.pos.x,e.pos.z end\nelse x,z=g.x,g.z end\nif not x then return end\nlocal me=TensorCore.mGetPlayer()\nif not (me and me.pos) then return end\nN.point(x,me.pos.y,z,0.4)\n",
+				executeType = 2,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "Guide Spot Draw",
+				timeRange = true,
+				timelineIndex = 2,
+				timerEndOffset = 400,
+				timerStartOffset = -20,
+				uuid = "505cd42f-3d2f-9ecb-99a7-acf773a0a00b",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local old = eventArgs.oldData\nlocal s = old and old.m11sFlameBreath\nif s then s.stop() end\nself.used = true\n",
+							name = "Clear Previous Pull Draws",
+							uuid = "d872a429-ec2b-4887-a381-e951b0ee8548",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = {
+				},
+				eventType = 9,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Flame Breath - Wipe Cleanup",
+				timelineIndex = 2,
+				uuid = "7b706a4c-92c3-4eac-8685-7e978a72b5ed",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+			},
+		},
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local old=eventArgs.oldData\nlocal s=old and old.m11sMajestic\nif s then s.stop() end\nself.used=true\n",
+							name = "Clear Previous Majestic Guide",
+							uuid = "d64df08d-eda1-4752-ba9b-79984c99db33",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = {
+				},
+				eventType = 9,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Majestic Meteor - Wipe Cleanup",
+				timelineIndex = 2,
+				uuid = "fb687194-02b7-454e-a713-63a735f74457",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+			},
+		},
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local old=eventArgs.oldData\nlocal s=old and old.m11sMeteorain\nif s then s.stop() end\nself.used=true\n",
+							name = "Clear Previous Meteorain Guide",
+							uuid = "df7f5c3e-b641-496a-a063-479a3a607ba8",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = {
+				},
+				eventType = 9,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Meteorain - Wipe Cleanup",
+				timelineIndex = 2,
+				uuid = "d8aaff21-5097-4839-9e6d-7ad1cda5266c",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+			},
+		},
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "-- M11S Weapons: NightmareXIV's Splatoon script adapted to Game8 JP positions.\n-- Public actor APIs match the existing TankGeneral collectors (models 19184..19186).\nlocal R=RikuduoGadget and RikuduoGadget.Roster\nif not (R and TensorCore and TensorCore.forEachEntity and TensorCore.getCachedDrawer\n    and Argus and Argus.getEntityModel and Argus.isEntityVisible\n    and GUI and GUI.ColorConvertFloat4ToU32) then return end\nif data.m11sWeapons then self.used=true; return end\nlocal s={\n    phase=\"idle\",queue={},seen={},pool={},candidates={},tornadoes={},index=1,collected=0,nextScan=0,\n    validModels={[19184]=true,[19185]=true,[19186]=true},\n    modelForSpell={[46107]=19184,[46108]=19185,[46109]=19186},\n    angle={T1=0,R2=45,H2=90,M2=135,T2=180,M1=225,H1=270,R1=315},\n    group1={T1=true,H1=true,M1=true,R1=true},\n    wind={\n        R1={100,80,4,\"North left\"},T1={100,80,-4,\"North right\"},\n        R2={120,100,4,\"East left\"},H2={120,100,-4,\"East right\"},\n        M2={100,120,4,\"South left\"},T2={100,120,-4,\"South right\"},\n        M1={80,100,4,\"West left\"},H1={80,100,-4,\"West right\"},\n    },\n}\ndata.m11sWeapons=s\nlocal color=GUI:ColorConvertFloat4ToU32(1,0.85,0,1)\nlocal fill=GUI:ColorConvertFloat4ToU32(1,0.85,0,0.12)\ns.drawer=TensorCore.getCachedDrawer(fill,fill,fill,color,3)\ns.lineDrawer=TensorCore.getCachedDrawer(color,color,color,nil,1.5)\n\nfunction s.clear(t) for k in pairs(t) do t[k]=nil end end\nfunction s.reset(phase)\n    s.clear(s.queue);s.clear(s.seen);s.clear(s.pool);s.clear(s.candidates);s.clear(s.tornadoes)\n    s.phase,s.index,s.collected=phase,1,0\n    s.pending,s.initialPending,s.orderError=false,false,false\n    s.mode,s.guideX,s.guideZ,s.anchor=nil,nil,nil,nil\n    s.lastResolve,s.firstTarget,s.nextScan=nil,nil,0\nend\nfunction s.stop()\n    s.phase=\"done\"\n    s.mode,s.guideX,s.guideZ,s.anchor=nil,nil,nil,nil\nend\nfunction s.observe(id)\n    if s.phase~=\"normal\" and s.phase~=\"ultimate\" and s.phase~=\"wind\" then return end\n    local e=TensorCore.mGetEntity(id)\n    if not (e and Argus.isEntityVisible(id)) then return end\n    local model=Argus.getEntityModel(id)\n    if model==19183 and (s.phase==\"ultimate\" or s.phase==\"wind\") then\n        s.tornadoes[id]=true\n    elseif s.validModels[model] then\n        if s.phase==\"normal\" and s.pending then\n            if not s.pool[id] then s.pool[id]={id=id,model=model} end\n        elseif s.phase==\"ultimate\" and not s.seen[id] and s.collected<6 then\n            s.seen[id]=true\n            s.collected=s.collected+1\n            s.queue[s.collected]={id=id,model=model}\n        end\n    end\nend\nfunction s.visit(id) s.observe(id);return true end\nfunction s.sameHeading(a,b)\n    local d=(a-b+math.pi)%(2*math.pi)-math.pi\n    return math.abs(d)<0.1\nend\nfunction s.sortNormal()\n    if not s.pending then return end\n    s.clear(s.candidates)\n    local n=0\n    for id,record in pairs(s.pool) do\n        if Argus.isEntityVisible(id) and TensorCore.mGetEntity(id) then\n            n=n+1;s.candidates[n]=record\n        end\n    end\n    if n~=3 then return end\n    local first,count=nil,0\n    for i=1,3 do\n        local record=s.candidates[i]\n        if record.id==s.firstTarget then first=record;count=1;break end\n    end\n    if not first then\n        for i=1,3 do\n            local record=s.candidates[i];local e=TensorCore.mGetEntity(record.id)\n            local h=TensorCore.getHeadingToTarget2(100,0,100,e.pos.x,0,e.pos.z)\n            if s.sameHeading(e.pos.h,h) then first=record;count=count+1 end\n        end\n    end\n    if count~=1 then return end\n    local base=TensorCore.mGetEntity(first.id)\n    local second;count=0\n    for i=1,3 do\n        local record=s.candidates[i]\n        if record.id~=first.id then\n            local e=TensorCore.mGetEntity(record.id)\n            local h=TensorCore.getHeadingToTarget2(base.pos.x,0,base.pos.z,e.pos.x,0,e.pos.z)\n            if s.sameHeading(e.pos.h,h) then second=record;count=count+1 end\n        end\n    end\n    if count~=1 then return end\n    local third\n    for i=1,3 do\n        local record=s.candidates[i]\n        if record.id~=first.id and record.id~=second.id then third=record end\n    end\n    s.queue[1],s.queue[2],s.queue[3]=first,second,third\n    s.collected,s.pending=3,false\nend\nfunction s.checkInitial()\n    if not s.initialPending or s.collected~=2 then return end\n    if s.queue[1].id==s.firstTarget then s.initialPending=false\n    elseif s.queue[2].id==s.firstTarget then\n        s.queue[1],s.queue[2]=s.queue[2],s.queue[1]\n        s.initialPending=false\n    end\nend\nfunction s.scan(force)\n    local now=Now()\n    if not force and now<s.nextScan then return end\n    s.nextScan=now+250\n    local before=s.collected\n    TensorCore.forEachEntity(\"\",s.visit)\n    if s.phase==\"normal\" then s.sortNormal()\n    elseif s.phase==\"ultimate\" and s.collected-before>1 then\n        -- A scan cannot establish chronology among actors first seen together.\n        -- The first target can resolve an initial pair; larger ambiguous batches stay hidden.\n        if before==0 and s.collected==2 then s.initialPending=true\n        else s.orderError=true end\n    end\n    s.checkInitial()\nend\nfunction s.startNormal(target)\n    s.reset(\"normal\");s.firstTarget=target;s.pending=true\n    s.scan(true)\nend\nfunction s.startUltimate()\n    if s.phase==\"ultimate\" or s.phase==\"wind\" then return end\n    s.reset(\"ultimate\");s.scan(true)\nend\nfunction s.apex(target)\n    if s.phase~=\"ultimate\" then return end\n    s.firstTarget=target\n    s.checkInitial()\nend\nfunction s.resolve(spell)\n    if spell==46119 or spell==46120 then\n        if s.phase==\"ultimate\" or s.phase==\"wind\" then s.stop() end\n        return\n    end\n    if s.phase~=\"normal\" and s.phase~=\"ultimate\" then return end\n    local now=Now()\n    if s.lastResolve and now-s.lastResolve<2000 then return end\n    local model=s.modelForSpell[spell]\n    local current=s.queue[s.index]\n    if not current or s.pending or s.initialPending then return end\n    if current.model~=model then s.orderError=true;s.mode=nil;return end\n    s.lastResolve=now\n    s.index=s.index+1\n    s.mode,s.guideX,s.guideZ,s.anchor=nil,nil,nil,nil\n    if s.phase==\"normal\" and s.index>3 then s.phase=\"idle\"\n    elseif s.phase==\"ultimate\" and s.index>6 then s.phase=\"wind\" end\nend\nfunction s.point()\n    if s.mode==\"center\" then return 100,0,100 end\n    if not s.anchor then return end\n    local e=TensorCore.mGetEntity(s.anchor)\n    if not (e and e.pos and Argus.isEntityVisible(e.id)) then return end\n    local h=e.pos.h\n    if s.mode==\"wind\" then\n        h=TensorCore.getHeadingToTarget2(e.pos.x,0,e.pos.z,100,0,100)\n    elseif Argus.getEntityModel(e.id)~=s.anchorModel then return end\n    local a=-h+s.add\n    local c,sn=math.cos(a),math.sin(a)\n    local vx,vz=-s.offX,s.offZ\n    return e.pos.x+vx*c-vz*sn,e.pos.y,e.pos.z+vx*sn+vz*c\nend\nfunction s.update()\n    s.mode,s.guideX,s.guideZ,s.anchor=nil,nil,nil,nil\n    if s.phase==\"idle\" or s.phase==\"done\" then return end\n    if s.phase==\"normal\" and s.pending or s.phase==\"ultimate\" and s.collected<6\n        or s.phase==\"wind\" then s.scan() end\n    if not R.ready() then return end\n    local slot=R.mySlot()\n    if not slot then return end\n    if s.orderError or s.initialPending then s.label=\"Weapon order pending - check manually\";return end\n    if s.phase==\"wind\" then\n        local assigned=s.wind[slot]\n        if not assigned then return end\n        local count,candidates,chosen=0,0,nil\n        for id in pairs(s.tornadoes) do\n            local e=TensorCore.mGetEntity(id)\n            if e and e.pos and Argus.isEntityVisible(id) and Argus.getEntityModel(id)==19183 then\n                count=count+1\n                local dx,dz=e.pos.x-assigned[1],e.pos.z-assigned[2]\n                if dx*dx+dz*dz<=225 then candidates=candidates+1;chosen=id end\n            end\n        end\n        if count~=4 or candidates~=1 then return end\n        s.mode,s.anchor=\"wind\",chosen\n        s.offX,s.offZ,s.add=assigned[3],-5,0\n        s.inner,s.outer=2,2.2\n        s.label=\"Gust: \"..assigned[4]\n    else\n        local record=s.queue[s.index]\n        if not record or s.pending then return end\n        s.anchor,s.anchorModel=record.id,record.model\n        s.mode,s.offX,s.offZ,s.add=\"weapon\",0,0,0\n        if record.model==19184 then\n            s.inner,s.outer=4.5,5\n            if s.phase==\"ultimate\" then s.mode=\"center\";s.label=\"Axe: center stack\"\n            else s.offZ=-12;s.label=\"Axe: stack behind weapon\" end\n        elseif record.model==19186 then\n            s.offX,s.offZ=s.group1[slot] and -7.5 or 7.5,-7.5\n            s.inner,s.outer=2,2.5\n            s.label=s.group1[slot] and \"Sword: MT group left\" or \"Sword: ST group right\"\n        elseif record.model==19185 then\n            local angle=s.angle[slot]\n            if angle==nil then s.mode=nil;return end\n            s.offZ,s.add=4,angle*math.pi/180\n            s.inner,s.outer=0.5,0.7\n            s.label=\"Scythe: spread \"..slot\n        end\n    end\n    local x,_,z=s.point()\n    s.guideX,s.guideZ=x,z\nend\nself.used=true\n",
+							name = "Initialize JP Weapon Guide",
+							uuid = "2d2b0808-77d7-42e5-a200-2ffb2f4515ed",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = {
+				},
+				eventType = 1,
+				loop = false,
+				mechanicTime = 17.25,
+				name = "[Draw] Weapons - Initialize",
+				timelineIndex = 2,
+				uuid = "20dad6fa-4e37-44c2-8ba0-0c15e06458e5",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 213,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sWeapons.startNormal(eventArgs.targetID)\nself.used=true\n",
+							name = "Assault Evolved",
+							uuid = "0e7f7357-796e-44f1-9c2e-103a2d885946",
+							version = 2.1,
+							conditions = {
+								{
+									"2147d797-8b36-472a-9deb-42fac8cd1f14",
+									true,
+								},
+								{
+									"51e8095f-a1e4-49f4-a690-3b9f1270660d",
+									true,
+								},
+							},
+						},
+					},
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sWeapons.startUltimate()\nself.used=true\n",
+							name = "Charybdistopia",
+							uuid = "63cd6fad-3420-42c5-a724-e48a386e7284",
+							version = 2.1,
+							conditions = {
+								{
+									"0baa1d90-4bee-46f6-a1be-34a071906e73",
+									true,
+								},
+								{
+									"51e8095f-a1e4-49f4-a690-3b9f1270660d",
+									true,
+								},
+							},
+						},
+					},
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sWeapons.startUltimate()\nself.used=true\n",
+							name = "Ultimate Trophy Weapons",
+							uuid = "5e6535dd-b88d-46a4-9e7f-71df12dc788b",
+							version = 2.1,
+							conditions = {
+								{
+									"f3610bbd-3bc6-4309-8933-1ef8146f8049",
+									true,
+								},
+								{
+									"51e8095f-a1e4-49f4-a690-3b9f1270660d",
+									true,
+								},
+							},
+						},
+					},
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sWeapons.apex(eventArgs.targetID)\nself.used=true\n",
+							name = "Assault Apex",
+							uuid = "e4ec4824-9f4f-41b8-9496-7f7b9323d477",
+							version = 2.1,
+							conditions = {
+								{
+									"6ec69a67-f613-41b9-aaf2-1551205f4f45",
+									true,
+								},
+								{
+									"51e8095f-a1e4-49f4-a690-3b9f1270660d",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Weapons Module",
+							uuid = "51e8095f-a1e4-49f4-a690-3b9f1270660d",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return data.m11sWeapons ~= nil",
+						},
+					},
+					{
+						data = {
+							name = "Assault Evolved",
+							uuid = "2147d797-8b36-472a-9deb-42fac8cd1f14",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46103,
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Charybdistopia",
+							uuid = "0baa1d90-4bee-46f6-a1be-34a071906e73",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46117,
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Ultimate Trophy Weapons",
+							uuid = "f3610bbd-3bc6-4309-8933-1ef8146f8049",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 47085,
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Assault Apex",
+							uuid = "6ec69a67-f613-41b9-aaf2-1551205f4f45",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 47086,
+							dequeueIfLuaFalse = true,
+						},
+					},
+				},
+				eventType = 3,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Weapons - Cast Tracking",
+				timelineIndex = 2,
+				uuid = "4bbb9cd0-bd7b-4544-a51c-14116775c3d9",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 213,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sWeapons.observe(eventArgs.entityID)\nself.used=true\n",
+							name = "Observe Weapon or Tornado",
+							uuid = "10d60ca0-392f-4af5-b26a-54f9b52d51fc",
+							version = 2.1,
+							conditions = {
+								{
+									"248ff67e-ef08-4322-a539-86c14a06189e",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Track Weapon Actors",
+							uuid = "248ff67e-ef08-4322-a539-86c14a06189e",
+							version = 3,
+							category = "Lua",
+							conditionLua = "local s=data.m11sWeapons\nreturn s and ((s.phase==\"normal\" and s.pending) or s.phase==\"ultimate\" or s.phase==\"wind\") or false",
+						},
+					},
+				},
+				eventType = 5,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Weapons - Actor Added",
+				timelineIndex = 2,
+				uuid = "8650f783-b60e-4521-bc7b-144de3950448",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 213,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sWeapons.observe(eventArgs.entityID)\nself.used=true\n",
+							name = "Observe Weapon or Tornado",
+							uuid = "37070491-3d9e-48e3-a62f-5abc164cc9b9",
+							version = 2.1,
+							conditions = {
+								{
+									"0749c810-c5d3-44ec-bc9b-c2e19a26a113",
+									true,
+								},
+								{
+									"06bb7038-2e40-4d7e-802b-5508250c71d7",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Became Visible",
+							uuid = "0749c810-c5d3-44ec-bc9b-c2e19a26a113",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return eventArgs.isVisible==true",
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Track Weapon Actors",
+							uuid = "06bb7038-2e40-4d7e-802b-5508250c71d7",
+							version = 3,
+							category = "Lua",
+							conditionLua = "local s=data.m11sWeapons\nreturn s and ((s.phase==\"normal\" and s.pending) or s.phase==\"ultimate\" or s.phase==\"wind\") or false",
+						},
+					},
+				},
+				eventType = 22,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Weapons - Actor Visible",
+				timelineIndex = 2,
+				uuid = "1819b93b-5fd8-46e8-bd12-3a1c88bf8d87",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 213,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sWeapons.observe(eventArgs.entityID)\nself.used=true\n",
+							name = "Observe Weapon or Tornado",
+							uuid = "69cbba6a-e6d5-4403-9d6b-071554cf8814",
+							version = 2.1,
+							conditions = {
+								{
+									"bbcb4d2e-dd30-404b-a240-3631fd11235b",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Track Weapon Actors",
+							uuid = "bbcb4d2e-dd30-404b-a240-3631fd11235b",
+							version = 3,
+							category = "Lua",
+							conditionLua = "local s=data.m11sWeapons\nreturn s and ((s.phase==\"normal\" and s.pending) or s.phase==\"ultimate\" or s.phase==\"wind\") or false",
+						},
+					},
+				},
+				eventType = 24,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Weapons - Actor Transformed",
+				timelineIndex = 2,
+				uuid = "3efa3511-9b99-4898-9510-2e8a6e09411a",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 213,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sWeapons.resolve(46107)\nself.used=true\n",
+							name = "Resolve 46107",
+							uuid = "56997985-f90b-4ba6-90d6-636cab44ec60",
+							version = 2.1,
+							conditions = {
+								{
+									"7bb30613-5104-4b68-b6b4-6f506bb37ed2",
+									true,
+								},
+								{
+									"a9cd6cf2-9e23-408f-96f1-0cb634a0e248",
+									true,
+								},
+							},
+						},
+					},
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sWeapons.resolve(46108)\nself.used=true\n",
+							name = "Resolve 46108",
+							uuid = "81f127cd-6132-4aa5-9fdc-ba618106c4af",
+							version = 2.1,
+							conditions = {
+								{
+									"b3426391-7b21-473a-bd16-974642006251",
+									true,
+								},
+								{
+									"a9cd6cf2-9e23-408f-96f1-0cb634a0e248",
+									true,
+								},
+							},
+						},
+					},
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sWeapons.resolve(46109)\nself.used=true\n",
+							name = "Resolve 46109",
+							uuid = "4c3fd56c-6111-4298-8638-724c1c2af7a0",
+							version = 2.1,
+							conditions = {
+								{
+									"6b75e7e7-f16d-4e6a-b69b-ad979d607ec2",
+									true,
+								},
+								{
+									"a9cd6cf2-9e23-408f-96f1-0cb634a0e248",
+									true,
+								},
+							},
+						},
+					},
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sWeapons.resolve(46119)\nself.used=true\n",
+							name = "Resolve 46119",
+							uuid = "31e52603-ab82-4943-89cb-2892a6f566a7",
+							version = 2.1,
+							conditions = {
+								{
+									"d56b0ac3-96a4-4113-a0fa-660de8736fa8",
+									true,
+								},
+								{
+									"a9cd6cf2-9e23-408f-96f1-0cb634a0e248",
+									true,
+								},
+							},
+						},
+					},
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sWeapons.resolve(46120)\nself.used=true\n",
+							name = "Resolve 46120",
+							uuid = "b9e08ff8-ccf4-4e16-8eb3-45a660a22060",
+							version = 2.1,
+							conditions = {
+								{
+									"9390454e-ce3f-481c-857b-192c22907ad8",
+									true,
+								},
+								{
+									"a9cd6cf2-9e23-408f-96f1-0cb634a0e248",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Weapons Active",
+							uuid = "a9cd6cf2-9e23-408f-96f1-0cb634a0e248",
+							version = 3,
+							category = "Lua",
+							conditionLua = "local s=data.m11sWeapons\nreturn s and s.phase~=\"idle\" and s.phase~=\"done\" or false",
+						},
+					},
+					{
+						data = {
+							name = "Weapon Resolve 46107",
+							uuid = "7bb30613-5104-4b68-b6b4-6f506bb37ed2",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46107,
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Weapon Resolve 46108",
+							uuid = "b3426391-7b21-473a-bd16-974642006251",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46108,
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Weapon Resolve 46109",
+							uuid = "6b75e7e7-f16d-4e6a-b69b-ad979d607ec2",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46109,
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Weapon Resolve 46119",
+							uuid = "d56b0ac3-96a4-4113-a0fa-660de8736fa8",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46119,
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Weapon Resolve 46120",
+							uuid = "9390454e-ce3f-481c-857b-192c22907ad8",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46120,
+							dequeueIfLuaFalse = true,
+						},
+					},
+				},
+				eventType = 2,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Weapons - Resolves",
+				timelineIndex = 2,
+				uuid = "7683acab-0522-4bc7-a5df-38ecfdb037b3",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 213,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local s=data.m11sWeapons\ns.update()\nlocal R=RikuduoGadget and RikuduoGadget.Roster\nlocal N=data.m11sNavigation\nif N then\n    if not (R and R.ready()) then\n        N.say(\"weapons\",\"roster\",\"先在 Slots 填好八人槽位，才能画你的专属站位\")\n    elseif s.orderError or s.initialPending then\n        N.say(\"weapons\",\"order\",\"武器顺序尚未确认：先看实际武器，暂不显示绿区\")\n    elseif s.mode then\n        local text\n        if s.mode==\"wind\" then text=\"强风：去绿区，别碰龙卷风；等扇形打完再回中\"\n        elseif s.anchorModel==19184 then\n            text=s.mode==\"center\" and \"斧：回场心绿区，八人集合分摊\" or \"斧：离开武器脚下圆形，去绿区八人集合\"\n        elseif s.anchorModel==19186 then\n            text=s.group1[R.mySlot()] and \"剑：躲十字，去左侧绿区四人头割\" or \"剑：躲十字，去右侧绿区四人头割\"\n        elseif s.anchorModel==19185 then text=\"镰刀：进脚下安全内圈，去自己的绿区八方散开\" end\n        if text then N.say(\"weapons\",s.phase..\":\"..s.index..\":\"..s.mode,text..\"；伤害打完再换位\") end\n    end\nelseif R and R.ready() and s.label and s.label~=s.lastLabel then\n    TensorCore.addAlertText(1500,s.label,1.2,2)\n    s.lastLabel=s.label\nend\nself.used=true\n",
+							name = "Update Weapon or Gust Spot",
+							uuid = "0f351f52-22c0-4209-a96a-8fa47dd34816",
+							version = 2.1,
+							conditions = {
+								{
+									"562c9904-a458-4150-900b-c8af3987f0c2",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Weapons Active",
+							uuid = "562c9904-a458-4150-900b-c8af3987f0c2",
+							version = 3,
+							category = "Lua",
+							conditionLua = "local s=data.m11sWeapons\nreturn s and s.phase~=\"idle\" and s.phase~=\"done\" or false",
+						},
+					},
+				},
+				eventType = 1,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Weapons - Positions",
+				timelineIndex = 2,
+				uuid = "d919d789-be0f-4340-a54a-53f016801344",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 213,
+				throttleTime = 100,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "-- Personal safe pads, deliberately smaller than the old yellow range rings.\nlocal s=data.m11sWeapons\nlocal N=data.m11sNavigation\nlocal R=RikuduoGadget and RikuduoGadget.Roster\nif not (s and s.mode and N and R and R.ready()) then return end\nlocal x,y,z=s.point()\nif not x then return end\nlocal r=0.6\nif s.mode==\"center\" then r=2\nelseif s.mode==\"wind\" then r=0.6\nelseif s.anchorModel==19186 then r=1.5\nelseif s.anchorModel==19184 then r=2\nelseif s.anchorModel==19185 then r=0.5 end\nN.point(x,y,z,r)\n",
+							name = "Draw Current Weapon Spot",
+							uuid = "4f7ff85c-5f37-4b2a-96af-37553a1a50e4",
+							version = 2.1,
+							conditions = {
+								{
+									"9f9a8c36-5ff3-4621-b68b-2d8ba4b4fc1f",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Weapons Active",
+							uuid = "9f9a8c36-5ff3-4621-b68b-2d8ba4b4fc1f",
+							version = 3,
+							category = "Lua",
+							conditionLua = "local s=data.m11sWeapons\nreturn s and s.phase~=\"idle\" and s.phase~=\"done\" or false",
+						},
+					},
+				},
+				eventType = 12,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Weapons - Guide Draw",
+				timelineIndex = 2,
+				uuid = "d62d2657-fac6-488a-8c06-1073dbd4a77d",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 213,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local old=eventArgs.oldData\nlocal s=old and old.m11sWeapons\nif s then s.stop() end\nself.used=true\n",
+							name = "Clear Previous Weapon Guide",
+							uuid = "7d5c029a-4058-4cef-842f-05c632233357",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = {
+				},
+				eventType = 9,
+				loop = true,
+				mechanicTime = 17.25,
+				name = "[Draw] Weapons - Wipe Cleanup",
+				timelineIndex = 2,
+				uuid = "8d78f850-762c-49c8-8254-61128f8be325",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -30,
+				timerEndOffset = 720,
+			},
+		},
+	},
+	[14] =
+	{
+		{
+			data = {
+				timeRange = true,
+				actions = {
+					[1] = {
+						data = {
+							version = 2.1,
+							uuid = "d2d6c7bc-4e68-9970-af6f-122be3dc6b48",
+							gVar = "ACR_RikuGNB3_CD",
+							name = "Comet Guide",
+							actionLua = "local J=data.m11sRoutes\nif J and J.mode==\"comet\" and J.x then return end\n-- Follow the player each draw; stop the line at the hollow circle's rim.\nif not (TensorCore and TensorCore.mGetPlayer and TensorCore.getCachedDrawer\n    and GUI and GUI.ColorConvertFloat4ToU32) then return end\nlocal player = TensorCore.mGetPlayer()\nif not (player and player.pos) then return end\nlocal p = player.pos\nlocal tx, ty, tz, radius = 100, 0.1, 104.97, 2.5\nlocal white = GUI:ColorConvertFloat4ToU32(1, 1, 1, 1)\nlocal transparent = GUI:ColorConvertFloat4ToU32(1, 1, 1, 0)\nlocal dx, dy, dz = tx - p.x, ty - p.y, tz - p.z\nlocal distanceSquared = dx * dx + dy * dy + dz * dz\nif distanceSquared > radius * radius then\n    local scale = radius / math.sqrt(distanceSquared)\n    local line = TensorCore.getCachedDrawer(white, white, white, nil, 1.5)\n    line:addLine(p.x, p.y, p.z, tx - dx * scale, ty - dy * scale, tz - dz * scale, 5, 5)\nend\nlocal circle = TensorCore.getCachedDrawer(nil, nil, transparent, white, 2)\ncircle.gradientMinOpacity = 0\ncircle.gradientIntensity = 0\ncircle.segments = 50\ncircle:addCircle(tx, ty, tz, radius)\n",
+							aType = "Lua",
+						},
+					},
+				},
+				uuid = "bbb2e41e-d6ec-3832-baaf-00aea35c2ea6",
+				mechanicTime = 78.873,
+				timelineIndex = 14,
+				eventType = 13,
+				conditions = {},
+				name = "[Draw] Bait Comet",
+				timerEndOffset = 2,
+				timerStartOffset = -7,
+				version = 2,
+			},
+		},
+	},
+	[41] = 
+	{
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+				},
+				conditions = 
+				{
+				},
+				execute = "-- Position comes from the General reaction [Role] Mit Control (RikuduoGadget)\nlocal RG = _G.RikuduoGadget\nif not RG then return end\nlocal TANK = { [19]=true, [21]=true, [32]=true, [37]=true }\nlocal HEAL = { [24]=true, [28]=true, [33]=true, [40]=true }\nlocal job = Player.job\n-- Prefer the shared party assignment; keep the existing solo selector fallback.\nlocal R=RG.Roster\nlocal slot=R and R.ready() and R.mySlot()\nlocal alias={T1=\"MT\",T2=\"ST\",H1=\"H1\",H2=\"H2\",M1=\"D1\",M2=\"D2\",R1=\"D3\",R2=\"D4\"}\nlocal ROLE=slot and alias[slot]\nif not ROLE then\n    if TANK[job] then ROLE=RG.selection()\n    elseif HEAL[job] then ROLE=RG.healer_selection()\n    elseif RG.GetDps then ROLE=RG.GetDps() end\nend\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- Manual or unknown position: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- the Tyrant = 14305\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do return e end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.castingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    local r = (ci.casttime or 0) - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Spot relative to the boss, recomputed every frame (follows the boss's facing);\n-- the OnDraw reaction \"Guide Spot Draw\" draws circle + line from me to it.\nlocal function mark(ms, boss, offX, offY, add, label)\n    local id = boss.id\n    _G.TRGuide = {\n        expire = Now() + ms,\n        label=label, role=ROLE, sourceID=id,\n        drawer = TensorCore.getStaticDrawer(0x6000FF00, 2),\n        fn = function()\n            local e = TensorCore.mGetEntity(id)\n            if e then return rotOff(e, offX, offY, add) end\n        end,\n    }\n    local N=data.m11sNavigation\n    if N then\n        local text\n        if label==\"Axe spread\" then\n            text=(ROLE==\"MT\" or ROLE==\"ST\") and \"斧强攻：双坦去绿区重合分摊，其他人别靠近\" or \"斧散开：去自己的绿区，远离其他人\"\n        elseif label==\"Scythe spread\" then\n            text=(ROLE==\"MT\" or ROLE==\"ST\") and \"镰刀强攻：去自己的绿区，避开队友开减伤\" or \"镰刀：六人在绿区头割，不要跟坦克\"\n        elseif label==\"Explosion spread\" then text=\"双人头割：去自己的绿区，和搭档重合；伤害打完再走\"\n        elseif label==\"Flatliner split\" then text=myGroup==\"MT\" and \"分岛：去西侧绿区，等场地分开\" or \"分岛：去东侧绿区，等场地分开\" end\n        if text then N.say(\"legacy\",label..\":\".._G.TRGuide.expire,text) end\n    else\n        TensorCore.addAlertText(math.min(ms,3000),ROLE..\" \"..label,1.5,1)\n    end\nend\n\n-- Dance of Domination: Explosion 47036, spots depend on where the Tyrant (14305) stands\nlocal boss = getBoss(14305)\nif not boss or not boss.targetable or castId(boss) ~= 47036 then return end\nlocal add\nif near(boss, 100, 85) then add = 1.5707964\nelseif near(boss, 115, 100) then add = 3.1415927\nelseif near(boss, 100, 115) then add = 4.712389\nelseif near(boss, 85, 100) then add = 0\nelse return end\nlocal SPOT = { MT={0,-8}, D1={0,-8}, ST={0,8}, D2={0,8}, H1={-15,-6}, D3={-15,-6}, H2={-15,6}, D4={-15,6} }\nlocal s = SPOT[ROLE]\nmark(remainMs(boss), boss, s[1], s[2], add, \"Explosion spread\")\nself.used = true\n",
+				executeType = 2,
+				mechanicTime = 149.965,
+				name = "Dance of Domination Spread",
+				timeRange = true,
+				timelineIndex = 41,
+				timerEndOffset = 1,
+				timerStartOffset = -10,
+				uuid = "2d69155b-7cc5-ab43-b029-754ce4c8f6e9",
+				version = 2,
+			},
+		},
+	},
+	[43] = 
+	{
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+				},
+				conditions = 
+				{
+				},
+				execute = "-- Position comes from the General reaction [Role] Mit Control (RikuduoGadget)\nlocal RG = _G.RikuduoGadget\nif not RG then return end\nlocal TANK = { [19]=true, [21]=true, [32]=true, [37]=true }\nlocal HEAL = { [24]=true, [28]=true, [33]=true, [40]=true }\nlocal job = Player.job\n-- Prefer the shared party assignment; keep the existing solo selector fallback.\nlocal R=RG.Roster\nlocal slot=R and R.ready() and R.mySlot()\nlocal alias={T1=\"MT\",T2=\"ST\",H1=\"H1\",H2=\"H2\",M1=\"D1\",M2=\"D2\",R1=\"D3\",R2=\"D4\"}\nlocal ROLE=slot and alias[slot]\nif not ROLE then\n    if TANK[job] then ROLE=RG.selection()\n    elseif HEAL[job] then ROLE=RG.healer_selection()\n    elseif RG.GetDps then ROLE=RG.GetDps() end\nend\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- Manual or unknown position: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- the Tyrant = 14305\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do return e end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.castingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    local r = (ci.casttime or 0) - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Spot relative to the boss, recomputed every frame (follows the boss's facing);\n-- the OnDraw reaction \"Guide Spot Draw\" draws circle + line from me to it.\nlocal function mark(ms, boss, offX, offY, add, label)\n    local id = boss.id\n    _G.TRGuide = {\n        expire = Now() + ms,\n        label=label, role=ROLE, sourceID=id,\n        drawer = TensorCore.getStaticDrawer(0x6000FF00, 2),\n        fn = function()\n            local e = TensorCore.mGetEntity(id)\n            if e then return rotOff(e, offX, offY, add) end\n        end,\n    }\n    local N=data.m11sNavigation\n    if N then\n        local text\n        if label==\"Axe spread\" then\n            text=(ROLE==\"MT\" or ROLE==\"ST\") and \"斧强攻：双坦去绿区重合分摊，其他人别靠近\" or \"斧散开：去自己的绿区，远离其他人\"\n        elseif label==\"Scythe spread\" then\n            text=(ROLE==\"MT\" or ROLE==\"ST\") and \"镰刀强攻：去自己的绿区，避开队友开减伤\" or \"镰刀：六人在绿区头割，不要跟坦克\"\n        elseif label==\"Explosion spread\" then text=\"双人头割：去自己的绿区，和搭档重合；伤害打完再走\"\n        elseif label==\"Flatliner split\" then text=myGroup==\"MT\" and \"分岛：去西侧绿区，等场地分开\" or \"分岛：去东侧绿区，等场地分开\" end\n        if text then N.say(\"legacy\",label..\":\".._G.TRGuide.expire,text) end\n    else\n        TensorCore.addAlertText(math.min(ms,3000),ROLE..\" \"..label,1.5,1)\n    end\nend\n\n-- Raw Steel Trophy: axe 46114 / scythe 46115 spread spots around the Tyrant (14305)\n-- Shown from cast start; the spot tracks the boss's facing every frame.\nlocal boss = getBoss(14305)\nif not boss or not boss.targetable then return end\nlocal cid = castId(boss)\nif cid ~= 46114 and cid ~= 46115 then return end\nlocal t = boss.castinginfo.channeltime or 0\nlocal offX, offY, add, label, endT\nif cid == 46114 then\n    local SPOT = { MT={0,5}, ST={0,5}, H1={-12,0}, H2={12,0}, D1={-5.4,-5.34}, D2={5.4,-5.34}, D3={-12,-16}, D4={12,-16} }\n    offX, offY, add = SPOT[ROLE][1], SPOT[ROLE][2], 0\n    label, endT = \"Axe spread\", 8\nelse\n    local ADD = { MT=5.497787, ST=0.7853982 }\n    offX, offY, add = 0, 5, ADD[ROLE] or 3.1415927\n    label, endT = \"Scythe spread\", 9\nend\nlocal ms = (endT - t) * 1000\nif ms < 1000 then ms = 1000 end\nmark(ms, boss, offX, offY, add, label)\nself.used = true\n",
+				executeType = 2,
+				mechanicTime = 155.794,
+				name = "Raw Steel Trophy Spread",
+				timeRange = true,
+				timelineIndex = 43,
+				timerEndOffset = 5,
+				timerStartOffset = -10,
+				uuid = "76e82f0c-4d3a-9d61-bb7e-88eaadc30266",
+				version = 2,
+			},
+		},
+	},
+	[61] =
+	{
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							name = "MT Storm Guide",
+							actionLua = "local W=data.m11sWeapons\nif W and W.mode==\"wind\" and W.guideX then return end\n-- Follow the player each draw; stop the line at the hollow circle's rim.\nif not (TensorCore and TensorCore.mGetPlayer and TensorCore.getCachedDrawer\n    and GUI and GUI.ColorConvertFloat4ToU32) then return end\nlocal player = TensorCore.mGetPlayer()\nif not (player and player.pos) then return end\nlocal p = player.pos\nlocal tx, ty, tz, radius = 104.95, 0, 81.7, 0.2\nlocal white = GUI:ColorConvertFloat4ToU32(1, 1, 1, 1)\nlocal transparent = GUI:ColorConvertFloat4ToU32(1, 1, 1, 0)\nlocal dx, dy, dz = tx - p.x, ty - p.y, tz - p.z\nlocal distanceSquared = dx * dx + dy * dy + dz * dz\nif distanceSquared > radius * radius then\n    local scale = radius / math.sqrt(distanceSquared)\n    local line = TensorCore.getCachedDrawer(white, white, white, nil, 1.5)\n    line:addLine(p.x, p.y, p.z, tx - dx * scale, ty - dy * scale, tz - dz * scale, 5, 5)\nend\nlocal circle = TensorCore.getCachedDrawer(nil, nil, transparent, white, 3)\ncircle.gradientMinOpacity = 0\ncircle.gradientIntensity = 0\ncircle.segments = 50\ncircle:addCircle(tx, ty, tz, radius)\n",
+							conditions = 
+							{
+								
+								{
+									"98bee4af-319d-92f7-9a26-0d1c02c4c651",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_CD",
+							uuid = "aa631627-fbc1-9c74-b529-c65dae2eca85",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							name = "ST Storm Guide",
+							actionLua = "local W=data.m11sWeapons\nif W and W.mode==\"wind\" and W.guideX then return end\n-- Follow the player each draw; stop the line at the hollow circle's rim.\nif not (TensorCore and TensorCore.mGetPlayer and TensorCore.getCachedDrawer\n    and GUI and GUI.ColorConvertFloat4ToU32) then return end\nlocal player = TensorCore.mGetPlayer()\nif not (player and player.pos) then return end\nlocal p = player.pos\nlocal tx, ty, tz, radius = 98.3, 0, 118.21, 0.2\nlocal white = GUI:ColorConvertFloat4ToU32(1, 1, 1, 1)\nlocal transparent = GUI:ColorConvertFloat4ToU32(1, 1, 1, 0)\nlocal dx, dy, dz = tx - p.x, ty - p.y, tz - p.z\nlocal distanceSquared = dx * dx + dy * dy + dz * dz\nif distanceSquared > radius * radius then\n    local scale = radius / math.sqrt(distanceSquared)\n    local line = TensorCore.getCachedDrawer(white, white, white, nil, 1.5)\n    line:addLine(p.x, p.y, p.z, tx - dx * scale, ty - dy * scale, tz - dz * scale, 5, 5)\nend\nlocal circle = TensorCore.getCachedDrawer(nil, nil, transparent, white, 3)\ncircle.gradientMinOpacity = 0\ncircle.gradientIntensity = 0\ncircle.segments = 50\ncircle:addCircle(tx, ty, tz, radius)\n",
+							conditions = 
+							{
+								
+								{
+									"121347a5-3de6-263a-b916-ab93a631fef7",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuGNB3_CD",
+							uuid = "bf01f96e-fd96-01bc-8fba-c8a68e0ac8c1",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "98bee4af-319d-92f7-9a26-0d1c02c4c651",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "121347a5-3de6-263a-b916-ab93a631fef7",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+				},
+				eventType = 13,
+				mechanicTime = 225.152,
+				name = "[Draw] Bait Storm",
+				timeRange = true,
+				timelineIndex = 61,
+				timerStartOffset = -6.3000001907349,
+				uuid = "c3a9fcee-8639-1866-ac86-b86328949b71",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local s=data.m11sWeapons\nif s then s.stop() end\nself.used=true\n",
+							name = "Clear Weapon Guide",
+							uuid = "bf2d73cf-24d5-4665-8448-d3ab6dd85ee2",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = {
+				},
+				eventType = 1,
+				loop = false,
+				mechanicTime = 225.152,
+				name = "[Draw] Weapons - End Cleanup",
+				timelineIndex = 61,
+				uuid = "f3ba6d8d-b667-4b51-b699-9ea5e4de1e0b",
+				version = 2,
+				timerOffset = 5,
+			},
+		},
+	},
+	[81] =
+	{
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "-- Fixed outline; corners precomputed from the original averaged axes.\nif not (TensorCore and TensorCore.getCachedDrawer\n    and GUI and GUI.ColorConvertFloat4ToU32) then return end\nlocal white = GUI:ColorConvertFloat4ToU32(1, 1, 1, 1)\nlocal drawer = TensorCore.getCachedDrawer(nil, nil, white, nil, 2)\ndrawer:addLine(80.052499999999995, 0, 119.89500000000001, 99.857500000000002, 0, 119.875, 5, 0)\ndrawer:addLine(99.857500000000002, 0, 119.875, 99.952500000000001, 0, 80.254999999999995, 5, 0)\ndrawer:addLine(99.952500000000001, 0, 80.254999999999995, 80.147499999999994, 0, 80.275000000000006, 5, 0)\ndrawer:addLine(80.147499999999994, 0, 80.275000000000006, 80.052499999999995, 0, 119.89500000000001, 5, 0)\n",
+							conditions = 
+							{
+								
+								{
+									"d15571d5-d6cc-6a71-abe0-f797588e9aee",
+									true,
+								},
+							},
+							gVar = "ACR_RikuGNB3_CD",
+							name = "ST Area (West)",
+							uuid = "1a3bb224-4b26-40dd-bd79-3403dce944c7",
+							version = 2.1,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "-- Fixed outline; corners precomputed from the original averaged axes.\nif not (TensorCore and TensorCore.getCachedDrawer\n    and GUI and GUI.ColorConvertFloat4ToU32) then return end\nlocal white = GUI:ColorConvertFloat4ToU32(1, 1, 1, 1)\nlocal drawer = TensorCore.getCachedDrawer(nil, nil, white, nil, 2)\ndrawer:addLine(119.77250000000002, 0, 119.97999999999999, 100.00750000000001, 0, 119.90000000000001, 5, 0)\ndrawer:addLine(100.00750000000001, 0, 119.90000000000001, 100.1125, 0, 80.330000000000013, 5, 0)\ndrawer:addLine(100.1125, 0, 80.330000000000013, 119.87750000000001, 0, 80.409999999999997, 5, 0)\ndrawer:addLine(119.87750000000001, 0, 80.409999999999997, 119.77250000000002, 0, 119.97999999999999, 5, 0)\n",
+							conditions = 
+							{
+								
+								{
+									"1a2a03a0-6850-674d-a7f7-797a5683eb3b",
+									true,
+								},
+							},
+							gVar = "ACR_RikuGNB3_CD",
+							name = "MT Area (East)",
+							uuid = "cd4a3016-0139-2524-8bf2-30fa9ccfdc67",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "1a2a03a0-6850-674d-a7f7-797a5683eb3b",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "d15571d5-d6cc-6a71-abe0-f797588e9aee",
+							version = 3,
+						},
+						inheritedIndex = 2,
+					},
+				},
+				eventType = 13,
+				mechanicTime = 299.027,
+				name = "[Draw] Responsible Area",
+				timeRange = true,
+				timelineIndex = 81,
+				timerEndOffset = 30,
+				uuid = "d175d18d-1cc5-bc30-b179-eeada35e8480",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "-- Meteorain: Garume's Splatoon navigation adapted to Game8 JP assignments.\n-- Source: PunishXIV/Splatoon, M11S Meteorain.cs; Game8 ff14/755154.\n-- Shared roster: T1=MT, T2=ST, R1/R2=D3/D4, M1/M2=D1/D2.\nlocal R=RikuduoGadget and RikuduoGadget.Roster\nif not (R and TensorCore and TensorCore.getCachedDrawer and TensorCore.mGetEntity\n    and TensorCore.mGetPlayer and GUI and GUI.ColorConvertFloat4ToU32) then return end\nif data.m11sMeteorain then self.used=true; return end\nlocal q=1/math.sqrt(2)\nlocal s={\n    active=true, wave=1, phase=\"Prepare\", placed=0, stacks=0, shocks=0,\n    sources={}, members={}, stackX=100+10*q,\n    stackZ={100+10*q,100-10*q,100+10*q,100-10*q},\n    finalX=100-22*q,finalZ=100+22*q,\n    specs={\n        H1={wave=1,x=100-20*q,z=100+20*q}, H2={wave=1,x=100+8*q,z=100-8*q},\n        R1={wave=2,x=100-14*q,z=100+14*q}, R2={wave=2,x=100+8*q,z=100+8*q},\n        M1={wave=3,x=100-8*q,z=100+8*q}, M2={wave=3,x=100+8*q,z=100-8*q},\n    },\n}\ndata.m11sMeteorain=s\nfor _,e in pairs(TensorCore.getEntityGroupList(\"Party\",{noAliveCheck=true}) or {}) do s.members[e.id]=true end\nlocal yellow=GUI:ColorConvertFloat4ToU32(1,0.85,0,1)\nlocal green=GUI:ColorConvertFloat4ToU32(0,1,0,1)\nlocal fill=GUI:ColorConvertFloat4ToU32(1,0.85,0,0.08)\ns.drawer=TensorCore.getCachedDrawer(fill,fill,fill,yellow,3)\ns.lineDrawer=TensorCore.getCachedDrawer(yellow,yellow,yellow,nil,1.5)\ns.correctDrawer=TensorCore.getCachedDrawer(green,green,green,nil,1.5)\n\nfunction s.clearSources()\n    for id in pairs(s.sources) do s.sources[id]=nil end\n    s.selected=nil\nend\nfunction s.stop()\n    s.active=false\n    s.guideX,s.guideZ,s.selected,s.mode=nil,nil,nil,nil\n    s.clearSources()\nend\nfunction s.final()\n    s.phase=\"Final\"\n    s.clearSources()\n    s.update()\nend\nfunction s.marker(target)\n    if s.phase~=\"Prepare\" or s.wave>3 or not s.members[target] then return end\n    if R.ready() then\n        local spec=s.specs[R.slot(target)]\n        if not spec or spec.wave~=s.wave then return end\n    end\n    s.phase=\"Active\"\n    s.update()\nend\nfunction s.place()\n    if s.phase==\"Final\" or s.wave>3 then return end\n    local now=Now()\n    -- Both rocks belong to one burst; successive waves resolve about 10 seconds apart.\n    if s.lastPlace and now-s.lastPlace<5000 then return end\n    s.lastPlace=now\n    s.placed=s.placed+1\n    s.wave=s.placed+1\n    s.phase=s.wave<=3 and \"Prepare\" or \"StackOnly\"\n    s.clearSources()\n    s.update()\nend\nfunction s.stack()\n    if s.phase==\"Final\" then return end\n    local now=Now()\n    if s.lastStack and now-s.lastStack<500 then return end\n    s.lastStack=now\n    s.stacks=s.stacks+1\n    -- Do not move the party out before the fourth actual stack has resolved.\n    if s.wave==4 or s.stacks>=4 then s.final() end\nend\nfunction s.shock()\n    if s.phase~=\"Final\" then return end\n    local now=Now()\n    if s.lastShock and now-s.lastShock<500 then return end\n    s.lastShock=now\n    s.shocks=s.shocks+1\n    if s.shocks>=3 then s.stop() end\nend\nfunction s.resolve(spell)\n    if spell==46133 then s.place()\n    elseif spell==46138 then s.stack()\n    elseif spell==46134 then\n        -- Tether damage has resolved; retire those sources without skipping Stack 4.\n        s.clearSources()\n        s.update()\n    elseif spell==46139 then\n        -- Triple Tyrannhilation's precursor: safe fallback if a stack packet was missed.\n        -- This is not the end: retain the SW guide through the following three shocks.\n        s.final()\n    elseif spell==46141 then s.shock() end\nend\nfunction s.classify(target)\n    if not target or target==0 or s.members[target] then return nil end\n    local e=TensorCore.mGetEntity(target)\n    if not (e and e.pos) then return false end\n    local dx,dz=e.pos.x-100,e.pos.z-100\n    local length=math.sqrt(dx*dx+dz*dz)\n    if length<1 then return nil end\n    local scale=q/length\n    if (dx-dz)*scale>0.95 or (dx+dz)*scale>0.95 then return \"T1\" end\n    if (-dx+dz)*scale>0.95 then return \"T2\" end\nend\nfunction s.tether(source,kind,target,oldKind,oldTarget)\n    if s.phase==\"Final\" then return true end\n    local record=s.sources[source]\n    if not record then\n        if kind~=356 and oldKind~=356 then return true end\n        local initial\n        if kind==356 and target~=0 and not s.members[target] then initial=target\n        elseif oldKind==356 and oldTarget~=0 and not s.members[oldTarget] then initial=oldTarget end\n        local slot=s.classify(initial)\n        if slot==false then return false end -- Retry this queued event while its rock is loading.\n        if not slot then return true end\n        record={source=source,initial=initial,slot=slot}\n        s.sources[source]=record\n    end\n    -- Keep the source's assigned rock side while its live target changes to a tank.\n    record.kind,record.target=kind,target\n    record.active=kind~=0 and target~=0\n    s.update()\n    return true\nend\nfunction s.update()\n    s.guideX,s.guideZ,s.selected,s.mode=nil,nil,nil,nil\n    if not s.active or not R.ready() then return end\n    local me=TensorCore.mGetPlayer()\n    if not me then return end\n    local slot=R.slot(me.id)\n    if not slot then return end\n    -- Final safety takes precedence over the tank selection branch.\n    if s.phase==\"Final\" then\n        s.mode=\"nav\"\n        s.guideX,s.guideZ=s.finalX,s.finalZ\n        s.label=\"Final: behind far SW rock\"\n        return\n    end\n    local tank=slot==\"T1\" or slot==\"T2\"\n    if tank and s.wave>=2 then\n        local count,selected=0,nil\n        for _,record in pairs(s.sources) do\n            if record.active and record.slot==slot then count=count+1; selected=record end\n        end\n        if count~=1 then\n            s.label=count==0 and \"Wait for assigned tether\" or \"Ambiguous tether - check manually\"\n            return\n        end\n        s.mode,s.selected=\"tether\",selected\n        s.correct=selected.target==me.id\n        s.label=s.correct and \"Correct tether\" or \"Pick this tether\"\n        return\n    end\n    s.mode=\"nav\"\n    if tank then\n        -- Stand ahead of the party for the first line stack.\n        s.guideX,s.guideZ=100+8*q,100+8*q\n        s.label=\"Stack 1: tank in front\"\n        return\n    end\n    if s.wave==4 then\n        s.guideX,s.guideZ=s.stackX,s.stackZ[4]\n        s.label=\"Stack 4: NE rock\"\n        return\n    end\n    local spec=s.specs[slot]\n    if not spec then s.mode=nil; return end\n    if spec.wave==s.wave then\n        if s.phase==\"Prepare\" then\n            s.guideX,s.guideZ=100,100\n            s.label=\"Meteor \"..s.wave..\": near boss\"\n        else\n            s.guideX,s.guideZ=spec.x,spec.z\n            s.label=\"Place meteor \"..s.wave\n        end\n    else\n        s.guideX,s.guideZ=s.stackX,s.stackZ[s.wave]\n        s.label=\"Stack \"..s.wave\n    end\nend\ns.update()\nself.used=true\n",
+							name = "Initialize JP Meteorain",
+							uuid = "a1a058c6-c51c-406a-a6f3-f3d54f02ca1e",
+							version = 2.1,
+							conditions = {
+								{
+									"f5afa9ec-d711-41f3-a762-6cef725f9694",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Meteorain 46132",
+							uuid = "f5afa9ec-d711-41f3-a762-6cef725f9694",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46132,
+							dequeueIfLuaFalse = true,
+						},
+					},
+				},
+				eventType = 3,
+				loop = true,
+				mechanicTime = 299.027,
+				name = "[Draw] Meteorain - Start",
+				timelineIndex = 81,
+				uuid = "aef9a0cb-e7be-4db7-bf74-4cccf2aa3bb6",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 50,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sMeteorain.marker(eventArgs.primaryEntityID)\nself.used=true\n",
+							name = "Activate Meteor Wave",
+							uuid = "f9e42d6c-f519-43a3-890c-fb0c98ebe6b8",
+							version = 2.1,
+							conditions = {
+								{
+									"22c24550-919a-40f0-9f8e-bccf26f1420c",
+									true,
+								},
+								{
+									"1925d2c8-342a-4a5c-bcde-077f7a5eaa0c",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Meteor Marker VFX",
+							uuid = "22c24550-919a-40f0-9f8e-bccf26f1420c",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return type(eventArgs.vfxName)==\"string\" and eventArgs.vfxName:sub(1,#\"vfx/lockon/eff/lockon8_t0w.avfx\"):lower()==\"vfx/lockon/eff/lockon8_t0w.avfx\"",
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Meteorain Active",
+							uuid = "1925d2c8-342a-4a5c-bcde-077f7a5eaa0c",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return (data.m11sMeteorain and data.m11sMeteorain.active) or false",
+						},
+					},
+				},
+				eventType = 27,
+				loop = true,
+				mechanicTime = 299.027,
+				name = "[Draw] Meteorain - Markers",
+				timelineIndex = 81,
+				uuid = "fa3e9b94-2474-4f02-8a73-7923e0b70cc6",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 50,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "if data.m11sMeteorain.tether(eventArgs.sourceEntityID,eventArgs.newTetherID,eventArgs.newTargetID,eventArgs.oldTetherID,eventArgs.oldTargetID)==false then return end\nself.used=true\n",
+							name = "Track Rock and Current Target",
+							uuid = "07ec15ea-fef3-440b-b991-1eecccb77a1e",
+							version = 2.1,
+							conditions = {
+								{
+									"2f2a16c5-447c-447a-ad81-14a375cc1f70",
+									true,
+								},
+								{
+									"1b3a6ba5-ba35-47c1-b65e-e1517d57d9f4",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Meteor Tether Source",
+							uuid = "2f2a16c5-447c-447a-ad81-14a375cc1f70",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return eventArgs.newTetherID==356 or eventArgs.oldTetherID==356\n    or (data.m11sMeteorain and data.m11sMeteorain.sources[eventArgs.sourceEntityID]~=nil) or false",
+						},
+					},
+					{
+						data = {
+							name = "Meteorain Active",
+							uuid = "1b3a6ba5-ba35-47c1-b65e-e1517d57d9f4",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return (data.m11sMeteorain and data.m11sMeteorain.active) or false",
+						},
+					},
+				},
+				eventType = 15,
+				loop = true,
+				mechanicTime = 299.027,
+				name = "[Draw] Meteorain - Tethers",
+				timelineIndex = 81,
+				uuid = "982da1b0-404d-4ce6-95fc-3cd5f78ffd99",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 50,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sMeteorain.resolve(46133)\nself.used=true\n",
+							name = "Meteor Place",
+							uuid = "5116c2e4-1a86-4be6-ac71-044aa4f2b275",
+							version = 2.1,
+							conditions = {
+								{
+									"b1a0c618-1a3c-475d-bca0-9e8219ab7a4f",
+									true,
+								},
+								{
+									"1481d5fa-e7cc-4ef9-adb1-0ea60231a3a0",
+									true,
+								},
+							},
+						},
+					},
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sMeteorain.resolve(46134)\nself.used=true\n",
+							name = "Tether Resolve",
+							uuid = "75020f6e-77a3-4c25-97d2-586fcd61d883",
+							version = 2.1,
+							conditions = {
+								{
+									"c1787766-fe0b-4b3b-93b9-d3673d26dbe3",
+									true,
+								},
+								{
+									"1481d5fa-e7cc-4ef9-adb1-0ea60231a3a0",
+									true,
+								},
+							},
+						},
+					},
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sMeteorain.resolve(46138)\nself.used=true\n",
+							name = "Stack Resolve",
+							uuid = "0c3c4c45-a35b-439f-879d-2bbe252a16c1",
+							version = 2.1,
+							conditions = {
+								{
+									"4d297a10-71e5-4565-acf9-42b38cba289b",
+									true,
+								},
+								{
+									"1481d5fa-e7cc-4ef9-adb1-0ea60231a3a0",
+									true,
+								},
+							},
+						},
+					},
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sMeteorain.resolve(46139)\nself.used=true\n",
+							name = "Triple Precursor",
+							uuid = "bd462604-b76b-4187-80fb-a85f49d21adc",
+							version = 2.1,
+							conditions = {
+								{
+									"c44d5116-079d-4cef-b67b-c5fe3b66fb5e",
+									true,
+								},
+								{
+									"1481d5fa-e7cc-4ef9-adb1-0ea60231a3a0",
+									true,
+								},
+							},
+						},
+					},
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sMeteorain.resolve(46141)\nself.used=true\n",
+							name = "Triple Shockwave",
+							uuid = "dbc849cf-3c14-4a1c-8d5d-e883e197b5bb",
+							version = 2.1,
+							conditions = {
+								{
+									"d489664c-2358-478c-accb-441313699c0b",
+									true,
+								},
+								{
+									"1481d5fa-e7cc-4ef9-adb1-0ea60231a3a0",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Meteorain Active",
+							uuid = "1481d5fa-e7cc-4ef9-adb1-0ea60231a3a0",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return (data.m11sMeteorain and data.m11sMeteorain.active) or false",
+						},
+					},
+					{
+						data = {
+							name = "Meteor Place 46133",
+							uuid = "b1a0c618-1a3c-475d-bca0-9e8219ab7a4f",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46133,
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Tether Resolve 46134",
+							uuid = "c1787766-fe0b-4b3b-93b9-d3673d26dbe3",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46134,
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Stack Resolve 46138",
+							uuid = "4d297a10-71e5-4565-acf9-42b38cba289b",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46138,
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Triple Precursor 46139",
+							uuid = "c44d5116-079d-4cef-b67b-c5fe3b66fb5e",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46139,
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Triple Shockwave 46141",
+							uuid = "d489664c-2358-478c-accb-441313699c0b",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46141,
+							dequeueIfLuaFalse = true,
+						},
+					},
+				},
+				eventType = 2,
+				loop = true,
+				mechanicTime = 299.027,
+				name = "[Draw] Meteorain - Resolves",
+				timelineIndex = 81,
+				uuid = "b45b4d1a-942c-4d47-a754-3f5177a317c5",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 50,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local s=data.m11sMeteorain\ns.update()\nlocal R=RikuduoGadget and RikuduoGadget.Roster\nlocal N=data.m11sNavigation\nif N then\n    if not (R and R.ready()) then\n        N.say(\"meteorain\",\"roster\",\"先在 Slots 填好八人槽位，才能画你的专属站位\")\n    else\n        local text\n        local slot=R.mySlot()\n        local tank=slot==\"T1\" or slot==\"T2\"\n        if s.phase==\"Final\" then\n            text=\"躲三连：去南西最远岩石后的绿区；已结算 \"..s.shocks..\"/3，第三下打完再出来\"\n        elseif s.mode==\"tether\" then\n            text=s.correct and \"已接对线：站稳开减伤，别回人群；强攻结束再处理下一条\" or \"接线：去截黄色高亮线；接对后线会变绿\"\n        elseif tank and s.wave>=2 then\n            text=\"坦克等线：MT 接东北/东南岩石线，ST 接南西岩石线；不要进头割\"\n        elseif tank then\n            text=\"第一次头割：双坦到绿区站在队伍前方，先吃这一发，再出去接线\"\n        elseif s.wave==4 then\n            text=\"最后一次头割：去北东绿区躲在岩后；这一发打完再去南西最远岩石\"\n        elseif s.specs[slot] and s.specs[slot].wave==s.wave then\n            text=s.phase==\"Prepare\" and \"轮到你放陨石：先去 Boss 脚下绿区抢点名，拿到后再出\" or \"已点名：把陨石放在绿区正中，等落下后再离开\"\n        elseif s.mode==\"nav\" then\n            text=\"这轮不用放石：去绿区集合头割，有岩石时躲在岩后\"\n        end\n        if text then N.say(\"meteorain\",s.wave..\":\"..s.phase..\":\"..tostring(s.correct)..\":\"..tostring(s.mode)..\":\"..s.shocks,text) end\n    end\nelseif R and R.ready() and s.label and s.label~=s.lastLabel then\n    TensorCore.addAlertText(1500,\"Meteorain: \"..s.label,1.2,2)\n    s.lastLabel=s.label\nend\nself.used=true\n",
+							name = "Update JP Navigation",
+							uuid = "9ed5dbf4-c341-4b52-ab6f-9209789401c2",
+							version = 2.1,
+							conditions = {
+								{
+									"46ff59e9-5db4-4e49-9327-d85550614fb1",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Meteorain Active",
+							uuid = "46ff59e9-5db4-4e49-9327-d85550614fb1",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return (data.m11sMeteorain and data.m11sMeteorain.active) or false",
+						},
+					},
+				},
+				eventType = 1,
+				loop = true,
+				mechanicTime = 299.027,
+				name = "[Draw] Meteorain - Positions",
+				timelineIndex = 81,
+				uuid = "9e87a01b-d61b-43fd-8a99-bf45d9e6c074",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 50,
+				throttleTime = 100,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local s=data.m11sMeteorain\nlocal N=data.m11sNavigation\nlocal R=RikuduoGadget and RikuduoGadget.Roster\nif not (s and s.active and N and R and R.ready()) then return end\nif s.mode==\"nav\" and s.guideX then\n    N.point(s.guideX,0,s.guideZ,0.6)\nelseif s.mode==\"tether\" and s.selected and s.selected.active then\n    local record=s.selected\n    local source=TensorCore.mGetEntity(record.source)\n    local target=TensorCore.mGetEntity(record.target)\n    local me=TensorCore.mGetPlayer()\n    if not (source and source.pos and target and target.pos and me and me.pos) then return end\n    local drawer=s.correct and s.correctDrawer or s.lineDrawer\n    drawer:addLine(source.pos.x,source.pos.y,source.pos.z,target.pos.x,target.pos.y,target.pos.z,5,5)\n    if not s.correct then\n        -- Closest point on the actual tether; amber means an interception task.\n        -- Do not invent a green safe position for a moving tankbuster tether.\n        local a,b,p=source.pos,target.pos,me.pos\n        local dx,dz=b.x-a.x,b.z-a.z\n        local length=dx*dx+dz*dz\n        if length>0.01 then\n            local t=math.max(0,math.min(1,((p.x-a.x)*dx+(p.z-a.z)*dz)/length))\n            local x,y,z=a.x+dx*t,a.y+(b.y-a.y)*t,a.z+dz*t\n            if x>=76 and x<=124 and z>=76 and z<=124 then\n                N.landmark:addDonut(x,y,z,0.5,0.7)\n                N.landmark:addLine(p.x,p.y,p.z,x,y,z,2,2)\n            end\n        end\n    end\nend\n",
+							name = "Draw Navigation or Assigned Tether",
+							uuid = "d4a64595-13e0-45c9-93c6-1ad8de064321",
+							version = 2.1,
+							conditions = {
+								{
+									"ca04d420-84f5-45b2-9f92-e7df3aed62ed",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Meteorain Active",
+							uuid = "ca04d420-84f5-45b2-9f92-e7df3aed62ed",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return (data.m11sMeteorain and data.m11sMeteorain.active) or false",
+						},
+					},
+				},
+				eventType = 12,
+				loop = true,
+				mechanicTime = 299.027,
+				name = "[Draw] Meteorain - Guide Draw",
+				timelineIndex = 81,
+				uuid = "4dbbb219-0881-4a8c-920e-4c27708b4cfb",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 50,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local s=data.m11sMeteorain\nif s then s.stop() end\nself.used=true\n",
+							name = "Clear Meteorain Guide",
+							uuid = "17965960-ac3a-4c1a-a54a-d5703463c690",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = {
+				},
+				eventType = 1,
+				loop = false,
+				mechanicTime = 299.027,
+				name = "[Draw] Meteorain - End Cleanup",
+				timelineIndex = 81,
+				uuid = "9c89b27b-871c-4471-bd53-e350fb92d131",
+				version = 2,
+				timerOffset = 50,
+			},
+		},
+	},
+	[101] = 
+	{
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sNavigation.tower(eventArgs.entityID,eventArgs.channelTimeMax)\nself.used=true\n",
+							name = "Navigation - Tower Casts",
+							uuid = "15c98ba9-613e-4fdf-a0fd-704c00c8862e",
+							version = 2.1,
+							conditions = {
+								{
+									"0470beda-fcf1-4346-bc38-cdfbe0d0bada",
+									true,
+								},
+								{
+									"3dd8a7e5-b1f9-47a9-ba23-e389e33dc750",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							category = "Lua",
+							conditionLua = "return data.m11sNavigation ~= nil",
+							name = "Navigation Ready",
+							uuid = "0470beda-fcf1-4346-bc38-cdfbe0d0bada",
+							version = 3,
+						},
+					},
+					{
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46148,
+							dequeueIfLuaFalse = true,
+							name = "Tower Explosion 46148",
+							uuid = "3dd8a7e5-b1f9-47a9-ba23-e389e33dc750",
+							version = 3,
+						},
+					},
+				},
+				eventType = 3,
+				loop = true,
+				mechanicTime = 358.949,
+				name = "[Draw] Navigation - Tower Casts",
+				timelineIndex = 101,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 120,
+				uuid = "958c4350-2072-401b-aabb-2047af4760b6",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sNavigation.drawTower()\n",
+							name = "Navigation - Knockback Preview",
+							uuid = "8dcc3d78-6e25-441a-9b8a-76662a66fbde",
+							version = 2.1,
+							conditions = {
+								{
+									"dd97b22e-41f3-4e61-ae4a-9e66683fc791",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							category = "Lua",
+							conditionLua = "local s=data.m11sNavigation\nreturn s and next(s.towers) ~= nil or false",
+							name = "Active Tower Casts",
+							uuid = "dd97b22e-41f3-4e61-ae4a-9e66683fc791",
+							version = 3,
+						},
+					},
+				},
+				eventType = 12,
+				loop = true,
+				mechanicTime = 358.949,
+				name = "[Draw] Navigation - Knockback Preview",
+				timelineIndex = 101,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 120,
+				uuid = "586d87d3-f8b5-4cbd-96bf-27c66f384f11",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+				},
+				conditions = 
+				{
+				},
+				execute = "-- Position comes from the General reaction [Role] Mit Control (RikuduoGadget)\nlocal RG = _G.RikuduoGadget\nif not RG then return end\nlocal TANK = { [19]=true, [21]=true, [32]=true, [37]=true }\nlocal HEAL = { [24]=true, [28]=true, [33]=true, [40]=true }\nlocal job = Player.job\n-- Prefer the shared party assignment; keep the existing solo selector fallback.\nlocal R=RG.Roster\nlocal slot=R and R.ready() and R.mySlot()\nlocal alias={T1=\"MT\",T2=\"ST\",H1=\"H1\",H2=\"H2\",M1=\"D1\",M2=\"D2\",R1=\"D3\",R2=\"D4\"}\nlocal ROLE=slot and alias[slot]\nif not ROLE then\n    if TANK[job] then ROLE=RG.selection()\n    elseif HEAL[job] then ROLE=RG.healer_selection()\n    elseif RG.GetDps then ROLE=RG.GetDps() end\nend\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- Manual or unknown position: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- the Tyrant = 14305\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do return e end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.castingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    local r = (ci.casttime or 0) - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Spot relative to the boss, recomputed every frame (follows the boss's facing);\n-- the OnDraw reaction \"Guide Spot Draw\" draws circle + line from me to it.\nlocal function mark(ms, boss, offX, offY, add, label)\n    local id = boss.id\n    _G.TRGuide = {\n        expire = Now() + ms,\n        label=label, role=ROLE, sourceID=id,\n        drawer = TensorCore.getStaticDrawer(0x6000FF00, 2),\n        fn = function()\n            local e = TensorCore.mGetEntity(id)\n            if e then return rotOff(e, offX, offY, add) end\n        end,\n    }\n    local N=data.m11sNavigation\n    if N then\n        local text\n        if label==\"Axe spread\" then\n            text=(ROLE==\"MT\" or ROLE==\"ST\") and \"斧强攻：双坦去绿区重合分摊，其他人别靠近\" or \"斧散开：去自己的绿区，远离其他人\"\n        elseif label==\"Scythe spread\" then\n            text=(ROLE==\"MT\" or ROLE==\"ST\") and \"镰刀强攻：去自己的绿区，避开队友开减伤\" or \"镰刀：六人在绿区头割，不要跟坦克\"\n        elseif label==\"Explosion spread\" then text=\"双人头割：去自己的绿区，和搭档重合；伤害打完再走\"\n        elseif label==\"Flatliner split\" then text=myGroup==\"MT\" and \"分岛：去西侧绿区，等场地分开\" or \"分岛：去东侧绿区，等场地分开\" end\n        if text then N.say(\"legacy\",label..\":\".._G.TRGuide.expire,text) end\n    else\n        TensorCore.addAlertText(math.min(ms,3000),ROLE..\" \"..label,1.5,1)\n    end\nend\n\n-- Flatliner 46143: split left/right of the Tyrant (14305) by group\nlocal boss = getBoss(14305)\nif not boss or not boss.targetable or castId(boss) ~= 46143 then return end\nlocal offX = (myGroup == \"MT\") and -1.5 or 1.5\nmark(remainMs(boss), boss, offX, 0, 0, \"Flatliner split\")\nself.used = true\n",
+				executeType = 2,
+				mechanicTime = 358.949,
+				name = "Flatliner Split",
+				timeRange = true,
+				timelineIndex = 101,
+				timerEndOffset = 1,
+				timerStartOffset = -10,
+				uuid = "9cb43052-bf66-4e1a-a15d-8c27b52715d7",
+				version = 2,
+			},
+		},
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "-- M11S Flame Breath / Meteor: event-driven port of Errer, slvrky's Splatoon script.\n-- Source: https://github.com/PunishXIV/Splatoon/blob/main/SplatoonScripts/Duties/Dawntrail/M11S%20Flame%20Breath.cs\n-- Full widths below are twice Splatoon's line radius. Draws are visual only.\nif not (TensorCore and TensorCore.getCachedDrawer and TensorCore.mGetPlayer\n    and TensorCore.mGetEntity and TensorCore.getEntityGroupList\n    and GUI and GUI.ColorConvertFloat4ToU32 and Argus and Argus.deleteTimedShape) then return end\nlocal player = TensorCore.mGetPlayer()\nif not player then return end\nlocal s = data.m11sFlameBreath\nif s and s.active then self.used = true; return end\nif not s then\n    s = {\n        active = false, incoming = false, complete = 0,\n        meteorStarts = 0, meteorEnds = 0, pending = false,\n        breaths = {}, portals = {}, tethers = {}, members = {},\n        portalX = { [22] = 79, [23] = 89, [24] = 111, [25] = 121 },\n        phaseEnd = 448.949,\n    }\n    data.m11sFlameBreath = s\n\n    local greenFill = GUI:ColorConvertFloat4ToU32(0, 1, 0, 0.125)\n    local redFill = GUI:ColorConvertFloat4ToU32(1, 0, 0, 0.125)\n    local green = GUI:ColorConvertFloat4ToU32(0, 1, 0, 1)\n    local red = GUI:ColorConvertFloat4ToU32(1, 0, 0, 1)\n    local orange = GUI:ColorConvertFloat4ToU32(1, 165 / 255, 0, 1)\n    local pendingFill = GUI:ColorConvertFloat4ToU32(1, 165 / 255, 0, 0.1)\n    local incomingFill = GUI:ColorConvertFloat4ToU32(1, 0, 0, 0.2)\n    s.selfDrawer = TensorCore.getCachedDrawer(greenFill, greenFill, greenFill, green, 1)\n    s.otherDrawer = TensorCore.getCachedDrawer(redFill, redFill, redFill, red, 1)\n    s.pendingDrawer = TensorCore.getCachedDrawer(pendingFill, pendingFill, pendingFill, orange, 1)\n    s.incomingDrawer = TensorCore.getCachedDrawer(incomingFill, incomingFill, incomingFill, red, 1)\n\n    function s.ttl()\n        return math.max(1, math.floor((s.phaseEnd - TensorReactions_CurrentTimer) * 1000))\n    end\n\n    function s.remove(record)\n        if record.uuid then\n            Argus.deleteTimedShape(record.uuid)\n            record.uuid = nil\n        end\n    end\n\n    function s.clear(records)\n        for key, record in pairs(records) do\n            s.remove(record)\n            records[key] = nil\n        end\n    end\n\n    function s.resetRound()\n        s.clear(s.breaths)\n        s.clear(s.portals)\n        s.clear(s.tethers)\n        s.meteorStarts, s.meteorEnds = 0, 0\n        s.incoming, s.pending = false, false\n        s.breathCount, s.portalCount, s.tetherCount = 0, 0, 0\n    end\n\n    function s.stop()\n        s.active = false\n        s.resetRound()\n    end\n\n    function s.targeted(record, length, width)\n        if record.uuid then return true end\n        if not (TensorCore.mGetEntity(record.source) and TensorCore.mGetEntity(record.target)) then\n            return false\n        end\n        local drawer = record.target == s.playerID and s.selfDrawer or s.otherDrawer\n        drawer.gradientDistance, drawer.gradientMinOpacity, drawer.gradientIntensity = 0, 0, 0\n        -- Keep a fixed length while the engine tracks source and target movement.\n        record.uuid = drawer:addTimedRectOnEnt(s.ttl(), record.source, length, width,\n            record.target, 0, true, false, true)\n        return record.uuid ~= nil\n    end\n\n    function s.portal(record)\n        if record.uuid and record.incoming ~= s.incoming then\n            -- A style transition happens once at the third meteor's cast start.\n            s.remove(record)\n        end\n        if record.uuid then return true end\n        local drawer = s.incoming and s.incomingDrawer or s.pendingDrawer\n        drawer.gradientDistance, drawer.gradientMinOpacity, drawer.gradientIntensity = 0, 0, 0\n        record.uuid = drawer:addTimedRect(s.ttl(), record.x, 0, 75, 50, 10, 0, 0, false, true)\n        record.incoming = s.incoming\n        return record.uuid ~= nil\n    end\n\n    function s.renderMissing()\n        local pending = false\n        for _, record in pairs(s.portals) do\n            if not s.portal(record) then pending = true end\n        end\n        if s.incoming then\n            for _, record in pairs(s.breaths) do\n                if not s.targeted(record, 30, 6) then pending = true end\n            end\n            for _, record in pairs(s.tethers) do\n                if not s.targeted(record, 75, 10) then pending = true end\n            end\n        end\n        s.pending = pending\n    end\n\n    function s.meteorStart()\n        local now = Now()\n        if s.lastStart and now - s.lastStart < 100 then return end\n        s.lastStart = now\n        s.meteorStarts = s.meteorStarts + 1\n        if s.meteorStarts >= 3 then\n            s.incoming = true\n            s.renderMissing()\n        end\n    end\n\n    function s.meteorEnd()\n        local now = Now()\n        if s.lastEnd and now - s.lastEnd < 100 then return end\n        s.lastEnd = now\n        s.meteorEnds = s.meteorEnds + 1\n        if s.meteorEnds >= 3 then\n            s.complete = s.complete + 1\n            s.resetRound()\n            if s.complete >= 2 then s.active = false end\n        end\n    end\n\n    function s.addBreath(target)\n        if not s.members[target] or s.breaths[target] or s.breathCount >= 4 then return end\n        s.breaths[target] = { source = s.bossID, target = target }\n        s.breathCount = s.breathCount + 1\n        if s.incoming then s.renderMissing() end\n    end\n\n    function s.addPortal(index)\n        if s.portals[index] or s.portalCount >= 2 then return end\n        s.portals[index] = { x = s.portalX[index] }\n        s.portalCount = s.portalCount + 1\n        s.renderMissing()\n    end\n\n    function s.changeTether(source, kind, target)\n        local old = s.tethers[source]\n        if kind ~= 57 and kind ~= 249 or not s.members[target] then\n            if old then\n                s.remove(old)\n                s.tethers[source] = nil\n                s.tetherCount = s.tetherCount - 1\n            end\n            return\n        end\n        if old and old.target == target then\n            old.kind = kind\n        else\n            if old then s.remove(old)\n            elseif s.tetherCount >= 4 then return\n            else s.tetherCount = s.tetherCount + 1 end\n            s.tethers[source] = { source = source, target = target, kind = kind }\n        end\n        if s.incoming then s.renderMissing() end\n    end\nend\ns.resetRound()\nfor id in pairs(s.members) do s.members[id] = nil end\nfor _, member in pairs(TensorCore.getEntityGroupList(\"Party\") or {}) do\n    s.members[member.id] = true\nend\ns.playerID = player.id\ns.members[player.id] = true\n-- Our existing Flatliner guide identifies the same caster by action 46143.\n-- Capturing its entity ID avoids confusing Splatoon DataID with Minion ContentID.\ns.bossID = eventArgs.entityID\ns.lastStart, s.lastEnd = nil, nil\ns.complete, s.active = 0, true\nself.used = true\n",
+							name = "Initialize Flame Guide",
+							uuid = "0c8db89e-a718-450d-ba28-04cb302e87bc",
+							version = 2.1,
+							conditions = {
+								{
+									"0c45337e-44fe-4285-8dd0-67e51e4e045f",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Flatliner 46143",
+							uuid = "0c45337e-44fe-4285-8dd0-67e51e4e045f",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46143,
+							dequeueIfLuaFalse = true,
+						},
+					},
+				},
+				eventType = 3,
+				loop = true,
+				mechanicTime = 358.949,
+				name = "[Draw] Flame Breath - Start",
+				timelineIndex = 101,
+				uuid = "496072b0-e924-4e80-92fb-8e03cc37c516",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 90,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sFlameBreath.meteorStart()\nself.used = true\n",
+							name = "Count Meteor Start",
+							uuid = "6a6ada7d-b8cb-4062-90b4-6844b995f2ee",
+							version = 2.1,
+							conditions = {
+								{
+									"d2f1fe2e-dec9-4306-8778-e357142d937c",
+									true,
+								},
+								{
+									"8c43c716-6e99-4312-84f5-97f34a3c7235",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Meteor 46145",
+							uuid = "d2f1fe2e-dec9-4306-8778-e357142d937c",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46145,
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Flame Active",
+							uuid = "8c43c716-6e99-4312-84f5-97f34a3c7235",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return (data.m11sFlameBreath and data.m11sFlameBreath.active) or false",
+						},
+					},
+				},
+				eventType = 3,
+				loop = true,
+				mechanicTime = 358.949,
+				name = "[Draw] Flame Breath - Meteor Starts",
+				timelineIndex = 101,
+				uuid = "60d00dc9-e621-4a74-9fee-a1ec0d8060c8",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 90,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local s = data.m11sFlameBreath\ns.clear(s.portals)\ns.portalCount = 0\nself.used = true\n",
+							name = "Portals Resolve",
+							uuid = "9a8484e7-e50e-4055-8210-19981242c5a1",
+							version = 2.1,
+							conditions = {
+								{
+									"781bc3ab-b937-4267-95a9-569c7bb53fc7",
+									true,
+								},
+								{
+									"062a44c7-83f3-4a04-8a12-11a88890604a",
+									true,
+								},
+							},
+						},
+					},
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local s = data.m11sFlameBreath\ns.clear(s.tethers)\ns.tetherCount = 0\nself.used = true\n",
+							name = "Tethers Resolve",
+							uuid = "8bde3f11-a12a-4056-aa07-a25bab8a46aa",
+							version = 2.1,
+							conditions = {
+								{
+									"e5c5b755-1f47-48a7-a911-5b436083327e",
+									true,
+								},
+								{
+									"062a44c7-83f3-4a04-8a12-11a88890604a",
+									true,
+								},
+							},
+						},
+					},
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local s = data.m11sFlameBreath\ns.clear(s.breaths)\ns.breathCount = 0\nself.used = true\n",
+							name = "Breaths Resolve",
+							uuid = "889c031a-e508-47e3-842c-220569c77679",
+							version = 2.1,
+							conditions = {
+								{
+									"ca24dccb-12ab-4281-90b2-f0cd4ece537e",
+									true,
+								},
+								{
+									"062a44c7-83f3-4a04-8a12-11a88890604a",
+									true,
+								},
+							},
+						},
+					},
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local s = data.m11sFlameBreath\ns.meteorEnd()\nself.used = true\n",
+							name = "Meteor Resolves",
+							uuid = "388bc8b2-57ed-4e48-a757-0abd501a7b48",
+							version = 2.1,
+							conditions = {
+								{
+									"1cafebb4-98c2-41cf-9eb8-0ad2e19997b7",
+									true,
+								},
+								{
+									"062a44c7-83f3-4a04-8a12-11a88890604a",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Flame Active",
+							uuid = "062a44c7-83f3-4a04-8a12-11a88890604a",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return (data.m11sFlameBreath and data.m11sFlameBreath.active) or false",
+						},
+					},
+					{
+						data = {
+							name = "Portals Resolve",
+							uuid = "781bc3ab-b937-4267-95a9-569c7bb53fc7",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46146,
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Tethers Resolve",
+							uuid = "e5c5b755-1f47-48a7-a911-5b436083327e",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46147,
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Breaths Resolve",
+							uuid = "ca24dccb-12ab-4281-90b2-f0cd4ece537e",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46151,
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Meteor Resolves",
+							uuid = "1cafebb4-98c2-41cf-9eb8-0ad2e19997b7",
+							version = 3,
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46145,
+							dequeueIfLuaFalse = true,
+						},
+					},
+				},
+				eventType = 2,
+				loop = true,
+				mechanicTime = 358.949,
+				name = "[Draw] Flame Breath - Resolves",
+				timelineIndex = 101,
+				uuid = "2bf07984-b524-4212-bcda-aca10ee7b819",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 90,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sFlameBreath.addBreath(eventArgs.primaryEntityID)\nself.used = true\n",
+							name = "Record Breath Target",
+							uuid = "53a05c97-11ba-4eeb-8d8b-eb9846cada5b",
+							version = 2.1,
+							conditions = {
+								{
+									"e968c6f4-d836-4489-84f0-1227cf21050f",
+									true,
+								},
+								{
+									"a945382e-53b9-4926-98a3-91e2d01e8d88",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Breath Marker VFX",
+							uuid = "e968c6f4-d836-4489-84f0-1227cf21050f",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return eventArgs.vfxName == \"vfx/lockon/eff/lockon8_t0w.avfx\"",
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Flame Active",
+							uuid = "a945382e-53b9-4926-98a3-91e2d01e8d88",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return (data.m11sFlameBreath and data.m11sFlameBreath.active) or false",
+						},
+					},
+				},
+				eventType = 27,
+				loop = true,
+				mechanicTime = 358.949,
+				name = "[Draw] Flame Breath - Breath Markers",
+				timelineIndex = 101,
+				uuid = "578df53e-37d0-4d1d-9f17-4f2a2cb3a0f0",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 90,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sFlameBreath.addPortal(eventArgs.a1)\nself.used = true\n",
+							name = "Record Portal Lane",
+							uuid = "43d8e03c-3128-41a2-b01a-a2c6f84586d7",
+							version = 2.1,
+							conditions = {
+								{
+									"82d8098b-f553-4b00-85b6-6418b3a4caa1",
+									true,
+								},
+								{
+									"21716b58-13d4-46dc-b8be-797feb4d7c28",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Portal MapEffect 22-25",
+							uuid = "82d8098b-f553-4b00-85b6-6418b3a4caa1",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return eventArgs.a1 >= 22 and eventArgs.a1 <= 25 and eventArgs.a2 == 1",
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Flame Active",
+							uuid = "21716b58-13d4-46dc-b8be-797feb4d7c28",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return (data.m11sFlameBreath and data.m11sFlameBreath.active) or false",
+						},
+					},
+				},
+				eventType = 14,
+				loop = true,
+				mechanicTime = 358.949,
+				name = "[Draw] Flame Breath - Portals",
+				timelineIndex = 101,
+				uuid = "ee3025b7-e930-45ab-aedc-6f87d713bb04",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 90,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sFlameBreath.changeTether(eventArgs.sourceEntityID, eventArgs.newTetherID, eventArgs.newTargetID)\nself.used = true\n",
+							name = "Update Meteor Tether",
+							uuid = "2bac556e-10e6-4f07-b814-7f26e9b1faed",
+							version = 2.1,
+							conditions = {
+								{
+									"38497d85-3632-4678-a388-031dbb3663be",
+									true,
+								},
+								{
+									"a2b58d39-ebcc-47a0-ba99-6904a0b5430e",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Meteor Tether Change",
+							uuid = "38497d85-3632-4678-a388-031dbb3663be",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return eventArgs.newTetherID == 57 or eventArgs.newTetherID == 249\n    or eventArgs.oldTetherID == 57 or eventArgs.oldTetherID == 249",
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Flame Active",
+							uuid = "a2b58d39-ebcc-47a0-ba99-6904a0b5430e",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return (data.m11sFlameBreath and data.m11sFlameBreath.active) or false",
+						},
+					},
+				},
+				eventType = 15,
+				loop = true,
+				mechanicTime = 358.949,
+				name = "[Draw] Flame Breath - Tethers",
+				timelineIndex = 101,
+				uuid = "15e49ae2-b1c8-41f8-acd9-29c56028058d",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 90,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sFlameBreath.renderMissing()\nself.used = true\n",
+							name = "Retry Missing Draws",
+							uuid = "322e1ccf-56db-41ac-b6b0-8358d7d1433c",
+							version = 2.1,
+							conditions = {
+								{
+									"b9e6a4b9-fc4b-469b-8a19-605097058f88",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Pending Flame Draws",
+							uuid = "b9e6a4b9-fc4b-469b-8a19-605097058f88",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return (data.m11sFlameBreath and data.m11sFlameBreath.active and data.m11sFlameBreath.pending) or false",
+						},
+					},
+				},
+				eventType = 1,
+				loop = true,
+				mechanicTime = 358.949,
+				name = "[Draw] Flame Breath - Retry Pending",
+				timelineIndex = 101,
+				uuid = "8abf38c3-c6e8-41d1-a694-b041cef8ca69",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 90,
+				throttleTime = 250,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local s = data.m11sFlameBreath\nif s then s.stop() end\nself.used = true\n",
+							name = "Clear Flame Guide",
+							uuid = "ad3a11db-882c-486a-ba86-b322d608505a",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = {
+				},
+				eventType = 1,
+				loop = false,
+				mechanicTime = 358.949,
+				name = "[Draw] Flame Breath - End Cleanup",
+				timelineIndex = 101,
+				uuid = "99511b4f-e616-4b02-aed5-b87ea765b46e",
+				version = 2,
+				timerOffset = 90,
+			},
+		},
+		{
+			data = {
+				timeRange = true,
+				actions = {
+					[1] = {
+						data = {
+							conditions = {
+								[1] = {
+									[1] = "9f3d78d3-a4b9-474f-9e47-4b5d371b0ce1",
+									[2] = true,
+								},
+							},
+							uuid = "c2b19aeb-c0d6-4b7b-858c-398c1f226b5d",
+							version = 2.1,
+							actionLua = "-- M11S Majestic Meteor; adapted from Garume / Phoenix the II's Splatoon script.\n-- Source: SplatoonScripts/Duties/Dawntrail/M11S Majestic Meteor.cs (PunishXIV/Splatoon).\n-- JP priority from the user's screenshot. Roster configuration lives in UI Control.\nlocal R = RikuduoGadget and RikuduoGadget.Roster\nif not (R and TensorCore and TensorCore.mGetPlayer and TensorCore.getCachedDrawer\n    and GUI and GUI.ColorConvertFloat4ToU32) then return end\nif data.m11sMajestic then self.used = true; return end\nlocal s = {\n    state=\"WaitTethers\", wave=0, lineCount=0, puddleCount=0, flip=false,\n    lines={}, priority={}, noLine={}, seenPuddles={}, members={}, finalDir=nil, secondTowerDir=nil,\n    order={\"T1\",\"R1\",\"H1\",\"M1\",\"R2\",\"H2\",\"M2\",\"T2\"},\n    tetherNorth=false, prediction=true, finalTower=true,\n}\ndata.m11sMajestic = s\nfor _,e in pairs(TensorCore.getEntityGroupList(\"Party\", { noAliveCheck=true }) or {}) do\n    s.members[e.id]=true\nend\nlocal yellow = GUI:ColorConvertFloat4ToU32(1, 0.85, 0, 1)\nlocal violet = GUI:ColorConvertFloat4ToU32(0.7, 0.3, 1, 1)\nlocal mainFill = GUI:ColorConvertFloat4ToU32(1, 0.85, 0, 0.1)\nlocal nextFill = GUI:ColorConvertFloat4ToU32(0.7, 0.3, 1, 0.06)\ns.drawer = TensorCore.getCachedDrawer(mainFill,mainFill,mainFill,yellow,3)\ns.nextDrawer = TensorCore.getCachedDrawer(nextFill,nextFill,nextFill,violet,3)\ns.lineDrawer = TensorCore.getCachedDrawer(yellow,yellow,yellow,nil,1.5)\n\nfunction s.stop()\n    s.state=\"Done\"\n    s.mainX, s.mainZ, s.nextX, s.nextZ = nil,nil,nil,nil\nend\nfunction s.resetRound()\n    for k in pairs(s.lines) do s.lines[k]=nil end\n    for k in pairs(s.noLine) do s.noLine[k]=nil end\n    for k in pairs(s.priority) do s.priority[k]=nil end\n    s.lineCount, s.puddleCount, s.flip = 0,0,false\n    -- secondTowerDir deliberately survives this reset; finalDir belongs to the new round.\n    s.finalDir=nil\n    s.state=\"WaitTethers\"\n    s.mainX, s.mainZ, s.nextX, s.nextZ = nil,nil,nil,nil\nend\nfunction s.latch()\n    if s.state~=\"WaitTethers\" or s.lineCount~=4 or not R.ready() then return end\n    local n=0\n    for i=1,8 do\n        local id=R.id(s.order[i])\n        s.priority[i]=id\n        if not s.lines[id] then n=n+1; s.noLine[n]=id end\n    end\n    if n~=4 then return end\n    s.state=\"TowerBait\"\nend\nfunction s.addLine(source,target)\n    if s.state~=\"WaitTethers\" or s.lines[target] or s.lineCount>=4 or not s.members[target] then return end\n    local ent=TensorCore.mGetEntity(source)\n    if not (ent and ent.pos) then return false end\n    local party=TensorCore.mGetEntity(target)\n    if not party then return false end\n    local east,south=ent.pos.x>100,ent.pos.z>100\n    local dir=east and (south and 2 or 1) or (south and 3 or 4)\n    s.lines[target]=dir\n    s.lineCount=s.lineCount+1\n    s.latch()\n    return true\nend\nfunction s.puddle(source,target)\n    if s.state~=\"Puddles1\" and s.state~=\"Puddles2\" and s.state~=\"Puddles3\" then return end\n    local key=source..\":\"..target\n    local now=Now()\n    if s.seenPuddles[key] and now-s.seenPuddles[key]<250 then return end\n    s.seenPuddles[key]=now\n    s.puddleCount=s.puddleCount+1\n    if s.puddleCount>=8 then\n        s.puddleCount=0\n        if s.state==\"Puddles1\" then s.state=\"Puddles2\"\n        elseif s.state==\"Puddles2\" then s.state=\"Puddles3\"\n        else s.state=\"FinalSafe\" end\n    end\nend\nfunction s.resolve(spell)\n    if spell==46148 and s.state==\"TowerBait\" then\n        s.state=\"MarkerBait\"\n    elseif spell==46148 and s.state==\"FinalTowerBait\" then\n        s.state=\"ArcSafe\"\n        s.update()\n    elseif spell==46146 and s.state==\"FinalSafe\" then\n        -- Compute the final guide once more before hiding it, even between update pulses.\n        s.update()\n        -- Game8: round 2 keeps the pair from round 1's final safe positions.\n        -- Capture the assigned quadrant before clearing the old tethers; do not\n        -- re-sort priority or sample the player's position while running to the tower.\n        if s.wave==0 then s.secondTowerDir=s.finalDir end\n        s.wave=s.wave+1\n        if s.wave==1 then s.resetRound()\n        else\n            s.state=\"FinalTowerBait\"\n            s.showFinal=false\n            s.mainX,s.mainZ,s.nextX,s.nextZ=nil,nil,nil,nil\n        end\n    elseif (spell==46155 or spell==46157 or spell==46159 or spell==46161) and s.state==\"ArcSafe\" then\n        s.stop()\n    end\nend\n-- Primary sources: Splatoon Body Language Edition and cactbot agree on these four variants.\nfunction s.arcStart(spell)\n    local dir=({[46154]=1,[46155]=1,[46156]=2,[46157]=2,[46158]=3,[46159]=3,[46160]=4,[46161]=4})[spell]\n    if dir and (s.state==\"FinalTowerBait\" or s.state==\"ArcSafe\") then\n        s.arcSafeDir=dir;s.showFinal=true;s.update()\n    end\nend\nfunction s.update()\n    s.mainX,s.mainZ,s.nextX,s.nextZ=nil,nil,nil,nil\n    if s.state==\"Done\" then return end\n    s.latch()\n    if s.state==\"WaitTethers\" or not R.ready() then return end\n    if s.state==\"ArcSafe\" then\n        if s.arcSafeDir then\n            s.mainX=(s.arcSafeDir==1 or s.arcSafeDir==2) and 120 or 80\n            s.mainZ=(s.arcSafeDir==1 or s.arcSafeDir==4) and 85 or 115\n            s.label=\"Arc safe\"\n        end\n        return\n    end\n    local me=TensorCore.mGetPlayer()\n    if not (me and me.pos) then return end\n    local my=me.id\n    local dir=s.lines[my]\n    local isLine=dir~=nil\n    local noLine=false\n    for i=1,#s.noLine do if s.noLine[i]==my then noLine=true; break end end\n    if not isLine and not noLine then return end\n    local east=me.pos.x>100\n    local sourceEast=dir==1 or dir==2\n    local same=isLine and sourceEast==east\n    if s.state==\"TowerBait\" then\n        local north\n        if s.wave==1 then\n            local saved=s.secondTowerDir\n            if not saved then return end -- No reliable round-1 assignment: hide the point.\n            east=saved==1 or saved==2\n            north=saved==1 or saved==4\n            same=isLine and sourceEast==east\n        elseif s.tetherNorth then north=isLine\n        else\n            local count,myIndex=0,nil\n            for i=1,8 do\n                local e=TensorCore.mGetEntity(s.priority[i])\n                if not (e and e.pos) then return end\n                if (e.pos.x>100)==east then\n                    count=count+1\n                    if e.id==my then myIndex=count end\n                end\n            end\n            if count~=4 or not myIndex then return end\n            north=myIndex<=2\n        end\n        local x,z=east and 116 or 84,north and 89 or 111\n        if isLine and same then x=x+(east and -2 or 2)\n        else z=z+(north and 2 or -2) end\n        s.mainX,s.mainZ=x,z\n        s.label=(north and \"North\" or \"South\")..\" Tower\"\n        return\n    end\n    local up\n    if isLine then up=dir==2 or dir==3\n    else\n        -- Select the current side, not its opposite (the source script inverts this filter).\n        local n,myIndex=0,nil\n        for i=1,#s.noLine do\n            local e=TensorCore.mGetEntity(s.noLine[i])\n            if not (e and e.pos) then return end\n            if (e.pos.x>100)==east then\n                n=n+1\n                if e.id==my then myIndex=n end\n            end\n        end\n        if not myIndex then return end\n        up=myIndex==1\n    end\n    if s.state==\"MarkerBait\" then\n        local distance=isLine and 16 or 8\n        s.mainX,s.mainZ=100+(east and distance or -distance),100\n        s.nextX,s.nextZ=east and 108 or 92,up and 94 or 106\n        s.label=\"Marker bait\"\n    elseif s.state==\"Puddles1\" or s.state==\"Puddles2\" or s.state==\"Puddles3\" then\n        local step=s.state==\"Puddles1\" and 0 or s.state==\"Puddles2\" and 6 or 12\n        local sign=up and -1 or 1\n        s.mainX,s.mainZ=east and 108 or 92,100+sign*step\n        s.nextX,s.nextZ=s.mainX,100+sign*(step+6)\n        s.label=(up and \"Up \" or \"Down \")..s.state\n    end\n    if s.state==\"Puddles3\" or s.state==\"FinalSafe\" then\n        local x=(east and 116 or 84)+(s.flip and 1.5 or -1.5)\n        local z=isLine and (up and 81 or 119) or (up and 89 or 111)\n        if s.state==\"Puddles3\" then s.nextX,s.nextZ=x,z\n        else\n            s.mainX,s.mainZ=x,z\n            s.nextX,s.nextZ=nil,nil\n            s.finalDir=(x>100 and (z>100 and 2 or 1) or (z>100 and 3 or 4))\n            s.label=\"Safe!\"\n        end\n    elseif s.state==\"FinalTowerBait\" then\n        if s.finalTower and s.showFinal and s.finalDir then\n            local east=s.finalDir==1 or s.finalDir==2\n            local north=s.finalDir==1 or s.finalDir==4\n            s.mainX=east and 116 or 84\n            s.mainZ=north and 89 or 111\n            if s.arcSafeDir then\n                local safeEast=s.arcSafeDir==1 or s.arcSafeDir==2\n                if east==safeEast then\n                    s.mainZ=s.mainZ+(north and 2 or -2)\n                    s.label=\"Final tower: stay\"\n                else\n                    s.mainX=s.mainX+(east and -2 or 2)\n                    s.label=\"Final tower: cross\"\n                end\n                s.nextX=safeEast and 120 or 80\n                s.nextZ=(s.arcSafeDir==1 or s.arcSafeDir==4) and 85 or 115\n            else s.label=\"Final tower pending\" end\n        end\n    end\n    if not s.prediction then s.nextX,s.nextZ=nil,nil end\nend\nself.used=true\n",
+							name = "Initialize Majestic Guide",
+							aType = "Lua",
+						},
+					},
+				},
+				uuid = "6566a9f7-96f4-402d-aac5-af465434807e",
+				mechanicTime = 358.949,
+				timelineIndex = 101,
+				eventType = 3,
+				conditions = {
+					[1] = {
+						data = {
+							dequeueIfLuaFalse = true,
+							category = "Event",
+							uuid = "9f3d78d3-a4b9-474f-9e47-4b5d371b0ce1",
+							eventSpellID = 46144,
+							name = "Champions Meteor 46144",
+							eventArgType = 2,
+							version = 3,
+						},
+					},
+				},
+				loop = true,
+				name = "[Draw] Majestic Meteor - Start",
+				timerEndOffset = 120,
+				timerStartOffset = -15,
+				version = 2,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "if data.m11sMajestic.addLine(eventArgs.sourceEntityID,eventArgs.newTargetID) == false then return end\nself.used=true\n",
+							name = "Record Tether Quadrant",
+							uuid = "e60025a8-7f17-44f7-92e5-f7b154ec4886",
+							version = 2.1,
+							conditions = {
+								{
+									"18adc7d2-0904-4cf4-ba1a-7950b8bc57ee",
+									true,
+								},
+								{
+									"10bb025f-4ae4-439b-8c1f-c19a45e8cec7",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Meteor Tether 57 / 15",
+							uuid = "18adc7d2-0904-4cf4-ba1a-7950b8bc57ee",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return eventArgs.newTetherID == 57 and eventArgs.newTetherFlags == 15",
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Majestic Active",
+							uuid = "10bb025f-4ae4-439b-8c1f-c19a45e8cec7",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return data.m11sMajestic ~= nil and data.m11sMajestic.state ~= \"Done\"",
+						},
+					},
+				},
+				eventType = 15,
+				loop = true,
+				mechanicTime = 358.949,
+				name = "[Draw] Majestic Meteor - Tethers",
+				timelineIndex = 101,
+				uuid = "0db19df3-c215-4a77-b667-e8a872d96146",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 120,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local s=data.m11sMajestic\nif s.state==\"MarkerBait\" then s.state=\"Puddles1\"; s.puddleCount=0 end\nself.used=true\n",
+							name = "Start Puddle Steps",
+							uuid = "ca92b6eb-4d0c-4679-994a-7c5661425a20",
+							version = 2.1,
+							conditions = {
+								{
+									"b6452165-c9fb-4367-8a78-ba2c68027c04",
+									true,
+								},
+								{
+									"66008416-0bb7-46a6-8ff7-81803f7a4db0",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Puddle Marker VFX",
+							uuid = "b6452165-c9fb-4367-8a78-ba2c68027c04",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return type(eventArgs.vfxName) == \"string\" and eventArgs.vfxName:sub(1, #\"vfx/lockon/eff/lockon8_t0w.avfx\"):lower() == \"vfx/lockon/eff/lockon8_t0w.avfx\"",
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Majestic Active",
+							uuid = "66008416-0bb7-46a6-8ff7-81803f7a4db0",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return data.m11sMajestic ~= nil and data.m11sMajestic.state ~= \"Done\"",
+						},
+					},
+				},
+				eventType = 27,
+				loop = true,
+				mechanicTime = 358.949,
+				name = "[Draw] Majestic Meteor - Puddle Markers",
+				timelineIndex = 101,
+				uuid = "6b7b30d1-198e-44e0-80d4-771161749a8f",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 120,
+			},
+		},
+
+		{
+			data = {
+				timeRange = true,
+				actions = {
+					[1] = {
+						data = {
+							conditions = {
+								[1] = {
+									[1] = "4a04f3b6-f7b3-4092-a2d0-9b136610cba9",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "1b319a94-198f-4876-9868-dc690743d8b1",
+									[2] = true,
+								},
+							},
+							uuid = "0d4838ba-fce9-4ae0-af29-55960fdad9c3",
+							version = 2.1,
+							actionLua = "data.m11sMajestic.puddle(eventArgs.entityID,eventArgs.targetID)\nself.used=true\n",
+							name = "Count Eight Puddle Casts",
+							aType = "Lua",
+						},
+					},
+					[2] = {
+						data = {
+							conditions = {
+								[1] = {
+									[1] = "b4ca9753-bb38-4514-88cf-60f2db39b39a",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "1b319a94-198f-4876-9868-dc690743d8b1",
+									[2] = true,
+								},
+							},
+							uuid = "5945a62d-9020-4cc5-ba39-7c1fe8042d9e",
+							version = 2.1,
+							actionLua = "data.m11sMajestic.arcStart(46154)\nself.used=true\n",
+							name = "Show Final Tower",
+							aType = "Lua",
+						},
+					},
+					[3] = {
+						data = {
+							conditions = {
+								[1] = {
+									[1] = "41b4c5bf-6ac4-49bf-9b33-358bdee801e0",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "1b319a94-198f-4876-9868-dc690743d8b1",
+									[2] = true,
+								},
+							},
+							uuid = "42cfe8c4-7748-4f86-9a2a-d2f04b09fc56",
+							version = 2.1,
+							actionLua = "data.m11sMajestic.arcStart(46156)\nself.used=true\n",
+							name = "Show Final Tower",
+							aType = "Lua",
+						},
+					},
+					[4] = {
+						data = {
+							conditions = {
+								[1] = {
+									[1] = "f74a905a-def3-467d-98c1-3fdf4bf48850",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "1b319a94-198f-4876-9868-dc690743d8b1",
+									[2] = true,
+								},
+							},
+							uuid = "5e2fd502-edb0-493b-91a2-5e96bad17ed2",
+							version = 2.1,
+							actionLua = "data.m11sMajestic.arcStart(46158)\nself.used=true\n",
+							name = "Show Final Tower",
+							aType = "Lua",
+						},
+					},
+					[5] = {
+						data = {
+							conditions = {
+								[1] = {
+									[1] = "6232c7e9-efea-47bf-9df3-cf6293713dcf",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "1b319a94-198f-4876-9868-dc690743d8b1",
+									[2] = true,
+								},
+							},
+							uuid = "5b0ee836-e262-40bc-ac14-7e27f850c705",
+							version = 2.1,
+							actionLua = "data.m11sMajestic.arcStart(46160)\nself.used=true\n",
+							name = "Show Final Tower",
+							aType = "Lua",
+						},
+					},
+					[6] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sMajestic.arcStart(46155)\nself.used=true\n",
+							name = "Arc arcStart 46155",
+							uuid = "ad08ea30-52d3-4cd0-a061-2f2bc57713e6",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "1b319a94-198f-4876-9868-dc690743d8b1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "38e8f399-f824-46d3-aed2-ba4984cb4a08",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[7] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sMajestic.arcStart(46157)\nself.used=true\n",
+							name = "Arc arcStart 46157",
+							uuid = "df76039d-83d3-4844-a845-5986d4ffce75",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "1b319a94-198f-4876-9868-dc690743d8b1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "3f403ddd-8cd3-4bc4-8768-2d3d81033e30",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[8] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sMajestic.arcStart(46159)\nself.used=true\n",
+							name = "Arc arcStart 46159",
+							uuid = "b973d1e8-3884-4fdc-83f5-316de740ea18",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "1b319a94-198f-4876-9868-dc690743d8b1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "f19d8d68-ffe7-4dff-9b5e-6e775601b1cd",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[9] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sMajestic.arcStart(46161)\nself.used=true\n",
+							name = "Arc arcStart 46161",
+							uuid = "0bb3fcf2-4f51-4818-809c-30417a708bd0",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "1b319a94-198f-4876-9868-dc690743d8b1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "f6b1ab5b-f4e8-465d-aef9-0aafed0f624c",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				uuid = "f63e92c7-3ace-4b76-9d3e-68a4215c37cd",
+				mechanicTime = 358.949,
+				timelineIndex = 101,
+				eventType = 3,
+				conditions = {
+					[1] = {
+						data = {
+							conditionLua = "return data.m11sMajestic ~= nil and data.m11sMajestic.state ~= \"Done\"",
+							category = "Lua",
+							uuid = "1b319a94-198f-4876-9868-dc690743d8b1",
+							name = "Majestic Active",
+							version = 3,
+						},
+					},
+					[2] = {
+						data = {
+							dequeueIfLuaFalse = true,
+							category = "Event",
+							uuid = "4a04f3b6-f7b3-4092-a2d0-9b136610cba9",
+							eventSpellID = 46145,
+							name = "Meteor Puddle 46145",
+							eventArgType = 2,
+							version = 3,
+						},
+					},
+					[3] = {
+						data = {
+							dequeueIfLuaFalse = true,
+							category = "Event",
+							uuid = "b4ca9753-bb38-4514-88cf-60f2db39b39a",
+							eventSpellID = 46154,
+							name = "Arcadian Crash 46154",
+							eventArgType = 2,
+							version = 3,
+						},
+					},
+					[4] = {
+						data = {
+							dequeueIfLuaFalse = true,
+							category = "Event",
+							uuid = "41b4c5bf-6ac4-49bf-9b33-358bdee801e0",
+							eventSpellID = 46156,
+							name = "Arcadian Crash 46156",
+							eventArgType = 2,
+							version = 3,
+						},
+					},
+					[5] = {
+						data = {
+							dequeueIfLuaFalse = true,
+							category = "Event",
+							uuid = "f74a905a-def3-467d-98c1-3fdf4bf48850",
+							eventSpellID = 46158,
+							name = "Arcadian Crash 46158",
+							eventArgType = 2,
+							version = 3,
+						},
+					},
+					[6] = {
+						data = {
+							dequeueIfLuaFalse = true,
+							category = "Event",
+							uuid = "6232c7e9-efea-47bf-9df3-cf6293713dcf",
+							eventSpellID = 46160,
+							name = "Arcadian Crash 46160",
+							eventArgType = 2,
+							version = 3,
+						},
+					},
+					[7] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46155,
+							dequeueIfLuaFalse = true,
+							name = "46155",
+							uuid = "38e8f399-f824-46d3-aed2-ba4984cb4a08",
+							version = 3,
+						},
+					},
+					[8] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46157,
+							dequeueIfLuaFalse = true,
+							name = "46157",
+							uuid = "3f403ddd-8cd3-4bc4-8768-2d3d81033e30",
+							version = 3,
+						},
+					},
+					[9] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46159,
+							dequeueIfLuaFalse = true,
+							name = "46159",
+							uuid = "f19d8d68-ffe7-4dff-9b5e-6e775601b1cd",
+							version = 3,
+						},
+					},
+					[10] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46161,
+							dequeueIfLuaFalse = true,
+							name = "46161",
+							uuid = "f6b1ab5b-f4e8-465d-aef9-0aafed0f624c",
+							version = 3,
+						},
+					},
+				},
+				loop = true,
+				name = "[Draw] Majestic Meteor - Cast Progress",
+				timerEndOffset = 120,
+				timerStartOffset = -15,
+				version = 2,
+			},
+		},
+
+		{
+			data = {
+				timeRange = true,
+				actions = {
+					[1] = {
+						data = {
+							conditions = {
+								[1] = {
+									[1] = "f60887c9-0769-4edd-b061-8c5dc4e3b89b",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "3a9bbb81-f175-43bb-b88c-9a7eac11b139",
+									[2] = true,
+								},
+							},
+							uuid = "da5c0e2c-0a5c-473e-b005-e34fca9fd310",
+							version = 2.1,
+							actionLua = "data.m11sMajestic.resolve(46148)\nself.used=true\n",
+							name = "Resolve 46148",
+							aType = "Lua",
+						},
+					},
+					[2] = {
+						data = {
+							conditions = {
+								[1] = {
+									[1] = "5312774b-fe0a-4ed0-bf6c-a0435f3d80ae",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "3a9bbb81-f175-43bb-b88c-9a7eac11b139",
+									[2] = true,
+								},
+							},
+							uuid = "1f8bc8f5-3e4f-4a73-baab-596ca46195ec",
+							version = 2.1,
+							actionLua = "data.m11sMajestic.resolve(46146)\nself.used=true\n",
+							name = "Resolve 46146",
+							aType = "Lua",
+						},
+					},
+					[3] = {
+						data = {
+							conditions = {
+								[1] = {
+									[1] = "01ffc3db-a0c5-4f15-8e73-96071c206057",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "3a9bbb81-f175-43bb-b88c-9a7eac11b139",
+									[2] = true,
+								},
+							},
+							uuid = "6e6da6cf-89f6-4986-9a8d-e297bdd678e1",
+							version = 2.1,
+							actionLua = "data.m11sMajestic.resolve(46154)\nself.used=true\n",
+							name = "Resolve 46154",
+							aType = "Lua",
+						},
+					},
+					[4] = {
+						data = {
+							conditions = {
+								[1] = {
+									[1] = "fa195a14-eb74-4865-866c-748711f287c1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "3a9bbb81-f175-43bb-b88c-9a7eac11b139",
+									[2] = true,
+								},
+							},
+							uuid = "235bd4a0-df25-4139-8f37-a5a6f3b943be",
+							version = 2.1,
+							actionLua = "data.m11sMajestic.resolve(46156)\nself.used=true\n",
+							name = "Resolve 46156",
+							aType = "Lua",
+						},
+					},
+					[5] = {
+						data = {
+							conditions = {
+								[1] = {
+									[1] = "36f5cac0-d8bc-4056-a216-acd76681a6b0",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "3a9bbb81-f175-43bb-b88c-9a7eac11b139",
+									[2] = true,
+								},
+							},
+							uuid = "635f0dca-8275-49f1-9162-5df6b93bbece",
+							version = 2.1,
+							actionLua = "data.m11sMajestic.resolve(46158)\nself.used=true\n",
+							name = "Resolve 46158",
+							aType = "Lua",
+						},
+					},
+					[6] = {
+						data = {
+							conditions = {
+								[1] = {
+									[1] = "cfb61701-ed12-4c3f-af26-9cfcfd9371d1",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "3a9bbb81-f175-43bb-b88c-9a7eac11b139",
+									[2] = true,
+								},
+							},
+							uuid = "c5600976-41a3-4748-80bc-7f297585f532",
+							version = 2.1,
+							actionLua = "data.m11sMajestic.resolve(46160)\nself.used=true\n",
+							name = "Resolve 46160",
+							aType = "Lua",
+						},
+					},
+					[7] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sMajestic.resolve(46155)\nself.used=true\n",
+							name = "Arc resolve 46155",
+							uuid = "2168b396-1691-4d6c-b6ba-b6499ce8a141",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "3a9bbb81-f175-43bb-b88c-9a7eac11b139",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "dcba074a-95fe-459d-9196-287f45ccae78",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[8] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sMajestic.resolve(46157)\nself.used=true\n",
+							name = "Arc resolve 46157",
+							uuid = "bea48502-4451-4d29-9e6a-da0d39dbf61b",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "3a9bbb81-f175-43bb-b88c-9a7eac11b139",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "68cb9c8b-bf38-4507-ba55-7ab06caf9815",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[9] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sMajestic.resolve(46159)\nself.used=true\n",
+							name = "Arc resolve 46159",
+							uuid = "df691833-cc4e-4b7c-b174-12e917c42d75",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "3a9bbb81-f175-43bb-b88c-9a7eac11b139",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "9ad466fd-9c31-4514-bcee-f5b2fb72ad9f",
+									[2] = true,
+								},
+							},
+						},
+					},
+					[10] = {
+						data = {
+							aType = "Lua",
+							actionLua = "data.m11sMajestic.resolve(46161)\nself.used=true\n",
+							name = "Arc resolve 46161",
+							uuid = "541b6195-7ba8-452c-a0ac-4df7c682331f",
+							version = 2.1,
+							conditions = {
+								[1] = {
+									[1] = "3a9bbb81-f175-43bb-b88c-9a7eac11b139",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "d497b79c-2cb8-439e-b5d9-ca172d644fe4",
+									[2] = true,
+								},
+							},
+						},
+					},
+				},
+				uuid = "79282d1e-df59-4c23-b177-b7d4635f9cd3",
+				mechanicTime = 358.949,
+				timelineIndex = 101,
+				eventType = 2,
+				conditions = {
+					[1] = {
+						data = {
+							conditionLua = "return data.m11sMajestic ~= nil and data.m11sMajestic.state ~= \"Done\"",
+							category = "Lua",
+							uuid = "3a9bbb81-f175-43bb-b88c-9a7eac11b139",
+							name = "Majestic Active",
+							version = 3,
+						},
+					},
+					[2] = {
+						data = {
+							dequeueIfLuaFalse = true,
+							category = "Event",
+							uuid = "f60887c9-0769-4edd-b061-8c5dc4e3b89b",
+							eventSpellID = 46148,
+							name = "Resolve 46148",
+							eventArgType = 2,
+							version = 3,
+						},
+					},
+					[3] = {
+						data = {
+							dequeueIfLuaFalse = true,
+							category = "Event",
+							uuid = "5312774b-fe0a-4ed0-bf6c-a0435f3d80ae",
+							eventSpellID = 46146,
+							name = "Resolve 46146",
+							eventArgType = 2,
+							version = 3,
+						},
+					},
+					[4] = {
+						data = {
+							dequeueIfLuaFalse = true,
+							category = "Event",
+							uuid = "01ffc3db-a0c5-4f15-8e73-96071c206057",
+							eventSpellID = 46154,
+							name = "Resolve 46154",
+							eventArgType = 2,
+							version = 3,
+						},
+					},
+					[5] = {
+						data = {
+							dequeueIfLuaFalse = true,
+							category = "Event",
+							uuid = "fa195a14-eb74-4865-866c-748711f287c1",
+							eventSpellID = 46156,
+							name = "Resolve 46156",
+							eventArgType = 2,
+							version = 3,
+						},
+					},
+					[6] = {
+						data = {
+							dequeueIfLuaFalse = true,
+							category = "Event",
+							uuid = "36f5cac0-d8bc-4056-a216-acd76681a6b0",
+							eventSpellID = 46158,
+							name = "Resolve 46158",
+							eventArgType = 2,
+							version = 3,
+						},
+					},
+					[7] = {
+						data = {
+							dequeueIfLuaFalse = true,
+							category = "Event",
+							uuid = "cfb61701-ed12-4c3f-af26-9cfcfd9371d1",
+							eventSpellID = 46160,
+							name = "Resolve 46160",
+							eventArgType = 2,
+							version = 3,
+						},
+					},
+					[8] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46155,
+							dequeueIfLuaFalse = true,
+							name = "46155",
+							uuid = "dcba074a-95fe-459d-9196-287f45ccae78",
+							version = 3,
+						},
+					},
+					[9] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46157,
+							dequeueIfLuaFalse = true,
+							name = "46157",
+							uuid = "68cb9c8b-bf38-4507-ba55-7ab06caf9815",
+							version = 3,
+						},
+					},
+					[10] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46159,
+							dequeueIfLuaFalse = true,
+							name = "46159",
+							uuid = "9ad466fd-9c31-4514-bcee-f5b2fb72ad9f",
+							version = 3,
+						},
+					},
+					[11] = {
+						data = {
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 46161,
+							dequeueIfLuaFalse = true,
+							name = "46161",
+							uuid = "d497b79c-2cb8-439e-b5d9-ca172d644fe4",
+							version = 3,
+						},
+					},
+				},
+				loop = true,
+				name = "[Draw] Majestic Meteor - Resolves",
+				timerEndOffset = 120,
+				timerStartOffset = -15,
+				version = 2,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "if eventArgs.a1==22 then data.m11sMajestic.flip=true end\nself.used=true\n",
+							name = "Record Portal Shift",
+							uuid = "f9b8b741-b513-48a1-933d-68e26ab1cc99",
+							version = 2.1,
+							conditions = {
+								{
+									"a28fa302-9538-435c-99ed-f376a07734d6",
+									true,
+								},
+								{
+									"d423731e-0ab2-4ed8-9562-630bf6160784",
+									true,
+								},
+							},
+						},
+					},
+				},
+				conditions = {
+					{
+						data = {
+							name = "Portal Flip 22-25",
+							uuid = "a28fa302-9538-435c-99ed-f376a07734d6",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return eventArgs.a1 >= 22 and eventArgs.a1 <= 25 and eventArgs.a2 == 1",
+							dequeueIfLuaFalse = true,
+						},
+					},
+					{
+						data = {
+							name = "Majestic Active",
+							uuid = "d423731e-0ab2-4ed8-9562-630bf6160784",
+							version = 3,
+							category = "Lua",
+							conditionLua = "return data.m11sMajestic ~= nil and data.m11sMajestic.state ~= \"Done\"",
+						},
+					},
+				},
+				eventType = 14,
+				loop = true,
+				mechanicTime = 358.949,
+				name = "[Draw] Majestic Meteor - Portal Side",
+				timelineIndex = 101,
+				uuid = "614b4806-00ad-4411-a6ea-4774b097810c",
+				version = 2,
+				timeRange = true,
+				timerStartOffset = -15,
+				timerEndOffset = 120,
+			},
+		},
+
+		{
+			data = {
+				timeRange = true,
+				actions = {
+					[1] = {
+						data = {
+							conditions = {
+								[1] = {
+									[1] = "2bbebb3c-7ae7-45c8-b7d4-5117f181062f",
+									[2] = true,
+								},
+							},
+							uuid = "89102612-313b-4003-8f34-0897cd776671",
+							version = 2.1,
+							actionLua = "local s=data.m11sMajestic\ns.update()\nlocal N=data.m11sNavigation\nlocal R=RikuduoGadget and RikuduoGadget.Roster\nif N then\n    if not (R and R.ready()) then\n        N.say(\"majestic\",\"roster\",\"先在 Slots 填好八人槽位，才能画你的专属站位\")\n    else\n        local text\n        if s.state==\"TowerBait\" and s.mainX then\n            text=\"踩塔：站绿区正中，别站塔心；看白线确认击退方向，站定等飞\"\n        elseif s.state==\"MarkerBait\" then\n            local me=TensorCore.mGetPlayer()\n            local line=me and s.lines[me.id]\n            text=line and \"有线：先在外侧绿区等；无职拿到点名后，跟绿区进 Boss 脚下\" or \"无线：马上去内侧绿区贴 Boss 抢点名，拿到后跟绿区走\"\n        elseif s.state==\"Puddles1\" or s.state==\"Puddles2\" or s.state==\"Puddles3\" then\n            local n=s.state==\"Puddles1\" and 1 or s.state==\"Puddles2\" and 2 or 3\n            text=\"第 \"..n..\" 次放圈：去绿区；绿区换位再走，紫圈是下一步预告\"\n        elseif s.state==\"FinalSafe\" then\n            text=\"放圈结束：去绿区正中，站住等线和喷火结算\"\n        elseif s.state==\"ArcSafe\" then\n            text=\"击退结束：去绿区安全角，等砸地结算再动\"\n        elseif s.state==\"FinalTowerBait\" and s.showFinal then\n            if s.arcSafeDir then\n                text=s.label==\"Final tower: stay\" and \"最终塔：站绿区留在本岛；飞完再去紫圈安全角\" or \"最终塔：站绿区飞去对面岛；飞完再去紫圈安全角\"\n            else text=\"最终塔：等安全侧确认；黄圈暂时只标塔位\" end\n        elseif s.state==\"FinalTowerBait\" then\n            text=\"两轮结束：同岛集合吃连续头割，再准备最终塔\"\n        end\n        if text then N.say(\"majestic\",s.wave..\":\"..s.state..\":\"..tostring(s.showFinal)..\":\"..tostring(s.label),text) end\n    end\nelseif s.mainX and s.label and s.label~=s.lastLabel then\n    TensorCore.addAlertText(1500,\"Majestic: \"..s.label,1.2,2)\n    s.lastLabel=s.label\nend\nself.used=true\n",
+							name = "Update Current and Next Spot",
+							aType = "Lua",
+						},
+					},
+				},
+				uuid = "d9964399-918f-4cc9-8b29-ba070ca1650c",
+				mechanicTime = 358.949,
+				timelineIndex = 101,
+				eventType = 1,
+				throttleTime = 100,
+				conditions = {
+					[1] = {
+						data = {
+							conditionLua = "return data.m11sMajestic ~= nil and data.m11sMajestic.state ~= \"Done\"",
+							category = "Lua",
+							uuid = "2bbebb3c-7ae7-45c8-b7d4-5117f181062f",
+							name = "Majestic Active",
+							version = 3,
+						},
+					},
+				},
+				loop = true,
+				name = "[Draw] Majestic Meteor - Positions",
+				timerEndOffset = 120,
+				timerStartOffset = -15,
+				version = 2,
+			},
+		},
+
+		{
+			data = {
+				timeRange = true,
+				actions = {
+					[1] = {
+						data = {
+							conditions = {
+								[1] = {
+									[1] = "303644e1-bbdb-4d3a-849c-cee0c9ae4ce0",
+									[2] = true,
+								},
+							},
+							uuid = "d9613375-4d52-4479-9c98-a449612cb16d",
+							version = 2.1,
+							actionLua = "local s=data.m11sMajestic\nlocal N=data.m11sNavigation\nlocal R=RikuduoGadget and RikuduoGadget.Roster\nif not (s and s.mainX and N and R and R.ready()) then return end\nif s.state==\"FinalTowerBait\" and not s.arcSafeDir then\n    -- This solver knows the assigned tower center, not the final knockback stand-off.\n    -- An amber landmark intentionally has no player-to-center navigation line.\n    N.landmark:addDonut(s.mainX,0,s.mainZ,1.2,1.4)\n    return\nend\nN.point(s.mainX,0,s.mainZ,0.55)\nN.nextPoint(s.nextX,0,s.nextZ)\n",
+							name = "Draw Current and Next Spot",
+							aType = "Lua",
+						},
+					},
+				},
+				uuid = "6088f3f2-e2d2-479c-8ab6-e37c4cf5d87b",
+				mechanicTime = 358.949,
+				timelineIndex = 101,
+				eventType = 12,
+				conditions = {
+					[1] = {
+						data = {
+							conditionLua = "return data.m11sMajestic ~= nil and data.m11sMajestic.state ~= \"Done\"",
+							category = "Lua",
+							uuid = "303644e1-bbdb-4d3a-849c-cee0c9ae4ce0",
+							name = "Majestic Active",
+							version = 3,
+						},
+					},
+				},
+				loop = true,
+				name = "[Draw] Majestic Meteor - Spot Draw",
+				timerEndOffset = 120,
+				timerStartOffset = -15,
+				version = 2,
+			},
+		},
+
+		{
+			data = {
+				actions = {
+					{
+						data = {
+							aType = "Lua",
+							actionLua = "local s=data.m11sMajestic\nif s then s.stop() end\nself.used=true\n",
+							name = "Clear Majestic Guide",
+							uuid = "c1de21e3-1590-4dbb-a65a-2a57f0ffb723",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = {
+				},
+				eventType = 1,
+				loop = false,
+				mechanicTime = 358.949,
+				name = "[Draw] Majestic Meteor - End Cleanup",
+				timelineIndex = 101,
+				uuid = "e24796ee-aa57-4c3b-bac6-df7fe52231a8",
+				version = 2,
+				timerOffset = 120,
+			},
+		},
+	},
+	inheritedProfiles = 
+	{
+	},
+	timelineName = "r11s",
+	version = "1.5.0",	[104] =
+	{
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							name = "Danger Rectangle",
+							actionLua = "-- One timed rectangle per queued action; failed creation remains eligible to retry.\nif self.used then return end\nif not (TensorCore and TensorCore.getCachedDrawer\n    and GUI and GUI.ColorConvertFloat4ToU32) then return end\nlocal fill = GUI:ColorConvertFloat4ToU32(0.75, 0.10, 0.10, 0.08)\nlocal outline = GUI:ColorConvertFloat4ToU32(1.00, 0.95, 0.70, 0.35)\nlocal drawer = TensorCore.getCachedDrawer(fill, fill, fill, outline, 0.6)\n-- Preserve AoE detection: doNotDetect remains false.\nif drawer:addTimedCenteredRect(6000, 99.975, 0, 99.995, 40.11, 9.85, 0.004, 0, false, false) then\n    self.used = true\nend\n",
+							gVar = "ACR_RikuGNB3_CD",
+							uuid = "19f0cf94-9b79-4a98-a3b8-f1df934ba42a",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+				},
+				mechanicTime = 388.246,
+				name = "[Draw] Danger Area",
+				timeRange = true,
+				timelineIndex = 104,
+				timerEndOffset = 5,
+				timerStartOffset = -1,
+				uuid = "752ec88a-cecd-0450-861d-4e24829c1863",
+				version = 2,
+			},
+		},
+	},
+	[110] =
+	{
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							name = "Danger Rectangle",
+							actionLua = "-- One timed rectangle per queued action; failed creation remains eligible to retry.\nif self.used then return end\nif not (TensorCore and TensorCore.getCachedDrawer\n    and GUI and GUI.ColorConvertFloat4ToU32) then return end\nlocal fill = GUI:ColorConvertFloat4ToU32(0.75, 0.10, 0.10, 0.08)\nlocal outline = GUI:ColorConvertFloat4ToU32(1.00, 0.95, 0.70, 0.35)\nlocal drawer = TensorCore.getCachedDrawer(fill, fill, fill, outline, 0.6)\n-- Preserve AoE detection: doNotDetect remains false.\nif drawer:addTimedCenteredRect(6000, 99.975, 0, 99.995, 40.11, 9.85, 0.004, 0, false, false) then\n    self.used = true\nend\n",
+							gVar = "ACR_RikuGNB3_CD",
+							uuid = "6cea8146-d2b7-4dfe-8639-b57f75172c9b",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+				},
+				mechanicTime = 420.339,
+				name = "[Draw] Danger Area",
+				timeRange = true,
+				timelineIndex = 110,
+				timerEndOffset = 5,
+				timerStartOffset = -1,
+				uuid = "2d9986da-6551-e478-937e-9fcf53bfd288",
+				version = 2,
+			},
+		},
+	},
+	[121] =
+	{
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							name = "Danger Rectangle",
+							actionLua = "-- One timed rectangle per queued action; failed creation remains eligible to retry.\nif self.used then return end\nif not (TensorCore and TensorCore.getCachedDrawer\n    and GUI and GUI.ColorConvertFloat4ToU32) then return end\nlocal fill = GUI:ColorConvertFloat4ToU32(0.75, 0.10, 0.10, 0.08)\nlocal outline = GUI:ColorConvertFloat4ToU32(1.00, 0.95, 0.70, 0.35)\nlocal drawer = TensorCore.getCachedDrawer(fill, fill, fill, outline, 0.6)\n-- Preserve AoE detection: doNotDetect remains false.\nif drawer:addTimedCenteredRect(6000, 99.975, 0, 99.995, 40.11, 9.85, 0.004, 0, false, false) then\n    self.used = true\nend\n",
+							gVar = "ACR_RikuGNB3_CD",
+							uuid = "927c47b1-ede0-4aba-ac4e-3c6c75a29e28",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+				},
+				mechanicTime = 458.261,
+				name = "[Draw] Danger Area",
+				timeRange = true,
+				timelineIndex = 121,
+				timerEndOffset = 5,
+				timerStartOffset = -1,
+				uuid = "ef54799c-2c5f-7292-9233-f7d96f9023d2",
+				version = 2,
+			},
+		},
+	},
+
+}
+
+
+
+return tbl
