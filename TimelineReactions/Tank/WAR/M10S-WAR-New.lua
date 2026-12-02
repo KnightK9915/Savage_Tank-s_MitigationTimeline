@@ -3928,6 +3928,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M10S-Guide-New",
+				uuid = "a6491a6c-170a-da50-1823-523e2841241c",
+			},
+			inheritanceRoot = "Tank\\M10S-Guide-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M10S-TANKGENERAL-New",
 				uuid = "7ec3eac0-ff2f-45ec-57eb-5beab72c8f90",
 			},
@@ -4208,12 +4219,12 @@ local tbl =
 								},
 								
 								{
-									"bd5f04ac-388b-f3b0-8ab0-a8df60b0b0e2",
+									"b58cd899-766d-b11e-8816-c158a9c7a1c3",
 									true,
 								},
 								
 								{
-									"b58cd899-766d-b11e-8816-c158a9c7a1c3",
+									"bd5f04ac-388b-f3b0-8ab0-a8df60b0b0e2",
 									true,
 								},
 								
@@ -4242,17 +4253,17 @@ local tbl =
 								},
 								
 								{
-									"c6491de5-60e2-ce54-8cd0-f90e02da8382",
-									true,
-								},
-								
-								{
 									"b58cd899-766d-b11e-8816-c158a9c7a1c3",
 									true,
 								},
 								
 								{
-									"1ea32361-984d-a420-b2f0-279f5495aede",
+									"c6491de5-60e2-ce54-8cd0-f90e02da8382",
+									true,
+								},
+								
+								{
+									"04d65e22-66fb-a3a0-9d5e-c5b4f8e611b5",
 									true,
 								},
 							},
@@ -4316,20 +4327,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,1) or false",
+							name = "InsaneAir Self Target",
 							uuid = "04d65e22-66fb-a3a0-9d5e-c5b4f8e611b5",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "1ea32361-984d-a420-b2f0-279f5495aede",
 							version = 3,
 						},
 					},
@@ -4339,6 +4339,7 @@ local tbl =
 				name = "BW (20)",
 				timeRange = true,
 				timelineIndex = 45,
+				timerEndOffset = 0.5,
 				timerStartOffset = -2.5,
 				uuid = "8bb3d186-6ea5-86e8-b4c1-204a677d2c5d",
 				version = 2,
@@ -4364,12 +4365,12 @@ local tbl =
 								},
 								
 								{
-									"e1afb57f-7703-a171-b8c1-45fe31455a3d",
+									"bff0d11d-a126-a9a0-a8d2-23f8c8bd3dfe",
 									true,
 								},
 								
 								{
-									"bff0d11d-a126-a9a0-a8d2-23f8c8bd3dfe",
+									"e1afb57f-7703-a171-b8c1-45fe31455a3d",
 									true,
 								},
 								
@@ -4398,17 +4399,17 @@ local tbl =
 								},
 								
 								{
-									"f0fa70f7-205f-097c-b197-cc6ab92d5cd7",
-									true,
-								},
-								
-								{
 									"bff0d11d-a126-a9a0-a8d2-23f8c8bd3dfe",
 									true,
 								},
 								
 								{
-									"48c5a9e3-37e4-2592-9324-19135b873687",
+									"f0fa70f7-205f-097c-b197-cc6ab92d5cd7",
+									true,
+								},
+								
+								{
+									"b6d8ec8e-92ed-4ec5-8136-7bfb8798c6ac",
 									true,
 								},
 							},
@@ -4471,20 +4472,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,1) or false",
+							name = "InsaneAir Self Target",
 							uuid = "b6d8ec8e-92ed-4ec5-8136-7bfb8798c6ac",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "48c5a9e3-37e4-2592-9324-19135b873687",
 							version = 3,
 						},
 					},
@@ -4494,7 +4484,8 @@ local tbl =
 				name = "Rampart (20)",
 				timeRange = true,
 				timelineIndex = 45,
-				timerStartOffset = -10,
+				timerEndOffset = 0.5,
+				timerStartOffset = -6,
 				uuid = "8ef9a1d3-6ffa-cf32-ac19-6a53456f476a",
 				version = 2,
 			},
@@ -4519,12 +4510,12 @@ local tbl =
 								},
 								
 								{
-									"c47bbd64-cc06-26b2-a5b5-5dc1ae185bcf",
+									"65a4c699-5f21-a447-97c6-928c13247468",
 									true,
 								},
 								
 								{
-									"65a4c699-5f21-a447-97c6-928c13247468",
+									"c47bbd64-cc06-26b2-a5b5-5dc1ae185bcf",
 									true,
 								},
 								
@@ -4553,17 +4544,17 @@ local tbl =
 								},
 								
 								{
-									"aae7897a-0960-5f2a-9dc1-73189420b10d",
-									true,
-								},
-								
-								{
 									"65a4c699-5f21-a447-97c6-928c13247468",
 									true,
 								},
 								
 								{
-									"93167799-3f3b-86bf-a5d6-f140594c72fd",
+									"aae7897a-0960-5f2a-9dc1-73189420b10d",
+									true,
+								},
+								
+								{
+									"5bb26568-a195-b658-9549-acc215c2c76f",
 									true,
 								},
 							},
@@ -4626,20 +4617,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,1) or false",
+							name = "InsaneAir Self Target",
 							uuid = "5bb26568-a195-b658-9549-acc215c2c76f",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "93167799-3f3b-86bf-a5d6-f140594c72fd",
 							version = 3,
 						},
 					},
@@ -4650,6 +4630,7 @@ local tbl =
 				name = "Damnation (40)",
 				timeRange = true,
 				timelineIndex = 45,
+				timerEndOffset = 0.5,
 				timerStartOffset = -5,
 				uuid = "ab0eeedb-8078-1694-a52f-417ce563fe88",
 				version = 2,
@@ -4675,17 +4656,17 @@ local tbl =
 								},
 								
 								{
-									"e0885614-2177-53c7-998d-ff4a881a3dbb",
-									true,
-								},
-								
-								{
 									"3ee596fd-396e-9105-92d9-f14cd2931420",
 									true,
 								},
 								
 								{
-									"40dfaa8f-4e5d-0a49-85d9-e8c7f20b5454",
+									"e0885614-2177-53c7-998d-ff4a881a3dbb",
+									true,
+								},
+								
+								{
+									"5dbde349-9c4f-68cb-aad7-58dffc81f649",
 									true,
 								},
 							},
@@ -4709,12 +4690,12 @@ local tbl =
 								},
 								
 								{
-									"9f95b280-e446-3937-a663-f500623ed85f",
+									"3ee596fd-396e-9105-92d9-f14cd2931420",
 									true,
 								},
 								
 								{
-									"3ee596fd-396e-9105-92d9-f14cd2931420",
+									"9f95b280-e446-3937-a663-f500623ed85f",
 									true,
 								},
 								
@@ -4782,19 +4763,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
-							uuid = "40dfaa8f-4e5d-0a49-85d9-e8c7f20b5454",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,1) or false",
+							name = "InsaneAir Self Target",
 							uuid = "5dbde349-9c4f-68cb-aad7-58dffc81f649",
 							version = 3,
 						},
@@ -4805,7 +4775,8 @@ local tbl =
 				name = "ToB (HP Upscale)",
 				timeRange = true,
 				timelineIndex = 45,
-				timerStartOffset = -8,
+				timerEndOffset = 0.5,
+				timerStartOffset = -4,
 				uuid = "b7d7819b-0a85-5024-b552-faa6c97e0153",
 				version = 2,
 			},
@@ -4848,12 +4819,12 @@ local tbl =
 								},
 								
 								{
-									"272ab3b7-4ccf-8ab2-88ba-f023b8f03144",
+									"e61b7919-4796-2327-b10f-36bd0326e22d",
 									true,
 								},
 								
 								{
-									"e61b7919-4796-2327-b10f-36bd0326e22d",
+									"272ab3b7-4ccf-8ab2-88ba-f023b8f03144",
 									true,
 								},
 								
@@ -4862,6 +4833,7 @@ local tbl =
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "19568d09-d52b-f7bc-90e5-b4818abd1057",
 							version = 2.1,
@@ -4881,20 +4853,21 @@ local tbl =
 								},
 								
 								{
-									"3c6aafbf-6404-79a6-8502-57b30472b535",
-									true,
-								},
-								
-								{
 									"e61b7919-4796-2327-b10f-36bd0326e22d",
 									true,
 								},
 								
 								{
-									"d5113336-dbfb-bc16-8f5e-772cf75c969c",
+									"3c6aafbf-6404-79a6-8502-57b30472b535",
+									true,
+								},
+								
+								{
+									"96e211ea-da28-284f-9e60-77f1ca8bf657",
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "44fc368f-650e-c676-94b0-f3e6bf194662",
 							version = 2.1,
@@ -4953,20 +4926,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,1) or false",
+							name = "InsaneAir Self Target",
 							uuid = "96e211ea-da28-284f-9e60-77f1ca8bf657",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "d5113336-dbfb-bc16-8f5e-772cf75c969c",
 							version = 3,
 						},
 					},
@@ -4977,6 +4939,7 @@ local tbl =
 				name = "Holmgang (Invincible)",
 				timeRange = true,
 				timelineIndex = 45,
+				timerEndOffset = 0.5,
 				timerStartOffset = -2.5,
 				uuid = "9171a8fe-ba80-5d98-b5e8-df8689240768",
 				version = 2,
@@ -5416,12 +5379,12 @@ local tbl =
 								},
 								
 								{
-									"69e6a29f-0956-91b0-960f-4a3689cb15f3",
+									"d34e6a9e-ac39-9713-8721-2c620cf45113",
 									true,
 								},
 								
 								{
-									"d34e6a9e-ac39-9713-8721-2c620cf45113",
+									"69e6a29f-0956-91b0-960f-4a3689cb15f3",
 									true,
 								},
 								
@@ -5450,17 +5413,17 @@ local tbl =
 								},
 								
 								{
-									"76daaf07-d602-396f-826d-c98841c8f505",
-									true,
-								},
-								
-								{
 									"d34e6a9e-ac39-9713-8721-2c620cf45113",
 									true,
 								},
 								
 								{
-									"25b0b127-db64-391f-b8ec-2395da8953a1",
+									"76daaf07-d602-396f-826d-c98841c8f505",
+									true,
+								},
+								
+								{
+									"e0a79e35-6b36-6afd-8115-0db50d6592b2",
 									true,
 								},
 							},
@@ -5524,20 +5487,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,2) or false",
+							name = "InsaneAir Self Target",
 							uuid = "e0a79e35-6b36-6afd-8115-0db50d6592b2",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "25b0b127-db64-391f-b8ec-2395da8953a1",
 							version = 3,
 						},
 					},
@@ -5547,6 +5499,7 @@ local tbl =
 				name = "BW (20)",
 				timeRange = true,
 				timelineIndex = 48,
+				timerEndOffset = 0.5,
 				timerStartOffset = -2.5,
 				uuid = "677b7082-3127-1125-affe-e9569c2c0c8b",
 				version = 2,
@@ -5572,12 +5525,12 @@ local tbl =
 								},
 								
 								{
-									"58e35b4b-d2b8-6f23-9cb0-bee8e1df4a9a",
+									"9c56a4ba-6286-8b89-a069-4a1cabc1a6fa",
 									true,
 								},
 								
 								{
-									"9c56a4ba-6286-8b89-a069-4a1cabc1a6fa",
+									"58e35b4b-d2b8-6f23-9cb0-bee8e1df4a9a",
 									true,
 								},
 								
@@ -5606,17 +5559,17 @@ local tbl =
 								},
 								
 								{
-									"890908b9-91e9-3964-bdd7-4e11f54b2e39",
-									true,
-								},
-								
-								{
 									"9c56a4ba-6286-8b89-a069-4a1cabc1a6fa",
 									true,
 								},
 								
 								{
-									"41e7ff48-62fb-ba76-bcdf-89f9e8f8df46",
+									"890908b9-91e9-3964-bdd7-4e11f54b2e39",
+									true,
+								},
+								
+								{
+									"ef10dbc7-ee20-3be8-9e19-6ff883671354",
 									true,
 								},
 							},
@@ -5679,20 +5632,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,2) or false",
+							name = "InsaneAir Self Target",
 							uuid = "ef10dbc7-ee20-3be8-9e19-6ff883671354",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "41e7ff48-62fb-ba76-bcdf-89f9e8f8df46",
 							version = 3,
 						},
 					},
@@ -5702,7 +5644,8 @@ local tbl =
 				name = "Rampart (20)",
 				timeRange = true,
 				timelineIndex = 48,
-				timerStartOffset = -10,
+				timerEndOffset = 0.5,
+				timerStartOffset = -6,
 				uuid = "416f0504-76e5-f852-85fb-e1468bf0f5f1",
 				version = 2,
 			},
@@ -5727,12 +5670,12 @@ local tbl =
 								},
 								
 								{
-									"a1504a80-b745-544b-a8e1-c7e77f7ff1cb",
+									"589f5679-aef5-9060-8a24-06ba42422253",
 									true,
 								},
 								
 								{
-									"589f5679-aef5-9060-8a24-06ba42422253",
+									"a1504a80-b745-544b-a8e1-c7e77f7ff1cb",
 									true,
 								},
 								
@@ -5761,17 +5704,17 @@ local tbl =
 								},
 								
 								{
-									"5b9ee228-5546-eb11-9742-2d6111e64e24",
-									true,
-								},
-								
-								{
 									"589f5679-aef5-9060-8a24-06ba42422253",
 									true,
 								},
 								
 								{
-									"2e34d22d-c4b0-7c10-b0f1-964482686867",
+									"5b9ee228-5546-eb11-9742-2d6111e64e24",
+									true,
+								},
+								
+								{
+									"c96d28c8-577c-6c5f-b6c2-b02399e2c71f",
 									true,
 								},
 							},
@@ -5834,20 +5777,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,2) or false",
+							name = "InsaneAir Self Target",
 							uuid = "c96d28c8-577c-6c5f-b6c2-b02399e2c71f",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "2e34d22d-c4b0-7c10-b0f1-964482686867",
 							version = 3,
 						},
 					},
@@ -5858,6 +5790,7 @@ local tbl =
 				name = "Damnation (40)",
 				timeRange = true,
 				timelineIndex = 48,
+				timerEndOffset = 0.5,
 				timerStartOffset = -5,
 				uuid = "89c551fa-dc3f-f01a-9be1-7b9176a2f383",
 				version = 2,
@@ -5883,17 +5816,17 @@ local tbl =
 								},
 								
 								{
-									"f2d52ad9-e46c-937c-812f-ca540e050d03",
-									true,
-								},
-								
-								{
 									"3ad51724-167f-3242-bb93-c1f52b02de4d",
 									true,
 								},
 								
 								{
-									"49cdb4bd-1b2d-e380-bd10-2e2dae443bfb",
+									"f2d52ad9-e46c-937c-812f-ca540e050d03",
+									true,
+								},
+								
+								{
+									"44bbb6b5-9da7-f074-8396-43ecdd9e01de",
 									true,
 								},
 							},
@@ -5917,12 +5850,12 @@ local tbl =
 								},
 								
 								{
-									"47db3f35-3c26-8242-8bc6-bf7afd72772e",
+									"3ad51724-167f-3242-bb93-c1f52b02de4d",
 									true,
 								},
 								
 								{
-									"3ad51724-167f-3242-bb93-c1f52b02de4d",
+									"47db3f35-3c26-8242-8bc6-bf7afd72772e",
 									true,
 								},
 								
@@ -5990,19 +5923,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
-							uuid = "49cdb4bd-1b2d-e380-bd10-2e2dae443bfb",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,2) or false",
+							name = "InsaneAir Self Target",
 							uuid = "44bbb6b5-9da7-f074-8396-43ecdd9e01de",
 							version = 3,
 						},
@@ -6013,7 +5935,8 @@ local tbl =
 				name = "ToB (HP Upscale)",
 				timeRange = true,
 				timelineIndex = 48,
-				timerStartOffset = -8,
+				timerEndOffset = 0.5,
+				timerStartOffset = -4,
 				uuid = "dcfcc4a1-c17e-977b-b690-993b2200410a",
 				version = 2,
 			},
@@ -6056,12 +5979,12 @@ local tbl =
 								},
 								
 								{
-									"77bc2036-dfbf-2430-9444-015528799b76",
+									"ff9ae3b9-2c7a-95ac-8234-1ad7bcb3762f",
 									true,
 								},
 								
 								{
-									"ff9ae3b9-2c7a-95ac-8234-1ad7bcb3762f",
+									"77bc2036-dfbf-2430-9444-015528799b76",
 									true,
 								},
 								
@@ -6070,6 +5993,7 @@ local tbl =
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "d7d0662b-7a26-0fbc-b3e6-bada6611ff63",
 							version = 2.1,
@@ -6089,20 +6013,21 @@ local tbl =
 								},
 								
 								{
-									"d87e90c7-ebdf-31cb-82c1-86127cd8c6a7",
-									true,
-								},
-								
-								{
 									"ff9ae3b9-2c7a-95ac-8234-1ad7bcb3762f",
 									true,
 								},
 								
 								{
-									"5cbc4365-7150-8293-88d4-5cccd3096ad5",
+									"d87e90c7-ebdf-31cb-82c1-86127cd8c6a7",
+									true,
+								},
+								
+								{
+									"6ce4ccf6-e224-07d5-8749-a008804d0732",
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "af5f2843-df88-7007-ae00-b0ca7d9190e8",
 							version = 2.1,
@@ -6161,20 +6086,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,2) or false",
+							name = "InsaneAir Self Target",
 							uuid = "6ce4ccf6-e224-07d5-8749-a008804d0732",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "5cbc4365-7150-8293-88d4-5cccd3096ad5",
 							version = 3,
 						},
 					},
@@ -6185,6 +6099,7 @@ local tbl =
 				name = "Holmgang (Invincible)",
 				timeRange = true,
 				timelineIndex = 48,
+				timerEndOffset = 0.5,
 				timerStartOffset = -2.5,
 				uuid = "df800ddd-4e2c-a3c7-9b5f-7400f30fe521",
 				version = 2,
@@ -6624,12 +6539,12 @@ local tbl =
 								},
 								
 								{
-									"be711051-273d-ed18-83e7-a398c176d161",
+									"53ef429c-5d1c-2191-9f71-927220257036",
 									true,
 								},
 								
 								{
-									"53ef429c-5d1c-2191-9f71-927220257036",
+									"be711051-273d-ed18-83e7-a398c176d161",
 									true,
 								},
 								
@@ -6658,17 +6573,17 @@ local tbl =
 								},
 								
 								{
-									"7c99cc73-4f4a-9042-b987-25679f360115",
-									true,
-								},
-								
-								{
 									"53ef429c-5d1c-2191-9f71-927220257036",
 									true,
 								},
 								
 								{
-									"d4e9aaa9-d547-3288-ba74-186df7cb82ba",
+									"7c99cc73-4f4a-9042-b987-25679f360115",
+									true,
+								},
+								
+								{
+									"e683a449-6de1-3544-9464-f9037b6c8356",
 									true,
 								},
 							},
@@ -6732,20 +6647,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,3) or false",
+							name = "InsaneAir Self Target",
 							uuid = "e683a449-6de1-3544-9464-f9037b6c8356",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "d4e9aaa9-d547-3288-ba74-186df7cb82ba",
 							version = 3,
 						},
 					},
@@ -6755,6 +6659,7 @@ local tbl =
 				name = "BW (20)",
 				timeRange = true,
 				timelineIndex = 51,
+				timerEndOffset = 0.5,
 				timerStartOffset = -2.5,
 				uuid = "16d8f4b3-7ae5-b8c3-9204-234973f09b0d",
 				version = 2,
@@ -6780,12 +6685,12 @@ local tbl =
 								},
 								
 								{
-									"819408dd-d04b-4310-8ccc-23643273546d",
+									"9707215a-4f57-941b-9527-811c85ff5aef",
 									true,
 								},
 								
 								{
-									"9707215a-4f57-941b-9527-811c85ff5aef",
+									"819408dd-d04b-4310-8ccc-23643273546d",
 									true,
 								},
 								
@@ -6814,17 +6719,17 @@ local tbl =
 								},
 								
 								{
-									"a8416a2e-3482-331f-8bae-2cfc73420a6e",
-									true,
-								},
-								
-								{
 									"9707215a-4f57-941b-9527-811c85ff5aef",
 									true,
 								},
 								
 								{
-									"12cb7941-43cd-f4da-8de5-3b039523497f",
+									"a8416a2e-3482-331f-8bae-2cfc73420a6e",
+									true,
+								},
+								
+								{
+									"84c67f97-7eff-8c18-a7f3-d577407f0f4e",
 									true,
 								},
 							},
@@ -6887,20 +6792,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,3) or false",
+							name = "InsaneAir Self Target",
 							uuid = "84c67f97-7eff-8c18-a7f3-d577407f0f4e",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "12cb7941-43cd-f4da-8de5-3b039523497f",
 							version = 3,
 						},
 					},
@@ -6910,7 +6804,8 @@ local tbl =
 				name = "Rampart (20)",
 				timeRange = true,
 				timelineIndex = 51,
-				timerStartOffset = -10,
+				timerEndOffset = 0.5,
+				timerStartOffset = -6,
 				uuid = "a0d82a72-f069-73fc-b5c0-77e0baaf3ab0",
 				version = 2,
 			},
@@ -6935,12 +6830,12 @@ local tbl =
 								},
 								
 								{
-									"2148b885-9256-cf8b-9622-43eabb958b71",
+									"e9a9a6aa-7a7d-c96f-b108-c50f1f6b5d5c",
 									true,
 								},
 								
 								{
-									"e9a9a6aa-7a7d-c96f-b108-c50f1f6b5d5c",
+									"2148b885-9256-cf8b-9622-43eabb958b71",
 									true,
 								},
 								
@@ -6969,17 +6864,17 @@ local tbl =
 								},
 								
 								{
-									"9b1e95c0-a482-650c-ba35-92a41e9be542",
-									true,
-								},
-								
-								{
 									"e9a9a6aa-7a7d-c96f-b108-c50f1f6b5d5c",
 									true,
 								},
 								
 								{
-									"07ec28a5-ec9f-44e0-bc00-8aabfa729f06",
+									"9b1e95c0-a482-650c-ba35-92a41e9be542",
+									true,
+								},
+								
+								{
+									"78b6a8d0-a365-e636-86e7-080060e0ede0",
 									true,
 								},
 							},
@@ -7042,20 +6937,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,3) or false",
+							name = "InsaneAir Self Target",
 							uuid = "78b6a8d0-a365-e636-86e7-080060e0ede0",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "07ec28a5-ec9f-44e0-bc00-8aabfa729f06",
 							version = 3,
 						},
 					},
@@ -7066,6 +6950,7 @@ local tbl =
 				name = "Damnation (40)",
 				timeRange = true,
 				timelineIndex = 51,
+				timerEndOffset = 0.5,
 				timerStartOffset = -5,
 				uuid = "fc029eea-f485-0335-b3fd-5c37f36f3ee5",
 				version = 2,
@@ -7091,17 +6976,17 @@ local tbl =
 								},
 								
 								{
-									"7ff5f73c-0b3a-858b-b07e-feef229d9000",
-									true,
-								},
-								
-								{
 									"c51d4d1e-85ce-425c-9d4c-635b04047c33",
 									true,
 								},
 								
 								{
-									"b3e0fa6a-1643-a764-85da-dda8d03f7616",
+									"7ff5f73c-0b3a-858b-b07e-feef229d9000",
+									true,
+								},
+								
+								{
+									"3044228b-c599-1042-8227-9f2b87229b9e",
 									true,
 								},
 							},
@@ -7125,12 +7010,12 @@ local tbl =
 								},
 								
 								{
-									"53ec5cba-9121-c857-bf48-627fedef86e3",
+									"c51d4d1e-85ce-425c-9d4c-635b04047c33",
 									true,
 								},
 								
 								{
-									"c51d4d1e-85ce-425c-9d4c-635b04047c33",
+									"53ec5cba-9121-c857-bf48-627fedef86e3",
 									true,
 								},
 								
@@ -7198,19 +7083,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
-							uuid = "b3e0fa6a-1643-a764-85da-dda8d03f7616",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,3) or false",
+							name = "InsaneAir Self Target",
 							uuid = "3044228b-c599-1042-8227-9f2b87229b9e",
 							version = 3,
 						},
@@ -7221,7 +7095,8 @@ local tbl =
 				name = "ToB (HP Upscale)",
 				timeRange = true,
 				timelineIndex = 51,
-				timerStartOffset = -8,
+				timerEndOffset = 0.5,
+				timerStartOffset = -4,
 				uuid = "6e036e52-a46b-e061-8388-2009598ad9c2",
 				version = 2,
 			},
@@ -7264,12 +7139,12 @@ local tbl =
 								},
 								
 								{
-									"3ee2a38f-81ee-51e7-b61a-690e6b64a2fd",
+									"8c4a623e-5ce7-627e-b06d-8e188505ec04",
 									true,
 								},
 								
 								{
-									"8c4a623e-5ce7-627e-b06d-8e188505ec04",
+									"3ee2a38f-81ee-51e7-b61a-690e6b64a2fd",
 									true,
 								},
 								
@@ -7278,6 +7153,7 @@ local tbl =
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "f95a2590-3d05-848b-b41f-a8c912e61528",
 							version = 2.1,
@@ -7297,20 +7173,21 @@ local tbl =
 								},
 								
 								{
-									"c821593a-29b5-0e78-bdf9-93e1fc7d1097",
-									true,
-								},
-								
-								{
 									"8c4a623e-5ce7-627e-b06d-8e188505ec04",
 									true,
 								},
 								
 								{
-									"6d488685-d722-df33-ae6d-96fce33ef6be",
+									"c821593a-29b5-0e78-bdf9-93e1fc7d1097",
+									true,
+								},
+								
+								{
+									"4c5793bd-6372-561a-a540-c84215e55bd5",
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "d9e96ec7-00fc-53e1-b242-ea8cddfa4b34",
 							version = 2.1,
@@ -7369,20 +7246,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,3) or false",
+							name = "InsaneAir Self Target",
 							uuid = "4c5793bd-6372-561a-a540-c84215e55bd5",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "6d488685-d722-df33-ae6d-96fce33ef6be",
 							version = 3,
 						},
 					},
@@ -7393,6 +7259,7 @@ local tbl =
 				name = "Holmgang (Invincible)",
 				timeRange = true,
 				timelineIndex = 51,
+				timerEndOffset = 0.5,
 				timerStartOffset = -2.5,
 				uuid = "d90beea2-d38d-88f5-9fce-9b9a237eb331",
 				version = 2,
@@ -7862,12 +7729,12 @@ local tbl =
 								},
 								
 								{
-									"f59f553f-4ce1-afa3-ab4b-1e5def942085",
+									"65812c94-2135-3b8c-92b2-3fcdec460906",
 									true,
 								},
 								
 								{
-									"65812c94-2135-3b8c-92b2-3fcdec460906",
+									"f59f553f-4ce1-afa3-ab4b-1e5def942085",
 									true,
 								},
 								
@@ -7896,17 +7763,17 @@ local tbl =
 								},
 								
 								{
-									"126ebb1f-8a93-bfe4-986f-8f2b250928c2",
-									true,
-								},
-								
-								{
 									"65812c94-2135-3b8c-92b2-3fcdec460906",
 									true,
 								},
 								
 								{
-									"df2bdbaf-64d3-6cf1-82d8-903c19444def",
+									"126ebb1f-8a93-bfe4-986f-8f2b250928c2",
+									true,
+								},
+								
+								{
+									"06a3fcf4-7383-4648-9320-375dc9c9e20f",
 									true,
 								},
 							},
@@ -7969,20 +7836,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,4) or false",
+							name = "InsaneAir Self Target",
 							uuid = "06a3fcf4-7383-4648-9320-375dc9c9e20f",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "df2bdbaf-64d3-6cf1-82d8-903c19444def",
 							version = 3,
 						},
 					},
@@ -7992,7 +7848,8 @@ local tbl =
 				name = "Rampart (20)",
 				timeRange = true,
 				timelineIndex = 54,
-				timerStartOffset = -10,
+				timerEndOffset = 0.5,
+				timerStartOffset = -6,
 				uuid = "dd351acf-b82d-1781-befe-b18311c91716",
 				version = 2,
 			},
@@ -8017,12 +7874,12 @@ local tbl =
 								},
 								
 								{
-									"09ecc388-bdbd-35e8-9ceb-81e258417c3e",
+									"9aad952a-2523-ce21-ab2a-b32532c5c97a",
 									true,
 								},
 								
 								{
-									"9aad952a-2523-ce21-ab2a-b32532c5c97a",
+									"09ecc388-bdbd-35e8-9ceb-81e258417c3e",
 									true,
 								},
 								
@@ -8051,17 +7908,17 @@ local tbl =
 								},
 								
 								{
-									"cc75df0e-2e21-e8a2-b92f-a70017bf3a8a",
-									true,
-								},
-								
-								{
 									"9aad952a-2523-ce21-ab2a-b32532c5c97a",
 									true,
 								},
 								
 								{
-									"000b5123-946d-9bbd-bf78-7df84a8445f2",
+									"cc75df0e-2e21-e8a2-b92f-a70017bf3a8a",
+									true,
+								},
+								
+								{
+									"e4510674-3101-c0ab-9793-e9f9f0872938",
 									true,
 								},
 							},
@@ -8124,20 +7981,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,4) or false",
+							name = "InsaneAir Self Target",
 							uuid = "e4510674-3101-c0ab-9793-e9f9f0872938",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "000b5123-946d-9bbd-bf78-7df84a8445f2",
 							version = 3,
 						},
 					},
@@ -8148,6 +7994,7 @@ local tbl =
 				name = "Damnation (40)",
 				timeRange = true,
 				timelineIndex = 54,
+				timerEndOffset = 0.5,
 				timerStartOffset = -5,
 				uuid = "c9510ee4-0af9-2eea-a62d-2fd2712f91a8",
 				version = 2,
@@ -8173,12 +8020,12 @@ local tbl =
 								},
 								
 								{
-									"2f4ca09c-bcee-d09f-8136-ad2b56a144e3",
+									"58123a18-2264-9b39-8588-b428ac65a935",
 									true,
 								},
 								
 								{
-									"58123a18-2264-9b39-8588-b428ac65a935",
+									"2f4ca09c-bcee-d09f-8136-ad2b56a144e3",
 									true,
 								},
 								
@@ -8207,17 +8054,17 @@ local tbl =
 								},
 								
 								{
-									"03fabaa9-dfdc-d317-87e6-757e7cc268c2",
-									true,
-								},
-								
-								{
 									"58123a18-2264-9b39-8588-b428ac65a935",
 									true,
 								},
 								
 								{
-									"6a00d668-57e8-5831-a980-983cbd2f31fd",
+									"03fabaa9-dfdc-d317-87e6-757e7cc268c2",
+									true,
+								},
+								
+								{
+									"39cf6a75-82e1-c113-8764-db7149519555",
 									true,
 								},
 							},
@@ -8280,20 +8127,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,4) or false",
+							name = "InsaneAir Self Target",
 							uuid = "39cf6a75-82e1-c113-8764-db7149519555",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "6a00d668-57e8-5831-a980-983cbd2f31fd",
 							version = 3,
 						},
 					},
@@ -8303,7 +8139,8 @@ local tbl =
 				name = "ToB (HP Upscale)",
 				timeRange = true,
 				timelineIndex = 54,
-				timerStartOffset = -8,
+				timerEndOffset = 0.5,
+				timerStartOffset = -4,
 				uuid = "2f437fc9-1438-75ad-867d-c3d08c5da73c",
 				version = 2,
 			},
@@ -8346,12 +8183,12 @@ local tbl =
 								},
 								
 								{
-									"d51d7399-2e72-e9c0-b594-bb617d6f964b",
+									"b8c7bf9b-5a34-e5a0-a2a3-52993f31c6ef",
 									true,
 								},
 								
 								{
-									"b8c7bf9b-5a34-e5a0-a2a3-52993f31c6ef",
+									"d51d7399-2e72-e9c0-b594-bb617d6f964b",
 									true,
 								},
 								
@@ -8360,6 +8197,7 @@ local tbl =
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "c99fa037-a8b4-07d6-b1b6-54a65e5ce778",
 							version = 2.1,
@@ -8379,20 +8217,21 @@ local tbl =
 								},
 								
 								{
-									"c6a0bbae-3e86-d799-9659-11d0c39ab037",
-									true,
-								},
-								
-								{
 									"b8c7bf9b-5a34-e5a0-a2a3-52993f31c6ef",
 									true,
 								},
 								
 								{
-									"06a46e01-987e-5c42-bc71-2da41653f1c2",
+									"c6a0bbae-3e86-d799-9659-11d0c39ab037",
+									true,
+								},
+								
+								{
+									"5794103f-b88d-8bcd-a8f7-fce2213ad0a9",
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "904eb063-9bf5-5621-9b4b-e525f9e5aca7",
 							version = 2.1,
@@ -8451,20 +8290,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,4) or false",
+							name = "InsaneAir Self Target",
 							uuid = "5794103f-b88d-8bcd-a8f7-fce2213ad0a9",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "06a46e01-987e-5c42-bc71-2da41653f1c2",
 							version = 3,
 						},
 					},
@@ -8475,6 +8303,7 @@ local tbl =
 				name = "Holmgang (Invincible)",
 				timeRange = true,
 				timelineIndex = 54,
+				timerEndOffset = 0.5,
 				timerStartOffset = -2.5,
 				uuid = "720a4649-70e8-f8e8-ae57-209c316a0151",
 				version = 2,
@@ -8867,6 +8696,152 @@ local tbl =
 				timelineIndex = 54,
 				timerStartOffset = -1.5,
 				uuid = "7b2b3945-b26c-ece3-83c8-fd2fb41a722f",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 25751,
+							conditions = 
+							{
+								
+								{
+									"f37d10d0-b33f-b25c-a7ca-305783ad581f",
+									true,
+								},
+								
+								{
+									"0b7f2560-8a96-bc81-b4e1-45ddcfc4c6cf",
+									true,
+								},
+								
+								{
+									"754fe28a-5670-1dfa-aa22-85473cc8243e",
+									true,
+								},
+								
+								{
+									"70117bfe-9bc9-cd1b-b810-18046ce8a508",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							uuid = "cf1ce9dc-c6d9-d679-bb70-02b60f8c166f",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 25751,
+							conditions = 
+							{
+								
+								{
+									"f37d10d0-b33f-b25c-a7ca-305783ad581f",
+									true,
+								},
+								
+								{
+									"0b7f2560-8a96-bc81-b4e1-45ddcfc4c6cf",
+									true,
+								},
+								
+								{
+									"cdafd889-b5a0-a899-9320-898e4b2d2f94",
+									true,
+								},
+								
+								{
+									"70117bfe-9bc9-cd1b-b810-18046ce8a508",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							uuid = "ffcf05b4-e805-0af3-99aa-90afdd49f895",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 25751,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							name = "CD BW",
+							uuid = "f37d10d0-b33f-b25c-a7ca-305783ad581f",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "754fe28a-5670-1dfa-aa22-85473cc8243e",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "cdafd889-b5a0-a899-9320-898e4b2d2f94",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "0b7f2560-8a96-bc81-b4e1-45ddcfc4c6cf",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(1,4) or false",
+							name = "InsaneAir Self Target",
+							uuid = "70117bfe-9bc9-cd1b-b810-18046ce8a508",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "WAR",
+				mechanicTime = 219.702,
+				name = "BW (20)",
+				timeRange = true,
+				timelineIndex = 54,
+				timerEndOffset = 0.5,
+				timerStartOffset = -2.5,
+				uuid = "9006d4f8-0873-6606-af42-532e6ffd7ad2",
 				version = 2,
 			},
 		},
@@ -13987,6 +13962,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M10S-Guide-New",
+				uuid = "9e21c155-f4e8-a939-63aa-03d3b4c4a785",
+			},
+			inheritanceRoot = "Tank\\M10S-Guide-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M10S-TANKGENERAL-New",
 				uuid = "1e35c01d-16d3-0b19-094e-0d9b128604ed",
 			},
@@ -14294,6 +14280,11 @@ local tbl =
 								},
 								
 								{
+									"e6cc08b2-a879-fa53-8769-2e0987545c00",
+									true,
+								},
+								
+								{
 									"7f62705d-796a-66ca-981e-7c09eb9cacaa",
 									true,
 								},
@@ -14323,7 +14314,12 @@ local tbl =
 								},
 								
 								{
-									"c3402e06-4df5-6a97-8906-f8edee564ee8",
+									"e3e543ba-f595-79ca-8c3e-adf5c4871c0c",
+									true,
+								},
+								
+								{
+									"7f62705d-796a-66ca-981e-7c09eb9cacaa",
 									true,
 								},
 							},
@@ -14365,8 +14361,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,1) or false",
+							name = "InsaneAir Self Target",
 							uuid = "7f62705d-796a-66ca-981e-7c09eb9cacaa",
 							version = 3,
 						},
@@ -14376,9 +14372,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "c3402e06-4df5-6a97-8906-f8edee564ee8",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "e6cc08b2-a879-fa53-8769-2e0987545c00",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "e3e543ba-f595-79ca-8c3e-adf5c4871c0c",
 							version = 3,
 						},
 					},
@@ -14388,6 +14395,7 @@ local tbl =
 				name = "BW (20)",
 				timeRange = true,
 				timelineIndex = 132,
+				timerEndOffset = 0.5,
 				timerStartOffset = -2.5,
 				uuid = "84b4a2b6-33ff-79d1-a636-8f7353413d1e",
 				version = 2,
@@ -14414,6 +14422,11 @@ local tbl =
 								
 								{
 									"05aa1fb2-2697-b5e8-8c5e-4348ca272b99",
+									true,
+								},
+								
+								{
+									"6a4e8dab-1190-dab3-b0b5-57a1933f9374",
 									true,
 								},
 								
@@ -14447,7 +14460,12 @@ local tbl =
 								},
 								
 								{
-									"b1bc6b52-538d-2e16-ab16-1d089454dcf8",
+									"d70d5b0e-5c12-9b81-bcf8-b52aa1c5266e",
+									true,
+								},
+								
+								{
+									"19e3b6dc-c10b-77ff-9ad0-411f8cb3e334",
 									true,
 								},
 							},
@@ -14488,8 +14506,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,1) or false",
+							name = "InsaneAir Self Target",
 							uuid = "19e3b6dc-c10b-77ff-9ad0-411f8cb3e334",
 							version = 3,
 						},
@@ -14499,9 +14517,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "b1bc6b52-538d-2e16-ab16-1d089454dcf8",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "6a4e8dab-1190-dab3-b0b5-57a1933f9374",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "d70d5b0e-5c12-9b81-bcf8-b52aa1c5266e",
 							version = 3,
 						},
 					},
@@ -14511,7 +14540,8 @@ local tbl =
 				name = "Rampart (20)",
 				timeRange = true,
 				timelineIndex = 132,
-				timerStartOffset = -10,
+				timerEndOffset = 0.5,
+				timerStartOffset = -6,
 				uuid = "f89e762c-e452-acad-8cfd-f9d528ab8e98",
 				version = 2,
 			},
@@ -14541,7 +14571,12 @@ local tbl =
 								},
 								
 								{
-									"15ca3822-cbb8-ef47-98c4-eefda0f7fd87",
+									"b35687a2-e08b-702b-80cc-56605076c5e8",
+									true,
+								},
+								
+								{
+									"209dfcdb-150d-9665-b0b3-504f3d3ddfee",
 									true,
 								},
 							},
@@ -14566,6 +14601,11 @@ local tbl =
 								
 								{
 									"af6bd195-d448-70ba-9ea5-744d374af25d",
+									true,
+								},
+								
+								{
+									"0a7cf260-2e6c-b4cf-bb23-d60a9c35ba84",
 									true,
 								},
 								
@@ -14611,9 +14651,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
-							uuid = "15ca3822-cbb8-ef47-98c4-eefda0f7fd87",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,1) or false",
+							name = "InsaneAir Self Target",
+							uuid = "209dfcdb-150d-9665-b0b3-504f3d3ddfee",
 							version = 3,
 						},
 					},
@@ -14622,9 +14662,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "209dfcdb-150d-9665-b0b3-504f3d3ddfee",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "b35687a2-e08b-702b-80cc-56605076c5e8",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "0a7cf260-2e6c-b4cf-bb23-d60a9c35ba84",
 							version = 3,
 						},
 					},
@@ -14635,6 +14686,7 @@ local tbl =
 				name = "Damnation (40)",
 				timeRange = true,
 				timelineIndex = 132,
+				timerEndOffset = 0.5,
 				timerStartOffset = -5,
 				uuid = "2341cef6-e293-5393-82d6-be04bd8cbd7d",
 				version = 2,
@@ -14661,6 +14713,11 @@ local tbl =
 								
 								{
 									"cfa7418a-ecd1-b42e-97b8-a1e9c8d19c07",
+									true,
+								},
+								
+								{
+									"fe88ee77-1ac2-b7f9-97e7-0056b3dfd02e",
 									true,
 								},
 								
@@ -14694,7 +14751,12 @@ local tbl =
 								},
 								
 								{
-									"d09568e0-6e5b-4225-9fb7-2e642e6f9b88",
+									"f31e5aa0-25e6-9885-8113-6a9dc2976b05",
+									true,
+								},
+								
+								{
+									"ae157d48-fe05-70b6-bf75-276db8bcca07",
 									true,
 								},
 							},
@@ -14735,8 +14797,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,1) or false",
+							name = "InsaneAir Self Target",
 							uuid = "ae157d48-fe05-70b6-bf75-276db8bcca07",
 							version = 3,
 						},
@@ -14746,9 +14808,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "d09568e0-6e5b-4225-9fb7-2e642e6f9b88",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "fe88ee77-1ac2-b7f9-97e7-0056b3dfd02e",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "f31e5aa0-25e6-9885-8113-6a9dc2976b05",
 							version = 3,
 						},
 					},
@@ -14758,7 +14831,8 @@ local tbl =
 				name = "ToB (HP Upscale)",
 				timeRange = true,
 				timelineIndex = 132,
-				timerStartOffset = -8,
+				timerEndOffset = 0.5,
+				timerStartOffset = -4,
 				uuid = "68c82cec-5b0b-a78a-950e-7b77a82a84a0",
 				version = 2,
 			},
@@ -14806,10 +14880,16 @@ local tbl =
 								},
 								
 								{
+									"222c0239-f5f7-5cfa-8d39-0cc5baec18a1",
+									true,
+								},
+								
+								{
 									"000509ba-a6d9-8dbb-b11a-bdbedef852a9",
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "69c1363b-7b2c-27d0-bdf3-ceed30120164",
 							version = 2.1,
@@ -14834,10 +14914,16 @@ local tbl =
 								},
 								
 								{
-									"d8585dbf-6504-d81e-bf0a-c7a053f2dc4f",
+									"14fd3859-aa99-58e9-9ea9-28eb09853717",
+									true,
+								},
+								
+								{
+									"000509ba-a6d9-8dbb-b11a-bdbedef852a9",
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "80a07d1c-c5b4-b94f-afa6-cec614af3757",
 							version = 2.1,
@@ -14874,8 +14960,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,1) or false",
+							name = "InsaneAir Self Target",
 							uuid = "000509ba-a6d9-8dbb-b11a-bdbedef852a9",
 							version = 3,
 						},
@@ -14885,9 +14971,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "d8585dbf-6504-d81e-bf0a-c7a053f2dc4f",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "222c0239-f5f7-5cfa-8d39-0cc5baec18a1",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "14fd3859-aa99-58e9-9ea9-28eb09853717",
 							version = 3,
 						},
 					},
@@ -14898,6 +14995,7 @@ local tbl =
 				name = "Holmgang (Invincible)",
 				timeRange = true,
 				timelineIndex = 132,
+				timerEndOffset = 0.5,
 				timerStartOffset = -2.5,
 				uuid = "011ad664-807d-a2dc-8eb8-9b6d7fd130c4",
 				version = 2,
@@ -15356,6 +15454,11 @@ local tbl =
 								},
 								
 								{
+									"d36d70d8-2347-ac73-b37f-826d59908b17",
+									true,
+								},
+								
+								{
 									"86bf0486-dd5a-2eac-9240-6522aa6b43d3",
 									true,
 								},
@@ -15385,7 +15488,12 @@ local tbl =
 								},
 								
 								{
-									"8a032018-0d46-33fb-9d32-eb8ea664e8cb",
+									"5d088a10-b338-b9a9-b57d-70608acb8c3a",
+									true,
+								},
+								
+								{
+									"86bf0486-dd5a-2eac-9240-6522aa6b43d3",
 									true,
 								},
 							},
@@ -15427,8 +15535,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,2) or false",
+							name = "InsaneAir Self Target",
 							uuid = "86bf0486-dd5a-2eac-9240-6522aa6b43d3",
 							version = 3,
 						},
@@ -15438,9 +15546,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "8a032018-0d46-33fb-9d32-eb8ea664e8cb",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "d36d70d8-2347-ac73-b37f-826d59908b17",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "5d088a10-b338-b9a9-b57d-70608acb8c3a",
 							version = 3,
 						},
 					},
@@ -15450,6 +15569,7 @@ local tbl =
 				name = "BW (20)",
 				timeRange = true,
 				timelineIndex = 136,
+				timerEndOffset = 0.5,
 				timerStartOffset = -2.5,
 				uuid = "58341b95-7e30-083e-a341-676aa01a78c5",
 				version = 2,
@@ -15476,6 +15596,11 @@ local tbl =
 								
 								{
 									"95443e60-a933-fb5e-b352-3a33bdb674ab",
+									true,
+								},
+								
+								{
+									"8d58e485-26df-87ca-b87c-ec295517384c",
 									true,
 								},
 								
@@ -15509,7 +15634,12 @@ local tbl =
 								},
 								
 								{
-									"c61d6f2a-8824-6668-8bd6-0f2bda47188f",
+									"b6b3cb7b-c375-9246-9a67-44f0733c8867",
+									true,
+								},
+								
+								{
+									"539f1211-55c8-7d14-8ccd-c67b85ebdc9c",
 									true,
 								},
 							},
@@ -15550,8 +15680,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,2) or false",
+							name = "InsaneAir Self Target",
 							uuid = "539f1211-55c8-7d14-8ccd-c67b85ebdc9c",
 							version = 3,
 						},
@@ -15561,9 +15691,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "c61d6f2a-8824-6668-8bd6-0f2bda47188f",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "8d58e485-26df-87ca-b87c-ec295517384c",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "b6b3cb7b-c375-9246-9a67-44f0733c8867",
 							version = 3,
 						},
 					},
@@ -15573,7 +15714,8 @@ local tbl =
 				name = "Rampart (20)",
 				timeRange = true,
 				timelineIndex = 136,
-				timerStartOffset = -10,
+				timerEndOffset = 0.5,
+				timerStartOffset = -6,
 				uuid = "673592a0-47bc-1127-9279-42a736711ab9",
 				version = 2,
 			},
@@ -15599,6 +15741,11 @@ local tbl =
 								
 								{
 									"e5cbfbc7-94c6-59b9-a954-22efaef27a23",
+									true,
+								},
+								
+								{
+									"ac7a5c63-f268-239f-9415-0f96e4cdef05",
 									true,
 								},
 								
@@ -15632,7 +15779,12 @@ local tbl =
 								},
 								
 								{
-									"f1c06629-1574-aa52-8350-6d14ba407467",
+									"fb8e7937-cab4-d72e-86f3-c3ed6ed8d76c",
+									true,
+								},
+								
+								{
+									"a265b92b-b548-40cf-b557-264a4eb79edc",
 									true,
 								},
 							},
@@ -15673,8 +15825,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,2) or false",
+							name = "InsaneAir Self Target",
 							uuid = "a265b92b-b548-40cf-b557-264a4eb79edc",
 							version = 3,
 						},
@@ -15684,9 +15836,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "f1c06629-1574-aa52-8350-6d14ba407467",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "ac7a5c63-f268-239f-9415-0f96e4cdef05",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "fb8e7937-cab4-d72e-86f3-c3ed6ed8d76c",
 							version = 3,
 						},
 					},
@@ -15697,6 +15860,7 @@ local tbl =
 				name = "Damnation (40)",
 				timeRange = true,
 				timelineIndex = 136,
+				timerEndOffset = 0.5,
 				timerStartOffset = -5,
 				uuid = "d855aa94-d036-73da-b209-66b1890eb0bc",
 				version = 2,
@@ -15727,7 +15891,12 @@ local tbl =
 								},
 								
 								{
-									"57e1fa67-caf7-7983-8fc1-7c571df7c4e2",
+									"6565740a-6ba9-cf83-954b-b33e620ccf57",
+									true,
+								},
+								
+								{
+									"c3966040-9bf9-d927-b15e-2fa792145a16",
 									true,
 								},
 							},
@@ -15752,6 +15921,11 @@ local tbl =
 								
 								{
 									"50447840-ddfd-c178-83ec-3c0ee44b642d",
+									true,
+								},
+								
+								{
+									"0f81f67f-13bb-c5dd-b04b-56c370c28fe3",
 									true,
 								},
 								
@@ -15797,9 +15971,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
-							uuid = "57e1fa67-caf7-7983-8fc1-7c571df7c4e2",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,2) or false",
+							name = "InsaneAir Self Target",
+							uuid = "c3966040-9bf9-d927-b15e-2fa792145a16",
 							version = 3,
 						},
 					},
@@ -15808,9 +15982,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "c3966040-9bf9-d927-b15e-2fa792145a16",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "6565740a-6ba9-cf83-954b-b33e620ccf57",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "0f81f67f-13bb-c5dd-b04b-56c370c28fe3",
 							version = 3,
 						},
 					},
@@ -15820,7 +16005,8 @@ local tbl =
 				name = "ToB (HP Upscale)",
 				timeRange = true,
 				timelineIndex = 136,
-				timerStartOffset = -8,
+				timerEndOffset = 0.5,
+				timerStartOffset = -4,
 				uuid = "779479ec-39d2-2030-82ba-207372010b88",
 				version = 2,
 			},
@@ -15868,10 +16054,16 @@ local tbl =
 								},
 								
 								{
-									"a7a6ee47-d522-d950-bafa-57e8e9a51861",
+									"f04e786a-3176-a87c-96d1-ab4ab0fd2f3f",
+									true,
+								},
+								
+								{
+									"bb12e755-3ef3-5a95-a3ad-8901ec447035",
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "16418a02-b5eb-e4ec-aeb7-49623769d839",
 							version = 2.1,
@@ -15896,10 +16088,16 @@ local tbl =
 								},
 								
 								{
+									"eb240b83-74d3-b978-abe7-fdd121822829",
+									true,
+								},
+								
+								{
 									"bb12e755-3ef3-5a95-a3ad-8901ec447035",
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "1da8f47e-6a5d-fca5-a0d2-0d07b44af405",
 							version = 2.1,
@@ -15936,9 +16134,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
-							uuid = "a7a6ee47-d522-d950-bafa-57e8e9a51861",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,2) or false",
+							name = "InsaneAir Self Target",
+							uuid = "bb12e755-3ef3-5a95-a3ad-8901ec447035",
 							version = 3,
 						},
 					},
@@ -15947,9 +16145,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "bb12e755-3ef3-5a95-a3ad-8901ec447035",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "f04e786a-3176-a87c-96d1-ab4ab0fd2f3f",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "eb240b83-74d3-b978-abe7-fdd121822829",
 							version = 3,
 						},
 					},
@@ -15960,6 +16169,7 @@ local tbl =
 				name = "Holmgang (Invincible)",
 				timeRange = true,
 				timelineIndex = 136,
+				timerEndOffset = 0.5,
 				timerStartOffset = -2.5,
 				uuid = "66142caa-f86b-823d-8f66-3bc48f352a72",
 				version = 2,
@@ -16418,6 +16628,11 @@ local tbl =
 								},
 								
 								{
+									"66c4faef-edf6-a319-a911-015d1e31ba10",
+									true,
+								},
+								
+								{
 									"72dd5c6b-83e6-f7c6-89d8-84bda0d61e04",
 									true,
 								},
@@ -16447,7 +16662,12 @@ local tbl =
 								},
 								
 								{
-									"f51e5a8a-28a3-e9bf-910f-f570bf032cf6",
+									"8d8aa7e0-8117-a52f-b591-f35e33430e88",
+									true,
+								},
+								
+								{
+									"72dd5c6b-83e6-f7c6-89d8-84bda0d61e04",
 									true,
 								},
 							},
@@ -16489,8 +16709,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,3) or false",
+							name = "InsaneAir Self Target",
 							uuid = "72dd5c6b-83e6-f7c6-89d8-84bda0d61e04",
 							version = 3,
 						},
@@ -16500,9 +16720,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "f51e5a8a-28a3-e9bf-910f-f570bf032cf6",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "66c4faef-edf6-a319-a911-015d1e31ba10",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "8d8aa7e0-8117-a52f-b591-f35e33430e88",
 							version = 3,
 						},
 					},
@@ -16512,6 +16743,7 @@ local tbl =
 				name = "BW (20)",
 				timeRange = true,
 				timelineIndex = 140,
+				timerEndOffset = 0.5,
 				timerStartOffset = -2.5,
 				uuid = "7c744a9f-3ec3-dcac-be8f-1f99ccd8b844",
 				version = 2,
@@ -16538,6 +16770,11 @@ local tbl =
 								
 								{
 									"bbc2b3d5-cb24-8536-a6d6-6f275e2d8286",
+									true,
+								},
+								
+								{
+									"1ea416b2-9366-3fac-b138-cb226ea36dfe",
 									true,
 								},
 								
@@ -16571,7 +16808,12 @@ local tbl =
 								},
 								
 								{
-									"e5312865-aa90-30d3-a394-d9270e60db7f",
+									"6bc76c87-c058-ad97-8a0c-dc6c148b801a",
+									true,
+								},
+								
+								{
+									"3537f51a-e3ff-579b-af7a-66f2b0fd8204",
 									true,
 								},
 							},
@@ -16612,8 +16854,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,3) or false",
+							name = "InsaneAir Self Target",
 							uuid = "3537f51a-e3ff-579b-af7a-66f2b0fd8204",
 							version = 3,
 						},
@@ -16623,9 +16865,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "e5312865-aa90-30d3-a394-d9270e60db7f",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "1ea416b2-9366-3fac-b138-cb226ea36dfe",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "6bc76c87-c058-ad97-8a0c-dc6c148b801a",
 							version = 3,
 						},
 					},
@@ -16635,7 +16888,8 @@ local tbl =
 				name = "Rampart (20)",
 				timeRange = true,
 				timelineIndex = 140,
-				timerStartOffset = -10,
+				timerEndOffset = 0.5,
+				timerStartOffset = -6,
 				uuid = "1d6cf731-8a71-31e4-b0ac-27ed57811e0d",
 				version = 2,
 			},
@@ -16661,6 +16915,11 @@ local tbl =
 								
 								{
 									"a7e0a383-c3c5-6451-adec-eed4922bc54e",
+									true,
+								},
+								
+								{
+									"f22548af-12f7-1b29-854d-db0e8ca369d4",
 									true,
 								},
 								
@@ -16694,7 +16953,12 @@ local tbl =
 								},
 								
 								{
-									"0e062064-900a-0deb-8452-a09d7f44c91f",
+									"9e971262-a5e0-90fe-8b35-7e1ae53aef41",
+									true,
+								},
+								
+								{
+									"cef1e992-51cd-ef3e-9e99-5831e9750bea",
 									true,
 								},
 							},
@@ -16735,8 +16999,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,3) or false",
+							name = "InsaneAir Self Target",
 							uuid = "cef1e992-51cd-ef3e-9e99-5831e9750bea",
 							version = 3,
 						},
@@ -16746,9 +17010,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "0e062064-900a-0deb-8452-a09d7f44c91f",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "f22548af-12f7-1b29-854d-db0e8ca369d4",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "9e971262-a5e0-90fe-8b35-7e1ae53aef41",
 							version = 3,
 						},
 					},
@@ -16759,6 +17034,7 @@ local tbl =
 				name = "Damnation (40)",
 				timeRange = true,
 				timelineIndex = 140,
+				timerEndOffset = 0.5,
 				timerStartOffset = -5,
 				uuid = "545c2e31-5a01-09ef-bd57-0620b3877759",
 				version = 2,
@@ -16789,7 +17065,12 @@ local tbl =
 								},
 								
 								{
-									"37a15d13-5415-5944-a6c6-e85ef3216ee5",
+									"abcc11ee-7724-51ad-89c1-96052803cde5",
+									true,
+								},
+								
+								{
+									"8b96df04-69c9-9f84-9a58-1fcc8cea1bc4",
 									true,
 								},
 							},
@@ -16814,6 +17095,11 @@ local tbl =
 								
 								{
 									"422a3a61-09c6-2702-a92b-b442c9ae7213",
+									true,
+								},
+								
+								{
+									"4b9ac06d-32d5-604c-8cb4-720234f09716",
 									true,
 								},
 								
@@ -16859,9 +17145,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
-							uuid = "37a15d13-5415-5944-a6c6-e85ef3216ee5",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,3) or false",
+							name = "InsaneAir Self Target",
+							uuid = "8b96df04-69c9-9f84-9a58-1fcc8cea1bc4",
 							version = 3,
 						},
 					},
@@ -16870,9 +17156,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "8b96df04-69c9-9f84-9a58-1fcc8cea1bc4",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "abcc11ee-7724-51ad-89c1-96052803cde5",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "4b9ac06d-32d5-604c-8cb4-720234f09716",
 							version = 3,
 						},
 					},
@@ -16882,7 +17179,8 @@ local tbl =
 				name = "ToB (HP Upscale)",
 				timeRange = true,
 				timelineIndex = 140,
-				timerStartOffset = -8,
+				timerEndOffset = 0.5,
+				timerStartOffset = -4,
 				uuid = "65fb6812-d68f-e56e-87b2-a553ad5e301e",
 				version = 2,
 			},
@@ -16930,10 +17228,16 @@ local tbl =
 								},
 								
 								{
-									"47a3e76c-0559-fc90-9130-d1a1f61d0940",
+									"f0280f4a-a409-667d-bb9b-dcc8acfbbf13",
+									true,
+								},
+								
+								{
+									"bd47dde1-fede-3260-a6d6-9a86e3cf3398",
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "ccdedb06-128d-32f4-83b0-8a2328529d24",
 							version = 2.1,
@@ -16958,10 +17262,16 @@ local tbl =
 								},
 								
 								{
+									"76a9e639-6df6-9756-8967-9e91df7ba4c8",
+									true,
+								},
+								
+								{
 									"bd47dde1-fede-3260-a6d6-9a86e3cf3398",
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "ad2560e7-b92d-982d-b835-1e0b50e780aa",
 							version = 2.1,
@@ -16998,9 +17308,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
-							uuid = "47a3e76c-0559-fc90-9130-d1a1f61d0940",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,3) or false",
+							name = "InsaneAir Self Target",
+							uuid = "bd47dde1-fede-3260-a6d6-9a86e3cf3398",
 							version = 3,
 						},
 					},
@@ -17009,9 +17319,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "bd47dde1-fede-3260-a6d6-9a86e3cf3398",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "f0280f4a-a409-667d-bb9b-dcc8acfbbf13",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "76a9e639-6df6-9756-8967-9e91df7ba4c8",
 							version = 3,
 						},
 					},
@@ -17022,6 +17343,7 @@ local tbl =
 				name = "Holmgang (Invincible)",
 				timeRange = true,
 				timelineIndex = 140,
+				timerEndOffset = 0.5,
 				timerStartOffset = -2.5,
 				uuid = "1f0b6483-807c-66dd-9486-8af6fd925d39",
 				version = 2,
@@ -17480,6 +17802,11 @@ local tbl =
 								},
 								
 								{
+									"4eaf1da7-445d-8168-919a-bdeaf5f076f5",
+									true,
+								},
+								
+								{
 									"17ff24b3-7da1-d8b5-b1b2-f452e445e634",
 									true,
 								},
@@ -17509,7 +17836,12 @@ local tbl =
 								},
 								
 								{
-									"466d4aff-3732-4422-81ce-adc1a3566142",
+									"ee6a87a3-bd63-021b-a3bc-36e1d922fe5c",
+									true,
+								},
+								
+								{
+									"17ff24b3-7da1-d8b5-b1b2-f452e445e634",
 									true,
 								},
 							},
@@ -17551,8 +17883,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,4) or false",
+							name = "InsaneAir Self Target",
 							uuid = "17ff24b3-7da1-d8b5-b1b2-f452e445e634",
 							version = 3,
 						},
@@ -17562,9 +17894,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "466d4aff-3732-4422-81ce-adc1a3566142",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "4eaf1da7-445d-8168-919a-bdeaf5f076f5",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "ee6a87a3-bd63-021b-a3bc-36e1d922fe5c",
 							version = 3,
 						},
 					},
@@ -17574,6 +17917,7 @@ local tbl =
 				name = "BW (20)",
 				timeRange = true,
 				timelineIndex = 144,
+				timerEndOffset = 0.5,
 				timerStartOffset = -2.5,
 				uuid = "0ea84e6d-6c26-73dd-9cd2-26886e7e0f6c",
 				version = 2,
@@ -17600,6 +17944,11 @@ local tbl =
 								
 								{
 									"7d22bd64-d411-ef5d-acdf-0d0fa72ab2f2",
+									true,
+								},
+								
+								{
+									"56a486f8-50cc-2f5c-b99b-157daf758b3a",
 									true,
 								},
 								
@@ -17633,7 +17982,12 @@ local tbl =
 								},
 								
 								{
-									"061eb56e-247a-7afc-95e0-6c545c3f7e2c",
+									"de20a23b-2e1b-9399-a28d-ae486b5c6712",
+									true,
+								},
+								
+								{
+									"8fadcef5-8473-edde-bfbd-5e2839bc1e1e",
 									true,
 								},
 							},
@@ -17674,8 +18028,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,4) or false",
+							name = "InsaneAir Self Target",
 							uuid = "8fadcef5-8473-edde-bfbd-5e2839bc1e1e",
 							version = 3,
 						},
@@ -17685,9 +18039,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "061eb56e-247a-7afc-95e0-6c545c3f7e2c",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "56a486f8-50cc-2f5c-b99b-157daf758b3a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "de20a23b-2e1b-9399-a28d-ae486b5c6712",
 							version = 3,
 						},
 					},
@@ -17697,7 +18062,8 @@ local tbl =
 				name = "Rampart (20)",
 				timeRange = true,
 				timelineIndex = 144,
-				timerStartOffset = -10,
+				timerEndOffset = 0.5,
+				timerStartOffset = -6,
 				uuid = "e82de4cd-8751-834e-ba35-9100257b672f",
 				version = 2,
 			},
@@ -17723,6 +18089,11 @@ local tbl =
 								
 								{
 									"3c508a52-3eff-3e6c-b9cd-64eda4e4ae48",
+									true,
+								},
+								
+								{
+									"719c2bac-013d-918c-88ad-a4c245949415",
 									true,
 								},
 								
@@ -17756,7 +18127,12 @@ local tbl =
 								},
 								
 								{
-									"33b17d5f-e3d2-94c7-b3a3-a1d3992261d6",
+									"38daf031-a805-dc31-b22c-a9725924537f",
+									true,
+								},
+								
+								{
+									"5b46cc51-142d-f749-9bae-8ab5ea7f0989",
 									true,
 								},
 							},
@@ -17797,8 +18173,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,4) or false",
+							name = "InsaneAir Self Target",
 							uuid = "5b46cc51-142d-f749-9bae-8ab5ea7f0989",
 							version = 3,
 						},
@@ -17808,9 +18184,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "33b17d5f-e3d2-94c7-b3a3-a1d3992261d6",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "719c2bac-013d-918c-88ad-a4c245949415",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "38daf031-a805-dc31-b22c-a9725924537f",
 							version = 3,
 						},
 					},
@@ -17821,6 +18208,7 @@ local tbl =
 				name = "Damnation (40)",
 				timeRange = true,
 				timelineIndex = 144,
+				timerEndOffset = 0.5,
 				timerStartOffset = -5,
 				uuid = "6ec110d3-9148-a4dd-902c-f93ebb3993de",
 				version = 2,
@@ -17851,7 +18239,12 @@ local tbl =
 								},
 								
 								{
-									"119e1126-4b04-a853-a21f-f3fad8ea8b4b",
+									"c9fd7280-0271-ab07-8211-917502b00ede",
+									true,
+								},
+								
+								{
+									"7fb4117b-dc55-b73d-9919-eb4aa3ce6a9d",
 									true,
 								},
 							},
@@ -17876,6 +18269,11 @@ local tbl =
 								
 								{
 									"6d18dc98-1845-b291-b2da-1f0f4f811c2c",
+									true,
+								},
+								
+								{
+									"b678e136-4f35-ea4d-95e7-8c184a7413f2",
 									true,
 								},
 								
@@ -17921,9 +18319,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
-							uuid = "119e1126-4b04-a853-a21f-f3fad8ea8b4b",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,4) or false",
+							name = "InsaneAir Self Target",
+							uuid = "7fb4117b-dc55-b73d-9919-eb4aa3ce6a9d",
 							version = 3,
 						},
 					},
@@ -17932,9 +18330,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "7fb4117b-dc55-b73d-9919-eb4aa3ce6a9d",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "c9fd7280-0271-ab07-8211-917502b00ede",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "b678e136-4f35-ea4d-95e7-8c184a7413f2",
 							version = 3,
 						},
 					},
@@ -17944,7 +18353,8 @@ local tbl =
 				name = "ToB (HP Upscale)",
 				timeRange = true,
 				timelineIndex = 144,
-				timerStartOffset = -8,
+				timerEndOffset = 0.5,
+				timerStartOffset = -4,
 				uuid = "6338d781-28ef-003b-be10-7b9f3603007a",
 				version = 2,
 			},
@@ -17992,10 +18402,16 @@ local tbl =
 								},
 								
 								{
-									"129953cc-c5d7-4480-86da-4c8678d6314b",
+									"863bb833-ee51-5218-bdce-d76932143131",
+									true,
+								},
+								
+								{
+									"751d3898-f2c9-c346-9c5e-f74baea66287",
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "68e2decc-4e9f-6c8d-b815-6b35edaf8917",
 							version = 2.1,
@@ -18020,10 +18436,16 @@ local tbl =
 								},
 								
 								{
+									"98b28f64-3b43-8468-9c3d-18cd542d98f3",
+									true,
+								},
+								
+								{
 									"751d3898-f2c9-c346-9c5e-f74baea66287",
 									true,
 								},
 							},
+							endIfUsed = true,
 							ignoreWeaveRules = true,
 							uuid = "d27e0c5b-c195-a1d3-8466-9b05f87bf040",
 							version = 2.1,
@@ -18060,9 +18482,9 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairmt == true",
-							name = "InsaneAir MT",
-							uuid = "129953cc-c5d7-4480-86da-4c8678d6314b",
+							conditionLua = "local s=data.m10InsaneAir\nreturn s and s.mitReady and s.mitReady(2,4) or false",
+							name = "InsaneAir Self Target",
+							uuid = "751d3898-f2c9-c346-9c5e-f74baea66287",
 							version = 3,
 						},
 					},
@@ -18071,9 +18493,20 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.insaneairst == true",
-							name = "InsaneAir ST",
-							uuid = "751d3898-f2c9-c346-9c5e-f74baea66287",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "863bb833-ee51-5218-bdce-d76932143131",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false",
+							name = "RoleMit ST",
+							uuid = "98b28f64-3b43-8468-9c3d-18cd542d98f3",
 							version = 3,
 						},
 					},
@@ -18084,6 +18517,7 @@ local tbl =
 				name = "Holmgang (Invincible)",
 				timeRange = true,
 				timelineIndex = 144,
+				timerEndOffset = 0.5,
 				timerStartOffset = -2.5,
 				uuid = "b10c310e-1d53-a895-a6a8-9517b6a2045d",
 				version = 2,
