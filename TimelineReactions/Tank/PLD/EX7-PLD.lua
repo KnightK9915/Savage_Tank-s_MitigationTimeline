@@ -9436,6 +9436,7 @@ local tbl =
 	inheritedProfiles = 
 	{
 		"Tank\\EX7-TANKGENERAL",
+		"Tank\\EX7-Guide",
 		"store\\anyone\\extremes\\enuo\\modules\\core",
 		"store\\anyone\\extremes\\enuo\\modules\\draws",
 		"store\\anyone\\extremes\\enuo\\modules\\optimization",
