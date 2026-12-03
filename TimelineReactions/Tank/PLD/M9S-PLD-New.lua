@@ -7,6 +7,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M9S-Guide",
+				uuid = "6c9543a5-7020-6dc9-7716-3ed786e4ad75",
+			},
+			inheritanceRoot = "Tank\\M9S-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M9S-TANKGENERAL-New",
 				uuid = "6485df52-273e-a23e-5f62-f9043dffe3e2",
 			},
@@ -1077,6 +1088,20 @@ local tbl =
 			inheritedIndex = 14,
 		},
 	},
+	[4] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-Guide",
+				uuid = "bd457a30-063a-673c-8641-5e9a3d3d3ec0",
+			},
+			inheritanceRoot = "Tank\\M9S-Guide",
+			objectType = "folder",
+		},
+	},
 	[5] = 
 	{
 		
@@ -1306,6 +1331,20 @@ local tbl =
 				uuid = "d8077acf-ac2e-3f43-829c-bcc1bc12365f",
 			},
 			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[11] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-Guide",
+				uuid = "2f115832-fa57-36ae-eca3-969801e2f9c2",
+			},
+			inheritanceRoot = "Tank\\M9S-Guide",
 			objectType = "folder",
 		},
 	},
@@ -3257,6 +3296,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M9S-Guide",
+				uuid = "e23383b8-1065-a91c-b1e2-849253139f88",
+			},
+			inheritanceRoot = "Tank\\M9S-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "store\\anyone\\savage6\\m9s\\modules\\core",
 				uuid = "c448c1cf-ab8e-408b-807f-1af582c5863f",
 			},
@@ -3506,6 +3556,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M9S-Guide",
+				uuid = "1037ef85-db7d-6d81-d10b-3d5387f95d15",
+			},
+			inheritanceRoot = "Tank\\M9S-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
 				uuid = "96687406-e1d6-4da2-1407-092cd69f9d56",
 			},
@@ -3522,6 +3583,20 @@ local tbl =
 			},
 			inheritanceRoot = "store\\anyone\\savage6\\m9s\\modules\\optimization",
 			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				name = "[Opti] Autotarget",
+				uuid = "2c7dca72-e40c-9a2c-b59e-a33d3f6a5adf",
+				version = 2,
+			},
+			inheritedObjectUUID = "22a5485c-fe54-45a8-bd3d-4f34f47ea13c",
+			inheritedOverwrites = 
+			{
+				enabled = false,
+			},
 		},
 	},
 	[68] = 
@@ -6991,6 +7066,28 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M9S-TANKGENERAL-New",
+				uuid = "46bfde3a-90a0-79be-c543-533c203527ca",
+			},
+			inheritanceRoot = "Tank\\M9S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-Guide",
+				uuid = "8053ecbd-99b1-a949-6d58-d4df0b34f64d",
+			},
+			inheritanceRoot = "Tank\\M9S-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "store\\anyone\\savage6\\m9s\\modules\\draws",
 				uuid = "ce5de07e-94d2-136a-9475-ae481b51564e",
 			},
@@ -7151,6 +7248,11 @@ local tbl =
 								},
 								
 								{
+									"732dd975-fb4b-5074-b24d-c64443255635",
+									true,
+								},
+								
+								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
 									true,
 								},
@@ -7167,11 +7269,6 @@ local tbl =
 								
 								{
 									"5aa3979f-be7c-976d-93ab-35849ad861d5",
-									true,
-								},
-								
-								{
-									"732dd975-fb4b-5074-b24d-c64443255635",
 									true,
 								},
 							},
@@ -7206,6 +7303,11 @@ local tbl =
 								},
 								
 								{
+									"732dd975-fb4b-5074-b24d-c64443255635",
+									true,
+								},
+								
+								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
 									true,
 								},
@@ -7222,11 +7324,6 @@ local tbl =
 								
 								{
 									"5aa3979f-be7c-976d-93ab-35849ad861d5",
-									true,
-								},
-								
-								{
-									"732dd975-fb4b-5074-b24d-c64443255635",
 									true,
 								},
 							},
@@ -7258,6 +7355,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -7342,7 +7440,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "5aa3979f-be7c-976d-93ab-35849ad861d5",
 							version = 3,
@@ -7352,9 +7449,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,1,\"self\",1.5) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 1.1 - Self Cone",
 							uuid = "732dd975-fb4b-5074-b24d-c64443255635",
 							version = 3,
 						},
@@ -7402,6 +7501,11 @@ local tbl =
 								},
 								
 								{
+									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
+									true,
+								},
+								
+								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
 									true,
 								},
@@ -7418,11 +7522,6 @@ local tbl =
 								
 								{
 									"81849c94-fc39-349b-a9be-0d28578e5b7b",
-									true,
-								},
-								
-								{
-									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
 									true,
 								},
 							},
@@ -7457,6 +7556,11 @@ local tbl =
 								},
 								
 								{
+									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
+									true,
+								},
+								
+								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
 									true,
 								},
@@ -7473,11 +7577,6 @@ local tbl =
 								
 								{
 									"81849c94-fc39-349b-a9be-0d28578e5b7b",
-									true,
-								},
-								
-								{
-									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
 									true,
 								},
 							},
@@ -7509,6 +7608,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -7594,7 +7694,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "81849c94-fc39-349b-a9be-0d28578e5b7b",
 							version = 3,
@@ -7604,9 +7703,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,1,\"self\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 1.1 - Self Cone",
 							uuid = "ee0a3036-bbbe-df3d-8211-b21d8157f76e",
 							version = 3,
 						},
@@ -7619,7 +7720,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 99,
 				timerOffset = -15,
-				timerStartOffset = -19,
+				timerStartOffset = -8,
 				uuid = "c0bbdccb-e331-bcfa-b37b-228746e78e36",
 				version = 2,
 			},
@@ -7655,6 +7756,11 @@ local tbl =
 								},
 								
 								{
+									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -7671,11 +7777,6 @@ local tbl =
 								
 								{
 									"dad7ca0a-6691-ae59-b4f4-0cf0c8e8f083",
-									true,
-								},
-								
-								{
-									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
 									true,
 								},
 							},
@@ -7710,6 +7811,11 @@ local tbl =
 								},
 								
 								{
+									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -7726,11 +7832,6 @@ local tbl =
 								
 								{
 									"dad7ca0a-6691-ae59-b4f4-0cf0c8e8f083",
-									true,
-								},
-								
-								{
-									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
 									true,
 								},
 							},
@@ -7762,6 +7863,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -7847,7 +7949,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "dad7ca0a-6691-ae59-b4f4-0cf0c8e8f083",
 							version = 3,
@@ -7857,9 +7958,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,1,\"self\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 1.1 - Self Cone",
 							uuid = "af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
 							version = 3,
 						},
@@ -7872,7 +7975,7 @@ local tbl =
 				name = "Guardian (40)",
 				timeRange = true,
 				timelineIndex = 99,
-				timerStartOffset = -14,
+				timerStartOffset = -8,
 				uuid = "47dfd754-0cce-c428-9b1b-9509da280841",
 				version = 2,
 			},
@@ -7908,6 +8011,11 @@ local tbl =
 								},
 								
 								{
+									"47f023c2-caf6-7c60-adeb-61473b81cab4",
+									true,
+								},
+								
+								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 									true,
 								},
@@ -7924,11 +8032,6 @@ local tbl =
 								
 								{
 									"9dd2af86-3e31-5954-9bcb-58b67d92669f",
-									true,
-								},
-								
-								{
-									"47f023c2-caf6-7c60-adeb-61473b81cab4",
 									true,
 								},
 							},
@@ -7963,6 +8066,11 @@ local tbl =
 								},
 								
 								{
+									"47f023c2-caf6-7c60-adeb-61473b81cab4",
+									true,
+								},
+								
+								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 									true,
 								},
@@ -7979,11 +8087,6 @@ local tbl =
 								
 								{
 									"9dd2af86-3e31-5954-9bcb-58b67d92669f",
-									true,
-								},
-								
-								{
-									"47f023c2-caf6-7c60-adeb-61473b81cab4",
 									true,
 								},
 							},
@@ -8015,6 +8118,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -8101,7 +8205,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "9dd2af86-3e31-5954-9bcb-58b67d92669f",
 							version = 3,
@@ -8111,9 +8214,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,1,\"self\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 1.1 - Self Cone",
 							uuid = "47f023c2-caf6-7c60-adeb-61473b81cab4",
 							version = 3,
 						},
@@ -8126,7 +8231,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 99,
 				timerOffset = -8,
-				timerStartOffset = -9,
+				timerStartOffset = -8,
 				uuid = "3a992537-9277-42b3-b6c5-7e5586f03f5b",
 				version = 2,
 			},
@@ -8181,6 +8286,11 @@ local tbl =
 								},
 								
 								{
+									"54474f6b-c1f5-9f85-8c7a-01d13a75f44d",
+									true,
+								},
+								
+								{
 									"e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
 									true,
 								},
@@ -8197,11 +8307,6 @@ local tbl =
 								
 								{
 									"acbff0f0-b166-43e7-a24b-3058cc47ef51",
-									true,
-								},
-								
-								{
-									"54474f6b-c1f5-9f85-8c7a-01d13a75f44d",
 									true,
 								},
 							},
@@ -8233,6 +8338,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -8318,7 +8424,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "acbff0f0-b166-43e7-a24b-3058cc47ef51",
 							version = 3,
@@ -8328,9 +8433,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,1,\"self\",1.5) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 1.1 - Self Cone",
 							uuid = "54474f6b-c1f5-9f85-8c7a-01d13a75f44d",
 							version = 3,
 						},
@@ -8343,7 +8450,7 @@ local tbl =
 				name = "Hollowed Ground (Invinsible)",
 				timeRange = true,
 				timelineIndex = 99,
-				timerStartOffset = -9,
+				timerStartOffset = -8,
 				uuid = "f4cf030d-55fa-928d-aa64-b9e902cefc9d",
 				version = 2,
 			},
@@ -8379,6 +8486,11 @@ local tbl =
 								},
 								
 								{
+									"1b6d85b9-dc70-9025-a97f-50bae8fac665",
+									true,
+								},
+								
+								{
 									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
 									true,
 								},
@@ -8406,6 +8518,60 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
+					
+					{
+						data = 
+						{
+							actionID = 7382,
+							conditions = 
+							{
+								
+								{
+									"ac9170ba-7640-c1c5-8ab1-b8274ad43eba",
+									true,
+								},
+								
+								{
+									"c751f31a-9bef-b4fa-80db-8e7b66908cd0",
+									true,
+								},
+								
+								{
+									"d5104633-b0e7-33a1-b86e-6d9654f4490b",
+									true,
+								},
+								
+								{
+									"1b6d85b9-dc70-9025-a97f-50bae8fac665",
+									true,
+								},
+								
+								{
+									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
+									true,
+								},
+								
+								{
+									"952bfc34-0459-d2e8-aeae-5dac2b7c313b",
+									true,
+								},
+								
+								{
+									"700c3d14-efd2-1847-a853-508656d9a23d",
+									true,
+								},
+								
+								{
+									"dc3d9b5f-7540-1b40-8101-38c42576be99",
+									true,
+								},
+							},
+							ignoreWeaveRules = true,
+							targetType = "Other Tank",
+							uuid = "fd64e3d0-a42e-75cc-9a33-1fab7436072a",
+							version = 2.1,
+						},
+					},
 				},
 				conditions = 
 				{
@@ -8427,6 +8593,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -8526,9 +8693,9 @@ local tbl =
 								4737,
 								4738,
 							},
-							category = "Self",
-							dequeueIfLuaFalse = true,
-							name = "InCell",
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,1,\"support\",1.5) or false",
+							name = "Cell 1.1 - Support Cone Tank",
 							uuid = "1b6d85b9-dc70-9025-a97f-50bae8fac665",
 							version = 3,
 						},
@@ -8611,6 +8778,11 @@ local tbl =
 								},
 								
 								{
+									"732dd975-fb4b-5074-b24d-c64443255635",
+									true,
+								},
+								
+								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
 									true,
 								},
@@ -8627,11 +8799,6 @@ local tbl =
 								
 								{
 									"5aa3979f-be7c-976d-93ab-35849ad861d5",
-									true,
-								},
-								
-								{
-									"732dd975-fb4b-5074-b24d-c64443255635",
 									true,
 								},
 							},
@@ -8666,6 +8833,11 @@ local tbl =
 								},
 								
 								{
+									"732dd975-fb4b-5074-b24d-c64443255635",
+									true,
+								},
+								
+								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
 									true,
 								},
@@ -8682,11 +8854,6 @@ local tbl =
 								
 								{
 									"5aa3979f-be7c-976d-93ab-35849ad861d5",
-									true,
-								},
-								
-								{
-									"732dd975-fb4b-5074-b24d-c64443255635",
 									true,
 								},
 							},
@@ -8718,6 +8885,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -8802,7 +8970,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "5aa3979f-be7c-976d-93ab-35849ad861d5",
 							version = 3,
@@ -8812,9 +8979,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,2,\"self\",1.5) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 1.2 - Self Cone",
 							uuid = "732dd975-fb4b-5074-b24d-c64443255635",
 							version = 3,
 						},
@@ -8862,6 +9031,11 @@ local tbl =
 								},
 								
 								{
+									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
+									true,
+								},
+								
+								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
 									true,
 								},
@@ -8878,11 +9052,6 @@ local tbl =
 								
 								{
 									"81849c94-fc39-349b-a9be-0d28578e5b7b",
-									true,
-								},
-								
-								{
-									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
 									true,
 								},
 							},
@@ -8917,6 +9086,11 @@ local tbl =
 								},
 								
 								{
+									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
+									true,
+								},
+								
+								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
 									true,
 								},
@@ -8933,11 +9107,6 @@ local tbl =
 								
 								{
 									"81849c94-fc39-349b-a9be-0d28578e5b7b",
-									true,
-								},
-								
-								{
-									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
 									true,
 								},
 							},
@@ -8969,6 +9138,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -9054,7 +9224,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "81849c94-fc39-349b-a9be-0d28578e5b7b",
 							version = 3,
@@ -9064,9 +9233,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,2,\"self\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 1.2 - Self Cone",
 							uuid = "ee0a3036-bbbe-df3d-8211-b21d8157f76e",
 							version = 3,
 						},
@@ -9079,7 +9250,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 103,
 				timerOffset = -15,
-				timerStartOffset = -19,
+				timerStartOffset = -8,
 				uuid = "543f55dc-eb0a-8f17-843c-eafced4c2fda",
 				version = 2,
 			},
@@ -9115,6 +9286,11 @@ local tbl =
 								},
 								
 								{
+									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -9131,11 +9307,6 @@ local tbl =
 								
 								{
 									"dad7ca0a-6691-ae59-b4f4-0cf0c8e8f083",
-									true,
-								},
-								
-								{
-									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
 									true,
 								},
 							},
@@ -9170,6 +9341,11 @@ local tbl =
 								},
 								
 								{
+									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -9186,11 +9362,6 @@ local tbl =
 								
 								{
 									"dad7ca0a-6691-ae59-b4f4-0cf0c8e8f083",
-									true,
-								},
-								
-								{
-									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
 									true,
 								},
 							},
@@ -9222,6 +9393,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -9307,7 +9479,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "dad7ca0a-6691-ae59-b4f4-0cf0c8e8f083",
 							version = 3,
@@ -9317,9 +9488,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,2,\"self\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 1.2 - Self Cone",
 							uuid = "af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
 							version = 3,
 						},
@@ -9332,7 +9505,7 @@ local tbl =
 				name = "Guardian (40)",
 				timeRange = true,
 				timelineIndex = 103,
-				timerStartOffset = -14,
+				timerStartOffset = -8,
 				uuid = "45afeb71-d533-341f-9062-3681f4b0799a",
 				version = 2,
 			},
@@ -9368,6 +9541,11 @@ local tbl =
 								},
 								
 								{
+									"47f023c2-caf6-7c60-adeb-61473b81cab4",
+									true,
+								},
+								
+								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 									true,
 								},
@@ -9384,11 +9562,6 @@ local tbl =
 								
 								{
 									"9dd2af86-3e31-5954-9bcb-58b67d92669f",
-									true,
-								},
-								
-								{
-									"47f023c2-caf6-7c60-adeb-61473b81cab4",
 									true,
 								},
 							},
@@ -9423,6 +9596,11 @@ local tbl =
 								},
 								
 								{
+									"47f023c2-caf6-7c60-adeb-61473b81cab4",
+									true,
+								},
+								
+								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 									true,
 								},
@@ -9439,11 +9617,6 @@ local tbl =
 								
 								{
 									"9dd2af86-3e31-5954-9bcb-58b67d92669f",
-									true,
-								},
-								
-								{
-									"47f023c2-caf6-7c60-adeb-61473b81cab4",
 									true,
 								},
 							},
@@ -9475,6 +9648,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -9561,7 +9735,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "9dd2af86-3e31-5954-9bcb-58b67d92669f",
 							version = 3,
@@ -9571,9 +9744,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,2,\"self\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 1.2 - Self Cone",
 							uuid = "47f023c2-caf6-7c60-adeb-61473b81cab4",
 							version = 3,
 						},
@@ -9586,7 +9761,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 103,
 				timerOffset = -8,
-				timerStartOffset = -9,
+				timerStartOffset = -8,
 				uuid = "9e27755c-317f-facf-8460-0f61baed1d0c",
 				version = 2,
 			},
@@ -9641,6 +9816,11 @@ local tbl =
 								},
 								
 								{
+									"54474f6b-c1f5-9f85-8c7a-01d13a75f44d",
+									true,
+								},
+								
+								{
 									"e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
 									true,
 								},
@@ -9657,11 +9837,6 @@ local tbl =
 								
 								{
 									"acbff0f0-b166-43e7-a24b-3058cc47ef51",
-									true,
-								},
-								
-								{
-									"54474f6b-c1f5-9f85-8c7a-01d13a75f44d",
 									true,
 								},
 							},
@@ -9693,6 +9868,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -9778,7 +9954,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "acbff0f0-b166-43e7-a24b-3058cc47ef51",
 							version = 3,
@@ -9788,9 +9963,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,2,\"self\",1.5) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 1.2 - Self Cone",
 							uuid = "54474f6b-c1f5-9f85-8c7a-01d13a75f44d",
 							version = 3,
 						},
@@ -9803,7 +9980,7 @@ local tbl =
 				name = "Hollowed Ground (Invinsible)",
 				timeRange = true,
 				timelineIndex = 103,
-				timerStartOffset = -9,
+				timerStartOffset = -8,
 				uuid = "ee09a8b1-d394-ad78-ab10-c2087c38b3c8",
 				version = 2,
 			},
@@ -9839,6 +10016,11 @@ local tbl =
 								},
 								
 								{
+									"1b6d85b9-dc70-9025-a97f-50bae8fac665",
+									true,
+								},
+								
+								{
 									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
 									true,
 								},
@@ -9866,6 +10048,60 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
+					
+					{
+						data = 
+						{
+							actionID = 7382,
+							conditions = 
+							{
+								
+								{
+									"8cf3fbc2-bbd6-df4a-b3be-27ff59db293c",
+									true,
+								},
+								
+								{
+									"c751f31a-9bef-b4fa-80db-8e7b66908cd0",
+									true,
+								},
+								
+								{
+									"d5104633-b0e7-33a1-b86e-6d9654f4490b",
+									true,
+								},
+								
+								{
+									"1b6d85b9-dc70-9025-a97f-50bae8fac665",
+									true,
+								},
+								
+								{
+									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
+									true,
+								},
+								
+								{
+									"952bfc34-0459-d2e8-aeae-5dac2b7c313b",
+									true,
+								},
+								
+								{
+									"700c3d14-efd2-1847-a853-508656d9a23d",
+									true,
+								},
+								
+								{
+									"dc3d9b5f-7540-1b40-8101-38c42576be99",
+									true,
+								},
+							},
+							ignoreWeaveRules = true,
+							targetType = "Other Tank",
+							uuid = "572be5a0-0d6a-1d97-997e-eeba07be60c2",
+							version = 2.1,
+						},
+					},
 				},
 				conditions = 
 				{
@@ -9887,6 +10123,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -9986,9 +10223,9 @@ local tbl =
 								4737,
 								4738,
 							},
-							category = "Self",
-							dequeueIfLuaFalse = true,
-							name = "InCell",
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,2,\"support\",1.5) or false",
+							name = "Cell 1.2 - Support Cone Tank",
 							uuid = "1b6d85b9-dc70-9025-a97f-50bae8fac665",
 							version = 3,
 						},
@@ -10071,6 +10308,11 @@ local tbl =
 								},
 								
 								{
+									"732dd975-fb4b-5074-b24d-c64443255635",
+									true,
+								},
+								
+								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
 									true,
 								},
@@ -10087,11 +10329,6 @@ local tbl =
 								
 								{
 									"5aa3979f-be7c-976d-93ab-35849ad861d5",
-									true,
-								},
-								
-								{
-									"732dd975-fb4b-5074-b24d-c64443255635",
 									true,
 								},
 							},
@@ -10126,6 +10363,11 @@ local tbl =
 								},
 								
 								{
+									"732dd975-fb4b-5074-b24d-c64443255635",
+									true,
+								},
+								
+								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
 									true,
 								},
@@ -10142,11 +10384,6 @@ local tbl =
 								
 								{
 									"5aa3979f-be7c-976d-93ab-35849ad861d5",
-									true,
-								},
-								
-								{
-									"732dd975-fb4b-5074-b24d-c64443255635",
 									true,
 								},
 							},
@@ -10178,6 +10415,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -10262,7 +10500,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "5aa3979f-be7c-976d-93ab-35849ad861d5",
 							version = 3,
@@ -10272,9 +10509,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,1,\"self\",1.5) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 2.1 - Self Cone",
 							uuid = "732dd975-fb4b-5074-b24d-c64443255635",
 							version = 3,
 						},
@@ -10322,6 +10561,11 @@ local tbl =
 								},
 								
 								{
+									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
+									true,
+								},
+								
+								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
 									true,
 								},
@@ -10338,11 +10582,6 @@ local tbl =
 								
 								{
 									"81849c94-fc39-349b-a9be-0d28578e5b7b",
-									true,
-								},
-								
-								{
-									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
 									true,
 								},
 							},
@@ -10377,6 +10616,11 @@ local tbl =
 								},
 								
 								{
+									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
+									true,
+								},
+								
+								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
 									true,
 								},
@@ -10393,11 +10637,6 @@ local tbl =
 								
 								{
 									"81849c94-fc39-349b-a9be-0d28578e5b7b",
-									true,
-								},
-								
-								{
-									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
 									true,
 								},
 							},
@@ -10429,6 +10668,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -10514,7 +10754,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "81849c94-fc39-349b-a9be-0d28578e5b7b",
 							version = 3,
@@ -10524,9 +10763,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,1,\"self\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 2.1 - Self Cone",
 							uuid = "ee0a3036-bbbe-df3d-8211-b21d8157f76e",
 							version = 3,
 						},
@@ -10539,7 +10780,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 110,
 				timerOffset = -15,
-				timerStartOffset = -19,
+				timerStartOffset = -8,
 				uuid = "8c75e4b8-eb44-a5af-9927-5f7497c93d41",
 				version = 2,
 			},
@@ -10575,6 +10816,11 @@ local tbl =
 								},
 								
 								{
+									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -10591,11 +10837,6 @@ local tbl =
 								
 								{
 									"dad7ca0a-6691-ae59-b4f4-0cf0c8e8f083",
-									true,
-								},
-								
-								{
-									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
 									true,
 								},
 							},
@@ -10630,6 +10871,11 @@ local tbl =
 								},
 								
 								{
+									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -10646,11 +10892,6 @@ local tbl =
 								
 								{
 									"dad7ca0a-6691-ae59-b4f4-0cf0c8e8f083",
-									true,
-								},
-								
-								{
-									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
 									true,
 								},
 							},
@@ -10682,6 +10923,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -10767,7 +11009,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "dad7ca0a-6691-ae59-b4f4-0cf0c8e8f083",
 							version = 3,
@@ -10777,9 +11018,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,1,\"self\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 2.1 - Self Cone",
 							uuid = "af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
 							version = 3,
 						},
@@ -10792,7 +11035,7 @@ local tbl =
 				name = "Guardian (40)",
 				timeRange = true,
 				timelineIndex = 110,
-				timerStartOffset = -14,
+				timerStartOffset = -8,
 				uuid = "9db7874c-1d40-acbc-8654-9d66e8b804e4",
 				version = 2,
 			},
@@ -10828,6 +11071,11 @@ local tbl =
 								},
 								
 								{
+									"47f023c2-caf6-7c60-adeb-61473b81cab4",
+									true,
+								},
+								
+								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 									true,
 								},
@@ -10844,11 +11092,6 @@ local tbl =
 								
 								{
 									"9dd2af86-3e31-5954-9bcb-58b67d92669f",
-									true,
-								},
-								
-								{
-									"47f023c2-caf6-7c60-adeb-61473b81cab4",
 									true,
 								},
 							},
@@ -10883,6 +11126,11 @@ local tbl =
 								},
 								
 								{
+									"47f023c2-caf6-7c60-adeb-61473b81cab4",
+									true,
+								},
+								
+								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 									true,
 								},
@@ -10899,11 +11147,6 @@ local tbl =
 								
 								{
 									"9dd2af86-3e31-5954-9bcb-58b67d92669f",
-									true,
-								},
-								
-								{
-									"47f023c2-caf6-7c60-adeb-61473b81cab4",
 									true,
 								},
 							},
@@ -10935,6 +11178,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -11021,7 +11265,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "9dd2af86-3e31-5954-9bcb-58b67d92669f",
 							version = 3,
@@ -11031,9 +11274,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,1,\"self\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 2.1 - Self Cone",
 							uuid = "47f023c2-caf6-7c60-adeb-61473b81cab4",
 							version = 3,
 						},
@@ -11046,7 +11291,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 110,
 				timerOffset = -8,
-				timerStartOffset = -9,
+				timerStartOffset = -8,
 				uuid = "a2031569-031c-ddbd-aee2-f1d2e05c9b31",
 				version = 2,
 			},
@@ -11101,6 +11346,11 @@ local tbl =
 								},
 								
 								{
+									"54474f6b-c1f5-9f85-8c7a-01d13a75f44d",
+									true,
+								},
+								
+								{
 									"e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
 									true,
 								},
@@ -11117,11 +11367,6 @@ local tbl =
 								
 								{
 									"acbff0f0-b166-43e7-a24b-3058cc47ef51",
-									true,
-								},
-								
-								{
-									"54474f6b-c1f5-9f85-8c7a-01d13a75f44d",
 									true,
 								},
 							},
@@ -11153,6 +11398,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -11238,7 +11484,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "acbff0f0-b166-43e7-a24b-3058cc47ef51",
 							version = 3,
@@ -11248,9 +11493,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,1,\"self\",1.5) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 2.1 - Self Cone",
 							uuid = "54474f6b-c1f5-9f85-8c7a-01d13a75f44d",
 							version = 3,
 						},
@@ -11263,7 +11510,7 @@ local tbl =
 				name = "Hollowed Ground (Invinsible)",
 				timeRange = true,
 				timelineIndex = 110,
-				timerStartOffset = -9,
+				timerStartOffset = -8,
 				uuid = "c596365d-19f4-7d10-a9ca-efe0449d35ed",
 				version = 2,
 			},
@@ -11299,6 +11546,11 @@ local tbl =
 								},
 								
 								{
+									"1b6d85b9-dc70-9025-a97f-50bae8fac665",
+									true,
+								},
+								
+								{
 									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
 									true,
 								},
@@ -11326,6 +11578,60 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
+					
+					{
+						data = 
+						{
+							actionID = 7382,
+							conditions = 
+							{
+								
+								{
+									"a75716e9-12d7-f1e6-bd62-1170c8c2a561",
+									true,
+								},
+								
+								{
+									"c751f31a-9bef-b4fa-80db-8e7b66908cd0",
+									true,
+								},
+								
+								{
+									"d5104633-b0e7-33a1-b86e-6d9654f4490b",
+									true,
+								},
+								
+								{
+									"1b6d85b9-dc70-9025-a97f-50bae8fac665",
+									true,
+								},
+								
+								{
+									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
+									true,
+								},
+								
+								{
+									"952bfc34-0459-d2e8-aeae-5dac2b7c313b",
+									true,
+								},
+								
+								{
+									"700c3d14-efd2-1847-a853-508656d9a23d",
+									true,
+								},
+								
+								{
+									"dc3d9b5f-7540-1b40-8101-38c42576be99",
+									true,
+								},
+							},
+							ignoreWeaveRules = true,
+							targetType = "Other Tank",
+							uuid = "559fb300-2711-4d39-89e2-12fd5dccb75e",
+							version = 2.1,
+						},
+					},
 				},
 				conditions = 
 				{
@@ -11347,6 +11653,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -11446,9 +11753,9 @@ local tbl =
 								4737,
 								4738,
 							},
-							category = "Self",
-							dequeueIfLuaFalse = true,
-							name = "InCell",
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,1,\"support\",1.5) or false",
+							name = "Cell 2.1 - Support Cone Tank",
 							uuid = "1b6d85b9-dc70-9025-a97f-50bae8fac665",
 							version = 3,
 						},
@@ -11531,6 +11838,11 @@ local tbl =
 								},
 								
 								{
+									"732dd975-fb4b-5074-b24d-c64443255635",
+									true,
+								},
+								
+								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
 									true,
 								},
@@ -11547,11 +11859,6 @@ local tbl =
 								
 								{
 									"5aa3979f-be7c-976d-93ab-35849ad861d5",
-									true,
-								},
-								
-								{
-									"732dd975-fb4b-5074-b24d-c64443255635",
 									true,
 								},
 							},
@@ -11586,6 +11893,11 @@ local tbl =
 								},
 								
 								{
+									"732dd975-fb4b-5074-b24d-c64443255635",
+									true,
+								},
+								
+								{
 									"ebeccbba-5a30-21d0-8545-a71b3d4174b3",
 									true,
 								},
@@ -11602,11 +11914,6 @@ local tbl =
 								
 								{
 									"5aa3979f-be7c-976d-93ab-35849ad861d5",
-									true,
-								},
-								
-								{
-									"732dd975-fb4b-5074-b24d-c64443255635",
 									true,
 								},
 							},
@@ -11638,6 +11945,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -11722,7 +12030,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "5aa3979f-be7c-976d-93ab-35849ad861d5",
 							version = 3,
@@ -11732,9 +12039,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,2,\"self\",1.5) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 2.2 - Self Cone",
 							uuid = "732dd975-fb4b-5074-b24d-c64443255635",
 							version = 3,
 						},
@@ -11782,6 +12091,11 @@ local tbl =
 								},
 								
 								{
+									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
+									true,
+								},
+								
+								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
 									true,
 								},
@@ -11798,11 +12112,6 @@ local tbl =
 								
 								{
 									"81849c94-fc39-349b-a9be-0d28578e5b7b",
-									true,
-								},
-								
-								{
-									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
 									true,
 								},
 							},
@@ -11837,6 +12146,11 @@ local tbl =
 								},
 								
 								{
+									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
+									true,
+								},
+								
+								{
 									"1465472a-0137-2f48-b9fc-aa7b9991077a",
 									true,
 								},
@@ -11853,11 +12167,6 @@ local tbl =
 								
 								{
 									"81849c94-fc39-349b-a9be-0d28578e5b7b",
-									true,
-								},
-								
-								{
-									"ee0a3036-bbbe-df3d-8211-b21d8157f76e",
 									true,
 								},
 							},
@@ -11889,6 +12198,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -11974,7 +12284,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "81849c94-fc39-349b-a9be-0d28578e5b7b",
 							version = 3,
@@ -11984,9 +12293,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,2,\"self\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 2.2 - Self Cone",
 							uuid = "ee0a3036-bbbe-df3d-8211-b21d8157f76e",
 							version = 3,
 						},
@@ -11999,7 +12310,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 115,
 				timerOffset = -15,
-				timerStartOffset = -19,
+				timerStartOffset = -8,
 				uuid = "1a578751-c893-628e-8b66-3b83e72630bc",
 				version = 2,
 			},
@@ -12035,6 +12346,11 @@ local tbl =
 								},
 								
 								{
+									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -12051,11 +12367,6 @@ local tbl =
 								
 								{
 									"dad7ca0a-6691-ae59-b4f4-0cf0c8e8f083",
-									true,
-								},
-								
-								{
-									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
 									true,
 								},
 							},
@@ -12090,6 +12401,11 @@ local tbl =
 								},
 								
 								{
+									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
+									true,
+								},
+								
+								{
 									"aceb9492-b930-0c6d-aaca-9fb9e7c2fb2a",
 									true,
 								},
@@ -12106,11 +12422,6 @@ local tbl =
 								
 								{
 									"dad7ca0a-6691-ae59-b4f4-0cf0c8e8f083",
-									true,
-								},
-								
-								{
-									"af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
 									true,
 								},
 							},
@@ -12142,6 +12453,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -12227,7 +12539,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "dad7ca0a-6691-ae59-b4f4-0cf0c8e8f083",
 							version = 3,
@@ -12237,9 +12548,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,2,\"self\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 2.2 - Self Cone",
 							uuid = "af4bbfe1-53d5-9448-9135-f0d32b1ef3d7",
 							version = 3,
 						},
@@ -12252,7 +12565,7 @@ local tbl =
 				name = "Guardian (40)",
 				timeRange = true,
 				timelineIndex = 115,
-				timerStartOffset = -14,
+				timerStartOffset = -8,
 				uuid = "71439649-7f4d-1542-932c-adead1d1f898",
 				version = 2,
 			},
@@ -12288,6 +12601,11 @@ local tbl =
 								},
 								
 								{
+									"47f023c2-caf6-7c60-adeb-61473b81cab4",
+									true,
+								},
+								
+								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 									true,
 								},
@@ -12304,11 +12622,6 @@ local tbl =
 								
 								{
 									"9dd2af86-3e31-5954-9bcb-58b67d92669f",
-									true,
-								},
-								
-								{
-									"47f023c2-caf6-7c60-adeb-61473b81cab4",
 									true,
 								},
 							},
@@ -12343,6 +12656,11 @@ local tbl =
 								},
 								
 								{
+									"47f023c2-caf6-7c60-adeb-61473b81cab4",
+									true,
+								},
+								
+								{
 									"dda24e11-6d3b-8a80-80e0-e75a85a9579a",
 									true,
 								},
@@ -12359,11 +12677,6 @@ local tbl =
 								
 								{
 									"9dd2af86-3e31-5954-9bcb-58b67d92669f",
-									true,
-								},
-								
-								{
-									"47f023c2-caf6-7c60-adeb-61473b81cab4",
 									true,
 								},
 							},
@@ -12395,6 +12708,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -12481,7 +12795,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "9dd2af86-3e31-5954-9bcb-58b67d92669f",
 							version = 3,
@@ -12491,9 +12804,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,2,\"self\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 2.2 - Self Cone",
 							uuid = "47f023c2-caf6-7c60-adeb-61473b81cab4",
 							version = 3,
 						},
@@ -12506,7 +12821,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 115,
 				timerOffset = -8,
-				timerStartOffset = -9,
+				timerStartOffset = -8,
 				uuid = "5f3cc3fc-8178-6979-85e9-6b4fed98ee96",
 				version = 2,
 			},
@@ -12561,6 +12876,11 @@ local tbl =
 								},
 								
 								{
+									"54474f6b-c1f5-9f85-8c7a-01d13a75f44d",
+									true,
+								},
+								
+								{
 									"e7d7df8d-a51a-1fe7-852c-06f78e90ca99",
 									true,
 								},
@@ -12577,11 +12897,6 @@ local tbl =
 								
 								{
 									"acbff0f0-b166-43e7-a24b-3058cc47ef51",
-									true,
-								},
-								
-								{
-									"54474f6b-c1f5-9f85-8c7a-01d13a75f44d",
 									true,
 								},
 							},
@@ -12613,6 +12928,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -12698,7 +13014,6 @@ local tbl =
 								4738,
 							},
 							category = "Self",
-							dequeueIfLuaFalse = true,
 							name = "notInCell",
 							uuid = "acbff0f0-b166-43e7-a24b-3058cc47ef51",
 							version = 3,
@@ -12708,9 +13023,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,2,\"self\",1.5) or false",
 							conditionType = 2,
 							contentid = 14300,
-							name = "isTargetingBoss",
+							name = "Cell 2.2 - Self Cone",
 							uuid = "54474f6b-c1f5-9f85-8c7a-01d13a75f44d",
 							version = 3,
 						},
@@ -12723,7 +13040,7 @@ local tbl =
 				name = "Hollowed Ground (Invinsible)",
 				timeRange = true,
 				timelineIndex = 115,
-				timerStartOffset = -9,
+				timerStartOffset = -8,
 				uuid = "2fc9433f-1105-94b3-a3b8-546b99277c21",
 				version = 2,
 			},
@@ -12759,6 +13076,11 @@ local tbl =
 								},
 								
 								{
+									"1b6d85b9-dc70-9025-a97f-50bae8fac665",
+									true,
+								},
+								
+								{
 									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
 									true,
 								},
@@ -12786,6 +13108,60 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
+					
+					{
+						data = 
+						{
+							actionID = 7382,
+							conditions = 
+							{
+								
+								{
+									"6d799e18-789b-acfd-b3fe-8f05ad7f51d7",
+									true,
+								},
+								
+								{
+									"c751f31a-9bef-b4fa-80db-8e7b66908cd0",
+									true,
+								},
+								
+								{
+									"d5104633-b0e7-33a1-b86e-6d9654f4490b",
+									true,
+								},
+								
+								{
+									"1b6d85b9-dc70-9025-a97f-50bae8fac665",
+									true,
+								},
+								
+								{
+									"d74b4c05-cc64-47f8-a3b6-b2d67cf270f6",
+									true,
+								},
+								
+								{
+									"952bfc34-0459-d2e8-aeae-5dac2b7c313b",
+									true,
+								},
+								
+								{
+									"700c3d14-efd2-1847-a853-508656d9a23d",
+									true,
+								},
+								
+								{
+									"dc3d9b5f-7540-1b40-8101-38c42576be99",
+									true,
+								},
+							},
+							ignoreWeaveRules = true,
+							targetType = "Other Tank",
+							uuid = "10a27cc6-e3c5-9590-9721-fbfc9b0639e0",
+							version = 2.1,
+						},
+					},
 				},
 				conditions = 
 				{
@@ -12807,6 +13183,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45980,
 							name = "Casting Spread",
@@ -12906,9 +13283,9 @@ local tbl =
 								4737,
 								4738,
 							},
-							category = "Self",
-							dequeueIfLuaFalse = true,
-							name = "InCell",
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,2,\"support\",1.5) or false",
+							name = "Cell 2.2 - Support Cone Tank",
 							uuid = "1b6d85b9-dc70-9025-a97f-50bae8fac665",
 							version = 3,
 						},
@@ -13178,6 +13555,17 @@ local tbl =
 	},
 	[149] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M9S-Guide",
+				uuid = "a3bc36a8-8d42-9384-7e6c-492297e366b8",
+			},
+			inheritanceRoot = "Tank\\M9S-Guide",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
