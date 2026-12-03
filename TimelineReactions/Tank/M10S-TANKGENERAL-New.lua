@@ -1,6 +1,8 @@
 local tbl = 
 {
-	[1] = {
+	
+	{
+		
 		{
 			data = 
 			{
@@ -281,8 +283,10 @@ local tbl =
 				version = 2,
 			},
 		},
-	},
-	[3] = {
+	}, 
+	[3] = 
+	{
+		
 		{
 			data = 
 			{
@@ -314,7 +318,9 @@ local tbl =
 			},
 		},
 	},
-	[8] = {
+	[8] = 
+	{
+		
 		{
 			data = 
 			{
@@ -639,7 +645,9 @@ local tbl =
 			},
 		},
 	},
-	[9] = {
+	[9] = 
+	{
+		
 		{
 			data = 
 			{
@@ -700,7 +708,9 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
-	[11] = {
+	[11] = 
+	{
+		
 		{
 			data = 
 			{
@@ -811,6 +821,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -920,6 +931,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -1029,6 +1041,7 @@ local tbl =
 			},
 			inheritedIndex = 3,
 		},
+		
 		{
 			data = 
 			{
@@ -1139,7 +1152,9 @@ local tbl =
 			inheritedIndex = 4,
 		},
 	},
-	[15] = {
+	[15] = 
+	{
+		
 		{
 			data = 
 			{
@@ -1250,6 +1265,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -1359,6 +1375,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -1468,6 +1485,7 @@ local tbl =
 			},
 			inheritedIndex = 3,
 		},
+		
 		{
 			data = 
 			{
@@ -1577,6 +1595,7 @@ local tbl =
 			},
 			inheritedIndex = 4,
 		},
+		
 		{
 			data = 
 			{
@@ -1689,7 +1708,9 @@ local tbl =
 			inheritedIndex = 5,
 		},
 	},
-	[16] = {
+	[16] = 
+	{
+		
 		{
 			data = 
 			{
@@ -1976,7 +1997,9 @@ local tbl =
 			},
 		},
 	},
-	[17] = {
+	[17] = 
+	{
+		
 		{
 			data = 
 			{
@@ -2028,7 +2051,9 @@ local tbl =
 			},
 		},
 	},
-	[22] = {
+	[22] = 
+	{
+		
 		{
 			data = 
 			{
@@ -2080,7 +2105,9 @@ local tbl =
 			},
 		},
 	},
-	[23] = {
+	[23] = 
+	{
+		
 		{
 			data = 
 			{
@@ -2412,6 +2439,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -2740,7 +2768,9 @@ local tbl =
 			},
 		},
 	},
-	[27] = {
+	[27] = 
+	{
+		
 		{
 			data = 
 			{
@@ -2791,6 +2821,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -2849,7 +2880,9 @@ local tbl =
 			},
 		},
 	},
-	[28] = {
+	[28] = 
+	{
+		
 		{
 			data = 
 			{
@@ -3173,7 +3206,9 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
-	[29] = {
+	[29] = 
+	{
+		
 		{
 			data = 
 			{
@@ -3284,6 +3319,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -3393,6 +3429,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -3502,6 +3539,7 @@ local tbl =
 			},
 			inheritedIndex = 3,
 		},
+		
 		{
 			data = 
 			{
@@ -3611,6 +3649,7 @@ local tbl =
 			},
 			inheritedIndex = 4,
 		},
+		
 		{
 			data = 
 			{
@@ -3723,7 +3762,9 @@ local tbl =
 			inheritedIndex = 5,
 		},
 	},
-	[30] = {
+	[30] = 
+	{
+		
 		{
 			data = 
 			{
@@ -3945,6 +3986,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -4031,6 +4073,7 @@ local tbl =
 			},
 			inheritedIndex = 2,
 		},
+		
 		{
 			data = 
 			{
@@ -4526,6 +4569,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -4805,7 +4849,9 @@ local tbl =
 			},
 		},
 	},
-	[40] = {
+	[40] = 
+	{
+		
 		{
 			data = 
 			{
@@ -4916,6 +4962,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -5025,6 +5072,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -5054,6 +5102,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -5163,6 +5212,7 @@ local tbl =
 			},
 			inheritedIndex = 4,
 		},
+		
 		{
 			data = 
 			{
@@ -5272,6 +5322,7 @@ local tbl =
 			},
 			inheritedIndex = 5,
 		},
+		
 		{
 			data = 
 			{
@@ -5326,7 +5377,9 @@ local tbl =
 			},
 		},
 	},
-	[41] = {
+	[41] = 
+	{
+		
 		{
 			data = 
 			{
@@ -5606,7 +5659,9 @@ local tbl =
 			},
 		},
 	},
-	[42] = {
+	[42] = 
+	{
+		
 		{
 			data = 
 			{
@@ -5712,6 +5767,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -5879,6 +5935,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -6373,7 +6430,9 @@ local tbl =
 			},
 		},
 	},
-	[43] = {
+	[43] = 
+	{
+		
 		{
 			data = 
 			{
@@ -6500,7 +6559,9 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
-	[55] = {
+	[55] = 
+	{
+		
 		{
 			data = 
 			{
@@ -6611,6 +6672,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -6720,6 +6782,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -6829,6 +6892,7 @@ local tbl =
 			},
 			inheritedIndex = 3,
 		},
+		
 		{
 			data = 
 			{
@@ -6938,6 +7002,7 @@ local tbl =
 			},
 			inheritedIndex = 4,
 		},
+		
 		{
 			data = 
 			{
@@ -7050,7 +7115,9 @@ local tbl =
 			inheritedIndex = 5,
 		},
 	},
-	[56] = {
+	[56] = 
+	{
+		
 		{
 			data = 
 			{
@@ -7156,6 +7223,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -7272,6 +7340,7 @@ local tbl =
 			},
 			inheritedIndex = 2,
 		},
+		
 		{
 			data = 
 			{
@@ -7447,8 +7516,613 @@ local tbl =
 				version = 2,
 			},
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Snaking Dash",
+				uuid = "9c150920-c743-4528-a50f-28505c1c8b28",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7386,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"a518e406-7140-e042-9997-db23c08dd06f",
+									true,
+								},
+								
+								{
+									"8f3ffe41-af4c-3d26-a740-5842e5616576",
+									true,
+								},
+								
+								{
+									"7c451063-2fd7-29e8-9113-635cb2ab1cba",
+									true,
+								},
+								
+								{
+									"6173dccc-bff9-8666-88bb-a7d1643f0470",
+									true,
+								},
+								
+								{
+									"26e0dd2b-e5e8-ab37-8e8a-8a92e3be87fc",
+									true,
+								},
+								
+								{
+									"daf81866-dd01-b7df-831b-935daedf27b2",
+									true,
+								},
+								
+								{
+									"e867c88b-f9a9-ef8d-a654-b47cb1479574",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "WAR MT → Blue",
+							targetType = "Event Entity",
+							uuid = "d4dc0da1-5b39-a9ed-8693-d83dfc48c625",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 7386,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"508d6c00-5afa-dd47-ad49-b0994d77b02f",
+									true,
+								},
+								
+								{
+									"8f3ffe41-af4c-3d26-a740-5842e5616576",
+									true,
+								},
+								
+								{
+									"7c451063-2fd7-29e8-9113-635cb2ab1cba",
+									true,
+								},
+								
+								{
+									"6173dccc-bff9-8666-88bb-a7d1643f0470",
+									true,
+								},
+								
+								{
+									"7bd946f4-295c-2287-8e4f-ab20db6e69f1",
+									true,
+								},
+								
+								{
+									"daf81866-dd01-b7df-831b-935daedf27b2",
+									true,
+								},
+								
+								{
+									"e867c88b-f9a9-ef8d-a654-b47cb1479574",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "WAR ST → Red",
+							targetType = "Event Entity",
+							uuid = "a0e4830b-93eb-9d58-8b71-1cd7d1a2bd6e",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16461,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"a518e406-7140-e042-9997-db23c08dd06f",
+									true,
+								},
+								
+								{
+									"8f3ffe41-af4c-3d26-a740-5842e5616576",
+									true,
+								},
+								
+								{
+									"947ca417-3610-2ca4-b0b1-e9e90657dd7e",
+									true,
+								},
+								
+								{
+									"6173dccc-bff9-8666-88bb-a7d1643f0470",
+									true,
+								},
+								
+								{
+									"26e0dd2b-e5e8-ab37-8e8a-8a92e3be87fc",
+									true,
+								},
+								
+								{
+									"daf81866-dd01-b7df-831b-935daedf27b2",
+									true,
+								},
+								
+								{
+									"e867c88b-f9a9-ef8d-a654-b47cb1479574",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "PLD MT → Blue",
+							targetType = "Event Entity",
+							uuid = "fbac6bd8-e082-0cf8-ba91-039696cd6c9a",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16461,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"508d6c00-5afa-dd47-ad49-b0994d77b02f",
+									true,
+								},
+								
+								{
+									"8f3ffe41-af4c-3d26-a740-5842e5616576",
+									true,
+								},
+								
+								{
+									"947ca417-3610-2ca4-b0b1-e9e90657dd7e",
+									true,
+								},
+								
+								{
+									"6173dccc-bff9-8666-88bb-a7d1643f0470",
+									true,
+								},
+								
+								{
+									"7bd946f4-295c-2287-8e4f-ab20db6e69f1",
+									true,
+								},
+								
+								{
+									"daf81866-dd01-b7df-831b-935daedf27b2",
+									true,
+								},
+								
+								{
+									"e867c88b-f9a9-ef8d-a654-b47cb1479574",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "PLD ST → Red",
+							targetType = "Event Entity",
+							uuid = "d821b20a-d0c5-e564-952c-8fbfc6d6c6fa",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36926,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"a518e406-7140-e042-9997-db23c08dd06f",
+									true,
+								},
+								
+								{
+									"8f3ffe41-af4c-3d26-a740-5842e5616576",
+									true,
+								},
+								
+								{
+									"2068031a-fd6f-85f7-a560-4030ceaee5b2",
+									true,
+								},
+								
+								{
+									"6173dccc-bff9-8666-88bb-a7d1643f0470",
+									true,
+								},
+								
+								{
+									"26e0dd2b-e5e8-ab37-8e8a-8a92e3be87fc",
+									true,
+								},
+								
+								{
+									"daf81866-dd01-b7df-831b-935daedf27b2",
+									true,
+								},
+								
+								{
+									"e867c88b-f9a9-ef8d-a654-b47cb1479574",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "DRK MT → Blue",
+							targetType = "Event Entity",
+							uuid = "f9be69b6-59de-bceb-ad6d-892afdf7e939",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36926,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"508d6c00-5afa-dd47-ad49-b0994d77b02f",
+									true,
+								},
+								
+								{
+									"8f3ffe41-af4c-3d26-a740-5842e5616576",
+									true,
+								},
+								
+								{
+									"2068031a-fd6f-85f7-a560-4030ceaee5b2",
+									true,
+								},
+								
+								{
+									"6173dccc-bff9-8666-88bb-a7d1643f0470",
+									true,
+								},
+								
+								{
+									"7bd946f4-295c-2287-8e4f-ab20db6e69f1",
+									true,
+								},
+								
+								{
+									"daf81866-dd01-b7df-831b-935daedf27b2",
+									true,
+								},
+								
+								{
+									"e867c88b-f9a9-ef8d-a654-b47cb1479574",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "DRK ST → Red",
+							targetType = "Event Entity",
+							uuid = "52d5ecb2-de3b-bfe3-b6be-b08a037c71b8",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36934,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"a518e406-7140-e042-9997-db23c08dd06f",
+									true,
+								},
+								
+								{
+									"8f3ffe41-af4c-3d26-a740-5842e5616576",
+									true,
+								},
+								
+								{
+									"a79c3310-da7a-fd44-b262-c99d96636ac4",
+									true,
+								},
+								
+								{
+									"6173dccc-bff9-8666-88bb-a7d1643f0470",
+									true,
+								},
+								
+								{
+									"26e0dd2b-e5e8-ab37-8e8a-8a92e3be87fc",
+									true,
+								},
+								
+								{
+									"daf81866-dd01-b7df-831b-935daedf27b2",
+									true,
+								},
+								
+								{
+									"e867c88b-f9a9-ef8d-a654-b47cb1479574",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "GNB MT → Blue",
+							targetType = "Event Entity",
+							uuid = "9e365c84-b1f3-74c9-8fa8-294938beae25",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36934,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"508d6c00-5afa-dd47-ad49-b0994d77b02f",
+									true,
+								},
+								
+								{
+									"8f3ffe41-af4c-3d26-a740-5842e5616576",
+									true,
+								},
+								
+								{
+									"a79c3310-da7a-fd44-b262-c99d96636ac4",
+									true,
+								},
+								
+								{
+									"6173dccc-bff9-8666-88bb-a7d1643f0470",
+									true,
+								},
+								
+								{
+									"7bd946f4-295c-2287-8e4f-ab20db6e69f1",
+									true,
+								},
+								
+								{
+									"daf81866-dd01-b7df-831b-935daedf27b2",
+									true,
+								},
+								
+								{
+									"e867c88b-f9a9-ef8d-a654-b47cb1479574",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "GNB ST → Red",
+							targetType = "Event Entity",
+							uuid = "812c55cc-03ee-463b-8c70-622072bd137d",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 2,
+							eventSpellID = 46457,
+							name = "Jump Blue 46457",
+							uuid = "a518e406-7140-e042-9997-db23c08dd06f",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 2,
+							eventSpellID = 46456,
+							name = "Jump Red 46456",
+							uuid = "508d6c00-5afa-dd47-ad49-b0994d77b02f",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local a=eventArgs\nlocal x=a.spellID==46457 and 95 or 105\nlocal cid=a.spellID==46457 and 14369 or 14370\nif a.entityContentID~=cid or not a.castPosX or not a.castPosZ then return false end\nreturn (a.castPosX-x)^2+(a.castPosZ-100)^2<=0.25^2",
+							dequeueIfLuaFalse = true,
+							name = "Snaking jump destination",
+							uuid = "8f3ffe41-af4c-3d26-a740-5842e5616576",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							dequeueIfLuaFalse = true,
+							jobValue = "WARRIOR",
+							name = "WAR",
+							uuid = "7c451063-2fd7-29e8-9113-635cb2ab1cba",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							dequeueIfLuaFalse = true,
+							jobValue = "PALADIN",
+							name = "PLD",
+							uuid = "947ca417-3610-2ca4-b0b1-e9e90657dd7e",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							dequeueIfLuaFalse = true,
+							jobValue = "DARKKNIGHT",
+							name = "DRK",
+							uuid = "2068031a-fd6f-85f7-a560-4030ceaee5b2",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							dequeueIfLuaFalse = true,
+							jobValue = "GUNBREAKER",
+							name = "GNB",
+							uuid = "a79c3310-da7a-fd44-b262-c99d96636ac4",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "6173dccc-bff9-8666-88bb-a7d1643f0470",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local g=RikuduoGadget\nreturn (g and g.is and g.is(\"MT\") and not g.is(\"ST\")) or false",
+							name = "RoleMit MT",
+							uuid = "26e0dd2b-e5e8-ab37-8e8a-8a92e3be87fc",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local g=RikuduoGadget\nreturn (g and g.is and g.is(\"ST\") and not g.is(\"MT\")) or false",
+							name = "RoleMit ST",
+							uuid = "7bd946f4-295c-2287-8e4f-ab20db6e69f1",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "-- The jump event reports its destination before the actor finishes moving.\n-- Wait for this exact caster, excluding helpers which share the ContentID.\nlocal a=eventArgs\nlocal e=TensorCore.mGetEntity(a.entityID)\nif not(e and e.pos and e.alive and e.targetable) then return false end\nlocal blue=a.spellID==46457\nlocal cid=blue and 14369 or 14370\nlocal model=blue and 19288 or 19287\nif e.contentid~=cid or Argus.getEntityModel(e)~=model then return false end\nlocal x=blue and 95 or 105\nreturn (e.pos.x-x)^2+(e.pos.z-100)^2+(e.pos.y)^2<=0.6^2",
+							name = "Exact boss landed",
+							uuid = "daf81866-dd01-b7df-831b-935daedf27b2",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Party",
+							conditionType = 4,
+							inRangeValue = 3,
+							name = "Boss at least 3y",
+							partyTargetType = "Event Entity",
+							uuid = "e867c88b-f9a9-ef8d-a654-b47cb1479574",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Snaking Dash",
+				eventType = 2,
+				mechanicTime = 237.843,
+				name = "Instant Dash · Snaking 1 Entry",
+				timeRange = true,
+				timelineIndex = 56,
+				timerEndOffset = 2,
+				timerStartOffset = -5,
+				uuid = "6ad63f99-4b2d-65c8-9031-74ae67651a6b",
+				version = 2,
+			},
+		},
 	},
-	[58] = {
+	[58] = 
+	{
+		
 		{
 			data = 
 			{
@@ -7953,7 +8627,9 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
-	[63] = {
+	[63] = 
+	{
+		
 		{
 			data = 
 			{
@@ -8240,6 +8916,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -8344,7 +9021,9 @@ local tbl =
 			},
 		},
 	},
-	[71] = {
+	[71] = 
+	{
+		
 		{
 			data = 
 			{
@@ -8407,6 +9086,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -8476,6 +9156,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -8565,6 +9246,7 @@ local tbl =
 			},
 			inheritedIndex = 3,
 		},
+		
 		{
 			data = 
 			{
@@ -8925,7 +9607,9 @@ local tbl =
 			},
 		},
 	},
-	[79] = {
+	[79] = 
+	{
+		
 		{
 			data = 
 			{
@@ -8982,7 +9666,9 @@ local tbl =
 			},
 		},
 	},
-	[80] = {
+	[80] = 
+	{
+		
 		{
 			data = 
 			{
@@ -9034,7 +9720,9 @@ local tbl =
 			},
 		},
 	},
-	[82] = {
+	[82] = 
+	{
+		
 		{
 			data = 
 			{
@@ -9093,7 +9781,9 @@ local tbl =
 			},
 		},
 	},
-	[84] = {
+	[84] = 
+	{
+		
 		{
 			data = 
 			{
@@ -9144,6 +9834,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -9202,7 +9893,9 @@ local tbl =
 			},
 		},
 	},
-	[85] = {
+	[85] = 
+	{
+		
 		{
 			data = 
 			{
@@ -9564,7 +10257,9 @@ local tbl =
 			},
 		},
 	},
-	[86] = {
+	[86] = 
+	{
+		
 		{
 			data = 
 			{
@@ -9675,6 +10370,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -9784,6 +10480,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -9893,6 +10590,7 @@ local tbl =
 			},
 			inheritedIndex = 3,
 		},
+		
 		{
 			data = 
 			{
@@ -10002,6 +10700,7 @@ local tbl =
 			},
 			inheritedIndex = 4,
 		},
+		
 		{
 			data = 
 			{
@@ -10114,7 +10813,9 @@ local tbl =
 			inheritedIndex = 5,
 		},
 	},
-	[90] = {
+	[90] = 
+	{
+		
 		{
 			data = 
 			{
@@ -10166,7 +10867,9 @@ local tbl =
 			},
 		},
 	},
-	[91] = {
+	[91] = 
+	{
+		
 		{
 			data = 
 			{
@@ -10320,6 +11023,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -10520,7 +11224,9 @@ local tbl =
 			},
 		},
 	},
-	[92] = {
+	[92] = 
+	{
+		
 		{
 			data = 
 			{
@@ -10574,6 +11280,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -10844,7 +11551,9 @@ local tbl =
 			},
 		},
 	},
-	[110] = {
+	[110] = 
+	{
+		
 		{
 			data = 
 			{
@@ -10994,7 +11703,9 @@ local tbl =
 			},
 		},
 	},
-	[111] = {
+	[111] = 
+	{
+		
 		{
 			data = 
 			{
@@ -11105,6 +11816,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -11214,6 +11926,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -11323,6 +12036,7 @@ local tbl =
 			},
 			inheritedIndex = 3,
 		},
+		
 		{
 			data = 
 			{
@@ -11432,6 +12146,7 @@ local tbl =
 			},
 			inheritedIndex = 4,
 		},
+		
 		{
 			data = 
 			{
@@ -11544,7 +12259,9 @@ local tbl =
 			inheritedIndex = 5,
 		},
 	},
-	[114] = {
+	[114] = 
+	{
+		
 		{
 			data = 
 			{
@@ -11602,7 +12319,9 @@ local tbl =
 			},
 		},
 	},
-	[124] = {
+	[124] = 
+	{
+		
 		{
 			data = 
 			{
@@ -11636,7 +12355,9 @@ local tbl =
 			},
 		},
 	},
-	[125] = {
+	[125] = 
+	{
+		
 		{
 			data = 
 			{
@@ -11670,7 +12391,9 @@ local tbl =
 			},
 		},
 	},
-	[127] = {
+	[127] = 
+	{
+		
 		{
 			data = 
 			{
@@ -11781,6 +12504,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -11890,6 +12614,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -11941,6 +12666,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -12050,6 +12776,7 @@ local tbl =
 			},
 			inheritedIndex = 4,
 		},
+		
 		{
 			data = 
 			{
@@ -12159,6 +12886,7 @@ local tbl =
 			},
 			inheritedIndex = 5,
 		},
+		
 		{
 			data = 
 			{
@@ -12270,6 +12998,7 @@ local tbl =
 			},
 			inheritedIndex = 6,
 		},
+		
 		{
 			data = 
 			{
@@ -12322,7 +13051,9 @@ local tbl =
 			},
 		},
 	},
-	[128] = {
+	[128] = 
+	{
+		
 		{
 			data = 
 			{
@@ -12427,6 +13158,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -12545,6 +13277,7 @@ local tbl =
 			},
 			inheritedIndex = 2,
 		},
+		
 		{
 			data = 
 			{
@@ -12720,8 +13453,613 @@ local tbl =
 				version = 2,
 			},
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Snaking Dash",
+				uuid = "4f90b3f8-c75a-2adf-8dee-29311a2ae864",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7386,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"ae8cbf37-6178-5c63-a465-fa1d5aee6e75",
+									true,
+								},
+								
+								{
+									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
+									true,
+								},
+								
+								{
+									"3b628de4-f50f-9358-b075-a259fd5f4eab",
+									true,
+								},
+								
+								{
+									"cc32e494-fa0b-d18e-83f7-d499d0af849f",
+									true,
+								},
+								
+								{
+									"563cf111-c255-c2b4-876d-0979bc989a17",
+									true,
+								},
+								
+								{
+									"6cc60ad5-275d-3a44-8bf8-f01a800ad031",
+									true,
+								},
+								
+								{
+									"8fd3f655-c984-caf9-b369-8a12f6ed7435",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "WAR MT → Blue",
+							targetType = "Event Entity",
+							uuid = "208e13f6-7cb9-101c-ad95-ba4a71087d4c",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 7386,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"44e798d6-6cdd-11e1-85aa-a9fb1ff7c788",
+									true,
+								},
+								
+								{
+									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
+									true,
+								},
+								
+								{
+									"3b628de4-f50f-9358-b075-a259fd5f4eab",
+									true,
+								},
+								
+								{
+									"cc32e494-fa0b-d18e-83f7-d499d0af849f",
+									true,
+								},
+								
+								{
+									"acbdc0e4-c693-6500-bd7e-c71c86a20708",
+									true,
+								},
+								
+								{
+									"6cc60ad5-275d-3a44-8bf8-f01a800ad031",
+									true,
+								},
+								
+								{
+									"8fd3f655-c984-caf9-b369-8a12f6ed7435",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "WAR ST → Red",
+							targetType = "Event Entity",
+							uuid = "7dba8311-6c00-0bb3-8634-9570611cc2f3",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16461,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"ae8cbf37-6178-5c63-a465-fa1d5aee6e75",
+									true,
+								},
+								
+								{
+									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
+									true,
+								},
+								
+								{
+									"2017cad9-6f91-ce8e-883b-2b627ff411a5",
+									true,
+								},
+								
+								{
+									"cc32e494-fa0b-d18e-83f7-d499d0af849f",
+									true,
+								},
+								
+								{
+									"563cf111-c255-c2b4-876d-0979bc989a17",
+									true,
+								},
+								
+								{
+									"6cc60ad5-275d-3a44-8bf8-f01a800ad031",
+									true,
+								},
+								
+								{
+									"8fd3f655-c984-caf9-b369-8a12f6ed7435",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "PLD MT → Blue",
+							targetType = "Event Entity",
+							uuid = "91c19add-cd85-e570-b19b-7372ae304833",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16461,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"44e798d6-6cdd-11e1-85aa-a9fb1ff7c788",
+									true,
+								},
+								
+								{
+									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
+									true,
+								},
+								
+								{
+									"2017cad9-6f91-ce8e-883b-2b627ff411a5",
+									true,
+								},
+								
+								{
+									"cc32e494-fa0b-d18e-83f7-d499d0af849f",
+									true,
+								},
+								
+								{
+									"acbdc0e4-c693-6500-bd7e-c71c86a20708",
+									true,
+								},
+								
+								{
+									"6cc60ad5-275d-3a44-8bf8-f01a800ad031",
+									true,
+								},
+								
+								{
+									"8fd3f655-c984-caf9-b369-8a12f6ed7435",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "PLD ST → Red",
+							targetType = "Event Entity",
+							uuid = "3c33d88a-4122-b681-8545-ff56412c07b8",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36926,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"ae8cbf37-6178-5c63-a465-fa1d5aee6e75",
+									true,
+								},
+								
+								{
+									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
+									true,
+								},
+								
+								{
+									"8ccd7fd0-cfec-6026-a7fc-dfd078bd2286",
+									true,
+								},
+								
+								{
+									"cc32e494-fa0b-d18e-83f7-d499d0af849f",
+									true,
+								},
+								
+								{
+									"563cf111-c255-c2b4-876d-0979bc989a17",
+									true,
+								},
+								
+								{
+									"6cc60ad5-275d-3a44-8bf8-f01a800ad031",
+									true,
+								},
+								
+								{
+									"8fd3f655-c984-caf9-b369-8a12f6ed7435",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "DRK MT → Blue",
+							targetType = "Event Entity",
+							uuid = "f8ba1527-6c30-30a0-808b-9511862d3d5a",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36926,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"44e798d6-6cdd-11e1-85aa-a9fb1ff7c788",
+									true,
+								},
+								
+								{
+									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
+									true,
+								},
+								
+								{
+									"8ccd7fd0-cfec-6026-a7fc-dfd078bd2286",
+									true,
+								},
+								
+								{
+									"cc32e494-fa0b-d18e-83f7-d499d0af849f",
+									true,
+								},
+								
+								{
+									"acbdc0e4-c693-6500-bd7e-c71c86a20708",
+									true,
+								},
+								
+								{
+									"6cc60ad5-275d-3a44-8bf8-f01a800ad031",
+									true,
+								},
+								
+								{
+									"8fd3f655-c984-caf9-b369-8a12f6ed7435",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "DRK ST → Red",
+							targetType = "Event Entity",
+							uuid = "917c2dc9-f00d-d466-842a-20e037d505f4",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36934,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"ae8cbf37-6178-5c63-a465-fa1d5aee6e75",
+									true,
+								},
+								
+								{
+									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
+									true,
+								},
+								
+								{
+									"5d0c41a7-52a4-4452-ba5c-f5c4a05c1d07",
+									true,
+								},
+								
+								{
+									"cc32e494-fa0b-d18e-83f7-d499d0af849f",
+									true,
+								},
+								
+								{
+									"563cf111-c255-c2b4-876d-0979bc989a17",
+									true,
+								},
+								
+								{
+									"6cc60ad5-275d-3a44-8bf8-f01a800ad031",
+									true,
+								},
+								
+								{
+									"8fd3f655-c984-caf9-b369-8a12f6ed7435",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "GNB MT → Blue",
+							targetType = "Event Entity",
+							uuid = "c4b9eaad-3bc5-55ce-ac5f-3b5114e828e4",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36934,
+							allowInterrupt = true,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"44e798d6-6cdd-11e1-85aa-a9fb1ff7c788",
+									true,
+								},
+								
+								{
+									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
+									true,
+								},
+								
+								{
+									"5d0c41a7-52a4-4452-ba5c-f5c4a05c1d07",
+									true,
+								},
+								
+								{
+									"cc32e494-fa0b-d18e-83f7-d499d0af849f",
+									true,
+								},
+								
+								{
+									"acbdc0e4-c693-6500-bd7e-c71c86a20708",
+									true,
+								},
+								
+								{
+									"6cc60ad5-275d-3a44-8bf8-f01a800ad031",
+									true,
+								},
+								
+								{
+									"8fd3f655-c984-caf9-b369-8a12f6ed7435",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							name = "GNB ST → Red",
+							targetType = "Event Entity",
+							uuid = "2b961a4f-1180-1031-b8ee-dfd0523b41da",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 2,
+							eventSpellID = 46457,
+							name = "Jump Blue 46457",
+							uuid = "ae8cbf37-6178-5c63-a465-fa1d5aee6e75",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 2,
+							eventSpellID = 46456,
+							name = "Jump Red 46456",
+							uuid = "44e798d6-6cdd-11e1-85aa-a9fb1ff7c788",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local a=eventArgs\nlocal x=a.spellID==46457 and 95 or 105\nlocal cid=a.spellID==46457 and 14369 or 14370\nif a.entityContentID~=cid or not a.castPosX or not a.castPosZ then return false end\nreturn (a.castPosX-x)^2+(a.castPosZ-100)^2<=0.25^2",
+							dequeueIfLuaFalse = true,
+							name = "Snaking jump destination",
+							uuid = "2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							dequeueIfLuaFalse = true,
+							jobValue = "WARRIOR",
+							name = "WAR",
+							uuid = "3b628de4-f50f-9358-b075-a259fd5f4eab",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							dequeueIfLuaFalse = true,
+							jobValue = "PALADIN",
+							name = "PLD",
+							uuid = "2017cad9-6f91-ce8e-883b-2b627ff411a5",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							dequeueIfLuaFalse = true,
+							jobValue = "DARKKNIGHT",
+							name = "DRK",
+							uuid = "8ccd7fd0-cfec-6026-a7fc-dfd078bd2286",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							dequeueIfLuaFalse = true,
+							jobValue = "GUNBREAKER",
+							name = "GNB",
+							uuid = "5d0c41a7-52a4-4452-ba5c-f5c4a05c1d07",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "cc32e494-fa0b-d18e-83f7-d499d0af849f",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local g=RikuduoGadget\nreturn (g and g.is and g.is(\"MT\") and not g.is(\"ST\")) or false",
+							name = "RoleMit MT",
+							uuid = "563cf111-c255-c2b4-876d-0979bc989a17",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local g=RikuduoGadget\nreturn (g and g.is and g.is(\"ST\") and not g.is(\"MT\")) or false",
+							name = "RoleMit ST",
+							uuid = "acbdc0e4-c693-6500-bd7e-c71c86a20708",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "-- The jump event reports its destination before the actor finishes moving.\n-- Wait for this exact caster, excluding helpers which share the ContentID.\nlocal a=eventArgs\nlocal e=TensorCore.mGetEntity(a.entityID)\nif not(e and e.pos and e.alive and e.targetable) then return false end\nlocal blue=a.spellID==46457\nlocal cid=blue and 14369 or 14370\nlocal model=blue and 19288 or 19287\nif e.contentid~=cid or Argus.getEntityModel(e)~=model then return false end\nlocal x=blue and 95 or 105\nreturn (e.pos.x-x)^2+(e.pos.z-100)^2+(e.pos.y)^2<=0.6^2",
+							name = "Exact boss landed",
+							uuid = "6cc60ad5-275d-3a44-8bf8-f01a800ad031",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Party",
+							conditionType = 4,
+							inRangeValue = 3,
+							name = "Boss at least 3y",
+							partyTargetType = "Event Entity",
+							uuid = "8fd3f655-c984-caf9-b369-8a12f6ed7435",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Snaking Dash",
+				eventType = 2,
+				mechanicTime = 461.981,
+				name = "Instant Dash · Snaking 2 Entry",
+				timeRange = true,
+				timelineIndex = 128,
+				timerEndOffset = 2,
+				timerStartOffset = -5,
+				uuid = "2048bd4d-0e72-75ed-9992-5b77cfe67faf",
+				version = 2,
+			},
+		},
 	},
-	[130] = {
+	[130] = 
+	{
+		
 		{
 			data = 
 			{
@@ -13225,6 +14563,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -13359,6 +14698,7 @@ local tbl =
 			},
 			inheritedIndex = 2,
 		},
+		
 		{
 			data = 
 			{
@@ -13487,7 +14827,9 @@ local tbl =
 			inheritedIndex = 3,
 		},
 	},
-	[131] = {
+	[131] = 
+	{
+		
 		{
 			data = 
 			{
@@ -14154,6 +15496,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -14268,6 +15611,7 @@ local tbl =
 			},
 			inheritedIndex = 2,
 		},
+		
 		{
 			data = 
 			{
@@ -14393,7 +15737,9 @@ local tbl =
 			inheritedIndex = 3,
 		},
 	},
-	[135] = {
+	[135] = 
+	{
+		
 		{
 			data = 
 			{
@@ -15060,6 +16406,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -15174,6 +16521,7 @@ local tbl =
 			},
 			inheritedIndex = 2,
 		},
+		
 		{
 			data = 
 			{
@@ -15299,7 +16647,9 @@ local tbl =
 			inheritedIndex = 3,
 		},
 	},
-	[139] = {
+	[139] = 
+	{
+		
 		{
 			data = 
 			{
@@ -15966,6 +17316,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -16080,6 +17431,7 @@ local tbl =
 			},
 			inheritedIndex = 2,
 		},
+		
 		{
 			data = 
 			{
@@ -16205,7 +17557,9 @@ local tbl =
 			inheritedIndex = 3,
 		},
 	},
-	[143] = {
+	[143] = 
+	{
+		
 		{
 			data = 
 			{
@@ -16872,6 +18226,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -16986,6 +18341,7 @@ local tbl =
 			},
 			inheritedIndex = 2,
 		},
+		
 		{
 			data = 
 			{
@@ -17111,7 +18467,9 @@ local tbl =
 			inheritedIndex = 3,
 		},
 	},
-	[145] = {
+	[145] = 
+	{
+		
 		{
 			data = 
 			{
@@ -17143,7 +18501,9 @@ local tbl =
 			},
 		},
 	},
-	[146] = {
+	[146] = 
+	{
+		
 		{
 			data = 
 			{
@@ -17254,6 +18614,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -17363,6 +18724,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -17472,6 +18834,7 @@ local tbl =
 			},
 			inheritedIndex = 3,
 		},
+		
 		{
 			data = 
 			{
@@ -17581,6 +18944,7 @@ local tbl =
 			},
 			inheritedIndex = 4,
 		},
+		
 		{
 			data = 
 			{
@@ -17693,7 +19057,9 @@ local tbl =
 			inheritedIndex = 5,
 		},
 	},
-	[151] = {
+	[151] = 
+	{
+		
 		{
 			data = 
 			{
@@ -18017,6 +19383,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -18067,7 +19434,9 @@ local tbl =
 			},
 		},
 	},
-	[153] = {
+	[153] = 
+	{
+		
 		{
 			data = 
 			{
@@ -18125,7 +19494,9 @@ local tbl =
 			},
 		},
 	},
-	[154] = {
+	[154] = 
+	{
+		
 		{
 			data = 
 			{
@@ -18176,6 +19547,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -18233,7 +19605,9 @@ local tbl =
 			},
 		},
 	},
-	[155] = {
+	[155] = 
+	{
+		
 		{
 			data = 
 			{
@@ -18611,7 +19985,9 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
-	[158] = {
+	[158] = 
+	{
+		
 		{
 			data = 
 			{
@@ -18722,6 +20098,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -18831,6 +20208,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -18940,6 +20318,7 @@ local tbl =
 			},
 			inheritedIndex = 3,
 		},
+		
 		{
 			data = 
 			{
@@ -19049,6 +20428,7 @@ local tbl =
 			},
 			inheritedIndex = 4,
 		},
+		
 		{
 			data = 
 			{
@@ -19161,7 +20541,9 @@ local tbl =
 			inheritedIndex = 5,
 		},
 	},
-	[159] = {
+	[159] = 
+	{
+		
 		{
 			data = 
 			{
@@ -19272,6 +20654,7 @@ local tbl =
 			},
 			inheritedIndex = 1,
 		},
+		
 		{
 			data = 
 			{
@@ -19381,6 +20764,7 @@ local tbl =
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -19490,6 +20874,7 @@ local tbl =
 			},
 			inheritedIndex = 3,
 		},
+		
 		{
 			data = 
 			{
@@ -19599,6 +20984,7 @@ local tbl =
 			},
 			inheritedIndex = 4,
 		},
+		
 		{
 			data = 
 			{

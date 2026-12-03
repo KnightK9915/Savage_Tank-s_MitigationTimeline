@@ -8,58 +8,12 @@ local tbl =
 			{
 				actions = 
 				{
-				},
-				conditions = 
-				{
-				},
-				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n\n-- Red Hot: Flame Floater 46548 from the north edge, split by group\nlocal red = getBoss(14370)\nif castId(red) ~= 46548 or not near(red, 100, 80) then return end\n\n-- Fill my group's half of the 40x40 arena (x 80..120, z 80..120).\n-- MT group = west (left) half in blue, ST group = east (right) half in red.\n-- 1y gap each side of the centre line keeps the N-S dash lane visible.\n-- Visibility: low-alpha fill so boss telegraphs stay readable, plus an opaque border.\nlocal HALF = {\n    MT = { cx = 89.5,  fill = 0x38FF9020, edge = 0xE6FF9020, label = \"WEST half\" },\n    ST = { cx = 110.5, fill = 0x382040FF, edge = 0xE62040FF, label = \"EAST half\" },\n}\nlocal h = HALF[myGroup]\nlocal ms = remainMs(red)\nlocal y = Player.pos.y\nlocal W, L, B = 19, 40, 0.35 -- width (E-W), length (N-S), border thickness\n-- heading 0 = south: length runs N-S, width runs E-W\nlocal fill = TensorCore.getStaticDrawer(h.fill, 0)\nfill:addTimedCenteredRect(ms, h.cx, y, 100, L, W, 0, 0, false, true)\nlocal edge = TensorCore.getStaticDrawer(h.edge, 0)\nedge:addTimedCenteredRect(ms, h.cx - W / 2, y, 100, L, B, 0, 0, false, true) -- west border\nedge:addTimedCenteredRect(ms, h.cx + W / 2, y, 100, L, B, 0, 0, false, true) -- east border\nedge:addTimedCenteredRect(ms, h.cx, y, 100 - L / 2, B, W, 0, 0, false, true) -- north border\nedge:addTimedCenteredRect(ms, h.cx, y, 100 + L / 2, B, W, 0, 0, false, true) -- south border\nTensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" Floater: \" .. h.label, 0.8, 1)\nself.used = true\n",
-				executeType = 2,
-				mechanicTime = 29.968,
-				name = "Flame Floater Split",
-				timeRange = true,
-				timelineIndex = 3,
-				timerEndOffset = 1,
-				timerStartOffset = -10,
-				uuid = "6a2dee2b-0d81-ec6b-a973-a7cc0bfd2250",
-				version = 2,
-			},
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-				},
-				conditions = 
-				{
-				},
-				eventType = 13,
-				execute = "-- Draws the current guide spot set by the guide reactions (_G.TRGuide):\n-- circle on the spot + a line from me to it, redrawn every frame so it follows me.\nlocal g = _G.TRGuide\nif not g or Now() > g.expire then return end\nlocal x, z\nif g.fn then\n    x, z = g.fn()\nelseif g.ent then\n    local e = TensorCore.mGetEntity(g.ent)\n    if e then x, z = e.pos.x, e.pos.z end\nelse\n    x, z = g.x, g.z\nend\nif not x then return end\nlocal p = Player.pos\nif not g.ent then g.drawer:addCircle(x, p.y, z, 1.0) end\ng.drawer:addLine(p.x, p.y, p.z, x, p.y, z)\n",
-				executeType = 2,
-				loop = true,
-				mechanicTime = 29.968,
-				name = "Guide Spot Draw",
-				timeRange = true,
-				timelineIndex = 3,
-				timerEndOffset = 560,
-				timerStartOffset = -35,
-				uuid = "dc5c65eb-6fb9-58c6-b919-2a065061617e",
-				version = 2,
-			},
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
 					
 					{
 						data = 
 						{
 							aType = "Lua",
-							actionLua = "\nlocal a=eventArgs\nlocal boss=TensorCore.mGetEntity(a.entityID)\nif not(boss and boss.pos) then self.used=true return end\nlocal g=_G.TRGuide\nif g and g.kind==\"alley\" and g.stage~=\"first\" then self.used=true return end\nlocal p=Player.pos\nlocal bx,bz=boss.pos.x,boss.pos.z\nif g and g.kind==\"alley\" and (g.bx-bx)^2+(g.bz-bz)^2>4 then self.used=true return end\nif g and g.kind==\"alley\" and g.splitFar then\n    -- Far split fans are not evenly spaced around the boss. A uniform rotation is invalid.\n    _G.TRGuide=nil\n    TensorCore.addAlertText(3000,a.spellID==46558\n        and \"Far group double. Everyone dodge. Tanks and melee move toward center.\"\n        or \"Far group reverse. Tanks and melee move toward center. Ranged stay at the edge.\",0.8,1)\n    self.used=true return\nend\nlocal x,z,label\nif a.spellID==46558 then\n    local dx,dz=p.x-bx,p.z-bz\n    local radius=math.max(math.sqrt(dx*dx+dz*dz),3)\n    local heading=a.heading-math.pi/8\n    x,z=bx+radius*math.sin(heading),bz+radius*math.cos(heading)\n    label=\"Double. Move clockwise half a sector.\"\nelse\n    x,z=p.x,p.z\n    label=\"Reverse. Stay for the second cones.\"\nend\n_G.TRGuide={x=x,z=z,expire=Now()+3000,drawer=TensorCore.getStaticDrawer(0x6000FF00,2),\n    kind=\"alley\",stage=\"second\",bx=bx,bz=bz}\nTensorCore.addAlertText(2600,label,0.8,1)\nself.used=true\n",
+							actionLua = "\nlocal a=eventArgs\nlocal boss=TensorCore.mGetEntity(a.entityID)\nif not(boss and boss.pos) then self.used=true return end\nlocal g=_G.TRGuide\nif g and g.kind==\"alley\" and g.stage~=\"first\" then self.used=true return end\nlocal p=Player.pos\nlocal bx,bz=boss.pos.x,boss.pos.z\nif g and g.kind==\"alley\" and (g.bx-bx)^2+(g.bz-bz)^2>4 then self.used=true return end\nif g and g.kind==\"alley\" and g.splitFar then\n    -- Far split fans are not evenly spaced around the boss. A uniform rotation is invalid.\n    _G.TRGuide=nil\n    TensorCore.addAlertText(3000,a.spellID==46558\n        and \"Far group double. Everyone dodge. Tanks and melee move toward center.\"\n        or \"Far group reverse. Tanks and melee move toward center. Ranged stay at the edge.\",0.8,1)\n    self.used=true return\nend\nlocal x,z,label\nif TensorCore.hasBuff(Player.id,4975) and math.abs(bx-80)<2 and (math.abs(bz-90)<2 or math.abs(bz-110)<2) then\n    -- Game8 water group: both patterns dodge to the east side, beyond the narrow three-player fan.\n    x,z=bx+7,bz+(bz<100 and 0.7 or -0.7)\n    label=\"Water group: dodge to the side for both casts.\"\nelseif a.spellID==46558 then\n    local dx,dz=p.x-bx,p.z-bz\n    local radius=math.max(math.sqrt(dx*dx+dz*dz),3)\n    local heading=a.heading-math.pi/8\n    x,z=bx+radius*math.sin(heading),bz+radius*math.cos(heading)\n    label=\"Double. Move clockwise half a sector.\"\nelse\n    x,z=p.x,p.z\n    label=\"Reverse. Stay for the second cones.\"\nend\n_G.TRGuide={x=x,z=z,expire=Now()+3000,drawer=TensorCore.getStaticDrawer(0x6000FF00,2),\n    kind=\"alley\",stage=\"second\",bx=bx,bz=bz}\nTensorCore.addAlertText(2600,label,0.8,1)\nself.used=true\n",
 							conditions = 
 							{
 								
@@ -161,6 +115,1206 @@ local tbl =
 				version = 2,
 			},
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Role Layouts",
+				uuid = "bc0f5c17-d332-a8c6-99f5-a6f9c24daa0d",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+				},
+				conditions = 
+				{
+				},
+				displayPath = "Role Layouts",
+				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n\n-- Red Hot: Flame Floater 46548 from the north edge, split by group\nlocal red = getBoss(14370)\nif castId(red) ~= 46548 or not near(red, 100, 80) then return end\n\n-- Fill my group's half of the 40x40 arena (x 80..120, z 80..120).\n-- MT group = west (left) half in blue, ST group = east (right) half in red.\n-- 1y gap each side of the centre line keeps the N-S dash lane visible.\n-- Visibility: low-alpha fill so boss telegraphs stay readable, plus an opaque border.\nlocal HALF = {\n    MT = { cx = 89.5,  fill = 0x38FF9020, edge = 0xE6FF9020, label = \"WEST half\" },\n    ST = { cx = 110.5, fill = 0x382040FF, edge = 0xE62040FF, label = \"EAST half\" },\n}\nlocal h = HALF[myGroup]\nlocal ms = remainMs(red)\nlocal y = Player.pos.y\nlocal W, L, B = 19, 40, 0.35 -- width (E-W), length (N-S), border thickness\n-- heading 0 = south: length runs N-S, width runs E-W\nlocal fill = TensorCore.getStaticDrawer(h.fill, 0)\nfill:addTimedCenteredRect(ms, h.cx, y, 100, L, W, 0, 0, false, true)\nlocal edge = TensorCore.getStaticDrawer(h.edge, 0)\nedge:addTimedCenteredRect(ms, h.cx - W / 2, y, 100, L, B, 0, 0, false, true) -- west border\nedge:addTimedCenteredRect(ms, h.cx + W / 2, y, 100, L, B, 0, 0, false, true) -- east border\nedge:addTimedCenteredRect(ms, h.cx, y, 100 - L / 2, B, W, 0, 0, false, true) -- north border\nedge:addTimedCenteredRect(ms, h.cx, y, 100 + L / 2, B, W, 0, 0, false, true) -- south border\n-- Source layout: the personal group meeting point, attached to Red Hot.\n-- Suppress the point while the initial cast-facing is still outside the arena.\n_G.TRGuide={expire=Now()+ms,radius=0.5,bounds=true,ent=nil,\n    anchor={id=red.id,offX=myGroup==\"MT\" and 6 or -6,offY=20,rotate=true},\n    requireCast=46548,created=Now(),drawer=TensorCore.getStaticDrawer(0x6000FF00,2)}\nTensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" Floater: \" .. h.label, 0.8, 1)\nself.used = true\n",
+				executeType = 2,
+				mechanicTime = 29.968,
+				name = "Flame Floater Split",
+				timeRange = true,
+				timelineIndex = 3,
+				timerEndOffset = 1,
+				timerStartOffset = -10,
+				uuid = "6a2dee2b-0d81-ec6b-a973-a7cc0bfd2250",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+				},
+				conditions = 
+				{
+				},
+				displayPath = "Role Layouts",
+				eventType = 12,
+				execute = "-- Dynamic world guidance: no entity-list scans or allocations in this callback.\nself.used=true\nlocal extra=data.m10ExtraGuide\nlocal legacy=_G.TRGuide\nlocal alley=legacy and legacy.kind==\"alley\" and legacy.expire>Now()\nif extra and extra.route and extra.route.expires>Now() and not alley then return end\nlocal g=_G.TRGuide\nif not g or Now()>=g.expire then return end\nlocal x,z\nif g.anchor then\n    local a=g.anchor\n    local e=TensorCore.mGetEntity(a.id)\n    if not e then return end\n    if g.requireCast then\n        local c=e.castinginfo\n        if not c or c.channelingid~=g.requireCast then\n            if g.seenCast or Now()-g.created>300 then _G.TRGuide=nil end\n            return\n        end\n        g.seenCast=true\n    end\n    if a.rotate then\n        local angle=-e.pos.h+(a.add or 0)\n        local c,s=math.cos(angle),math.sin(angle)\n        x,z=e.pos.x-a.offX*c-a.offY*s,e.pos.z-a.offX*s+a.offY*c\n    else x,z=e.pos.x+a.offX,e.pos.z+a.offY end\nelseif g.fn then x,z=g.fn()\nelseif g.ent then\n    local e=TensorCore.mGetEntity(g.ent)\n    if e then x,z=e.pos.x,e.pos.z end\nelse x,z=g.x,g.z end\nif not x or (g.bounds and (x<80 or x>120 or z<80 or z>120)) then return end\nlocal p=TensorCore.mGetPlayer()\nif not p then return end p=p.pos\nif not g.ent then g.drawer:addCircle(x,p.y,z,g.radius or 1) end\ng.drawer:addLine(p.x,p.y,p.z,x,p.y,z)\n",
+				executeType = 2,
+				loop = true,
+				mechanicTime = 29.968,
+				name = "Guide Spot Draw",
+				timeRange = true,
+				timelineIndex = 3,
+				timerEndOffset = 560,
+				timerStartOffset = -35,
+				uuid = "dc5c65eb-6fb9-58c6-b919-2a065061617e",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "_G.TRGuide=nil\ndata.m10ExtraGuide=nil\nself.used=true",
+							name = "Clear Layout Guidance",
+							uuid = "7ac2fa3b-1e59-a256-a6c2-93773de19d92",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+				},
+				displayPath = "Role Layouts",
+				eventType = 9,
+				mechanicTime = 29.968,
+				name = "[Core] Layout Wipe Cleanup",
+				timeRange = true,
+				timelineIndex = 3,
+				timerEndOffset = 560,
+				timerStartOffset = -35,
+				uuid = "76a43cc7-709e-2ccc-ba6f-a4f797f3af91",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Extra Routes",
+				uuid = "4daa05a4-8d10-57b3-9b17-9b52a8d8fbae",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+				},
+				conditions = 
+				{
+				},
+				displayPath = "Extra Routes",
+				execute = "-- M10S Game8 additional routes. State and closures belong to this pull only.\nif data.m10ExtraGuide then self.used=true return end\nlocal s={hazards={},tethers={},marks={},numbers={},nextUpdate=0}\ndata.m10ExtraGuide=s\nlocal pi=math.pi\nlocal left={T1=true,H1=true,M1=true,R1=true}\nlocal cls={T1=1,T2=1,M1=2,M2=2,H1=3,H2=3,R1=4,R2=4}\nlocal function now() return Now() end\nlocal function ent(id) return id and TensorCore.mGetEntity(id) end\nlocal function roster()\n    local r=RikuduoGadget and RikuduoGadget.Roster\n    if r and r.ready() then return r,r.mySlot() end\nend\nlocal function boss(cid)\n    local model=cid==14369 and 19288 or 19287\n    for _,e in pairs(TensorCore.entityList('contentid='..cid) or {}) do\n        if Argus.getEntityModel(e)==model then return e end\n    end\nend\nlocal function d2(x,z,a,b) return (x-a)^2+(z-b)^2 end\nlocal function unit(x,z) local n=math.sqrt(x*x+z*z);if n<0.01 then return end return x/n,z/n end\nlocal function point(x,z) return {x=x,z=z} end\nlocal function say(text) TensorCore.addAlertText(3500,text,0.85,1) end\nlocal function route(p,label,ttl,nextPoint)\n    if not p then s.route=nil return end\n    if s.label~=label then say(label);s.label=label end\n    s.route={x=p.x,z=p.z,expires=now()+(ttl or 1000),next=nextPoint}\nend\nlocal function hit(h,x,z,margin)\n    local dx,dz=x-h.x,z-h.z\n    margin=margin or 0.7\n    if h.shape=='circle' then return dx*dx+dz*dz<(h.r+margin)^2 end\n    local f=dx*math.sin(h.h)+dz*math.cos(h.h)\n    local side=dx*math.cos(h.h)-dz*math.sin(h.h)\n    if h.shape=='rect' then return f>-margin and f<h.len+margin and math.abs(side)<h.w/2+margin end\n    local n=math.sqrt(dx*dx+dz*dz)\n    if n<margin then return true end\n    return n<h.r+margin and f/n>math.cos(h.angle/2+math.asin(math.min(1,margin/n)))\nend\ns.hit=hit\nlocal function safe(x,z,extra)\n    if x<80.8 or x>119.2 or z<80.8 or z>119.2 then return false end\n    if s.circular and d2(x,z,100,100)>19.1^2 then return false end\n    for _,h in ipairs(s.hazards) do\n        if h.expires>now() and hit(h,x,z) then return false end\n    end\n    return not extra or extra(x,z)\nend\ns.safe=safe\nlocal function nearest(x,z,test,limit)\n    if safe(x,z,test) then return point(x,z) end\n    limit=limit or 7\n    local best,score\n    for a=math.max(81,math.ceil(x-limit)),math.min(119,math.floor(x+limit)),1 do\n    for b=math.max(81,math.ceil(z-limit)),math.min(119,math.floor(z+limit)),1 do\n        local d=d2(a,b,x,z)\n        if d<=limit^2 and (not score or d<score) and safe(a,b,test) then\n            best,score=point(a,b),d\n        end\n    end end\n    return best\nend\nlocal function add(h) h.expires=h.expires or now()+90000;s.hazards[#s.hazards+1]=h end\nlocal function circle(x,z,r,expires) add({shape='circle',x=x,z=z,r=r,expires=expires}) end\nlocal function frame(nx,nz,x,z) return 100-nz*x+nx*z,100+nx*x+nz*z end\n-- nx/nz point towards mechanic north; positive local x is screen right.\nlocal function localPoint(nx,nz,x,z) local a,b=frame(nx,nz,x,z);return point(a,b) end\nlocal function selfWater() return TensorCore.hasBuff(Player.id,4975) end\nlocal function selfFire() return TensorCore.hasBuff(Player.id,4974) end\nlocal function clearRoute() s.route=nil;s.label=nil end\n\nfunction s.buff(a)\n    local n=({[3004]=1,[3005]=2,[3006]=3,[3451]=4})[a.buffID]\n    if n then s.numbers[a.entityID]=n end\nend\nfunction s.map(a)\n    if (a.a1==2 or a.a1==4) and ((a.a2==64 and a.a3==128) or (a.a2==1024 and a.a3==2048)) then\n        s.varialMode={spread=a.a2==1024,expires=now()+25000}\n    end\nend\nfunction s.vfx(a)\n    local name=a.vfxName\n    -- Event returns the basename in the observed logs; support the documented full asset path too.\n    local n=name and name:match('m0982stlp([1-4])c0c')\n    if not n or a.primaryEntityContentID~=14369 then return end\n    n=tonumber(n)\n    s.takeoffMode={spread=n==2 or n==4,water=n>=3,expires=now()+22000}\nend\nfunction s.marker(a)\n    if a.markerID==635 or a.markerID==636 then\n        s.prison=now()+75000\n        s.marks[a.entityID]={red=a.markerID==636,expires=now()+6500}\n    elseif a.markerID==666 then\n        s.pyro={target=a.entityID,count=0,expires=now()+14000}\n    end\nend\nfunction s.tether(a)\n    if a.newTetherID==372 then\n        local e=ent(a.newTargetID)\n        if e then\n            local nx,nz=unit(e.pos.x-100,e.pos.z-100)\n            if nx then s.waveNorth={x=nx,z=nz,expires=now()+50000} end\n        end\n    elseif a.newTetherID==17 or a.newTetherID==57 then\n        s.tethers[a.newTargetID]={source=a.sourceEntityID,expires=now()+6500}\n    elseif a.newTetherID==0 and a.oldTargetID then\n        local t=s.tethers[a.oldTargetID]\n        if t and t.source==a.sourceEntityID then s.tethers[a.oldTargetID]=nil end\n    end\nend\nfunction s.channel(a)\n    local id=a.spellID\n    local e=ent(a.entityID)\n    if not e then return end\n    if id==46522 then\n        local nx,nz=unit(e.pos.x-100,e.pos.z-100)\n        if nx then\n            s.floater={nx=nx,nz=nz,count=0,expires=now()+26000,origin=point(e.pos.x,e.pos.z)}\n        end\n    elseif id==45953 then s.infernoSide=0\n    elseif id==46528 and s.floater then\n        s.openInferno={expires=now()+6500,nx=s.floater.nx,nz=s.floater.nz}\n        s.floater=nil;clearRoute()\n    elseif id==46537 then\n        s.cutback={id=e.id,expires=now()+(a.channelTimeMax+2)*1000}\n        clearRoute()\n    elseif id==46547 then\n        s.varial={id=e.id,x=e.pos.x,z=e.pos.z,h=e.pos.h,expires=now()+10500,hit=false}\n    elseif id==46564 then\n        local r,slot=roster()\n        if r and (slot=='H1' or slot=='H2') then\n            route(point(e.pos.x,e.pos.z),'Healers: enter the water tower.',a.channelTimeMax*1000)\n        end\n    elseif id==46533 or id==46534 or id==46535 or id==46536 then\n        if not s.prison then s.prisonHits=0 end\n        s.circular=true\n        s.prison=now()+75000\n    elseif id==46519 then\n        local r=roster()\n        local tank=r and (e.targetid==r.id('T1') or e.targetid==r.id('T2')) and e.targetid\n        if selfWater() and r then\n            for _,slot in ipairs({'T1','T2'}) do\n                local tid=r.id(slot)\n                if TensorCore.hasBuff(tid,4975) then tank=tid end\n            end\n        end\n        s.impact={id=e.id,tank=tank,expires=now()+7000}\n    elseif id==46520 or id==46521 then\n        s.hazards={};s.cutback=nil;s.cutSafe=nil;s.pyro=nil;s.varial=nil;s.impact=nil\n        s.openInferno=nil;s.floater=nil;s.prison=nil;s.circular=nil;s.marks={};s.tethers={};clearRoute()\n    end\nend\nfunction s.aoe(a)\n    local id=a.aoeID\n    if id==46542 then\n        s.waveLine={shape='rect',x=a.x,z=a.z,h=a.heading,len=50,w=15,\n            expires=now()+a.duration*1000}\n    elseif id==46540 then\n        s.knockback={dx=math.sin(a.heading)*10,dz=math.cos(a.heading)*10,\n            expires=now()+a.duration*1000,hit=false}\n    elseif id==46587 then\n        circle(a.x,a.z,9,now()+a.duration*1000+350)\n    end\nend\nfunction s.cast(a)\n    local id=a.spellID\n    if id>=46523 and id<=46526 then\n        local f=s.floater\n        if f then\n            if a.castPosX and a.castPosZ then\n                local dx,dz=unit(a.castPosX-f.origin.x,a.castPosZ-f.origin.z)\n                if dx then add({shape='rect',x=f.origin.x,z=f.origin.z,h=math.atan2(dx,dz),len=60,w=8}) end\n                f.origin=point(a.castPosX,a.castPosZ)\n            end\n            f.count=id-46522\n        end\n        clearRoute()\n    elseif id==46529 or id==46531 or (id>=47390 and id<=47393) then\n        local e=ent(a.targetID)\n        if e then\n            circle(e.pos.x,e.pos.z,id==46529 and 5 or 6)\n            if id==46529 then\n                s.infernoSide=(s.infernoSide or 0)+(e.pos.x-100)\n            end\n        end\n        if id==46531 and s.pyro and (not s.pyro.lastHit or now()-s.pyro.lastHit>800) then\n            s.pyro.lastHit=now();s.pyro.count=s.pyro.count+1\n            if s.pyro.count>=3 then s.pyro=nil;s.cutSafe=nil end\n        end\n        if id==46529 then s.openInferno=nil end\n        clearRoute()\n    elseif id==46538 then\n        local e=ent(a.entityID)\n        if e then\n            add({shape='cone',x=e.pos.x,z=e.pos.z,h=a.heading,r=60,angle=pi*11/6})\n            s.cutSafe={x=e.pos.x,z=e.pos.z,h=a.heading+pi,expires=now()+24000}\n        end\n        s.cutback=nil;clearRoute()\n    elseif id==46540 then\n        if s.knockback then s.knockback.hit=true;s.knockback.expires=now()+3500 end\n        clearRoute()\n    elseif id==46542 then if s.waveLine then s.waveLine.expires=now() end\n    elseif id==46547 then\n        if s.varial then s.varial.hit=true;s.varial.expires=now()+5000 end\n        clearRoute()\n    elseif id==46543 or id==46544 or id==46551 or id==46552 then\n        s.varial=nil;s.varialMode=nil;s.takeoffMode=nil;s.knockback=nil;s.waveLine=nil;clearRoute()\n    elseif id==46545 or id==46546 then\n        s.prisonLast=s.prisonLast or {}\n        if not s.prisonLast[id] or now()-s.prisonLast[id]>1000 then\n            s.prisonLast[id]=now();s.prisonHits=(s.prisonHits or 0)+1\n            if s.prisonHits>=12 then s.prison=nil end\n        end\n        for pid,m in pairs(s.marks) do\n            if m.red==(id==46545) then s.marks[pid]=nil;s.tethers[pid]=nil end\n        end\n        clearRoute()\n    elseif id==44486 then s.impact=nil;clearRoute()\n    end\nend\n\nlocal function floaterRoute(f,slot)\n    local n=s.numbers[Player.id]\n    if not n or n<=f.count then return end\n    -- Reverse Z: boss edge is north; alternate NE and NW, with the second row inward.\n    local offsets={{18,-18},{-5,-18},{18,-9},{-5,-9}}\n    local o=offsets[n]\n    local p=localPoint(f.nx,f.nz,o[1],-o[2])\n    -- Future numbered players wait away from the current dash and prepare at the purple point.\n    if n>f.count+1 then\n        local wait=localPoint(f.nx,f.nz,0,-5)\n        route(nearest(wait.x,wait.z,nil,3),'Number '..n..': wait; purple is your bait.',800,p)\n    else route(p,'Number '..n..': stretch the tether; bait here.',800) end\nend\nlocal function infernoRoute(f,slot)\n    -- Distribute clockwise around the clear outer perimeter, melee nearest the final boss end.\n    local offsets={T1={-18,2},M1={-18,-5},T2={-18,-12},M2={-12,-18},H1={-5,-18},R1={2,-18},H2={9,-18},R2={18,-18}}\n    local o=offsets[slot];if not o then return end\n    local p=localPoint(f.nx,f.nz,o[1],o[2])\n    route(nearest(p.x,p.z,nil,2),'Inferno: drop your circle at the outer edge.',800)\nend\nlocal function prisonRoute(slot)\n    if slot=='H1' or slot=='H2' or TensorCore.hasBuff(Player.id,4829) then\n        clearRoute();return -- bound healers stay inside; never suggest an exit\n    end\n    local m=s.marks[Player.id]\n    local t=s.tethers[Player.id]\n    local source=t and ent(t.source)\n    if m and m.expires>now() and source then\n        local z=source.pos.z<100 and (m.red and 118.6 or 116) or (m.red and 81.4 or 84)\n        local x=m.red and 100 or (source.pos.x<100 and 90 or 110)\n        route(point(x,z),m.red and 'Red tether: stretch to A/C; hit the bubble.' or 'Blue tether: stretch vertically; miss the bubble.',800,point(x,200-z))\n    elseif not m then\n        local function avoid(x,z)\n            if d2(x,z,100,100)<7^2 then return false end\n            for pid,mark in pairs(s.marks) do\n                local te=s.tethers[pid];local se=te and ent(te.source);local target=ent(pid)\n                if mark.expires>now() and se and target then\n                    local dx,dz=unit(target.pos.x-se.pos.x,target.pos.z-se.pos.z)\n                    if dx then\n                        local h={shape='rect',x=se.pos.x,z=se.pos.z,h=math.atan2(dx,dz),len=60,w=8}\n                        if hit(h,x,z,1) then return false end\n                    end\n                end\n            end\n            return true\n        end\n        route(nearest(109,100,avoid,19),'No tether: avoid both lines; leave the center to healers.',800)\n    else clearRoute() end\nend\nlocal function waterVarial(v,slot)\n    if not selfWater() then return end\n    local mode=s.varialMode\n    if not mode or mode.expires<now() then clearRoute();return end\n    -- First inferno puddles identify fire's half; water uses the opposite half.\n    if not s.infernoSide or math.abs(s.infernoSide)<1 then clearRoute();return end\n    local side=s.infernoSide>0 and -1 or 1\n    local dist=mode.spread and ({2.5,8,14,19})[cls[slot]] or 10\n    local z=v.z<100 and 80.8 or 119.2\n    local x=100+side*dist\n    local function withinHalf(a,b)\n        if (a-100)*side<1 then return false end\n        if not v.hit and hit({shape='cone',x=v.x,z=v.z,h=v.h,r=60,angle=2*pi/3},a,b,0.4) then return false end\n        return math.abs(a-x)<1.2\n    end\n    route(nearest(x,z,withinHalf,2),mode.spread and 'Water: clear half; T, melee, healer, ranged from center.' or 'Water: stack in the half without fire puddles.',800)\nend\nlocal function takeoffRoute(slot)\n    local mode=s.takeoffMode;local k=s.knockback;local line=s.waveLine;local north=s.waveNorth\n    if not mode or mode.expires<now() or not north or north.expires<now() then return end\n    if mode.water and not selfWater() then return end\n    if not k or (not k.hit and (not line or line.expires<now())) then return end\n    local nx,nz=north.x,north.z\n    local desired={T1={-9,15},R1={-16,15},H1={-16,8},M1={-9,8},T2={9,15},R2={16,15},H2={16,8},M2={9,8}}\n    local o=desired[slot];if not o then return end\n    if not mode.spread then o={left[slot] and -12 or 12,12} end\n    local groupCenter=0\n    local function valid(x,z)\n        local lx=-(x-100)*nz+(z-100)*nx\n        if (left[slot] and lx>groupCenter-0.5) or (not left[slot] and lx<groupCenter+0.5) then return false end\n        if not k.hit and line and hit(line,x,z,1) then return false end\n        local ax,az=x, z\n        if not k.hit then ax,az=x+k.dx,z+k.dz end\n        if ax<81 or ax>119 or az<81 or az>119 then return false end\n        return safe(ax,az) and (not line or not hit(line,ax,az,1))\n    end\n    local p=localPoint(nx,nz,o[1],o[2])\n    -- Translate all four columns together when the blue line is offset to one side.\n    local lineOffset=line and (-(line.x-100)*nz+(line.z-100)*nx) or 0\n    local lo,hi=-19,19\n    if math.abs(lineOffset)<2 then\n        if left[slot] then hi=-8.6 else lo=8.6 end\n    elseif lineOffset>0 then hi=math.min(hi,lineOffset-8.6)\n    else lo=math.max(lo,lineOffset+8.6) end\n    local lx\n    if math.abs(lineOffset)<2 then\n        lx=mode.spread and (math.abs(o[1])>12 and (left[slot] and lo+1 or hi-1) or (left[slot] and hi-1 or lo+1)) or (lo+hi)/2\n    else\n        groupCenter=(lo+hi)/2\n        local col=({R1=0,H1=0,T1=1,M1=1,T2=2,M2=2,R2=3,H2=3})[slot]\n        if not mode.spread then col=left[slot] and 0.5 or 2.5 end\n        lx=lo+1+(hi-lo-2)*col/3\n    end\n    p=localPoint(nx,nz,lx,o[2]-(k.hit and 10 or 0))\n    -- Preserve the role grid; never independently search far enough to merge assignments.\n    local target=nearest(p.x,p.z,valid,1)\n    if k.hit then route(target,mode.spread and 'After knockback: spread.' or 'After knockback: four-player stack.',800)\n    else\n        local landing=target and point(target.x+k.dx,target.z+k.dz)\n        route(target,mode.spread and 'Wave north: spread; prepare for knockback.' or 'Wave north: group stack; prepare for knockback.',800,landing)\n    end\nend\nlocal function pyroRoute(p,slot)\n    local target\n    if s.impact and s.impact.expires>now() then\n        if selfFire() then clearRoute();return end\n        local blue=ent(s.impact.id)\n        if blue then\n            if not s.impact.tank then clearRoute();return end\n            if Player.id==s.impact.tank then\n                local dx,dz=unit(100-blue.pos.x,100-blue.pos.z)\n                if dx then\n                    local q=point(blue.pos.x+dx*15,blue.pos.z+dz*15)\n                    route(nearest(q.x,q.z,nil,3),'Blue aggro tank: separate for Deep Impact.',800)\n                end\n                return\n            end\n        end\n    end\n    if s.cutSafe and s.cutSafe.expires>now() then\n        local c=s.cutSafe\n        if not p.plan then\n            -- Reserve three clear drops before showing the first one; 7.2y clears each 6y puddle.\n            for base=4,8 do\n                for _,off in ipairs({0,-pi/36,pi/36}) do\n                    local plan={};local valid=true\n                    for i=1,3 do\n                        local r=base+(i-1)*7.2\n                        local q=point(c.x+math.sin(c.h+off)*r,c.z+math.cos(c.h+off)*r)\n                        plan[i]=q;if not safe(q.x,q.z) then valid=false end\n                    end\n                    if valid then p.plan=plan;break end\n                end\n                if p.plan then break end\n            end\n        end\n        local q=p.plan and p.plan[p.count+1]\n        target=q and nearest(q.x,q.z,nil,2)\n    else\n        if not p.origin then\n            local blue=boss(14369)\n            if blue then\n                local dx,dz=unit(100-blue.pos.x,100-blue.pos.z)\n                if dx then p.origin={x=blue.pos.x,z=blue.pos.z,dx=dx,dz=dz} end\n            end\n        end\n        if p.origin then\n            local o=p.origin;local r=1+p.count*7.2\n            target=nearest(o.x+o.dx*r,o.z+o.dz*r,nil,3)\n        end\n    end\n    route(target,'Pyrotation '..(p.count+1)..'/3: stack; move out after each hit.',800,p.plan and p.plan[p.count+2])\nend\nfunction s.update()\n    if now()<s.nextUpdate then return end\n    s.nextUpdate=now()+120\n    for i=#s.hazards,1,-1 do if s.hazards[i].expires<=now() then table.remove(s.hazards,i) end end\n    local r,slot=roster()\n    if not r or not slot then clearRoute();return end\n    local legacy=_G.TRGuide\n    if legacy and legacy.kind=='alley' and legacy.expire>now() then s.route=nil;return end\n    if s.prison and s.prison>now() then prisonRoute(slot);return end\n    if s.floater and s.floater.expires>now() then floaterRoute(s.floater,slot);return end\n    if s.openInferno and s.openInferno.expires>now() then infernoRoute(s.openInferno,slot);return end\n    if s.varial and s.varial.expires>now() then waterVarial(s.varial,slot);return end\n    if s.takeoffMode and s.knockback and s.knockback.expires>now() then takeoffRoute(slot);return end\n    if s.pyro and s.pyro.expires>now() then pyroRoute(s.pyro,slot);return end\n    if s.cutback and s.cutback.expires>now() then\n        local b=ent(s.cutback.id);local far,dist\n        if b then for _,e in pairs(TensorCore.getEntityGroupList('Party') or {}) do\n            if not selfFire() or TensorCore.hasBuff(e.id,4974) then\n                local d=d2(e.pos.x,e.pos.z,b.pos.x,b.pos.z)\n                if not dist or d>dist then far,dist=e,d end\n            end\n        end end\n        if far then\n            clearRoute();s.preview={x=far.pos.x,z=far.pos.z,expires=now()+300}\n            if s.label~='cutback' then say('Cutback: farthest player baits the outer clear corner.');s.label='cutback' end\n        end\n        return\n    end\n    if s.impact and s.impact.expires>now() then pyroRoute({count=0},slot);return end\n    if s.route and s.route.expires<now() then clearRoute() end\nend\nfunction s.frame()\n    local p=TensorCore.mGetPlayer();if not p then return end\n    local y=p.pos.y\n    if not s.green then\n        s.green=TensorCore.getCachedDrawer(0x3000FF00,0x3000FF00,0x3000FF00,0xFF00FF00,2)\n        s.purple=TensorCore.getCachedDrawer(0x308040C0,0x308040C0,0x308040C0,0xFFC040FF,2)\n        s.danger=TensorCore.getCachedDrawer(0x200000FF,0x200000FF,0x200000FF,0x800000FF,1)\n        for _,d in ipairs({s.green,s.purple,s.danger}) do d.gradientIntensity=0;d.gradientMinOpacity=0 end\n    end\n    local g=s.route\n    local legacy=_G.TRGuide\n    if legacy and legacy.kind=='alley' and legacy.expire>now() then g=nil end\n    if g and g.expires>now() then\n        s.green:addCircle(g.x,y,g.z,0.7)\n        s.green:addLine(p.pos.x,y,p.pos.z,g.x,y,g.z,2,2)\n        if g.next then\n            s.purple:addCircle(g.next.x,y,g.next.z,0.7)\n            s.purple:addLine(g.x,y,g.z,g.next.x,y,g.next.z,1,1)\n        end\n    end\n    if s.preview and s.preview.expires>now() then\n        s.purple:addCircle(s.preview.x,y,s.preview.z,1)\n        s.purple:addLine(p.pos.x,y,p.pos.z,s.preview.x,y,s.preview.z,1,1)\n    end\n    if s.waveLine and s.waveLine.expires>now() then\n        local h=s.waveLine;s.danger:addRect(h.x,y,h.z,h.len,h.w,h.h)\n    end\n    if s.varial and not s.varial.hit and s.varial.expires>now() then\n        local v=s.varial;s.danger:addCone(v.x,y,v.z,60,2*pi/3,v.h)\n    end\n    for _,h in ipairs(s.hazards) do\n        if h.expires>now() and h.shape=='circle' and h.r==9 then s.danger:addCircle(h.x,y,h.z,9) end\n    end\nend\nself.used=true",
+				executeType = 2,
+				mechanicTime = 29.968,
+				name = "[Core] Extra Route Solver",
+				timeRange = true,
+				timelineIndex = 3,
+				timerEndOffset = -10,
+				timerStartOffset = -35,
+				uuid = "0f13580e-74cc-e9e5-bfc8-2453770360ed",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.channel(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"b29115a0-c300-1342-8713-87eac8ae49ef",
+									true,
+								},
+								
+								{
+									"129994c1-2589-888f-97c0-93c52548cc92",
+									true,
+								},
+							},
+							name = "Update cast route",
+							uuid = "a0a4d05a-f67f-0758-a7af-dd81eda16995",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgOptionType = 3,
+							eventArgType = 2,
+							name = "Route cast IDs",
+							spellIDList = 
+							{
+								46522,
+								45953,
+								46528,
+								46537,
+								46547,
+								46564,
+								46533,
+								46534,
+								46535,
+								46536,
+								46519,
+								46520,
+								46521,
+							},
+							uuid = "b29115a0-c300-1342-8713-87eac8ae49ef",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return data.m10ExtraGuide ~= nil",
+							name = "Routes ready",
+							uuid = "129994c1-2589-888f-97c0-93c52548cc92",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Extra Routes",
+				eventType = 3,
+				mechanicTime = 29.968,
+				name = "[Core] Extra Routes · Cast Starts",
+				timeRange = true,
+				timelineIndex = 3,
+				timerEndOffset = 560,
+				timerStartOffset = -35,
+				uuid = "feece160-b067-4da1-b610-46c3104641a8",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.cast(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"eaecf5c1-2b50-060c-a167-b9aa0cd91120",
+									true,
+								},
+								
+								{
+									"37ad4f45-b1c8-e5b0-bf52-51aa338f6458",
+									true,
+								},
+							},
+							name = "Advance resolved route",
+							uuid = "96c06ce9-0729-c937-b380-fdeda8d90096",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgOptionType = 3,
+							eventArgType = 2,
+							name = "Route hit IDs",
+							spellIDList = 
+							{
+								46523,
+								46524,
+								46525,
+								46526,
+								46529,
+								46531,
+								47390,
+								47391,
+								47392,
+								47393,
+								46538,
+								46540,
+								46542,
+								46547,
+								46543,
+								46544,
+								46551,
+								46552,
+								46545,
+								46546,
+								44486,
+							},
+							uuid = "eaecf5c1-2b50-060c-a167-b9aa0cd91120",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return data.m10ExtraGuide ~= nil",
+							name = "Routes ready",
+							uuid = "37ad4f45-b1c8-e5b0-bf52-51aa338f6458",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Extra Routes",
+				eventType = 2,
+				mechanicTime = 29.968,
+				name = "[Core] Extra Routes · Resolutions",
+				timeRange = true,
+				timelineIndex = 3,
+				timerEndOffset = 560,
+				timerStartOffset = -35,
+				uuid = "028c56d1-304f-7356-89fb-866b0a587532",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.aoe(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"6a6b93ee-2b56-0a6e-ade5-5ac9740a2c21",
+									true,
+								},
+								
+								{
+									"05d87abf-698f-1921-8ee5-de5ad31c72f2",
+									true,
+								},
+							},
+							name = "Store actual AOE geometry",
+							uuid = "b12f08dd-ddcb-83b3-95d6-b2aacab2ceea",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return eventArgs.aoeID==46540 or eventArgs.aoeID==46542 or eventArgs.aoeID==46587",
+							dequeueIfLuaFalse = true,
+							name = "Wave / Steam IDs",
+							uuid = "6a6b93ee-2b56-0a6e-ade5-5ac9740a2c21",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return data.m10ExtraGuide ~= nil",
+							name = "Routes ready",
+							uuid = "05d87abf-698f-1921-8ee5-de5ad31c72f2",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Extra Routes",
+				eventType = 18,
+				mechanicTime = 29.968,
+				name = "[Core] Wave Geometry and Steam Burst",
+				timeRange = true,
+				timelineIndex = 3,
+				timerEndOffset = 560,
+				timerStartOffset = -35,
+				uuid = "5fdac946-3e2b-24f4-8745-163f5814506b",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.buff(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"4e2f7b55-a998-0653-8e1d-403c240f78a6",
+									true,
+								},
+								
+								{
+									"a0963b45-e1d2-83b5-b8d9-c8ae214c904b",
+									true,
+								},
+							},
+							name = "Remember number 1",
+							uuid = "43e53180-afbb-9d1d-aef0-babb585ccc4f",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.buff(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"0c2cea1c-0d42-4997-85cd-3bb21f2e4628",
+									true,
+								},
+								
+								{
+									"a0963b45-e1d2-83b5-b8d9-c8ae214c904b",
+									true,
+								},
+							},
+							name = "Remember number 2",
+							uuid = "8ca9284b-e50b-1355-a33e-055d5f64f456",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.buff(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"6180bcca-2fe4-1f17-aa07-1b040525a8f4",
+									true,
+								},
+								
+								{
+									"a0963b45-e1d2-83b5-b8d9-c8ae214c904b",
+									true,
+								},
+							},
+							name = "Remember number 3",
+							uuid = "d79664c0-403b-d177-a3dd-c05306d80676",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.buff(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"3a9d03a9-10b5-d627-9f9c-25ad50456bd6",
+									true,
+								},
+								
+								{
+									"a0963b45-e1d2-83b5-b8d9-c8ae214c904b",
+									true,
+								},
+							},
+							name = "Remember number 4",
+							uuid = "f92bf9dc-80b4-a588-9b00-3f923881e67b",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 2,
+							eventBuffID = 3004,
+							name = "Number 1",
+							uuid = "4e2f7b55-a998-0653-8e1d-403c240f78a6",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 2,
+							eventBuffID = 3005,
+							name = "Number 2",
+							uuid = "0c2cea1c-0d42-4997-85cd-3bb21f2e4628",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 2,
+							eventBuffID = 3006,
+							name = "Number 3",
+							uuid = "6180bcca-2fe4-1f17-aa07-1b040525a8f4",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 2,
+							eventBuffID = 3451,
+							name = "Number 4",
+							uuid = "3a9d03a9-10b5-d627-9f9c-25ad50456bd6",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return data.m10ExtraGuide ~= nil",
+							name = "Routes ready",
+							uuid = "a0963b45-e1d2-83b5-b8d9-c8ae214c904b",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Extra Routes",
+				eventType = 8,
+				mechanicTime = 29.968,
+				name = "[Route] Flame Floater · Numbers",
+				timeRange = true,
+				timelineIndex = 3,
+				timerEndOffset = 560,
+				timerStartOffset = -35,
+				uuid = "e6187ede-4297-dc3f-b465-95abfab39c21",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.vfx(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"4168b05e-bb06-5e08-8d03-15b6af3221d1",
+									true,
+								},
+								
+								{
+									"607470ed-18fa-4954-b59d-ce2bb8647268",
+									true,
+								},
+							},
+							name = "Remember orb pattern 1",
+							uuid = "2c6f0acf-d9a8-fd5c-aae0-fe66003f37ae",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.vfx(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"5cd5b7b3-8110-178c-8c33-df711f2a7e3d",
+									true,
+								},
+								
+								{
+									"607470ed-18fa-4954-b59d-ce2bb8647268",
+									true,
+								},
+							},
+							name = "Remember orb pattern 2",
+							uuid = "62ac158f-fedf-677b-adcf-e3276e52af2c",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.vfx(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"cd3eaab7-e9df-93b5-a065-e6ada50eab93",
+									true,
+								},
+								
+								{
+									"607470ed-18fa-4954-b59d-ce2bb8647268",
+									true,
+								},
+							},
+							name = "Remember orb pattern 3",
+							uuid = "02848e65-b70e-31e6-b809-e09ea7a70ef3",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.vfx(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"e2b3d391-22f4-04a1-a0e1-cd5d5e7444a2",
+									true,
+								},
+								
+								{
+									"607470ed-18fa-4954-b59d-ce2bb8647268",
+									true,
+								},
+							},
+							name = "Remember orb pattern 4",
+							uuid = "a62effa7-d03d-1cc8-99cc-9b52930dad87",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 2,
+							eventStringValue = "m0982stlp1c0c",
+							name = "Eight-player stack",
+							uuid = "4168b05e-bb06-5e08-8d03-15b6af3221d1",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 2,
+							eventStringValue = "m0982stlp2c0c",
+							name = "Eight-player spread",
+							uuid = "5cd5b7b3-8110-178c-8c33-df711f2a7e3d",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 2,
+							eventStringValue = "m0982stlp3c0c",
+							name = "Water stack",
+							uuid = "cd3eaab7-e9df-93b5-a065-e6ada50eab93",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 2,
+							eventStringValue = "m0982stlp4c0c",
+							name = "Water spread",
+							uuid = "e2b3d391-22f4-04a1-a0e1-cd5d5e7444a2",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return data.m10ExtraGuide ~= nil",
+							name = "Routes ready",
+							uuid = "607470ed-18fa-4954-b59d-ce2bb8647268",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Extra Routes",
+				eventType = 27,
+				mechanicTime = 29.968,
+				name = "[Route] Takeoff · Orb Pattern",
+				timeRange = true,
+				timelineIndex = 3,
+				timerEndOffset = 560,
+				timerStartOffset = -35,
+				uuid = "9ff2b3e6-2277-5885-b24d-4a7876d0829b",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.marker(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"f7145520-6d82-a8bd-9c80-e85121aeba66",
+									true,
+								},
+								
+								{
+									"464941d6-336b-2f50-b54c-7b05258e259b",
+									true,
+								},
+							},
+							name = "Remember actual marker",
+							uuid = "c2a95516-0656-b095-b15b-2fb6015f6b03",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 3,
+							markerIDList = 
+							{
+								635,
+								636,
+								666,
+							},
+							name = "Blue / Red / Pyrotation",
+							uuid = "f7145520-6d82-a8bd-9c80-e85121aeba66",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return data.m10ExtraGuide ~= nil",
+							name = "Routes ready",
+							uuid = "464941d6-336b-2f50-b54c-7b05258e259b",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Extra Routes",
+				eventType = 4,
+				mechanicTime = 29.968,
+				name = "[Route] Water Prison and Pyrotation · Markers",
+				timeRange = true,
+				timelineIndex = 3,
+				timerEndOffset = 560,
+				timerStartOffset = -35,
+				uuid = "d7698360-b5b6-359c-8876-c367c907381d",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.tether(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"554c1fcc-d88e-6d75-a4e1-32fa0fe31141",
+									true,
+								},
+								
+								{
+									"5ed53d07-cbb1-e2f5-9ced-a391de3fd550",
+									true,
+								},
+							},
+							name = "Remember tether 0",
+							uuid = "17dbd54e-6f44-aa3e-8bf3-9dfc13aac559",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.tether(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"0995fba1-4288-1b38-b792-f346d7cd9470",
+									true,
+								},
+								
+								{
+									"5ed53d07-cbb1-e2f5-9ced-a391de3fd550",
+									true,
+								},
+							},
+							name = "Remember tether 17",
+							uuid = "437084c3-e797-3b47-adba-db4693003a85",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.tether(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"7ff413b8-2bb8-cae0-b358-d18993689a13",
+									true,
+								},
+								
+								{
+									"5ed53d07-cbb1-e2f5-9ced-a391de3fd550",
+									true,
+								},
+							},
+							name = "Remember tether 57",
+							uuid = "fed73a44-b01b-1108-8fa1-4f838489f11d",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.tether(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"877b5c7d-5ade-d282-bea8-136d061b8d65",
+									true,
+								},
+								
+								{
+									"5ed53d07-cbb1-e2f5-9ced-a391de3fd550",
+									true,
+								},
+							},
+							name = "Remember tether 372",
+							uuid = "4d19b45e-6aae-b5b1-bfce-8f0b278e5ae6",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Event",
+							comparator = 3,
+							dequeueIfLuaFalse = true,
+							eventArgType = 5,
+							name = "Tether 0",
+							uuid = "554c1fcc-d88e-6d75-a4e1-32fa0fe31141",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							comparator = 3,
+							dequeueIfLuaFalse = true,
+							eventArgType = 5,
+							eventIntValue = 17,
+							name = "Tether 17",
+							uuid = "0995fba1-4288-1b38-b792-f346d7cd9470",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							comparator = 3,
+							dequeueIfLuaFalse = true,
+							eventArgType = 5,
+							eventIntValue = 57,
+							name = "Tether 57",
+							uuid = "7ff413b8-2bb8-cae0-b358-d18993689a13",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							comparator = 3,
+							dequeueIfLuaFalse = true,
+							eventArgType = 5,
+							eventIntValue = 372,
+							name = "Tether 372",
+							uuid = "877b5c7d-5ade-d282-bea8-136d061b8d65",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return data.m10ExtraGuide ~= nil",
+							name = "Routes ready",
+							uuid = "5ed53d07-cbb1-e2f5-9ced-a391de3fd550",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Extra Routes",
+				eventType = 15,
+				mechanicTime = 29.968,
+				name = "[Route] Wave Direction and Prison Tethers",
+				timeRange = true,
+				timelineIndex = 3,
+				timerEndOffset = 560,
+				timerStartOffset = -35,
+				uuid = "8a9b6ba9-68a2-9ce9-9958-25658265cccc",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.map(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"30f2c4be-ed78-887f-a7ee-0d1eb755c21a",
+									true,
+								},
+								
+								{
+									"991843ac-9fff-5c6b-9269-e51f608037a1",
+									true,
+								},
+								
+								{
+									"58c5ee49-0593-180c-ac58-13558e84835a",
+									true,
+								},
+							},
+							name = "Remember Varial pattern 2",
+							uuid = "3ab1e697-054f-f363-97cb-3f8fca7a19ab",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.map(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"dfe4e4ea-49c6-5b4c-a8b0-bb60c34f4335",
+									true,
+								},
+								
+								{
+									"991843ac-9fff-5c6b-9269-e51f608037a1",
+									true,
+								},
+								
+								{
+									"58c5ee49-0593-180c-ac58-13558e84835a",
+									true,
+								},
+							},
+							name = "Remember Varial pattern 4",
+							uuid = "2292716a-a9f7-9efc-9a0e-9f9f9d9eb129",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Event",
+							comparator = 3,
+							dequeueIfLuaFalse = true,
+							eventIntValue = 2,
+							name = "Wave index 2",
+							uuid = "30f2c4be-ed78-887f-a7ee-0d1eb755c21a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							comparator = 3,
+							dequeueIfLuaFalse = true,
+							eventIntValue = 4,
+							name = "Wave index 4",
+							uuid = "dfe4e4ea-49c6-5b4c-a8b0-bb60c34f4335",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local a=eventArgs;return (a.a2==64 and a.a3==128) or (a.a2==1024 and a.a3==2048)",
+							dequeueIfLuaFalse = true,
+							name = "Stack / Spread flags",
+							uuid = "991843ac-9fff-5c6b-9269-e51f608037a1",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return data.m10ExtraGuide ~= nil",
+							name = "Routes ready",
+							uuid = "58c5ee49-0593-180c-ac58-13558e84835a",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Extra Routes",
+				eventType = 14,
+				mechanicTime = 29.968,
+				name = "[Route] Varial · Stack or Spread",
+				timeRange = true,
+				timelineIndex = 3,
+				timerEndOffset = 560,
+				timerStartOffset = -35,
+				uuid = "4de898f3-5c12-e6b7-a49a-7d09c4333210",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10ExtraGuide.update()\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"9c48aec9-7a3c-8a27-ab3b-46fcacd10bae",
+									true,
+								},
+							},
+							name = "Solve current route",
+							uuid = "bf80edc2-64ad-f803-9449-62a60159f12d",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m10ExtraGuide;return s~=nil and (s.prison~=nil or s.floater~=nil or s.openInferno~=nil or s.varial~=nil or s.takeoffMode~=nil or s.cutback~=nil or s.pyro~=nil or s.impact~=nil or #s.hazards>0)",
+							name = "Active route phase",
+							uuid = "9c48aec9-7a3c-8a27-ab3b-46fcacd10bae",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Extra Routes",
+				loop = true,
+				mechanicTime = 29.968,
+				name = "[Core] Extra Routes · Active Solver",
+				timeRange = true,
+				timelineIndex = 3,
+				timerEndOffset = 560,
+				timerStartOffset = -35,
+				uuid = "1177590c-9cdf-bbae-9dc8-4be5fdf8589c",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+				},
+				conditions = 
+				{
+				},
+				displayPath = "Extra Routes",
+				eventType = 12,
+				execute = "self.used=true\nlocal s=data.m10ExtraGuide\nif s then s.frame() end",
+				executeType = 2,
+				loop = true,
+				mechanicTime = 29.968,
+				name = "[Draw] Extra Routes · Current and Next",
+				timeRange = true,
+				timelineIndex = 3,
+				timerEndOffset = 560,
+				timerStartOffset = -35,
+				uuid = "f0f1e3b9-e512-f188-815f-6cb4cdfb8d12",
+				version = 2,
+			},
+		},
 	},
 	[9] = 
 	{
@@ -209,7 +1363,7 @@ local tbl =
 						data = 
 						{
 							aType = "Lua",
-							actionLua = "-- On Draw: Player -> Target (line ends at circle rim) + hollow circle at target only\n\nif not (TensorCore and Argus2 and GUI) then\n    return\nend\n\nlocal player = TensorCore.mGetPlayer()\nif not (player and player.pos) then\n    return\nend\n\n-- Fixed world coord (X/Y/Z)\nlocal tx, ty, tz = 100.00, 0.0, 100.00\n\nlocal x1, y1, z1 = player.pos.x, player.pos.y, player.pos.z\nlocal x2, y2, z2 = tx, ty, tz\n\nlocal r = 5.0 -- circle radius (outer radius)\n\n-- --------- compute line endpoint on circle rim ----------\nlocal dx, dy, dz = (x2 - x1), (y2 - y1), (z2 - z1)\nlocal dist = math.sqrt(dx*dx + dy*dy + dz*dz)\n\n-- If player is inside/too close to circle, skip line to avoid weird flip\nif dist and dist > r then\n    local inv = 1.0 / dist\n    local ux, uy, uz = dx * inv, dy * inv, dz * inv\n\n    -- endpoint pulled back by r, so it touches the outer radius\n    local ex = x2 - ux * r\n    local ey = y2 - uy * r\n    local ez = z2 - uz * r\n\n    local white = GUI:ColorConvertFloat4ToU32(1, 1, 1, 1)\n    local lineDrawer = TensorCore.getStaticDrawer(white, 1.5)\n\n    local thickness = 5.00\n    lineDrawer:addLine(x1, y1, z1, ex, ey, ez, thickness, thickness)\nend\n\n-- --------- hollow circle at target only ----------\nlocal outline = GUI:ColorConvertFloat4ToU32(1, 1, 1, 1)\nlocal fillTransparent = GUI:ColorConvertFloat4ToU32(1, 1, 1, 0)\n\nlocal c = Argus2.ShapeDrawer:new(nil, nil, fillTransparent, outline, 2.0)\nc.gradientMinOpacity = 0\nc.gradientIntensity = 0\nc.segments = 50\n\n-- A) 只画轮廓（填充透明）\nc:addCircle(x2, y2, z2, r)\n\n-- B) 如果你这里依然出现“淡填充”，把上面那行换成下面这一行（薄圆环 = 空心轮廓）：\n-- c:addDonut(x2, y2, z2, r - 0.03, r)\n",
+							actionLua = "self.used=true\nlocal s=data.m10ExtraGuide\nif s and s.route and s.route.expires>Now() then return end\nlocal g=_G.TRGuide\nif g and g.expire>Now() then return end\nlocal p=TensorCore.mGetPlayer()\nif not p then return end\ndata.m10CenterDrawer=data.m10CenterDrawer or TensorCore.getCachedDrawer(0,0,0,0xFFFFFFFF,2)\ndata.m10CenterDrawer:addCircle(100,p.pos.y,100,5)\ndata.m10CenterDrawer:addLine(p.pos.x,p.pos.y,p.pos.z,100,p.pos.y,100,2,2)",
 							conditions = 
 							{
 								
@@ -218,7 +1372,6 @@ local tbl =
 									true,
 								},
 							},
-							endIfUsed = true,
 							uuid = "6402af3e-c6dc-2ee5-992a-e551ccbc3190",
 							version = 2.1,
 						},
@@ -238,7 +1391,8 @@ local tbl =
 						},
 					},
 				},
-				eventType = 13,
+				eventType = 12,
+				loop = true,
 				mechanicTime = 90.281,
 				name = "[Draw] Center",
 				timeRange = true,
@@ -294,6 +1448,7 @@ local tbl =
 						},
 					},
 				},
+				enabled = false,
 				eventType = 2,
 				mechanicTime = 105.968,
 				name = "Blue Take-off Spot",
@@ -312,13 +1467,24 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Role Layouts",
+				uuid = "c20da335-aacc-0a42-898c-4ad0e62ed377",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 				},
 				conditions = 
 				{
 				},
-				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Store the spot; the OnDraw reaction \"Guide Spot Draw\" draws circle + line every frame\nlocal function mark(ms, x, z, label)\n    _G.TRGuide = { x = x, z = z, expire = Now() + ms, drawer = TensorCore.getStaticDrawer(0x6000FF00, 2) }\n    TensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" \" .. label, 0.8, 1)\nend\n\n-- Deep Blue: Alley-oop Double-dip 46557 / Reverse Alley-oop 46560\nlocal blue = getBoss(14369)\nlocal cid = castId(blue)\nif cid ~= 46557 and cid ~= 46560 then return end\nlocal red = getBoss(14370)\nlocal redT = red and red.targetable\nlocal fire = TensorCore.hasBuff(Player.id, 4974)  -- Firesnaking\nlocal water = TensorCore.hasBuff(Player.id, 4975) -- Watersnaking\nlocal ms = remainMs(blue)\nlocal x, z, label\n\nif not water and not redT then\n    -- 1st: 5y from Deep Blue, rotated by role\n    local ROT = { MT=0, ST=math.pi, H1=4.712389, H2=1.5707964, D1=3.9269907, D2=2.3561945, D3=5.497787, D4=0.7853982 }\n    x, z = rotOff(blue, 0, 5, ROT[ROLE]); label = \"Alley-oop 1st\"\nelseif water and redT and near(blue, 80, 90) then\n    local OFF = { T={4, -2.5}, H={0.52, 5}, D12={2.5, -4.5}, D34={0.52, -5} }\n    local o = OFF[myClass]\n    x, z = blue.pos.x + o[1], blue.pos.z + o[2]; label = \"Alley-oop 2nd (N)\"\nelseif water and redT and near(blue, 80, 110) then\n    local OFF = { T={4, 2.5}, H={0.52, -5}, D12={2.5, 4.5}, D34={0.52, 5} }\n    local o = OFF[myClass]\n    x, z = blue.pos.x + o[1], blue.pos.z + o[2]; label = \"Alley-oop 2nd (S)\"\nelseif not fire and not water and redT and near(blue, 112, 100) then\n    local FIX = { MT={95, 96.5}, H1={95, 119}, D1={95, 103.5}, D3={95, 81} }\n    local ROT = { ST=4.1887903, H2=0, D2=5.2359877, D4=math.pi }\n    if FIX[ROLE] then x, z = FIX[ROLE][1], FIX[ROLE][2]\n    else x, z = rotOff(blue, 0, 5, ROT[ROLE]) end\n    label = \"Alley-oop 3rd (E)\"\nelseif not fire and not water and redT and near(blue, 88, 100) then\n    local FIX = { ST={105, 96.5}, H2={105, 119}, D2={105, 103.5}, D4={105, 81} }\n    local ROT = { MT=2.0943952, H1=0, D1=1.0471976, D3=math.pi }\n    if FIX[ROLE] then x, z = FIX[ROLE][1], FIX[ROLE][2]\n    else x, z = rotOff(blue, 0, 5, ROT[ROLE]) end\n    label = \"Alley-oop 3rd (W)\"\nelseif not fire and not water and redT and near(blue, 100, 100) then\n    local ROT = { MT=math.pi, ST=0, H1=1.5707964, H2=4.712389, D1=0.7853982, D2=5.497787, D3=2.3561945, D4=3.9269907 }\n    x, z = rotOff(blue, 0, -18.5, ROT[ROLE]); label = \"Alley-oop 4th\"\nend\nif not x then return end\nmark(ms, x, z, label)\nself.used = true\n",
+				displayPath = "Role Layouts",
+				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Store the spot; the OnDraw reaction \"Guide Spot Draw\" draws circle + line every frame\nlocal function mark(ms, x, z, label)\n    _G.TRGuide = { x = x, z = z, expire = Now() + ms, radius=0.5, drawer = TensorCore.getStaticDrawer(0x6000FF00, 2) }\n    TensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" \" .. label, 0.8, 1)\nend\n\n-- Deep Blue: Alley-oop Double-dip 46557 / Reverse Alley-oop 46560\nlocal blue = getBoss(14369)\nlocal cid = castId(blue)\nif cid ~= 46557 and cid ~= 46560 then return end\nlocal red = getBoss(14370)\nlocal redT = red and red.targetable\nlocal fire = TensorCore.hasBuff(Player.id, 4974)  -- Firesnaking\nlocal water = TensorCore.hasBuff(Player.id, 4975) -- Watersnaking\nlocal ms = remainMs(blue)\nlocal x, z, label, anchor\n\nif not water and not redT then\n    -- 1st: 5y from Deep Blue, rotated by role\n    local ROT = { MT=0, ST=math.pi, H1=4.712389, H2=1.5707964, D1=3.9269907, D2=2.3561945, D3=5.497787, D4=0.7853982 }\n    x, z = rotOff(blue, 0, 5, ROT[ROLE]); anchor={id=blue.id,offX=0,offY=5,add=ROT[ROLE],rotate=true}; label = \"Alley-oop 1st\"\nelseif water and redT and near(blue, 80, 90) then\n    local OFF = { T={4, -2.5}, H={0.52, 5}, D12={2.5, -4.5}, D34={0.52, -5} }\n    local o = OFF[myClass]\n    x, z = blue.pos.x + o[1], blue.pos.z + o[2]; anchor={id=blue.id,offX=o[1],offY=o[2]}; label = \"Alley-oop 2nd (N)\"\nelseif water and redT and near(blue, 80, 110) then\n    local OFF = { T={4, 2.5}, H={0.52, -5}, D12={2.5, 4.5}, D34={0.52, 5} }\n    local o = OFF[myClass]\n    x, z = blue.pos.x + o[1], blue.pos.z + o[2]; anchor={id=blue.id,offX=o[1],offY=o[2]}; label = \"Alley-oop 2nd (S)\"\nelseif not fire and not water and redT and near(blue, 112, 100) then\n    local FIX = { MT={95, 96.5}, H1={95, 119}, D1={95, 103.5}, D3={95, 81} }\n    local ROT = { ST=4.1887903, H2=0, D2=5.2359877, D4=math.pi }\n    if FIX[ROLE] then x, z = FIX[ROLE][1], FIX[ROLE][2]\n    else x, z = rotOff(blue, 0, 5, ROT[ROLE]); anchor={id=blue.id,offX=0,offY=5,add=ROT[ROLE],rotate=true} end\n    label = \"Alley-oop 3rd (E)\"\nelseif not fire and not water and redT and near(blue, 88, 100) then\n    local FIX = { ST={105, 96.5}, H2={105, 119}, D2={105, 103.5}, D4={105, 81} }\n    local ROT = { MT=2.0943952, H1=0, D1=1.0471976, D3=math.pi }\n    if FIX[ROLE] then x, z = FIX[ROLE][1], FIX[ROLE][2]\n    else x, z = rotOff(blue, 0, 5, ROT[ROLE]); anchor={id=blue.id,offX=0,offY=5,add=ROT[ROLE],rotate=true} end\n    label = \"Alley-oop 3rd (W)\"\nelseif not fire and not water and redT and near(blue, 100, 100) then\n    local ROT = { MT=math.pi, ST=0, H1=1.5707964, H2=4.712389, D1=0.7853982, D2=5.497787, D3=2.3561945, D4=3.9269907 }\n    x, z = rotOff(blue, 0, -18.5, ROT[ROLE]); anchor={id=blue.id,offX=0,offY=-18.5,add=ROT[ROLE],rotate=true}; label = \"Alley-oop 4th\"\nend\nif not x then return end\nmark(ms, x, z, label)\n_G.TRGuide.anchor=anchor\nself.used = true\n",
 				executeType = 2,
 				mechanicTime = 125.859,
 				name = "Deep Blue Alley-oop Spots",
@@ -1138,14 +2304,95 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Role Layouts",
+				uuid = "55c08cb7-3417-65a5-bbde-ba6587ec07cb",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "local e=TensorCore.mGetEntity(eventArgs.entityID)\nlocal p=TensorCore.mGetPlayer()\nif not e or not p then return end\nlocal ci=e.castinginfo\nlocal elapsed=ci and ci.channelingid==eventArgs.spellID and ci.channeltime or 0\nlocal ms=math.max(0,eventArgs.channelTimeMax-elapsed)*1000\nif ms<=0 then self.used=true return end\n_G.TRGuide={expire=Now()+ms,radius=2,created=Now(),requireCast=eventArgs.spellID,\n    anchor={id=e.id,offX=0,offY=0},drawer=TensorCore.getStaticDrawer(0x6000FF00,2)}\nTensorCore.addAlertText(math.min(ms,3000),eventArgs.spellID==45954\n    and \"MT group: Go to Deep Blue\" or \"ST group: Go to Red Hot\",0.8,1)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"f00361e6-5b02-1a0b-8a88-3e357553c65c",
+									true,
+								},
+								
+								{
+									"5f8b5f19-e80a-83e5-a4c9-1c3f1f133abd",
+									true,
+								},
+								
+								{
+									"601e273c-9b67-c3b9-b51e-32af2b6f8fe1",
+									true,
+								},
+							},
+							name = "Mark Assigned Boss",
+							uuid = "a7470e2f-15e7-6264-bf10-feeeb2e63d8b",
+							version = 2.1,
+						},
+					},
 				},
 				conditions = 
 				{
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgOptionType = 3,
+							eventArgType = 2,
+							name = "Snaking Casts",
+							spellIDList = 
+							{
+								45953,
+								45954,
+							},
+							uuid = "f00361e6-5b02-1a0b-8a88-3e357553c65c",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (eventArgs.spellID==45954 and eventArgs.entityContentID==14369) or (eventArgs.spellID==45953 and eventArgs.entityContentID==14370)",
+							dequeueIfLuaFalse = true,
+							name = "Correct Boss",
+							uuid = "5f8b5f19-e80a-83e5-a4c9-1c3f1f133abd",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local r=RikuduoGadget and RikuduoGadget.Roster\nif not r or not r.ready() then return false end\nlocal slot=r.mySlot()\nlocal mt=slot==\"T1\" or slot==\"H1\" or slot==\"M1\" or slot==\"R1\"\nreturn eventArgs.spellID==(mt and 45954 or 45953)",
+							name = "Assigned Party Group",
+							uuid = "601e273c-9b67-c3b9-b51e-32af2b6f8fe1",
+							version = 3,
+						},
+					},
 				},
+				displayPath = "Role Layouts",
+				eventType = 3,
 				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Store the spot; the OnDraw reaction \"Guide Spot Draw\" draws circle + line every frame\nlocal function mark(ms, x, z, label)\n    _G.TRGuide = { x = x, z = z, expire = Now() + ms, drawer = TensorCore.getStaticDrawer(0x6000FF00, 2) }\n    TensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" \" .. label, 0.8, 1)\nend\n\n-- Watersnaking 45954 (Deep Blue) = MT group, Firesnaking 45953 (Red Hot) = ST group\nlocal boss, label\nif myGroup == \"MT\" then\n    local blue = getBoss(14369)\n    if castId(blue) == 45954 then boss, label = blue, \"go to Deep Blue\" end\nelse\n    local red = getBoss(14370)\n    if castId(red) == 45953 then boss, label = red, \"go to Red Hot\" end\nend\nif not boss then return end\nlocal ms = remainMs(boss)\nlocal drawer = TensorCore.getStaticDrawer(0x6000FF00, 2)\ndrawer:addTimedCircleOnEnt(ms, boss.id, 2)\n_G.TRGuide = { ent = boss.id, expire = Now() + ms, drawer = drawer } -- line drawn by \"Guide Spot Draw\"\nTensorCore.addAlertText(math.min(ms, 3000), myGroup .. \" group: \" .. label, 0.8, 1)\nself.used = true\n",
-				executeType = 2,
 				mechanicTime = 245.046,
 				name = "Snaking Group Tether",
 				timeRange = true,
@@ -1163,13 +2410,24 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Role Layouts",
+				uuid = "870decf9-51d1-ad5e-aa04-b2030adf07c1",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 				},
 				conditions = 
 				{
 				},
-				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Store the spot; the OnDraw reaction \"Guide Spot Draw\" draws circle + line every frame\nlocal function mark(ms, x, z, label)\n    _G.TRGuide = { x = x, z = z, expire = Now() + ms, drawer = TensorCore.getStaticDrawer(0x6000FF00, 2) }\n    TensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" \" .. label, 0.8, 1)\nend\n\n-- Red Hot: Alley-oop Inferno 46528\nlocal red = getBoss(14370)\nif castId(red) ~= 46528 then return end\nlocal blue = getBoss(14369)\nlocal blueT = blue and blue.targetable\nlocal fire = TensorCore.hasBuff(Player.id, 4974)  -- Firesnaking\nlocal water = TensorCore.hasBuff(Player.id, 4975) -- Watersnaking\nlocal ms = remainMs(red)\nlocal x, z, label\n\nif fire and blueT and castId(blue) == 46547 and near(blue, 100, 120) then\n    -- 3rd: line along Deep Blue (casting Deep Varial), positions frozen 5s\n    local OFF = { T={2, 0.5}, H={14, 0.5}, D12={8, 0.5}, D34={19.5, 0.5} }\n    local o = OFF[myClass]\n    x, z = rotOff(blue, o[1], o[2], 0); label = \"Inferno 3rd\"\n    if ms < 5000 then ms = 5000 end\nelseif fire and blueT and near(red, 110, 100) then\n    local OFF = { T={9, -3}, H={9, 9}, D12={9, 3}, D34={9, -9} }\n    local o = OFF[myClass]\n    x, z = red.pos.x + o[1], red.pos.z + o[2]; label = \"Inferno 2nd\"\nelseif not fire and not water and blueT and near(red, 100, 100) then\n    local FIX = { MT={80.5, 88}, ST={119.5, 88}, H1={80.5, 119}, H2={119.5, 119},\n                  D1={80.5, 112}, D2={119.5, 112}, D3={80.5, 81}, D4={119.5, 81} }\n    x, z = FIX[ROLE][1], FIX[ROLE][2]; label = \"Inferno 4th\"\nend\nif not x then return end\nmark(ms, x, z, label)\nself.used = true\n",
+				displayPath = "Role Layouts",
+				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Store the spot; the OnDraw reaction \"Guide Spot Draw\" draws circle + line every frame\nlocal function mark(ms, x, z, label)\n    _G.TRGuide = { x = x, z = z, expire = Now() + ms, radius=0.5, drawer = TensorCore.getStaticDrawer(0x6000FF00, 2) }\n    TensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" \" .. label, 0.8, 1)\nend\n\n-- Red Hot: Alley-oop Inferno 46528\nlocal red = getBoss(14370)\nif castId(red) ~= 46528 then return end\nlocal blue = getBoss(14369)\nlocal blueT = blue and blue.targetable\nlocal fire = TensorCore.hasBuff(Player.id, 4974)  -- Firesnaking\nlocal water = TensorCore.hasBuff(Player.id, 4975) -- Watersnaking\nlocal ms = remainMs(red)\nlocal x, z, label, anchor\nlocal v=data.m10LayoutVarial\nlocal varial=v and Now()<=v.expires and TensorCore.mGetEntity(v.id)\n\nif fire and blueT and varial then\n    -- 3rd: line along Deep Blue (casting Deep Varial), positions frozen 5s\n    local OFF = { T={2, 0.5}, H={14, 0.5}, D12={8, 0.5}, D34={19.5, 0.5} }\n    local o = OFF[myClass]\n    x, z = rotOff(varial, o[1], o[2], 0); label = \"Inferno 3rd\"\n    ms = 5000 -- source layout freezes this point for exactly five seconds\nelseif fire and blueT and near(red, 110, 100) then\n    local OFF = { T={9, -3}, H={9, 9}, D12={9, 3}, D34={9, -9} }\n    local o = OFF[myClass]\n    x, z = red.pos.x + o[1], red.pos.z + o[2]; anchor={id=red.id,offX=o[1],offY=o[2]}; label = \"Inferno 2nd\"\nelseif not fire and not water and blueT and near(red, 100, 100) then\n    local FIX = { MT={80.5, 88}, ST={119.5, 88}, H1={80.5, 119}, H2={119.5, 119},\n                  D1={80.5, 112}, D2={119.5, 112}, D3={80.5, 81}, D4={119.5, 81} }\n    x, z = FIX[ROLE][1], FIX[ROLE][2]; label = \"Inferno 4th\"\nend\nif not x then return end\nmark(ms, x, z, label)\n_G.TRGuide.anchor=anchor\nself.used = true\n",
 				executeType = 2,
 				mechanicTime = 256.921,
 				name = "Red Hot Alley-oop Inferno Spots",
@@ -1188,13 +2446,24 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Role Layouts",
+				uuid = "c749094a-3918-ec63-8fc9-42d02507c4c5",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 				},
 				conditions = 
 				{
 				},
-				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Store the spot; the OnDraw reaction \"Guide Spot Draw\" draws circle + line every frame\nlocal function mark(ms, x, z, label)\n    _G.TRGuide = { x = x, z = z, expire = Now() + ms, drawer = TensorCore.getStaticDrawer(0x6000FF00, 2) }\n    TensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" \" .. label, 0.8, 1)\nend\n\n-- Deep Blue: Alley-oop Double-dip 46557 / Reverse Alley-oop 46560\nlocal blue = getBoss(14369)\nlocal cid = castId(blue)\nif cid ~= 46557 and cid ~= 46560 then return end\nlocal red = getBoss(14370)\nlocal redT = red and red.targetable\nlocal fire = TensorCore.hasBuff(Player.id, 4974)  -- Firesnaking\nlocal water = TensorCore.hasBuff(Player.id, 4975) -- Watersnaking\nlocal ms = remainMs(blue)\nlocal x, z, label\n\nif not water and not redT then\n    -- 1st: 5y from Deep Blue, rotated by role\n    local ROT = { MT=0, ST=math.pi, H1=4.712389, H2=1.5707964, D1=3.9269907, D2=2.3561945, D3=5.497787, D4=0.7853982 }\n    x, z = rotOff(blue, 0, 5, ROT[ROLE]); label = \"Alley-oop 1st\"\nelseif water and redT and near(blue, 80, 90) then\n    local OFF = { T={4, -2.5}, H={0.52, 5}, D12={2.5, -4.5}, D34={0.52, -5} }\n    local o = OFF[myClass]\n    x, z = blue.pos.x + o[1], blue.pos.z + o[2]; label = \"Alley-oop 2nd (N)\"\nelseif water and redT and near(blue, 80, 110) then\n    local OFF = { T={4, 2.5}, H={0.52, -5}, D12={2.5, 4.5}, D34={0.52, 5} }\n    local o = OFF[myClass]\n    x, z = blue.pos.x + o[1], blue.pos.z + o[2]; label = \"Alley-oop 2nd (S)\"\nelseif not fire and not water and redT and near(blue, 112, 100) then\n    local FIX = { MT={95, 96.5}, H1={95, 119}, D1={95, 103.5}, D3={95, 81} }\n    local ROT = { ST=4.1887903, H2=0, D2=5.2359877, D4=math.pi }\n    if FIX[ROLE] then x, z = FIX[ROLE][1], FIX[ROLE][2]\n    else x, z = rotOff(blue, 0, 5, ROT[ROLE]) end\n    label = \"Alley-oop 3rd (E)\"\nelseif not fire and not water and redT and near(blue, 88, 100) then\n    local FIX = { ST={105, 96.5}, H2={105, 119}, D2={105, 103.5}, D4={105, 81} }\n    local ROT = { MT=2.0943952, H1=0, D1=1.0471976, D3=math.pi }\n    if FIX[ROLE] then x, z = FIX[ROLE][1], FIX[ROLE][2]\n    else x, z = rotOff(blue, 0, 5, ROT[ROLE]) end\n    label = \"Alley-oop 3rd (W)\"\nelseif not fire and not water and redT and near(blue, 100, 100) then\n    local ROT = { MT=math.pi, ST=0, H1=1.5707964, H2=4.712389, D1=0.7853982, D2=5.497787, D3=2.3561945, D4=3.9269907 }\n    x, z = rotOff(blue, 0, -18.5, ROT[ROLE]); label = \"Alley-oop 4th\"\nend\nif not x then return end\nmark(ms, x, z, label)\nself.used = true\n",
+				displayPath = "Role Layouts",
+				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Store the spot; the OnDraw reaction \"Guide Spot Draw\" draws circle + line every frame\nlocal function mark(ms, x, z, label)\n    _G.TRGuide = { x = x, z = z, expire = Now() + ms, radius=0.5, drawer = TensorCore.getStaticDrawer(0x6000FF00, 2) }\n    TensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" \" .. label, 0.8, 1)\nend\n\n-- Deep Blue: Alley-oop Double-dip 46557 / Reverse Alley-oop 46560\nlocal blue = getBoss(14369)\nlocal cid = castId(blue)\nif cid ~= 46557 and cid ~= 46560 then return end\nlocal red = getBoss(14370)\nlocal redT = red and red.targetable\nlocal fire = TensorCore.hasBuff(Player.id, 4974)  -- Firesnaking\nlocal water = TensorCore.hasBuff(Player.id, 4975) -- Watersnaking\nlocal ms = remainMs(blue)\nlocal x, z, label, anchor\n\nif not water and not redT then\n    -- 1st: 5y from Deep Blue, rotated by role\n    local ROT = { MT=0, ST=math.pi, H1=4.712389, H2=1.5707964, D1=3.9269907, D2=2.3561945, D3=5.497787, D4=0.7853982 }\n    x, z = rotOff(blue, 0, 5, ROT[ROLE]); anchor={id=blue.id,offX=0,offY=5,add=ROT[ROLE],rotate=true}; label = \"Alley-oop 1st\"\nelseif water and redT and near(blue, 80, 90) then\n    local OFF = { T={4, -2.5}, H={0.52, 5}, D12={2.5, -4.5}, D34={0.52, -5} }\n    local o = OFF[myClass]\n    x, z = blue.pos.x + o[1], blue.pos.z + o[2]; anchor={id=blue.id,offX=o[1],offY=o[2]}; label = \"Alley-oop 2nd (N)\"\nelseif water and redT and near(blue, 80, 110) then\n    local OFF = { T={4, 2.5}, H={0.52, -5}, D12={2.5, 4.5}, D34={0.52, 5} }\n    local o = OFF[myClass]\n    x, z = blue.pos.x + o[1], blue.pos.z + o[2]; anchor={id=blue.id,offX=o[1],offY=o[2]}; label = \"Alley-oop 2nd (S)\"\nelseif not fire and not water and redT and near(blue, 112, 100) then\n    local FIX = { MT={95, 96.5}, H1={95, 119}, D1={95, 103.5}, D3={95, 81} }\n    local ROT = { ST=4.1887903, H2=0, D2=5.2359877, D4=math.pi }\n    if FIX[ROLE] then x, z = FIX[ROLE][1], FIX[ROLE][2]\n    else x, z = rotOff(blue, 0, 5, ROT[ROLE]); anchor={id=blue.id,offX=0,offY=5,add=ROT[ROLE],rotate=true} end\n    label = \"Alley-oop 3rd (E)\"\nelseif not fire and not water and redT and near(blue, 88, 100) then\n    local FIX = { ST={105, 96.5}, H2={105, 119}, D2={105, 103.5}, D4={105, 81} }\n    local ROT = { MT=2.0943952, H1=0, D1=1.0471976, D3=math.pi }\n    if FIX[ROLE] then x, z = FIX[ROLE][1], FIX[ROLE][2]\n    else x, z = rotOff(blue, 0, 5, ROT[ROLE]); anchor={id=blue.id,offX=0,offY=5,add=ROT[ROLE],rotate=true} end\n    label = \"Alley-oop 3rd (W)\"\nelseif not fire and not water and redT and near(blue, 100, 100) then\n    local ROT = { MT=math.pi, ST=0, H1=1.5707964, H2=4.712389, D1=0.7853982, D2=5.497787, D3=2.3561945, D4=3.9269907 }\n    x, z = rotOff(blue, 0, -18.5, ROT[ROLE]); anchor={id=blue.id,offX=0,offY=-18.5,add=ROT[ROLE],rotate=true}; label = \"Alley-oop 4th\"\nend\nif not x then return end\nmark(ms, x, z, label)\n_G.TRGuide.anchor=anchor\n_G.TRGuide.kind=\"alley\"\n_G.TRGuide.stage=\"first\"\n_G.TRGuide.waterGroup=water and redT\n_G.TRGuide.bx,_G.TRGuide.bz=blue.pos.x,blue.pos.z\nself.used = true\n",
 				executeType = 2,
 				mechanicTime = 257.936,
 				name = "Deep Blue Alley-oop Spots",
@@ -1220,7 +2489,7 @@ local tbl =
 						data = 
 						{
 							aType = "Lua",
-							actionLua = "-- On Draw: Player -> Target (line ends at circle rim) + hollow circle at target only\n\nif not (TensorCore and Argus2 and GUI) then\n    return\nend\n\nlocal player = TensorCore.mGetPlayer()\nif not (player and player.pos) then\n    return\nend\n\n-- Fixed world coord (X/Y/Z)\nlocal tx, ty, tz = 100.00, 0.0, 100.00\n\nlocal x1, y1, z1 = player.pos.x, player.pos.y, player.pos.z\nlocal x2, y2, z2 = tx, ty, tz\n\nlocal r = 5.0 -- circle radius (outer radius)\n\n-- --------- compute line endpoint on circle rim ----------\nlocal dx, dy, dz = (x2 - x1), (y2 - y1), (z2 - z1)\nlocal dist = math.sqrt(dx*dx + dy*dy + dz*dz)\n\n-- If player is inside/too close to circle, skip line to avoid weird flip\nif dist and dist > r then\n    local inv = 1.0 / dist\n    local ux, uy, uz = dx * inv, dy * inv, dz * inv\n\n    -- endpoint pulled back by r, so it touches the outer radius\n    local ex = x2 - ux * r\n    local ey = y2 - uy * r\n    local ez = z2 - uz * r\n\n    local white = GUI:ColorConvertFloat4ToU32(1, 1, 1, 1)\n    local lineDrawer = TensorCore.getStaticDrawer(white, 1.5)\n\n    local thickness = 5.00\n    lineDrawer:addLine(x1, y1, z1, ex, ey, ez, thickness, thickness)\nend\n\n-- --------- hollow circle at target only ----------\nlocal outline = GUI:ColorConvertFloat4ToU32(1, 1, 1, 1)\nlocal fillTransparent = GUI:ColorConvertFloat4ToU32(1, 1, 1, 0)\n\nlocal c = Argus2.ShapeDrawer:new(nil, nil, fillTransparent, outline, 2.0)\nc.gradientMinOpacity = 0\nc.gradientIntensity = 0\nc.segments = 50\n\n-- A) 只画轮廓（填充透明）\nc:addCircle(x2, y2, z2, r)\n\n-- B) 如果你这里依然出现“淡填充”，把上面那行换成下面这一行（薄圆环 = 空心轮廓）：\n-- c:addDonut(x2, y2, z2, r - 0.03, r)\n",
+							actionLua = "self.used=true\nlocal s=data.m10ExtraGuide\nif s and s.route and s.route.expires>Now() then return end\nlocal g=_G.TRGuide\nif g and g.expire>Now() then return end\nlocal p=TensorCore.mGetPlayer()\nif not p then return end\ndata.m10CenterDrawer=data.m10CenterDrawer or TensorCore.getCachedDrawer(0,0,0,0xFFFFFFFF,2)\ndata.m10CenterDrawer:addCircle(100,p.pos.y,100,5)\ndata.m10CenterDrawer:addLine(p.pos.x,p.pos.y,p.pos.z,100,p.pos.y,100,2,2)",
 							conditions = 
 							{
 								
@@ -1229,7 +2498,6 @@ local tbl =
 									true,
 								},
 							},
-							endIfUsed = true,
 							uuid = "f9aaf4e7-3b64-d8bc-a517-c9dc6ded650a",
 							version = 2.1,
 						},
@@ -1253,7 +2521,8 @@ local tbl =
 						},
 					},
 				},
-				eventType = 13,
+				eventType = 12,
+				loop = true,
 				mechanicTime = 268.999,
 				name = "[Draw] Center",
 				timeRange = true,
@@ -1264,8 +2533,102 @@ local tbl =
 			},
 		},
 	},
+	[64] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Role Layouts",
+				uuid = "48e092ee-d52c-1990-9be4-b15f24e08fab",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10LayoutVarial={id=eventArgs.entityID,expires=Now()+10000}\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"e27c7218-5854-07b1-b012-4008a1b2048d",
+									true,
+								},
+								
+								{
+									"62f54b2b-f86e-443e-bbbb-4ccd947d8b85",
+									true,
+								},
+							},
+							name = "Track Varial Overcast",
+							uuid = "94df855e-571b-1ddb-8265-ad9433dcfefd",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 2,
+							eventSpellID = 46547,
+							name = "Deep Varial 46547",
+							uuid = "e27c7218-5854-07b1-b012-4008a1b2048d",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return eventArgs.entityContentID==14369",
+							dequeueIfLuaFalse = true,
+							name = "Deep Blue Actor",
+							uuid = "62f54b2b-f86e-443e-bbbb-4ccd947d8b85",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Role Layouts",
+				eventType = 3,
+				mechanicTime = 275.217,
+				name = "[Core] Varial Layout Anchor",
+				timeRange = true,
+				timelineIndex = 64,
+				timerEndOffset = 12,
+				timerStartOffset = -12,
+				uuid = "196e31a5-be31-ff34-aaa9-051c49a16770",
+				version = 2,
+			},
+		},
+	},
 	[66] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Role Layouts",
+				uuid = "9868aff1-632d-5228-bda8-23837e49c5a4",
+			},
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1276,7 +2639,8 @@ local tbl =
 				conditions = 
 				{
 				},
-				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Store the spot; the OnDraw reaction \"Guide Spot Draw\" draws circle + line every frame\nlocal function mark(ms, x, z, label)\n    _G.TRGuide = { x = x, z = z, expire = Now() + ms, drawer = TensorCore.getStaticDrawer(0x6000FF00, 2) }\n    TensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" \" .. label, 0.8, 1)\nend\n\n-- Red Hot: Alley-oop Inferno 46528\nlocal red = getBoss(14370)\nif castId(red) ~= 46528 then return end\nlocal blue = getBoss(14369)\nlocal blueT = blue and blue.targetable\nlocal fire = TensorCore.hasBuff(Player.id, 4974)  -- Firesnaking\nlocal water = TensorCore.hasBuff(Player.id, 4975) -- Watersnaking\nlocal ms = remainMs(red)\nlocal x, z, label\n\nif fire and blueT and castId(blue) == 46547 and near(blue, 100, 120) then\n    -- 3rd: line along Deep Blue (casting Deep Varial), positions frozen 5s\n    local OFF = { T={2, 0.5}, H={14, 0.5}, D12={8, 0.5}, D34={19.5, 0.5} }\n    local o = OFF[myClass]\n    x, z = rotOff(blue, o[1], o[2], 0); label = \"Inferno 3rd\"\n    if ms < 5000 then ms = 5000 end\nelseif fire and blueT and near(red, 110, 100) then\n    local OFF = { T={9, -3}, H={9, 9}, D12={9, 3}, D34={9, -9} }\n    local o = OFF[myClass]\n    x, z = red.pos.x + o[1], red.pos.z + o[2]; label = \"Inferno 2nd\"\nelseif not fire and not water and blueT and near(red, 100, 100) then\n    local FIX = { MT={80.5, 88}, ST={119.5, 88}, H1={80.5, 119}, H2={119.5, 119},\n                  D1={80.5, 112}, D2={119.5, 112}, D3={80.5, 81}, D4={119.5, 81} }\n    x, z = FIX[ROLE][1], FIX[ROLE][2]; label = \"Inferno 4th\"\nend\nif not x then return end\nmark(ms, x, z, label)\nself.used = true\n",
+				displayPath = "Role Layouts",
+				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Store the spot; the OnDraw reaction \"Guide Spot Draw\" draws circle + line every frame\nlocal function mark(ms, x, z, label)\n    _G.TRGuide = { x = x, z = z, expire = Now() + ms, radius=0.5, drawer = TensorCore.getStaticDrawer(0x6000FF00, 2) }\n    TensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" \" .. label, 0.8, 1)\nend\n\n-- Red Hot: Alley-oop Inferno 46528\nlocal red = getBoss(14370)\nif castId(red) ~= 46528 then return end\nlocal blue = getBoss(14369)\nlocal blueT = blue and blue.targetable\nlocal fire = TensorCore.hasBuff(Player.id, 4974)  -- Firesnaking\nlocal water = TensorCore.hasBuff(Player.id, 4975) -- Watersnaking\nlocal ms = remainMs(red)\nlocal x, z, label, anchor\nlocal v=data.m10LayoutVarial\nlocal varial=v and Now()<=v.expires and TensorCore.mGetEntity(v.id)\n\nif fire and blueT and varial then\n    -- 3rd: line along Deep Blue (casting Deep Varial), positions frozen 5s\n    local OFF = { T={2, 0.5}, H={14, 0.5}, D12={8, 0.5}, D34={19.5, 0.5} }\n    local o = OFF[myClass]\n    x, z = rotOff(varial, o[1], o[2], 0); label = \"Inferno 3rd\"\n    ms = 5000 -- source layout freezes this point for exactly five seconds\nelseif fire and blueT and near(red, 110, 100) then\n    local OFF = { T={9, -3}, H={9, 9}, D12={9, 3}, D34={9, -9} }\n    local o = OFF[myClass]\n    x, z = red.pos.x + o[1], red.pos.z + o[2]; anchor={id=red.id,offX=o[1],offY=o[2]}; label = \"Inferno 2nd\"\nelseif not fire and not water and blueT and near(red, 100, 100) then\n    local FIX = { MT={80.5, 88}, ST={119.5, 88}, H1={80.5, 119}, H2={119.5, 119},\n                  D1={80.5, 112}, D2={119.5, 112}, D3={80.5, 81}, D4={119.5, 81} }\n    x, z = FIX[ROLE][1], FIX[ROLE][2]; label = \"Inferno 4th\"\nend\nif not x then return end\nmark(ms, x, z, label)\n_G.TRGuide.anchor=anchor\nself.used = true\n",
 				executeType = 2,
 				mechanicTime = 279.436,
 				name = "Red Hot Alley-oop Inferno Spots",
@@ -1484,7 +2848,7 @@ local tbl =
 						data = 
 						{
 							aType = "Lua",
-							actionLua = "-- On Draw: Player -> Target (line ends at circle rim) + hollow circle at target only\n\nif not (TensorCore and Argus2 and GUI) then\n    return\nend\n\nlocal player = TensorCore.mGetPlayer()\nif not (player and player.pos) then\n    return\nend\n\n-- Fixed world coord (X/Y/Z)\nlocal tx, ty, tz = 100.00, 0.0, 100.00\n\nlocal x1, y1, z1 = player.pos.x, player.pos.y, player.pos.z\nlocal x2, y2, z2 = tx, ty, tz\n\nlocal r = 5.0 -- circle radius (outer radius)\n\n-- --------- compute line endpoint on circle rim ----------\nlocal dx, dy, dz = (x2 - x1), (y2 - y1), (z2 - z1)\nlocal dist = math.sqrt(dx*dx + dy*dy + dz*dz)\n\n-- If player is inside/too close to circle, skip line to avoid weird flip\nif dist and dist > r then\n    local inv = 1.0 / dist\n    local ux, uy, uz = dx * inv, dy * inv, dz * inv\n\n    -- endpoint pulled back by r, so it touches the outer radius\n    local ex = x2 - ux * r\n    local ey = y2 - uy * r\n    local ez = z2 - uz * r\n\n    local white = GUI:ColorConvertFloat4ToU32(1, 1, 1, 1)\n    local lineDrawer = TensorCore.getStaticDrawer(white, 1.5)\n\n    local thickness = 5.00\n    lineDrawer:addLine(x1, y1, z1, ex, ey, ez, thickness, thickness)\nend\n\n-- --------- hollow circle at target only ----------\nlocal outline = GUI:ColorConvertFloat4ToU32(1, 1, 1, 1)\nlocal fillTransparent = GUI:ColorConvertFloat4ToU32(1, 1, 1, 0)\n\nlocal c = Argus2.ShapeDrawer:new(nil, nil, fillTransparent, outline, 2.0)\nc.gradientMinOpacity = 0\nc.gradientIntensity = 0\nc.segments = 50\n\n-- A) 只画轮廓（填充透明）\nc:addCircle(x2, y2, z2, r)\n\n-- B) 如果你这里依然出现“淡填充”，把上面那行换成下面这一行（薄圆环 = 空心轮廓）：\n-- c:addDonut(x2, y2, z2, r - 0.03, r)\n",
+							actionLua = "self.used=true\nlocal s=data.m10ExtraGuide\nif s and s.route and s.route.expires>Now() then return end\nlocal g=_G.TRGuide\nif g and g.expire>Now() then return end\nlocal p=TensorCore.mGetPlayer()\nif not p then return end\ndata.m10CenterDrawer=data.m10CenterDrawer or TensorCore.getCachedDrawer(0,0,0,0xFFFFFFFF,2)\ndata.m10CenterDrawer:addCircle(100,p.pos.y,100,5)\ndata.m10CenterDrawer:addLine(p.pos.x,p.pos.y,p.pos.z,100,p.pos.y,100,2,2)",
 							conditions = 
 							{
 								
@@ -1493,7 +2857,6 @@ local tbl =
 									true,
 								},
 							},
-							endIfUsed = true,
 							uuid = "074057c9-4c3f-5b3f-838d-3d49f0b4e6a7",
 							version = 2.1,
 						},
@@ -1513,7 +2876,8 @@ local tbl =
 						},
 					},
 				},
-				eventType = 13,
+				eventType = 12,
+				loop = true,
 				mechanicTime = 406.262,
 				name = "[Draw] Center",
 				timeRange = true,
@@ -1531,13 +2895,24 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Role Layouts",
+				uuid = "a62ae629-9a31-e817-b80f-fafef144bc9e",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 				},
 				conditions = 
 				{
 				},
-				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n\n-- Red Hot: Flame Floater 46548 from the north edge, split by group\nlocal red = getBoss(14370)\nif castId(red) ~= 46548 or not near(red, 100, 80) then return end\n\n-- Fill my group's half of the 40x40 arena (x 80..120, z 80..120).\n-- MT group = west (left) half in blue, ST group = east (right) half in red.\n-- 1y gap each side of the centre line keeps the N-S dash lane visible.\n-- Visibility: low-alpha fill so boss telegraphs stay readable, plus an opaque border.\nlocal HALF = {\n    MT = { cx = 89.5,  fill = 0x38FF9020, edge = 0xE6FF9020, label = \"WEST half\" },\n    ST = { cx = 110.5, fill = 0x382040FF, edge = 0xE62040FF, label = \"EAST half\" },\n}\nlocal h = HALF[myGroup]\nlocal ms = remainMs(red)\nlocal y = Player.pos.y\nlocal W, L, B = 19, 40, 0.35 -- width (E-W), length (N-S), border thickness\n-- heading 0 = south: length runs N-S, width runs E-W\nlocal fill = TensorCore.getStaticDrawer(h.fill, 0)\nfill:addTimedCenteredRect(ms, h.cx, y, 100, L, W, 0, 0, false, true)\nlocal edge = TensorCore.getStaticDrawer(h.edge, 0)\nedge:addTimedCenteredRect(ms, h.cx - W / 2, y, 100, L, B, 0, 0, false, true) -- west border\nedge:addTimedCenteredRect(ms, h.cx + W / 2, y, 100, L, B, 0, 0, false, true) -- east border\nedge:addTimedCenteredRect(ms, h.cx, y, 100 - L / 2, B, W, 0, 0, false, true) -- north border\nedge:addTimedCenteredRect(ms, h.cx, y, 100 + L / 2, B, W, 0, 0, false, true) -- south border\nTensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" Floater: \" .. h.label, 0.8, 1)\nself.used = true\n",
+				displayPath = "Role Layouts",
+				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n\n-- Red Hot: Flame Floater 46548 from the north edge, split by group\nlocal red = getBoss(14370)\nif castId(red) ~= 46548 or not near(red, 100, 80) then return end\n\n-- Fill my group's half of the 40x40 arena (x 80..120, z 80..120).\n-- MT group = west (left) half in blue, ST group = east (right) half in red.\n-- 1y gap each side of the centre line keeps the N-S dash lane visible.\n-- Visibility: low-alpha fill so boss telegraphs stay readable, plus an opaque border.\nlocal HALF = {\n    MT = { cx = 89.5,  fill = 0x38FF9020, edge = 0xE6FF9020, label = \"WEST half\" },\n    ST = { cx = 110.5, fill = 0x382040FF, edge = 0xE62040FF, label = \"EAST half\" },\n}\nlocal h = HALF[myGroup]\nlocal ms = remainMs(red)\nlocal y = Player.pos.y\nlocal W, L, B = 19, 40, 0.35 -- width (E-W), length (N-S), border thickness\n-- heading 0 = south: length runs N-S, width runs E-W\nlocal fill = TensorCore.getStaticDrawer(h.fill, 0)\nfill:addTimedCenteredRect(ms, h.cx, y, 100, L, W, 0, 0, false, true)\nlocal edge = TensorCore.getStaticDrawer(h.edge, 0)\nedge:addTimedCenteredRect(ms, h.cx - W / 2, y, 100, L, B, 0, 0, false, true) -- west border\nedge:addTimedCenteredRect(ms, h.cx + W / 2, y, 100, L, B, 0, 0, false, true) -- east border\nedge:addTimedCenteredRect(ms, h.cx, y, 100 - L / 2, B, W, 0, 0, false, true) -- north border\nedge:addTimedCenteredRect(ms, h.cx, y, 100 + L / 2, B, W, 0, 0, false, true) -- south border\n-- Source layout: the personal group meeting point, attached to Red Hot.\n-- Suppress the point while the initial cast-facing is still outside the arena.\n_G.TRGuide={expire=Now()+ms,radius=0.5,bounds=true,ent=nil,\n    anchor={id=red.id,offX=myGroup==\"MT\" and 6 or -6,offY=20,rotate=true},\n    requireCast=46548,created=Now(),drawer=TensorCore.getStaticDrawer(0x6000FF00,2)}\nTensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" Floater: \" .. h.label, 0.8, 1)\nself.used = true\n",
 				executeType = 2,
 				mechanicTime = 415.606,
 				name = "Flame Floater Split",
@@ -1556,13 +2931,24 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Role Layouts",
+				uuid = "7d53b19b-0981-2c2b-85fe-d88905a1031b",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 				},
 				conditions = 
 				{
 				},
-				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Store the spot; the OnDraw reaction \"Guide Spot Draw\" draws circle + line every frame\nlocal function mark(ms, x, z, label)\n    _G.TRGuide = { x = x, z = z, expire = Now() + ms, drawer = TensorCore.getStaticDrawer(0x6000FF00, 2) }\n    TensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" \" .. label, 0.8, 1)\nend\n\n-- Red Hot: Alley-oop Inferno 46528\nlocal red = getBoss(14370)\nif castId(red) ~= 46528 then return end\nlocal blue = getBoss(14369)\nlocal blueT = blue and blue.targetable\nlocal fire = TensorCore.hasBuff(Player.id, 4974)  -- Firesnaking\nlocal water = TensorCore.hasBuff(Player.id, 4975) -- Watersnaking\nlocal ms = remainMs(red)\nlocal x, z, label\n\nif fire and blueT and castId(blue) == 46547 and near(blue, 100, 120) then\n    -- 3rd: line along Deep Blue (casting Deep Varial), positions frozen 5s\n    local OFF = { T={2, 0.5}, H={14, 0.5}, D12={8, 0.5}, D34={19.5, 0.5} }\n    local o = OFF[myClass]\n    x, z = rotOff(blue, o[1], o[2], 0); label = \"Inferno 3rd\"\n    if ms < 5000 then ms = 5000 end\nelseif fire and blueT and near(red, 110, 100) then\n    local OFF = { T={9, -3}, H={9, 9}, D12={9, 3}, D34={9, -9} }\n    local o = OFF[myClass]\n    x, z = red.pos.x + o[1], red.pos.z + o[2]; label = \"Inferno 2nd\"\nelseif not fire and not water and blueT and near(red, 100, 100) then\n    local FIX = { MT={80.5, 88}, ST={119.5, 88}, H1={80.5, 119}, H2={119.5, 119},\n                  D1={80.5, 112}, D2={119.5, 112}, D3={80.5, 81}, D4={119.5, 81} }\n    x, z = FIX[ROLE][1], FIX[ROLE][2]; label = \"Inferno 4th\"\nend\nif not x then return end\nmark(ms, x, z, label)\nself.used = true\n",
+				displayPath = "Role Layouts",
+				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Store the spot; the OnDraw reaction \"Guide Spot Draw\" draws circle + line every frame\nlocal function mark(ms, x, z, label)\n    _G.TRGuide = { x = x, z = z, expire = Now() + ms, radius=0.5, drawer = TensorCore.getStaticDrawer(0x6000FF00, 2) }\n    TensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" \" .. label, 0.8, 1)\nend\n\n-- Red Hot: Alley-oop Inferno 46528\nlocal red = getBoss(14370)\nif castId(red) ~= 46528 then return end\nlocal blue = getBoss(14369)\nlocal blueT = blue and blue.targetable\nlocal fire = TensorCore.hasBuff(Player.id, 4974)  -- Firesnaking\nlocal water = TensorCore.hasBuff(Player.id, 4975) -- Watersnaking\nlocal ms = remainMs(red)\nlocal x, z, label, anchor\nlocal v=data.m10LayoutVarial\nlocal varial=v and Now()<=v.expires and TensorCore.mGetEntity(v.id)\n\nif fire and blueT and varial then\n    -- 3rd: line along Deep Blue (casting Deep Varial), positions frozen 5s\n    local OFF = { T={2, 0.5}, H={14, 0.5}, D12={8, 0.5}, D34={19.5, 0.5} }\n    local o = OFF[myClass]\n    x, z = rotOff(varial, o[1], o[2], 0); label = \"Inferno 3rd\"\n    ms = 5000 -- source layout freezes this point for exactly five seconds\nelseif fire and blueT and near(red, 110, 100) then\n    local OFF = { T={9, -3}, H={9, 9}, D12={9, 3}, D34={9, -9} }\n    local o = OFF[myClass]\n    x, z = red.pos.x + o[1], red.pos.z + o[2]; anchor={id=red.id,offX=o[1],offY=o[2]}; label = \"Inferno 2nd\"\nelseif not fire and not water and blueT and near(red, 100, 100) then\n    local FIX = { MT={80.5, 88}, ST={119.5, 88}, H1={80.5, 119}, H2={119.5, 119},\n                  D1={80.5, 112}, D2={119.5, 112}, D3={80.5, 81}, D4={119.5, 81} }\n    x, z = FIX[ROLE][1], FIX[ROLE][2]; label = \"Inferno 4th\"\nend\nif not x then return end\nmark(ms, x, z, label)\n_G.TRGuide.anchor=anchor\nself.used = true\n",
 				executeType = 2,
 				mechanicTime = 424.934,
 				name = "Red Hot Alley-oop Inferno Spots",
@@ -1581,13 +2967,24 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Role Layouts",
+				uuid = "136d840f-81a6-5da9-9a23-04bfcc04c6b8",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 				},
 				conditions = 
 				{
 				},
-				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Store the spot; the OnDraw reaction \"Guide Spot Draw\" draws circle + line every frame\nlocal function mark(ms, x, z, label)\n    _G.TRGuide = { x = x, z = z, expire = Now() + ms, drawer = TensorCore.getStaticDrawer(0x6000FF00, 2) }\n    TensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" \" .. label, 0.8, 1)\nend\n\n\n-- Game8 split phase: far group stays beside the centre lane, ranged at the edges.\nlocal blue=getBoss(14369)\nlocal cast=castId(blue)\nif cast~=46557 and cast~=46560 then return end\nlocal east=near(blue,112,100)\nlocal west=near(blue,88,100)\nif not east and not west then return end\nlocal far=(east and myGroup==\"MT\") or (west and myGroup==\"ST\")\nlocal x,z\nif far then\n    local side=east and 95 or 105\n    local depth={T1=96.5,T2=96.5,H1=119,H2=119,M1=103.5,M2=103.5,R1=81,R2=81}\n    x,z=side,depth[R.mySlot()]\nelse\n    local rotations=east and {ST=4.1887903,H2=0,D2=5.2359877,D4=math.pi}\n        or {MT=2.0943952,H1=0,D1=1.0471976,D3=math.pi}\n    x,z=rotOff(blue,0,5,rotations[ROLE])\nend\n_G.TRGuide={x=x,z=z,expire=Now()+remainMs(blue)+1000,\n    drawer=TensorCore.getStaticDrawer(0x6000FF00,2),\n    kind=\"alley\",stage=\"first\",splitFar=far,role=ROLE,bx=blue.pos.x,bz=blue.pos.z}\nTensorCore.addAlertText(3000,ROLE..(far and \" Far group. Tanks and melee on inner markers. Ranged at north and south edges.\" or \" Near group. Bait the first cones.\"),0.8,1)\nself.used=true\n",
+				displayPath = "Role Layouts",
+				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Store the spot; the OnDraw reaction \"Guide Spot Draw\" draws circle + line every frame\nlocal function mark(ms, x, z, label)\n    _G.TRGuide = { x = x, z = z, expire = Now() + ms, drawer = TensorCore.getStaticDrawer(0x6000FF00, 2) }\n    TensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" \" .. label, 0.8, 1)\nend\n\n\n-- Game8 split phase: far group stays beside the centre lane, ranged at the edges.\nlocal blue=getBoss(14369)\nlocal cast=castId(blue)\nif cast~=46557 and cast~=46560 then return end\nlocal east=near(blue,112,100)\nlocal west=near(blue,88,100)\nif not east and not west then return end\nlocal far=(east and myGroup==\"MT\") or (west and myGroup==\"ST\")\nlocal x,z,rotationsForGuide\nif far then\n    local side=east and 95 or 105\n    local depth={T1=96.5,T2=96.5,H1=119,H2=119,M1=103.5,M2=103.5,R1=81,R2=81}\n    x,z=side,depth[R.mySlot()]\nelse\n    local rotations=east and {ST=4.1887903,H2=0,D2=5.2359877,D4=math.pi}\n        or {MT=2.0943952,H1=0,D1=1.0471976,D3=math.pi}\n    rotationsForGuide=rotations[ROLE]\n    x,z=rotOff(blue,0,5,rotationsForGuide)\nend\n_G.TRGuide={x=x,z=z,expire=Now()+remainMs(blue)+1000,\n    radius=0.5,drawer=TensorCore.getStaticDrawer(0x6000FF00,2),\n    kind=\"alley\",stage=\"first\",splitFar=far,role=ROLE,bx=blue.pos.x,bz=blue.pos.z,\n    anchor=not far and {id=blue.id,offX=0,offY=5,add=rotationsForGuide,rotate=true} or nil}\nTensorCore.addAlertText(3000,ROLE..(far and \" Far group. Tanks and melee on inner markers. Ranged at north and south edges.\" or \" Near group. Bait the first cones.\"),0.8,1)\nself.used=true\n",
 				executeType = 2,
 				mechanicTime = 430.372,
 				name = "Deep Blue Alley-oop Spots",
@@ -1689,13 +3086,24 @@ local tbl =
 		{
 			data = 
 			{
+				displayPath = "",
+				name = "Role Layouts",
+				uuid = "2bfe9591-bf08-27d7-a985-87ae144e1dd1",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
 				actions = 
 				{
 				},
 				conditions = 
 				{
 				},
-				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Store the spot; the OnDraw reaction \"Guide Spot Draw\" draws circle + line every frame\nlocal function mark(ms, x, z, label)\n    _G.TRGuide = { x = x, z = z, expire = Now() + ms, drawer = TensorCore.getStaticDrawer(0x6000FF00, 2) }\n    TensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" \" .. label, 0.8, 1)\nend\n\n\n-- Final combo: cardinal/intercardinal spread first. Second-hit events advance this guide.\nlocal blue=getBoss(14369)\nlocal cast=castId(blue)\nif cast~=46557 and cast~=46560 then return end\nlocal directions={MT=math.pi,ST=0,H1=-math.pi/2,H2=math.pi/2,\n    D1=-math.pi/4,D2=math.pi/4,D3=-3*math.pi/4,D4=3*math.pi/4}\nlocal heading=directions[ROLE]\nlocal radius=18.5\nlocal x,z=blue.pos.x+radius*math.sin(heading),blue.pos.z+radius*math.cos(heading)\n_G.TRGuide={x=x,z=z,expire=Now()+remainMs(blue)+1000,\n    drawer=TensorCore.getStaticDrawer(0x6000FF00,2),\n    kind=\"alley\",stage=\"first\",final=true,bx=blue.pos.x,bz=blue.pos.z}\nTensorCore.addAlertText(3000,ROLE..\" Spread to eight positions. Wait for the first cones.\",0.8,1)\nself.used=true\n",
+				displayPath = "Role Layouts",
+				execute = "-- Position comes from the General reaction [Roster] Party Slots (RikuduoGadget.Roster)\n-- mySlot() needs all 8 slots filled and unique; otherwise ROLE is nil and nothing is drawn\nlocal R = _G.RikuduoGadget and _G.RikuduoGadget.Roster\nif not (R and R.mySlot) then return end\nlocal SLOT_ROLE = { T1=\"MT\", T2=\"ST\", H1=\"H1\", H2=\"H2\", M1=\"D1\", M2=\"D2\", R1=\"D3\", R2=\"D4\" }\nlocal ROLE = SLOT_ROLE[R.mySlot() or \"\"]\nlocal GROUP_OF = { MT=\"MT\", H1=\"MT\", D1=\"MT\", D3=\"MT\", ST=\"ST\", H2=\"ST\", D2=\"ST\", D4=\"ST\" }\nlocal myGroup = GROUP_OF[ROLE or \"\"]\nif not myGroup then return end -- no Party Slot for me: draw nothing\nlocal CLASS_OF = { MT=\"T\", ST=\"T\", H1=\"H\", H2=\"H\", D1=\"D12\", D2=\"D12\", D3=\"D34\", D4=\"D34\" }\nlocal myClass = CLASS_OF[ROLE]\n\n-- Deep Blue = 14369 (model 19288), Red Hot = 14370 (model 19287); helpers share contentid with model 9020\nlocal BOSS_MODEL = { [14369] = 19288, [14370] = 19287 }\nlocal function getBoss(cid)\n    for _, e in pairs(TensorCore.entityList(\"contentid=\" .. cid) or {}) do\n        if Argus.getEntityModel(e) == BOSS_MODEL[cid] then return e end\n    end\nend\nlocal function near(e, x, z)\n    local dx, dz = e.pos.x - x, e.pos.z - z\n    return dx * dx + dz * dz <= 1\nend\n-- Cast bar = channelingid (castingid only appears once the cast resolves)\nlocal function castId(e)\n    local ci = e and e.castinginfo\n    return ci and ci.channelingid or 0\nend\nlocal function remainMs(e)\n    local ci = e.castinginfo\n    if (ci.casttime or 0) <= 0 then return 5000 end\n    local r = ci.casttime - (ci.channeltime or 0)\n    if r < 1 then r = 1 elseif r > 10 then r = 10 end\n    return r * 1000\nend\n-- Splatoon includeRotation offset (offX mirrored, angle = -heading + AdditionalRotation)\nlocal function rotOff(e, offX, offY, add)\n    local a = -e.pos.h + (add or 0)\n    local c, s = math.cos(a), math.sin(a)\n    local vx, vz = -offX, offY\n    return e.pos.x + vx * c - vz * s, e.pos.z + vx * s + vz * c\nend\n-- Store the spot; the OnDraw reaction \"Guide Spot Draw\" draws circle + line every frame\nlocal function mark(ms, x, z, label)\n    _G.TRGuide = { x = x, z = z, expire = Now() + ms, drawer = TensorCore.getStaticDrawer(0x6000FF00, 2) }\n    TensorCore.addAlertText(math.min(ms, 3000), ROLE .. \" \" .. label, 0.8, 1)\nend\n\n\n-- Final combo: cardinal/intercardinal spread first. Second-hit events advance this guide.\nlocal blue=getBoss(14369)\nlocal cast=castId(blue)\nif cast~=46557 and cast~=46560 then return end\nlocal directions={MT=math.pi,ST=0,H1=-math.pi/2,H2=math.pi/2,\n    D1=-math.pi/4,D2=math.pi/4,D3=-3*math.pi/4,D4=3*math.pi/4}\nlocal heading=directions[ROLE]\nlocal radius=18.5\nlocal x,z=blue.pos.x+radius*math.sin(heading),blue.pos.z+radius*math.cos(heading)\n_G.TRGuide={x=x,z=z,expire=Now()+remainMs(blue)+1000,\n    radius=0.5,drawer=TensorCore.getStaticDrawer(0x6000FF00,2),\n    kind=\"alley\",stage=\"first\",final=true,bx=blue.pos.x,bz=blue.pos.z}\nTensorCore.addAlertText(3000,ROLE..\" Spread to eight positions. Wait for the first cones.\",0.8,1)\nself.used=true\n",
 				executeType = 2,
 				mechanicTime = 543.824,
 				name = "Deep Blue Alley-oop Spots",

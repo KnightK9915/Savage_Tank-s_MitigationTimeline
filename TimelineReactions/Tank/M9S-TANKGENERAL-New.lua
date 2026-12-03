@@ -8227,6 +8227,120 @@ local tbl =
 			},
 			inheritedIndex = 5,
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Screech II Targeting",
+				uuid = "ed941d8f-4106-9a10-9bff-d724f341f2e7",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Misc",
+							conditions = 
+							{
+								
+								{
+									"05b2d57a-6694-3e6e-a4c7-ad992429d615",
+									true,
+								},
+								
+								{
+									"d7419339-2fda-ed57-b508-d2ec3735965c",
+									true,
+								},
+								
+								{
+									"7dbf618b-3d94-549f-9930-da1dc7c58fd5",
+									true,
+								},
+							},
+							name = "Select assigned add or center boss",
+							setTarget = true,
+							targetType = "Detection Target",
+							uuid = "08b74efd-f0c6-6dc0-931f-555509789684",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "05b2d57a-6694-3e6e-a4c7-ad992429d615",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "-- Game8 Screech II: north MT/H1/M1/R1, south ST/H2/M2/R2.\n-- Argus model IDs are BNpcBase IDs, NOT Minion ContentIDs.\n-- Fatal Flail 0x4AE1 = iron ball; Deadly Doornail 0x4AE2 = rod.\nlocal now=Now()\nlocal state=data.m9ScreechSelector\nif not state then state={nextAt=0};data.m9ScreechSelector=state end\nif now<state.nextAt then return false end\nstate.nextAt=now+250\nstate.id=nil\nlocal player=TensorCore.mGetPlayer()\nif not(player and player.pos and player.alive) then return false end\nlocal north,preferRod\nif TensorCore.isTank(player) then\n    local g=RikuduoGadget\n    if not(g and g.is) then return false end\n    local mt,st=g.is('MT'),g.is('ST')\n    if mt==st then return false end -- manual / ambiguous roles never guess a hemisphere\n    north=mt\n    preferRod=false\nelse\n    local r=RikuduoGadget and RikuduoGadget.Roster\n    if not(r and r.ready()) then return false end\n    local slot=r.mySlot()\n    local halves={H1=true,M1=true,R1=true,H2=false,M2=false,R2=false}\n    north=halves[slot or '']\n    if north==nil then return false end\n    if TensorCore.isMelee(player,true) then preferRod=false\n    elseif TensorCore.isHealer(player) or TensorCore.isRanged(player,true) then preferRod=true\n    else return false end\nend\nlocal ball,rod,boss=19169,19170,19167\nlocal chosen,bestPriority,bestDistance\nfor _,e in pairs(TensorCore.entityList('alive,attackable,targetable')) do\n    if e.pos and e.alive and e.targetable then\n        local model=Argus.getEntityModel(e)\n        local priority\n        if model==boss and (e.pos.x-100)^2+(e.pos.z-100)^2<=8^2 then\n            priority=3\n        elseif (model==ball or model==rod) and e.pos.x>=80 and e.pos.x<=120\n            and e.pos.z>=80 and e.pos.z<=120\n            and ((north and e.pos.z<99.75) or (not north and e.pos.z>100.25)) then\n            priority=((preferRod and model==rod) or (not preferRod and model==ball)) and 1 or 2\n        end\n        if priority then\n            local d=(e.pos.x-player.pos.x)^2+(e.pos.z-player.pos.z)^2\n            local current=e.id==player.targetid\n            local held=chosen and chosen.id==player.targetid\n            if not chosen or priority<bestPriority\n                or (priority==bestPriority and current and not held)\n                or (priority==bestPriority and not held and not current\n                    and (d<bestDistance or (d==bestDistance and e.id<chosen.id))) then\n                chosen,bestPriority,bestDistance=e,priority,d\n            end\n        end\n    end\nend\nif not chosen or chosen.id==player.targetid then return false end\nstate.id=chosen.id\nreturn true",
+							name = "Choose assigned priority target",
+							uuid = "d7419339-2fda-ed57-b508-d2ec3735965c",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9ScreechSelector\nreturn s~=nil and s.id~=nil and eventArgs.detectionTargetID==s.id",
+							name = "Selected entity ID",
+							uuid = "50c3f80f-704c-2435-8609-968328a8ba44",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Filter",
+							conditions = 
+							{
+								
+								{
+									"50c3f80f-704c-2435-8609-968328a8ba44",
+									true,
+								},
+							},
+							filterTargetType = "Enemy",
+							name = "Selected enemy",
+							uuid = "7dbf618b-3d94-549f-9930-da1dc7c58fd5",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Screech II Targeting",
+				loop = true,
+				mechanicTime = 284.001,
+				name = "Auto Target · Screech II · North / South",
+				throttleTime = 250,
+				timeRange = true,
+				timelineIndex = 68,
+				timerEndOffset = 72.406,
+				uuid = "9e22d62d-78a5-4583-860e-f34dc1f3cc53",
+				version = 2,
+			},
+		},
 	},
 	[73] = 
 	{
@@ -10923,6 +11037,257 @@ local tbl =
 			inheritedIndex = 5,
 		},
 	},
+	[92] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Hell in a Cell Mit Control",
+				uuid = "d41a7a73-4fae-027a-89c6-0872207db6e5",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "-- M9S Hell in a Cell mitigation: independent of guide drawing and current target.\n-- RoleMit and GroupMit remain separate switches in their original reactions.\nif data.m9CellMit then self.used=true return end\nlocal s={} data.m9CellMit=s\nlocal cells={4731,4732,4733,4734,4735,4736,4737,4738}\nlocal effects={[45982]=45980,[45983]=45981}\nfunction s.reset()\n s.cycle=0 s.cones=0 s.startAt=nil s.lastCone=nil s.cast=nil s.ended=false s.hits={}\nend\nfunction s.channel(e)\n local now=Now()\n if e.spellID==45973 then\n  if s.startAt and now-s.startAt<1000 then return end\n  if s.cycle>=2 then return end\n  s.cycle=s.cycle+1 s.cones=0 s.cast=nil s.startAt=now s.lastCone=nil s.ended=false\n elseif e.spellID==45939 then\n  if s.cycle>0 then s.cast=nil s.ended=true end\n else\n  if s.cycle<1 or s.cycle>2 or s.ended then return end\n  if s.lastCone and now-s.lastCone<800 then return end\n  if s.cones>=2 then return end\n  s.lastCone=now s.cones=s.cones+1\n  s.cast={id=e.entityID,spell=e.spellID,cycle=s.cycle,hit=s.cones,starts=now,ends=now+e.channelTimeMax*1000}\n end\nend\nfunction s.damage(e)\n if e.spellID==45939 then if s.cycle>0 then s.cast=nil s.ended=true end return end\n local c=s.cast local spell=effects[e.spellID]\n if not c or spell~=c.spell or Now()>c.ends+2000 or Now()<c.starts then return end\n for _,id in ipairs(e.hitTargets) do if id>0 then s.hits[id]={cycle=c.cycle,hit=c.hit,at=Now()} end end\nend\nfunction s.slot()\n local r=RikuduoGadget and RikuduoGadget.Roster\n if not(r and r.ready()) then return nil end\n local slot=r.mySlot() if slot~=\"T1\" and slot~=\"T2\" then return nil end\n return slot,r\nend\nfunction s.free(entity)\n if not entity then return false end\n for _,id in ipairs(cells) do if TensorCore.hasBuff(entity,id) then return false end end\n return true\nend\nfunction s.match(e,cycle,hit,duty,lead)\n local c=s.cast local now=Now()\n if not c or s.ended or c.cycle~=cycle or c.hit~=hit or c.id~=e.entityID or c.spell~=e.spellID or now>c.ends+300 then return false end\n local boss=TensorCore.mGetEntity(e.entityID) local ci=boss and boss.castinginfo\n if not ci or ci.channelingid~=e.spellID then return false end\n local left=ci.casttime-ci.channeltime\n if left<=0.1 or left>lead then return false end\n if duty==\"group\" then return true end\n local slot,r=s.slot() if not slot then return false end\n local myGroup=slot==\"T1\" and 1 or 2\n if duty==\"self\" then return myGroup~=cycle and s.free(TensorCore.mGetPlayer()) end\n if duty==\"support\" then\n  if myGroup~=cycle then return false end\n  local other=TensorCore.mGetEntity(r.id(slot==\"T1\" and \"T2\" or \"T1\"))\n  return s.free(other)\n end\n return false\nend\nfunction s.inBossRange(e)\n -- Preserve the user's original 4m ring-margin formula; check ONLY the real caster.\n local player=TensorCore.mGetPlayer() local boss=TensorCore.mGetEntity(e.entityID)\n if not(player and player.pos and boss and boss.pos) then return false end\n local dx,dz=player.pos.x-boss.pos.x,player.pos.z-boss.pos.z\n local r=4+boss.hitradius-player.hitradius\n return r>0 and dx*dx+dz*dz<=r*r\nend\nfunction s.recent(cycle,hit,other)\n local id\n if other then\n  local slot,r=s.slot() if not slot then return false end id=r.id(slot==\"T1\" and \"T2\" or \"T1\")\n else local player=TensorCore.mGetPlayer() id=player and player.id end\n local h=id and s.hits[id]\n return h and h.cycle==cycle and h.hit==hit and Now()>=h.at and Now()-h.at<=8000 or false\nend\ns.reset() self.used=true",
+							name = "Cell Mit - Initialize",
+							uuid = "6e63dbe5-d7c6-90d5-8137-a12a8c4bb0e5",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+				},
+				displayPath = "Hell in a Cell Mit Control",
+				mechanicTime = 399.595,
+				name = "[Core] Cell Mit - Initialize",
+				timeRange = true,
+				timelineIndex = 92,
+				timerEndOffset = 48,
+				timerStartOffset = -15,
+				uuid = "369dc1b0-73a9-ad29-ab72-bb38ebe17b3f",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m9CellMit.channel(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"18378518-ade0-0dcf-85e1-20d959b5789e",
+									true,
+								},
+								
+								{
+									"b7dd34cf-563b-727b-a88a-dd9a9a403759",
+									true,
+								},
+								
+								{
+									"4f2401e1-241f-f873-a10e-99824fe1fba4",
+									true,
+								},
+							},
+							name = "Cell Mit - Track Rounds and Casts",
+							uuid = "8d6ae35c-1a21-b972-861f-faee2c9310ea",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgOptionType = 3,
+							eventArgType = 2,
+							name = "Cell Mit Spells",
+							spellIDList = 
+							{
+								45973,
+								45980,
+								45981,
+								45939,
+							},
+							uuid = "18378518-ade0-0dcf-85e1-20d959b5789e",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Party",
+							conditionType = 10,
+							dequeueIfLuaFalse = true,
+							inGroupTargetContentID = 14300,
+							inGroupTargetType = "ContentID",
+							name = "Event Caster Is Boss",
+							partyTargetType = "Event Entity",
+							uuid = "b7dd34cf-563b-727b-a88a-dd9a9a403759",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return data.m9CellMit ~= nil",
+							name = "Cell Mit Ready",
+							uuid = "4f2401e1-241f-f873-a10e-99824fe1fba4",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Hell in a Cell Mit Control",
+				eventType = 3,
+				mechanicTime = 399.595,
+				name = "[Core] Cell Mit - Track Rounds and Casts",
+				timeRange = true,
+				timelineIndex = 92,
+				timerEndOffset = 48,
+				timerStartOffset = -15,
+				uuid = "34910a1b-8220-5fde-97f4-eea8fe4da983",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m9CellMit.damage(eventArgs)\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"1eaa66a3-24fb-8ec7-9fbf-f5328be1b614",
+									true,
+								},
+								
+								{
+									"7e9419e4-4f0e-f1fd-bf25-1a754e886359",
+									true,
+								},
+							},
+							name = "Cell Mit - Track Actual Hits",
+							uuid = "4945a653-4933-3e91-b634-4c3d8fb5f127",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgOptionType = 3,
+							eventArgType = 2,
+							name = "Cell Mit Spells",
+							spellIDList = 
+							{
+								45982,
+								45983,
+								45939,
+							},
+							uuid = "1eaa66a3-24fb-8ec7-9fbf-f5328be1b614",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return data.m9CellMit ~= nil",
+							name = "Cell Mit Ready",
+							uuid = "7e9419e4-4f0e-f1fd-bf25-1a754e886359",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Hell in a Cell Mit Control",
+				eventType = 2,
+				mechanicTime = 399.595,
+				name = "[Core] Cell Mit - Track Actual Hits",
+				timeRange = true,
+				timelineIndex = 92,
+				timerEndOffset = 48,
+				timerStartOffset = -15,
+				uuid = "e324ce8e-170e-bf4b-b372-46ff5888d057",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "local old=eventArgs.oldData\nlocal s=old and old.m9CellMit\nif s then s.reset() end\nself.used=true",
+							name = "Cell Mit - Wipe Cleanup",
+							uuid = "4a466aec-a948-abf8-a373-c1f942ffadb5",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+				},
+				displayPath = "Hell in a Cell Mit Control",
+				eventType = 9,
+				mechanicTime = 399.595,
+				name = "[Core] Cell Mit - Wipe Cleanup",
+				timeRange = true,
+				timelineIndex = 92,
+				timerEndOffset = 48,
+				timerStartOffset = -15,
+				uuid = "064d4d47-94b9-d831-b986-59d401d8f7bd",
+				version = 2,
+			},
+		},
+	},
 	[99] = 
 	{
 		
@@ -10946,6 +11311,11 @@ local tbl =
 								
 								{
 									"2aeadb10-f586-4358-ae42-3aaf83a33c61",
+									true,
+								},
+								
+								{
+									"05797ffc-0bbb-adb4-9656-9f840a0e76a2",
 									true,
 								},
 								
@@ -10989,6 +11359,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -11077,6 +11448,17 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,1,\"group\",3) or false",
+							name = "Cell 1.1 - Group Cast",
+							uuid = "05797ffc-0bbb-adb4-9656-9f840a0e76a2",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 408.642,
@@ -11084,7 +11466,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 99,
 				timerOffset = -10,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "fbebdd79-ba24-1c01-9f5b-de11ae37bb44",
 				version = 2,
 			},
@@ -11111,6 +11493,11 @@ local tbl =
 								
 								{
 									"37a2646c-4b95-3d8c-ba78-d3849eefc386",
+									true,
+								},
+								
+								{
+									"6c4da92f-25d7-15ce-9c07-bfab1c3d7cc4",
 									true,
 								},
 								
@@ -11153,6 +11540,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -11242,6 +11630,17 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,1,\"group\",3) or false",
+							name = "Cell 1.1 - Group Cast",
+							uuid = "6c4da92f-25d7-15ce-9c07-bfab1c3d7cc4",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 408.642,
@@ -11249,7 +11648,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 99,
 				timerOffset = -10,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "c3d96b17-4363-5ebf-a8ec-bd0a6d535a94",
 				version = 2,
 			},
@@ -11275,6 +11674,11 @@ local tbl =
 								
 								{
 									"e0785a1d-2339-b535-ab60-8da58669faf4",
+									true,
+								},
+								
+								{
+									"1f527ea2-c63f-789e-b2ea-389e40882707",
 									true,
 								},
 								
@@ -11318,6 +11722,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -11406,13 +11811,24 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,1,\"group\",3) or false",
+							name = "Cell 1.1 - Group Cast",
+							uuid = "1f527ea2-c63f-789e-b2ea-389e40882707",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 408.642,
 				name = "HoL",
 				timeRange = true,
 				timelineIndex = 99,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "366c14d3-fb67-c056-960f-5a3bf666128a",
 				version = 2,
 			},
@@ -11439,6 +11855,11 @@ local tbl =
 								
 								{
 									"74230929-156f-5532-bdd9-4e3b7a110a17",
+									true,
+								},
+								
+								{
+									"741bc05b-dbcf-a70b-93cc-aad79de9487f",
 									true,
 								},
 								
@@ -11481,6 +11902,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -11570,13 +11992,24 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,1,\"group\",3) or false",
+							name = "Cell 1.1 - Group Cast",
+							uuid = "741bc05b-dbcf-a70b-93cc-aad79de9487f",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 408.642,
 				name = "Shake it off",
 				timeRange = true,
 				timelineIndex = 99,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "77c6f558-c215-1cef-98bc-496bc7128f63",
 				version = 2,
 			},
@@ -11607,6 +12040,11 @@ local tbl =
 								},
 								
 								{
+									"d4fbda30-f991-a751-9c6c-83428447368b",
+									true,
+								},
+								
+								{
 									"920eaf0e-9d68-b87a-b636-36be8e013575",
 									true,
 								},
@@ -11623,11 +12061,6 @@ local tbl =
 								
 								{
 									"14dcb273-8b5c-07f5-b64a-7fa64a89ddd5",
-									true,
-								},
-								
-								{
-									"d4fbda30-f991-a751-9c6c-83428447368b",
 									true,
 								},
 							},
@@ -11648,6 +12081,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -11689,10 +12123,10 @@ local tbl =
 							buffCheckType = 3,
 							category = "Lua",
 							comparator = 2,
-							conditionLua = "-- Condition: return true if player is inside ANY nearby attackable target's\n-- “original target ring” radius (same radius math you used: r = 4.0 + targetHR - playerHR)\n\nif not (TensorCore and TensorCore.mGetPlayer) then\n    return false\nend\n\nlocal p = TensorCore:mGetPlayer()\nif not (p and p.pos) then\n    return false\nend\n\nlocal pHR = p.hitradius or 0.5\n\n-- Safe 2D distance helper (XZ plane)\nlocal function Dist2D(a, b)\n    if Distance2DT then\n        return Distance2DT(a, b)\n    end\n    if not (a and b) then return math.huge end\n    local dx = (a.x or 0) - (b.x or 0)\n    local dz = (a.z or 0) - (b.z or 0)\n    return math.sqrt(dx*dx + dz*dz)\nend\n\n-- “Nearby” scan range (meters). Adjust as you like.\nlocal MAX_SCAN = 50\n\n-- Prefer Minion's EntityList when available\nif not EntityList then\n    -- Fallback: only check current target if we can't enumerate entities\n    local t = TensorCore:mGetTarget()\n    if not (t and t.attackable and t.pos) then\n        return false\n    end\n\n    local d = Dist2D(t.pos, p.pos)\n    if d > MAX_SCAN then return false end\n\n    local tHR = t.hitradius or 0\n    local r = 4.0 + tHR - pHR\n    return (r > 0) and (d <= r)\nend\n\nlocal ents = EntityList(\"attackable\")\nif type(ents) ~= \"table\" then\n    return false\nend\n\nfor _, e in pairs(ents) do\n    if e and e.attackable and e.pos then\n        local d = Dist2D(e.pos, p.pos)\n        if d <= MAX_SCAN then\n            local eHR = e.hitradius or 0\n            local r = 4.0 + eHR - pHR  -- same as: targetHR - (playerHR - 0.5) + 3.5\n            if r > 0 and d <= r then\n                return true\n            end\n        end\n    end\nend\n\nreturn false",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.inBossRange(eventArgs) or false",
 							conditionType = 6,
 							inRangeValue = 3.2799999713898,
-							name = "<Range",
+							name = "Boss In Reprisal Range",
 							uuid = "7286744f-688c-9195-941e-46d65189cc2c",
 							version = 3,
 						},
@@ -11704,6 +12138,9 @@ local tbl =
 						{
 							buffCheckType = 2,
 							buffID = 1193,
+							category = "Party",
+							name = "Boss Missing Reprisal",
+							partyTargetType = "Event Entity",
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
 							version = 3,
 						},
@@ -11723,8 +12160,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,1,\"group\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
+							name = "Cell 1.1 - Group Cast",
 							uuid = "d4fbda30-f991-a751-9c6c-83428447368b",
 							version = 3,
 						},
@@ -11737,7 +12177,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 99,
 				timerOffset = -3,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "f3d92d18-9a86-22a9-aafe-7a932628ee21",
 				version = 2,
 			},
@@ -11771,6 +12211,11 @@ local tbl =
 								},
 								
 								{
+									"307c7ae6-29fb-c5dd-a992-59a8bc02f6c0",
+									true,
+								},
+								
+								{
 									"6a49330b-844e-31fa-96c9-18ecbe6b49bd",
 									true,
 								},
@@ -11810,6 +12255,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -11898,6 +12344,17 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,2,\"group\",3) or false",
+							name = "Cell 1.2 - Group Cast",
+							uuid = "307c7ae6-29fb-c5dd-a992-59a8bc02f6c0",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 415.438,
@@ -11905,7 +12362,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 103,
 				timerOffset = -10,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "44e12ed5-461d-43de-80d5-6c4e5a553ca3",
 				version = 2,
 			},
@@ -11932,6 +12389,11 @@ local tbl =
 								
 								{
 									"37a2646c-4b95-3d8c-ba78-d3849eefc386",
+									true,
+								},
+								
+								{
+									"9ce3feab-0c35-e637-90a7-4cb66be26422",
 									true,
 								},
 								
@@ -11974,6 +12436,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -12063,6 +12526,17 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,2,\"group\",3) or false",
+							name = "Cell 1.2 - Group Cast",
+							uuid = "9ce3feab-0c35-e637-90a7-4cb66be26422",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 415.438,
@@ -12070,7 +12544,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 103,
 				timerOffset = -10,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "744261ad-163f-1b18-96af-e8456e13f9ba",
 				version = 2,
 			},
@@ -12096,6 +12570,11 @@ local tbl =
 								
 								{
 									"e0785a1d-2339-b535-ab60-8da58669faf4",
+									true,
+								},
+								
+								{
+									"9d23ad92-25ce-58ae-9bf2-751518f1f48b",
 									true,
 								},
 								
@@ -12139,6 +12618,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -12227,13 +12707,24 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,2,\"group\",3) or false",
+							name = "Cell 1.2 - Group Cast",
+							uuid = "9d23ad92-25ce-58ae-9bf2-751518f1f48b",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 415.438,
 				name = "HoL",
 				timeRange = true,
 				timelineIndex = 103,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "e8532780-1311-1c72-8651-b6b4065a8dd5",
 				version = 2,
 			},
@@ -12260,6 +12751,11 @@ local tbl =
 								
 								{
 									"74230929-156f-5532-bdd9-4e3b7a110a17",
+									true,
+								},
+								
+								{
+									"18c03668-437f-d20e-ad35-70d7f5acda10",
 									true,
 								},
 								
@@ -12302,6 +12798,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -12391,13 +12888,24 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,2,\"group\",3) or false",
+							name = "Cell 1.2 - Group Cast",
+							uuid = "18c03668-437f-d20e-ad35-70d7f5acda10",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 415.438,
 				name = "Shake it off",
 				timeRange = true,
 				timelineIndex = 103,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "35c3921b-ec67-abba-be4c-37fdaecc380c",
 				version = 2,
 			},
@@ -12428,6 +12936,11 @@ local tbl =
 								},
 								
 								{
+									"d4fbda30-f991-a751-9c6c-83428447368b",
+									true,
+								},
+								
+								{
 									"920eaf0e-9d68-b87a-b636-36be8e013575",
 									true,
 								},
@@ -12444,11 +12957,6 @@ local tbl =
 								
 								{
 									"14dcb273-8b5c-07f5-b64a-7fa64a89ddd5",
-									true,
-								},
-								
-								{
-									"d4fbda30-f991-a751-9c6c-83428447368b",
 									true,
 								},
 							},
@@ -12469,6 +12977,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -12510,10 +13019,10 @@ local tbl =
 							buffCheckType = 3,
 							category = "Lua",
 							comparator = 2,
-							conditionLua = "-- Condition: return true if player is inside ANY nearby attackable target's\n-- “original target ring” radius (same radius math you used: r = 4.0 + targetHR - playerHR)\n\nif not (TensorCore and TensorCore.mGetPlayer) then\n    return false\nend\n\nlocal p = TensorCore:mGetPlayer()\nif not (p and p.pos) then\n    return false\nend\n\nlocal pHR = p.hitradius or 0.5\n\n-- Safe 2D distance helper (XZ plane)\nlocal function Dist2D(a, b)\n    if Distance2DT then\n        return Distance2DT(a, b)\n    end\n    if not (a and b) then return math.huge end\n    local dx = (a.x or 0) - (b.x or 0)\n    local dz = (a.z or 0) - (b.z or 0)\n    return math.sqrt(dx*dx + dz*dz)\nend\n\n-- “Nearby” scan range (meters). Adjust as you like.\nlocal MAX_SCAN = 50\n\n-- Prefer Minion's EntityList when available\nif not EntityList then\n    -- Fallback: only check current target if we can't enumerate entities\n    local t = TensorCore:mGetTarget()\n    if not (t and t.attackable and t.pos) then\n        return false\n    end\n\n    local d = Dist2D(t.pos, p.pos)\n    if d > MAX_SCAN then return false end\n\n    local tHR = t.hitradius or 0\n    local r = 4.0 + tHR - pHR\n    return (r > 0) and (d <= r)\nend\n\nlocal ents = EntityList(\"attackable\")\nif type(ents) ~= \"table\" then\n    return false\nend\n\nfor _, e in pairs(ents) do\n    if e and e.attackable and e.pos then\n        local d = Dist2D(e.pos, p.pos)\n        if d <= MAX_SCAN then\n            local eHR = e.hitradius or 0\n            local r = 4.0 + eHR - pHR  -- same as: targetHR - (playerHR - 0.5) + 3.5\n            if r > 0 and d <= r then\n                return true\n            end\n        end\n    end\nend\n\nreturn false",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.inBossRange(eventArgs) or false",
 							conditionType = 6,
 							inRangeValue = 3.2799999713898,
-							name = "<Range",
+							name = "Boss In Reprisal Range",
 							uuid = "7286744f-688c-9195-941e-46d65189cc2c",
 							version = 3,
 						},
@@ -12525,6 +13034,9 @@ local tbl =
 						{
 							buffCheckType = 2,
 							buffID = 1193,
+							category = "Party",
+							name = "Boss Missing Reprisal",
+							partyTargetType = "Event Entity",
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
 							version = 3,
 						},
@@ -12544,8 +13056,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,1,2,\"group\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
+							name = "Cell 1.2 - Group Cast",
 							uuid = "d4fbda30-f991-a751-9c6c-83428447368b",
 							version = 3,
 						},
@@ -12558,7 +13073,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 103,
 				timerOffset = -3,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "88d44eec-688a-9af1-b21f-338d218a0502",
 				version = 2,
 			},
@@ -12592,6 +13107,11 @@ local tbl =
 								},
 								
 								{
+									"e4f3bdeb-7453-ba72-93b2-c052ddeff13f",
+									true,
+								},
+								
+								{
 									"6a49330b-844e-31fa-96c9-18ecbe6b49bd",
 									true,
 								},
@@ -12631,6 +13151,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -12719,6 +13240,17 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,1,\"group\",3) or false",
+							name = "Cell 2.1 - Group Cast",
+							uuid = "e4f3bdeb-7453-ba72-93b2-c052ddeff13f",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 430.281,
@@ -12726,7 +13258,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 110,
 				timerOffset = -10,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "459f90fb-e1ea-6374-8b05-5eb4b7cb80cd",
 				version = 2,
 			},
@@ -12753,6 +13285,11 @@ local tbl =
 								
 								{
 									"37a2646c-4b95-3d8c-ba78-d3849eefc386",
+									true,
+								},
+								
+								{
+									"420c944c-84a4-e877-a0c1-3fcfc5934514",
 									true,
 								},
 								
@@ -12795,6 +13332,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -12884,6 +13422,17 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,1,\"group\",3) or false",
+							name = "Cell 2.1 - Group Cast",
+							uuid = "420c944c-84a4-e877-a0c1-3fcfc5934514",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 430.281,
@@ -12891,7 +13440,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 110,
 				timerOffset = -10,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "b12577d1-e5f5-decb-a68a-06ad4510bd35",
 				version = 2,
 			},
@@ -12917,6 +13466,11 @@ local tbl =
 								
 								{
 									"e0785a1d-2339-b535-ab60-8da58669faf4",
+									true,
+								},
+								
+								{
+									"a829172e-cb74-7926-9d61-a85abfca4956",
 									true,
 								},
 								
@@ -12960,6 +13514,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -13048,13 +13603,24 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,1,\"group\",3) or false",
+							name = "Cell 2.1 - Group Cast",
+							uuid = "a829172e-cb74-7926-9d61-a85abfca4956",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 430.281,
 				name = "HoL",
 				timeRange = true,
 				timelineIndex = 110,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "c8839d5b-105b-5105-82da-c21b8dbea482",
 				version = 2,
 			},
@@ -13081,6 +13647,11 @@ local tbl =
 								
 								{
 									"74230929-156f-5532-bdd9-4e3b7a110a17",
+									true,
+								},
+								
+								{
+									"6f897374-6611-344a-b282-3b05cbda6fd6",
 									true,
 								},
 								
@@ -13123,6 +13694,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -13212,13 +13784,24 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,1,\"group\",3) or false",
+							name = "Cell 2.1 - Group Cast",
+							uuid = "6f897374-6611-344a-b282-3b05cbda6fd6",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 430.281,
 				name = "Shake it off",
 				timeRange = true,
 				timelineIndex = 110,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "5e6cc6d5-4b47-b123-8d78-bf7497de19ff",
 				version = 2,
 			},
@@ -13249,6 +13832,11 @@ local tbl =
 								},
 								
 								{
+									"2ecc0b0c-347a-0235-8d5e-56363befd0f3",
+									true,
+								},
+								
+								{
 									"920eaf0e-9d68-b87a-b636-36be8e013575",
 									true,
 								},
@@ -13265,11 +13853,6 @@ local tbl =
 								
 								{
 									"c73b5489-8893-46ae-82a0-94e5f9444c0b",
-									true,
-								},
-								
-								{
-									"2ecc0b0c-347a-0235-8d5e-56363befd0f3",
 									true,
 								},
 							},
@@ -13290,6 +13873,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -13331,10 +13915,10 @@ local tbl =
 							buffCheckType = 3,
 							category = "Lua",
 							comparator = 2,
-							conditionLua = "-- Condition: return true if player is inside ANY nearby attackable target's\n-- “original target ring” radius (same radius math you used: r = 4.0 + targetHR - playerHR)\n\nif not (TensorCore and TensorCore.mGetPlayer) then\n    return false\nend\n\nlocal p = TensorCore:mGetPlayer()\nif not (p and p.pos) then\n    return false\nend\n\nlocal pHR = p.hitradius or 0.5\n\n-- Safe 2D distance helper (XZ plane)\nlocal function Dist2D(a, b)\n    if Distance2DT then\n        return Distance2DT(a, b)\n    end\n    if not (a and b) then return math.huge end\n    local dx = (a.x or 0) - (b.x or 0)\n    local dz = (a.z or 0) - (b.z or 0)\n    return math.sqrt(dx*dx + dz*dz)\nend\n\n-- “Nearby” scan range (meters). Adjust as you like.\nlocal MAX_SCAN = 50\n\n-- Prefer Minion's EntityList when available\nif not EntityList then\n    -- Fallback: only check current target if we can't enumerate entities\n    local t = TensorCore:mGetTarget()\n    if not (t and t.attackable and t.pos) then\n        return false\n    end\n\n    local d = Dist2D(t.pos, p.pos)\n    if d > MAX_SCAN then return false end\n\n    local tHR = t.hitradius or 0\n    local r = 4.0 + tHR - pHR\n    return (r > 0) and (d <= r)\nend\n\nlocal ents = EntityList(\"attackable\")\nif type(ents) ~= \"table\" then\n    return false\nend\n\nfor _, e in pairs(ents) do\n    if e and e.attackable and e.pos then\n        local d = Dist2D(e.pos, p.pos)\n        if d <= MAX_SCAN then\n            local eHR = e.hitradius or 0\n            local r = 4.0 + eHR - pHR  -- same as: targetHR - (playerHR - 0.5) + 3.5\n            if r > 0 and d <= r then\n                return true\n            end\n        end\n    end\nend\n\nreturn false",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.inBossRange(eventArgs) or false",
 							conditionType = 6,
 							inRangeValue = 3.2799999713898,
-							name = "<Range",
+							name = "Boss In Reprisal Range",
 							uuid = "7286744f-688c-9195-941e-46d65189cc2c",
 							version = 3,
 						},
@@ -13346,6 +13930,9 @@ local tbl =
 						{
 							buffCheckType = 2,
 							buffID = 1193,
+							category = "Party",
+							name = "Boss Missing Reprisal",
+							partyTargetType = "Event Entity",
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
 							version = 3,
 						},
@@ -13366,8 +13953,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,1,\"group\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
+							name = "Cell 2.1 - Group Cast",
 							uuid = "2ecc0b0c-347a-0235-8d5e-56363befd0f3",
 							version = 3,
 						},
@@ -13380,7 +13970,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 110,
 				timerOffset = -3,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "df9f98db-5c49-18d6-9e83-17ecadbe5f49",
 				version = 2,
 			},
@@ -13414,6 +14004,11 @@ local tbl =
 								},
 								
 								{
+									"61a59ac8-fb9a-ef0c-84c5-16825c488b5b",
+									true,
+								},
+								
+								{
 									"6a49330b-844e-31fa-96c9-18ecbe6b49bd",
 									true,
 								},
@@ -13453,6 +14048,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -13541,6 +14137,17 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,2,\"group\",3) or false",
+							name = "Cell 2.2 - Group Cast",
+							uuid = "61a59ac8-fb9a-ef0c-84c5-16825c488b5b",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 437.078,
@@ -13548,7 +14155,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 115,
 				timerOffset = -10,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "7322702e-fcc6-162d-8ee6-7bd66e9d3f36",
 				version = 2,
 			},
@@ -13575,6 +14182,11 @@ local tbl =
 								
 								{
 									"37a2646c-4b95-3d8c-ba78-d3849eefc386",
+									true,
+								},
+								
+								{
+									"892b61d6-7d06-33c1-bec6-206586f52952",
 									true,
 								},
 								
@@ -13617,6 +14229,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -13706,6 +14319,17 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,2,\"group\",3) or false",
+							name = "Cell 2.2 - Group Cast",
+							uuid = "892b61d6-7d06-33c1-bec6-206586f52952",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 437.078,
@@ -13713,7 +14337,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 115,
 				timerOffset = -10,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "ae98443c-00ac-51f7-8678-92501ea549d9",
 				version = 2,
 			},
@@ -13739,6 +14363,11 @@ local tbl =
 								
 								{
 									"e0785a1d-2339-b535-ab60-8da58669faf4",
+									true,
+								},
+								
+								{
+									"01d361b1-3cb9-8f66-82d4-667fc53af9c8",
 									true,
 								},
 								
@@ -13782,6 +14411,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -13870,13 +14500,24 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,2,\"group\",3) or false",
+							name = "Cell 2.2 - Group Cast",
+							uuid = "01d361b1-3cb9-8f66-82d4-667fc53af9c8",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 437.078,
 				name = "HoL",
 				timeRange = true,
 				timelineIndex = 115,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "a26d9209-0aab-a5be-b520-a8680fa2f078",
 				version = 2,
 			},
@@ -13903,6 +14544,11 @@ local tbl =
 								
 								{
 									"74230929-156f-5532-bdd9-4e3b7a110a17",
+									true,
+								},
+								
+								{
+									"e1b7f11a-b158-dfba-80e3-50d967d72999",
 									true,
 								},
 								
@@ -13945,6 +14591,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -14034,13 +14681,24 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,2,\"group\",3) or false",
+							name = "Cell 2.2 - Group Cast",
+							uuid = "e1b7f11a-b158-dfba-80e3-50d967d72999",
+							version = 3,
+						},
+					},
 				},
 				eventType = 3,
 				mechanicTime = 437.078,
 				name = "Shake it off",
 				timeRange = true,
 				timelineIndex = 115,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "a1fa360b-6896-5132-8131-13ca9d04bf8e",
 				version = 2,
 			},
@@ -14071,6 +14729,11 @@ local tbl =
 								},
 								
 								{
+									"2ecc0b0c-347a-0235-8d5e-56363befd0f3",
+									true,
+								},
+								
+								{
 									"920eaf0e-9d68-b87a-b636-36be8e013575",
 									true,
 								},
@@ -14087,11 +14750,6 @@ local tbl =
 								
 								{
 									"c73b5489-8893-46ae-82a0-94e5f9444c0b",
-									true,
-								},
-								
-								{
-									"2ecc0b0c-347a-0235-8d5e-56363befd0f3",
 									true,
 								},
 							},
@@ -14112,6 +14770,7 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventSpellID = 45981,
 							name = "Casting Stack",
@@ -14153,10 +14812,10 @@ local tbl =
 							buffCheckType = 3,
 							category = "Lua",
 							comparator = 2,
-							conditionLua = "-- Condition: return true if player is inside ANY nearby attackable target's\n-- “original target ring” radius (same radius math you used: r = 4.0 + targetHR - playerHR)\n\nif not (TensorCore and TensorCore.mGetPlayer) then\n    return false\nend\n\nlocal p = TensorCore:mGetPlayer()\nif not (p and p.pos) then\n    return false\nend\n\nlocal pHR = p.hitradius or 0.5\n\n-- Safe 2D distance helper (XZ plane)\nlocal function Dist2D(a, b)\n    if Distance2DT then\n        return Distance2DT(a, b)\n    end\n    if not (a and b) then return math.huge end\n    local dx = (a.x or 0) - (b.x or 0)\n    local dz = (a.z or 0) - (b.z or 0)\n    return math.sqrt(dx*dx + dz*dz)\nend\n\n-- “Nearby” scan range (meters). Adjust as you like.\nlocal MAX_SCAN = 50\n\n-- Prefer Minion's EntityList when available\nif not EntityList then\n    -- Fallback: only check current target if we can't enumerate entities\n    local t = TensorCore:mGetTarget()\n    if not (t and t.attackable and t.pos) then\n        return false\n    end\n\n    local d = Dist2D(t.pos, p.pos)\n    if d > MAX_SCAN then return false end\n\n    local tHR = t.hitradius or 0\n    local r = 4.0 + tHR - pHR\n    return (r > 0) and (d <= r)\nend\n\nlocal ents = EntityList(\"attackable\")\nif type(ents) ~= \"table\" then\n    return false\nend\n\nfor _, e in pairs(ents) do\n    if e and e.attackable and e.pos then\n        local d = Dist2D(e.pos, p.pos)\n        if d <= MAX_SCAN then\n            local eHR = e.hitradius or 0\n            local r = 4.0 + eHR - pHR  -- same as: targetHR - (playerHR - 0.5) + 3.5\n            if r > 0 and d <= r then\n                return true\n            end\n        end\n    end\nend\n\nreturn false",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.inBossRange(eventArgs) or false",
 							conditionType = 6,
 							inRangeValue = 3.2799999713898,
-							name = "<Range",
+							name = "Boss In Reprisal Range",
 							uuid = "7286744f-688c-9195-941e-46d65189cc2c",
 							version = 3,
 						},
@@ -14168,6 +14827,9 @@ local tbl =
 						{
 							buffCheckType = 2,
 							buffID = 1193,
+							category = "Party",
+							name = "Boss Missing Reprisal",
+							partyTargetType = "Event Entity",
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
 							version = 3,
 						},
@@ -14188,8 +14850,11 @@ local tbl =
 					{
 						data = 
 						{
+							category = "Lua",
+							conditionLua = "local s=data.m9CellMit\nreturn s and s.match(eventArgs,2,2,\"group\",3) or false",
 							conditionType = 2,
 							contentid = 14300,
+							name = "Cell 2.2 - Group Cast",
 							uuid = "2ecc0b0c-347a-0235-8d5e-56363befd0f3",
 							version = 3,
 						},
@@ -14202,7 +14867,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 115,
 				timerOffset = -3,
-				timerStartOffset = -14.5,
+				timerStartOffset = -8,
 				uuid = "33d56f9d-bbf8-e672-af7e-09e8654e9321",
 				version = 2,
 			},
