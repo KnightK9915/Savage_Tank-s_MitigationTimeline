@@ -9950,6 +9950,7 @@ local tbl =
 	inheritedProfiles = 
 	{
 		"Tank\\EX6-TANKGENERAL",
+		"Tank\\EX6-Guide",
 		"store\\anyone\\extremes\\doomtrain\\modules\\core",
 		"store\\anyone\\extremes\\doomtrain\\modules\\draws",
 		"store\\anyone\\extremes\\doomtrain\\modules\\optimization",
