@@ -21,6 +21,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\EX7-Guide",
+				uuid = "51d59ce1-6130-6db5-0031-74876e136b11",
+			},
+			inheritanceRoot = "Tank\\EX7-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\EX7-TANKGENERAL",
 				uuid = "d2d6e175-7f34-4fe1-73a8-83e3910a6045",
 			},

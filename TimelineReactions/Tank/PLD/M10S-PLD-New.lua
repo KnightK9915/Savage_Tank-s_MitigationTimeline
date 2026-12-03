@@ -9617,6 +9617,20 @@ local tbl =
 			},
 		},
 	},
+	[64] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M10S-Guide-New",
+				uuid = "1b644b73-028a-c7af-e36e-522d8d26bc23",
+			},
+			inheritanceRoot = "Tank\\M10S-Guide-New",
+			objectType = "folder",
+		},
+	},
 	[66] = 
 	{
 		
@@ -11600,6 +11614,20 @@ local tbl =
 			objectType = "folder",
 		},
 	},
+	[87] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M10S-TANKGENERAL-New",
+				uuid = "6ca993bc-618d-6128-8c30-b546fa4e164c",
+			},
+			inheritanceRoot = "Tank\\M10S-TANKGENERAL-New",
+			objectType = "folder",
+		},
+	},
 	[90] = 
 	{
 		
@@ -12930,6 +12958,17 @@ local tbl =
 	},
 	[112] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M10S-TANKGENERAL-New",
+				uuid = "9ef3f585-c202-e1d1-eb6a-4623dff50dd5",
+			},
+			inheritanceRoot = "Tank\\M10S-TANKGENERAL-New",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
