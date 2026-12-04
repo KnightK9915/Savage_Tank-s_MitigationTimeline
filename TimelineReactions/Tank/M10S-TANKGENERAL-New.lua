@@ -2913,6 +2913,11 @@ local tbl =
 								},
 								
 								{
+									"2f81a871-f305-08c7-98bc-227ae2b96d01",
+									true,
+								},
+								
+								{
 									"db74a241-38ad-c247-a67b-01237c4abd77",
 									true,
 								},
@@ -2956,6 +2961,11 @@ local tbl =
 								
 								{
 									"d99cc6dd-5723-4089-a486-232fbddeb07e",
+									true,
+								},
+								
+								{
+									"2f81a871-f305-08c7-98bc-227ae2b96d01",
 									true,
 								},
 								
@@ -3007,6 +3017,11 @@ local tbl =
 								},
 								
 								{
+									"2f81a871-f305-08c7-98bc-227ae2b96d01",
+									true,
+								},
+								
+								{
 									"db74a241-38ad-c247-a67b-01237c4abd77",
 									true,
 								},
@@ -3050,6 +3065,11 @@ local tbl =
 								
 								{
 									"27a5fe09-f2a4-58ab-9fa9-5aa1db9283aa",
+									true,
+								},
+								
+								{
+									"2f81a871-f305-08c7-98bc-227ae2b96d01",
 									true,
 								},
 								
@@ -3190,6 +3210,18 @@ local tbl =
 							name = "Blue >=3y",
 							partyTargetType = "Detection Target",
 							uuid = "e5b0de7f-0817-1e38-a43c-1b39c6b176be",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "-- Per-hit eligibility: seeing Arm's Length skips this queued dash permanently.\n-- Continue checking until use, so a late Arm's Length also prevents the dash.\nif TensorCore.hasBuff(TensorCore.mGetPlayer(),1209) then\n    self.blockedByArms=true\nend\nreturn self.blockedByArms~=true",
+							dequeueIfLuaFalse = true,
+							name = "No Arm's Length · This Hit",
+							uuid = "2f81a871-f305-08c7-98bc-227ae2b96d01",
 							version = 3,
 						},
 					},
@@ -7538,7 +7570,6 @@ local tbl =
 						{
 							actionID = 7386,
 							allowInterrupt = true,
-							atomicPriority = true,
 							conditions = 
 							{
 								
@@ -7548,12 +7579,12 @@ local tbl =
 								},
 								
 								{
-									"8f3ffe41-af4c-3d26-a740-5842e5616576",
+									"7c451063-2fd7-29e8-9113-635cb2ab1cba",
 									true,
 								},
 								
 								{
-									"7c451063-2fd7-29e8-9113-635cb2ab1cba",
+									"8f3ffe41-af4c-3d26-a740-5842e5616576",
 									true,
 								},
 								
@@ -7563,7 +7594,7 @@ local tbl =
 								},
 								
 								{
-									"26e0dd2b-e5e8-ab37-8e8a-8a92e3be87fc",
+									"868cd9e3-40bf-f12f-a200-7304e1dde642",
 									true,
 								},
 								
@@ -7579,60 +7610,7 @@ local tbl =
 							},
 							endIfUsed = true,
 							ignoreWeaveRules = true,
-							name = "WAR MT → Blue",
-							targetType = "Event Entity",
-							uuid = "d4dc0da1-5b39-a9ed-8693-d83dfc48c625",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionID = 7386,
-							allowInterrupt = true,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"508d6c00-5afa-dd47-ad49-b0994d77b02f",
-									true,
-								},
-								
-								{
-									"8f3ffe41-af4c-3d26-a740-5842e5616576",
-									true,
-								},
-								
-								{
-									"7c451063-2fd7-29e8-9113-635cb2ab1cba",
-									true,
-								},
-								
-								{
-									"6173dccc-bff9-8666-88bb-a7d1643f0470",
-									true,
-								},
-								
-								{
-									"7bd946f4-295c-2287-8e4f-ab20db6e69f1",
-									true,
-								},
-								
-								{
-									"daf81866-dd01-b7df-831b-935daedf27b2",
-									true,
-								},
-								
-								{
-									"e867c88b-f9a9-ef8d-a654-b47cb1479574",
-									true,
-								},
-							},
-							endIfUsed = true,
-							ignoreWeaveRules = true,
-							name = "WAR ST → Red",
+							name = "WAR → My Boss",
 							targetType = "Event Entity",
 							uuid = "a0e4830b-93eb-9d58-8b71-1cd7d1a2bd6e",
 							version = 2.1,
@@ -7644,7 +7622,6 @@ local tbl =
 						{
 							actionID = 16461,
 							allowInterrupt = true,
-							atomicPriority = true,
 							conditions = 
 							{
 								
@@ -7654,12 +7631,12 @@ local tbl =
 								},
 								
 								{
-									"8f3ffe41-af4c-3d26-a740-5842e5616576",
+									"947ca417-3610-2ca4-b0b1-e9e90657dd7e",
 									true,
 								},
 								
 								{
-									"947ca417-3610-2ca4-b0b1-e9e90657dd7e",
+									"8f3ffe41-af4c-3d26-a740-5842e5616576",
 									true,
 								},
 								
@@ -7669,7 +7646,7 @@ local tbl =
 								},
 								
 								{
-									"26e0dd2b-e5e8-ab37-8e8a-8a92e3be87fc",
+									"868cd9e3-40bf-f12f-a200-7304e1dde642",
 									true,
 								},
 								
@@ -7685,60 +7662,7 @@ local tbl =
 							},
 							endIfUsed = true,
 							ignoreWeaveRules = true,
-							name = "PLD MT → Blue",
-							targetType = "Event Entity",
-							uuid = "fbac6bd8-e082-0cf8-ba91-039696cd6c9a",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16461,
-							allowInterrupt = true,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"508d6c00-5afa-dd47-ad49-b0994d77b02f",
-									true,
-								},
-								
-								{
-									"8f3ffe41-af4c-3d26-a740-5842e5616576",
-									true,
-								},
-								
-								{
-									"947ca417-3610-2ca4-b0b1-e9e90657dd7e",
-									true,
-								},
-								
-								{
-									"6173dccc-bff9-8666-88bb-a7d1643f0470",
-									true,
-								},
-								
-								{
-									"7bd946f4-295c-2287-8e4f-ab20db6e69f1",
-									true,
-								},
-								
-								{
-									"daf81866-dd01-b7df-831b-935daedf27b2",
-									true,
-								},
-								
-								{
-									"e867c88b-f9a9-ef8d-a654-b47cb1479574",
-									true,
-								},
-							},
-							endIfUsed = true,
-							ignoreWeaveRules = true,
-							name = "PLD ST → Red",
+							name = "PLD → My Boss",
 							targetType = "Event Entity",
 							uuid = "d821b20a-d0c5-e564-952c-8fbfc6d6c6fa",
 							version = 2.1,
@@ -7750,7 +7674,6 @@ local tbl =
 						{
 							actionID = 36926,
 							allowInterrupt = true,
-							atomicPriority = true,
 							conditions = 
 							{
 								
@@ -7760,12 +7683,12 @@ local tbl =
 								},
 								
 								{
-									"8f3ffe41-af4c-3d26-a740-5842e5616576",
+									"2068031a-fd6f-85f7-a560-4030ceaee5b2",
 									true,
 								},
 								
 								{
-									"2068031a-fd6f-85f7-a560-4030ceaee5b2",
+									"8f3ffe41-af4c-3d26-a740-5842e5616576",
 									true,
 								},
 								
@@ -7775,7 +7698,7 @@ local tbl =
 								},
 								
 								{
-									"26e0dd2b-e5e8-ab37-8e8a-8a92e3be87fc",
+									"868cd9e3-40bf-f12f-a200-7304e1dde642",
 									true,
 								},
 								
@@ -7791,60 +7714,7 @@ local tbl =
 							},
 							endIfUsed = true,
 							ignoreWeaveRules = true,
-							name = "DRK MT → Blue",
-							targetType = "Event Entity",
-							uuid = "f9be69b6-59de-bceb-ad6d-892afdf7e939",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionID = 36926,
-							allowInterrupt = true,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"508d6c00-5afa-dd47-ad49-b0994d77b02f",
-									true,
-								},
-								
-								{
-									"8f3ffe41-af4c-3d26-a740-5842e5616576",
-									true,
-								},
-								
-								{
-									"2068031a-fd6f-85f7-a560-4030ceaee5b2",
-									true,
-								},
-								
-								{
-									"6173dccc-bff9-8666-88bb-a7d1643f0470",
-									true,
-								},
-								
-								{
-									"7bd946f4-295c-2287-8e4f-ab20db6e69f1",
-									true,
-								},
-								
-								{
-									"daf81866-dd01-b7df-831b-935daedf27b2",
-									true,
-								},
-								
-								{
-									"e867c88b-f9a9-ef8d-a654-b47cb1479574",
-									true,
-								},
-							},
-							endIfUsed = true,
-							ignoreWeaveRules = true,
-							name = "DRK ST → Red",
+							name = "DRK → My Boss",
 							targetType = "Event Entity",
 							uuid = "52d5ecb2-de3b-bfe3-b6be-b08a037c71b8",
 							version = 2.1,
@@ -7856,7 +7726,6 @@ local tbl =
 						{
 							actionID = 36934,
 							allowInterrupt = true,
-							atomicPriority = true,
 							conditions = 
 							{
 								
@@ -7866,12 +7735,12 @@ local tbl =
 								},
 								
 								{
-									"8f3ffe41-af4c-3d26-a740-5842e5616576",
+									"a79c3310-da7a-fd44-b262-c99d96636ac4",
 									true,
 								},
 								
 								{
-									"a79c3310-da7a-fd44-b262-c99d96636ac4",
+									"8f3ffe41-af4c-3d26-a740-5842e5616576",
 									true,
 								},
 								
@@ -7881,7 +7750,7 @@ local tbl =
 								},
 								
 								{
-									"26e0dd2b-e5e8-ab37-8e8a-8a92e3be87fc",
+									"868cd9e3-40bf-f12f-a200-7304e1dde642",
 									true,
 								},
 								
@@ -7897,60 +7766,7 @@ local tbl =
 							},
 							endIfUsed = true,
 							ignoreWeaveRules = true,
-							name = "GNB MT → Blue",
-							targetType = "Event Entity",
-							uuid = "9e365c84-b1f3-74c9-8fa8-294938beae25",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionID = 36934,
-							allowInterrupt = true,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"508d6c00-5afa-dd47-ad49-b0994d77b02f",
-									true,
-								},
-								
-								{
-									"8f3ffe41-af4c-3d26-a740-5842e5616576",
-									true,
-								},
-								
-								{
-									"a79c3310-da7a-fd44-b262-c99d96636ac4",
-									true,
-								},
-								
-								{
-									"6173dccc-bff9-8666-88bb-a7d1643f0470",
-									true,
-								},
-								
-								{
-									"7bd946f4-295c-2287-8e4f-ab20db6e69f1",
-									true,
-								},
-								
-								{
-									"daf81866-dd01-b7df-831b-935daedf27b2",
-									true,
-								},
-								
-								{
-									"e867c88b-f9a9-ef8d-a654-b47cb1479574",
-									true,
-								},
-							},
-							endIfUsed = true,
-							ignoreWeaveRules = true,
-							name = "GNB ST → Red",
+							name = "GNB → My Boss",
 							targetType = "Event Entity",
 							uuid = "812c55cc-03ee-463b-8c70-622072bd137d",
 							version = 2.1,
@@ -7965,9 +7781,15 @@ local tbl =
 						{
 							category = "Event",
 							dequeueIfLuaFalse = true,
+							eventArgOptionType = 3,
 							eventArgType = 2,
 							eventSpellID = 46457,
-							name = "Jump Blue 46457",
+							name = "Jump 46456/46457",
+							spellIDList = 
+							{
+								46456,
+								46457,
+							},
 							uuid = "a518e406-7140-e042-9997-db23c08dd06f",
 							version = 3,
 						},
@@ -7976,23 +7798,10 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Event",
-							dequeueIfLuaFalse = true,
-							eventArgType = 2,
-							eventSpellID = 46456,
-							name = "Jump Red 46456",
-							uuid = "508d6c00-5afa-dd47-ad49-b0994d77b02f",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
 							category = "Lua",
-							conditionLua = "local a=eventArgs\nlocal x=a.spellID==46457 and 95 or 105\nlocal cid=a.spellID==46457 and 14369 or 14370\nif a.entityContentID~=cid or not a.castPosX or not a.castPosZ then return false end\nreturn (a.castPosX-x)^2+(a.castPosZ-100)^2<=0.25^2",
+							conditionLua = "-- ST follows Red (46456 → 105,100); MT follows Blue (46457 → 95,100).\nlocal a=eventArgs\nlocal g=RikuduoGadget\nif not(g and g.is) then return false end\nlocal st=g.is(\"ST\") and not g.is(\"MT\")\nlocal mt=g.is(\"MT\") and not g.is(\"ST\")\nlocal blue=a.spellID==46457\nif not((blue and mt) or (not blue and st)) then return false end\nlocal cid=blue and 14369 or 14370\nif a.entityContentID~=cid or not a.castPosX or not a.castPosZ then return false end\nlocal x=blue and 95 or 105\nreturn (a.castPosX-x)^2+(a.castPosZ-100)^2<=0.25^2",
 							dequeueIfLuaFalse = true,
-							name = "Snaking jump destination",
+							name = "My boss jump (ST=Red, MT=Blue)",
 							uuid = "8f3ffe41-af4c-3d26-a740-5842e5616576",
 							version = 3,
 						},
@@ -8065,28 +7874,6 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "local g=RikuduoGadget\nreturn (g and g.is and g.is(\"MT\") and not g.is(\"ST\")) or false",
-							name = "RoleMit MT",
-							uuid = "26e0dd2b-e5e8-ab37-8e8a-8a92e3be87fc",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "local g=RikuduoGadget\nreturn (g and g.is and g.is(\"ST\") and not g.is(\"MT\")) or false",
-							name = "RoleMit ST",
-							uuid = "7bd946f4-295c-2287-8e4f-ab20db6e69f1",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "-- The jump event reports its destination before the actor finishes moving.\n-- Wait for this exact caster, excluding helpers which share the ContentID.\nlocal a=eventArgs\nlocal e=TensorCore.mGetEntity(a.entityID)\nif not(e and e.pos and e.alive and e.targetable) then return false end\nlocal blue=a.spellID==46457\nlocal cid=blue and 14369 or 14370\nlocal model=blue and 19288 or 19287\nif e.contentid~=cid or Argus.getEntityModel(e)~=model then return false end\nlocal x=blue and 95 or 105\nreturn (e.pos.x-x)^2+(e.pos.z-100)^2+(e.pos.y)^2<=0.6^2",
 							name = "Exact boss landed",
 							uuid = "daf81866-dd01-b7df-831b-935daedf27b2",
@@ -8106,6 +7893,17 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "-- TEMP debug: prints boss/player state to the Minion console when it changes. Always true. Remove after testing.\nlocal a=eventArgs\nlocal e=TensorCore.mGetEntity(a.entityID)\nlocal p=TensorCore.mGetPlayer()\nlocal s\nif not(e and e.pos and p and p.pos) then\n  s=\"no entity\"\nelse\n  local dx,dz=e.pos.x-p.pos.x,e.pos.z-p.pos.z\n  s=string.format(\"boss %.1f,%.1f,%.1f alive=%s targ=%s model=%s dist=%.1f\",e.pos.x,e.pos.y,e.pos.z,tostring(e.alive),tostring(e.targetable),tostring(Argus.getEntityModel(e)),math.sqrt(dx*dx+dz*dz))\nend\nif s~=self.dbgLast then\n  self.dbgLast=s\n  d(\"[SnakingDash1] \"..Now()..\" spell \"..tostring(a.spellID)..\" \"..s)\nend\nreturn true",
+							name = "[DBG] Snaking trace (temp)",
+							uuid = "868cd9e3-40bf-f12f-a200-7304e1dde642",
+							version = 3,
+						},
+					},
 				},
 				displayPath = "Snaking Dash",
 				eventType = 2,
@@ -8113,8 +7911,8 @@ local tbl =
 				name = "Instant Dash · Snaking 1 Entry",
 				timeRange = true,
 				timelineIndex = 56,
-				timerEndOffset = 2,
-				timerStartOffset = -5,
+				timerEndOffset = 5,
+				timerStartOffset = -10,
 				uuid = "6ad63f99-4b2d-65c8-9031-74ae67651a6b",
 				version = 2,
 			},
@@ -9606,6 +9404,323 @@ local tbl =
 				version = 2,
 			},
 		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7386,
+							allowInterrupt = true,
+							conditions = 
+							{
+								
+								{
+									"e5938d96-dbd0-c451-b041-261290e83cc6",
+									true,
+								},
+								
+								{
+									"c7459910-a20b-3e3b-905d-b943e59f8e57",
+									true,
+								},
+								
+								{
+									"7f34f4b9-931d-fdcc-88fd-3a44aaba257a",
+									true,
+								},
+								
+								{
+									"f74263af-8e49-cf30-8b04-78c9539eab89",
+									true,
+								},
+								
+								{
+									"e6b3d1fd-fa1d-1fbb-908b-b4cb6438085a",
+									true,
+								},
+								
+								{
+									"f17594c3-3985-814e-8d2d-ab6bcd8367d9",
+									true,
+								},
+							},
+							ignoreWeaveRules = true,
+							targetType = "Detection Target",
+							uuid = "69c65ef1-6196-3f79-911a-c48edcb9fff7",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16461,
+							allowInterrupt = true,
+							conditions = 
+							{
+								
+								{
+									"e5938d96-dbd0-c451-b041-261290e83cc6",
+									true,
+								},
+								
+								{
+									"ed4a3fb2-8199-7da6-9260-64f088dd7281",
+									true,
+								},
+								
+								{
+									"7f34f4b9-931d-fdcc-88fd-3a44aaba257a",
+									true,
+								},
+								
+								{
+									"f74263af-8e49-cf30-8b04-78c9539eab89",
+									true,
+								},
+								
+								{
+									"e6b3d1fd-fa1d-1fbb-908b-b4cb6438085a",
+									true,
+								},
+								
+								{
+									"f17594c3-3985-814e-8d2d-ab6bcd8367d9",
+									true,
+								},
+							},
+							ignoreWeaveRules = true,
+							targetType = "Detection Target",
+							uuid = "63efd6cf-bc50-6a1f-8580-3e40431c712c",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36926,
+							allowInterrupt = true,
+							conditions = 
+							{
+								
+								{
+									"e5938d96-dbd0-c451-b041-261290e83cc6",
+									true,
+								},
+								
+								{
+									"0a746671-db10-a444-83c1-f30b118adaca",
+									true,
+								},
+								
+								{
+									"7f34f4b9-931d-fdcc-88fd-3a44aaba257a",
+									true,
+								},
+								
+								{
+									"f74263af-8e49-cf30-8b04-78c9539eab89",
+									true,
+								},
+								
+								{
+									"e6b3d1fd-fa1d-1fbb-908b-b4cb6438085a",
+									true,
+								},
+								
+								{
+									"f17594c3-3985-814e-8d2d-ab6bcd8367d9",
+									true,
+								},
+							},
+							ignoreWeaveRules = true,
+							targetType = "Detection Target",
+							uuid = "089f9f08-9a85-fa67-844a-81a3fc80515e",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36934,
+							allowInterrupt = true,
+							conditions = 
+							{
+								
+								{
+									"e5938d96-dbd0-c451-b041-261290e83cc6",
+									true,
+								},
+								
+								{
+									"250f121c-45dd-5630-84ad-2b47723cb1ec",
+									true,
+								},
+								
+								{
+									"7f34f4b9-931d-fdcc-88fd-3a44aaba257a",
+									true,
+								},
+								
+								{
+									"f74263af-8e49-cf30-8b04-78c9539eab89",
+									true,
+								},
+								
+								{
+									"e6b3d1fd-fa1d-1fbb-908b-b4cb6438085a",
+									true,
+								},
+								
+								{
+									"f17594c3-3985-814e-8d2d-ab6bcd8367d9",
+									true,
+								},
+							},
+							ignoreWeaveRules = true,
+							targetType = "Detection Target",
+							uuid = "f7bf18cf-9584-b8df-acf2-a336588c2554",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							buffCheckType = 5,
+							buffIDList = 
+							{
+								4974,
+							},
+							category = "Self",
+							name = "Fire",
+							uuid = "7f34f4b9-931d-fdcc-88fd-3a44aaba257a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							dequeueIfLuaFalse = true,
+							jobValue = "WARRIOR",
+							name = "Warrior",
+							uuid = "c7459910-a20b-3e3b-905d-b943e59f8e57",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							dequeueIfLuaFalse = true,
+							jobValue = "PALADIN",
+							name = "Paladin",
+							uuid = "ed4a3fb2-8199-7da6-9260-64f088dd7281",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							dequeueIfLuaFalse = true,
+							jobValue = "DARKKNIGHT",
+							name = "Darkknight",
+							uuid = "0a746671-db10-a444-83c1-f30b118adaca",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							dequeueIfLuaFalse = true,
+							jobValue = "GUNBREAKER",
+							name = "Gunbreaker",
+							uuid = "250f121c-45dd-5630-84ad-2b47723cb1ec",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Filter",
+							filterTargetType = "ContentID",
+							name = "Red Boss",
+							partyTargetContentID = 14370,
+							uuid = "e6b3d1fd-fa1d-1fbb-908b-b4cb6438085a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 2,
+							eventSpellID = 47391,
+							name = "Aerial 2 Hit · 47391",
+							uuid = "e5938d96-dbd0-c451-b041-261290e83cc6",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "f74263af-8e49-cf30-8b04-78c9539eab89",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Party",
+							conditionType = 4,
+							inRangeValue = 3,
+							name = "Red >=3y",
+							partyTargetType = "Detection Target",
+							uuid = "f17594c3-3985-814e-8d2d-ab6bcd8367d9",
+							version = 3,
+						},
+					},
+				},
+				eventType = 2,
+				mechanicTime = 290.358,
+				name = "Instant Dash · Red After Aerial 2",
+				timeRange = true,
+				timelineIndex = 71,
+				timerEndOffset = 5,
+				timerStartOffset = -1,
+				uuid = "3e3cce4d-6943-3039-949b-5a9cc3af34c1",
+				version = 2,
+			},
+		},
 	},
 	[79] = 
 	{
@@ -9927,6 +10042,11 @@ local tbl =
 								},
 								
 								{
+									"89489d43-d19a-49ef-9974-87ae67c3e5f7",
+									true,
+								},
+								
+								{
 									"19474e69-9ed9-b5f7-8275-6cac40802045",
 									true,
 								},
@@ -9976,6 +10096,11 @@ local tbl =
 								
 								{
 									"a183ef87-f083-a261-85aa-360f30758953",
+									true,
+								},
+								
+								{
+									"89489d43-d19a-49ef-9974-87ae67c3e5f7",
 									true,
 								},
 								
@@ -10033,6 +10158,11 @@ local tbl =
 								},
 								
 								{
+									"89489d43-d19a-49ef-9974-87ae67c3e5f7",
+									true,
+								},
+								
+								{
 									"19474e69-9ed9-b5f7-8275-6cac40802045",
 									true,
 								},
@@ -10082,6 +10212,11 @@ local tbl =
 								
 								{
 									"56d35a96-7914-efb4-8e42-66fab46a4ba5",
+									true,
+								},
+								
+								{
+									"89489d43-d19a-49ef-9974-87ae67c3e5f7",
 									true,
 								},
 								
@@ -10242,6 +10377,18 @@ local tbl =
 							name = "Red >=3y",
 							partyTargetType = "Detection Target",
 							uuid = "64568ae1-641f-2191-a208-621b85b95398",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "-- Per-hit eligibility: seeing Arm's Length skips this queued dash permanently.\n-- Continue checking until use, so a late Arm's Length also prevents the dash.\nif TensorCore.hasBuff(TensorCore.mGetPlayer(),1209) then\n    self.blockedByArms=true\nend\nreturn self.blockedByArms~=true",
+							dequeueIfLuaFalse = true,
+							name = "No Arm's Length · This Hit",
+							uuid = "89489d43-d19a-49ef-9974-87ae67c3e5f7",
 							version = 3,
 						},
 					},
@@ -10811,6 +10958,78 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 5,
+		},
+	},
+	[87] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Water Prison · Boss Return",
+				uuid = "acee5171-9ec2-8a87-a973-e08e492f4a94",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "-- Save the actual boss tanked before Water Prison, independent of the attack target.\nif data.m10PrisonBossReturn then self.used=true return end\nlocal p=TensorCore.mGetPlayer()\nif not p then return end\nlocal chosen\nfor _,e in pairs(TensorCore.entityList(\"contentid=14369\")) do\n    if e.targetable and e.targetid==p.id and Argus.getEntityModel(e)==19288 then\n        if chosen and chosen.id~=e.id then return end\n        chosen=e\n    end\nend\nfor _,e in pairs(TensorCore.entityList(\"contentid=14370\")) do\n    if e.targetable and e.targetid==p.id and Argus.getEntityModel(e)==19287 then\n        if chosen and chosen.id~=e.id then return end\n        chosen=e\n    end\nend\nif not chosen then return end\ndata.m10PrisonBossReturn={id=chosen.id,contentid=chosen.contentid}\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"378e9e2e-6dca-3653-86ef-64766d9205d4",
+									true,
+								},
+							},
+							name = "Remember Aggro Boss",
+							uuid = "8606fd10-46e4-5dd3-ac70-120668b6c307",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							dequeueIfLuaFalse = true,
+							jobIDList = 
+							{
+								19,
+								21,
+								32,
+								37,
+							},
+							name = "Tank Job",
+							uuid = "378e9e2e-6dca-3653-86ef-64766d9205d4",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Water Prison · Boss Return",
+				mechanicTime = 327.436,
+				name = "[Core] Water Prison · Remember Boss",
+				timeRange = true,
+				timelineIndex = 87,
+				timerEndOffset = -0.5,
+				timerStartOffset = -6,
+				uuid = "3033ea3e-1e06-a4b5-ba93-6d2edcb1d252",
+				version = 2,
+			},
 		},
 	},
 	[90] = 
@@ -11702,6 +11921,163 @@ local tbl =
 				version = 2,
 			},
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Water Prison · Boss Return",
+				uuid = "160249ee-4b62-9530-af08-ca793111c444",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Misc",
+							conditions = 
+							{
+								
+								{
+									"ae5662fe-014d-485c-8914-a0ce16b3ee2d",
+									true,
+								},
+								
+								{
+									"4fa87219-cb39-1867-935d-e115f10984a0",
+									true,
+								},
+								
+								{
+									"e4f1ccd5-eb40-56f8-8ec4-94dd3fa03098",
+									true,
+								},
+								
+								{
+									"cb63199a-5804-7ebb-a99f-e74d683c3de9",
+									true,
+								},
+							},
+							name = "Select Recorded Boss",
+							setTarget = true,
+							targetType = "Event Entity",
+							uuid = "6c2adc32-3914-55ea-adfb-a9fe62611601",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 7533,
+							atomicPriority = true,
+							conditions = 
+							{
+								
+								{
+									"ae5662fe-014d-485c-8914-a0ce16b3ee2d",
+									true,
+								},
+								
+								{
+									"4fa87219-cb39-1867-935d-e115f10984a0",
+									true,
+								},
+								
+								{
+									"e4f1ccd5-eb40-56f8-8ec4-94dd3fa03098",
+									true,
+								},
+								
+								{
+									"cb63199a-5804-7ebb-a99f-e74d683c3de9",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							targetType = "Event Entity",
+							uuid = "4e45d156-b5c1-e607-be94-d72e8b2ab142",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 3,
+							name = "Boss Targetable Again",
+							uuid = "ae5662fe-014d-485c-8914-a0ce16b3ee2d",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							dequeueIfLuaFalse = true,
+							jobIDList = 
+							{
+								19,
+								21,
+								32,
+								37,
+							},
+							name = "Tank Job",
+							uuid = "4fa87219-cb39-1867-935d-e115f10984a0",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local s=data.m10PrisonBossReturn\nreturn s~=nil and eventArgs.entityID==s.id and eventArgs.entityContentID==s.contentid",
+							dequeueIfLuaFalse = true,
+							name = "Recorded Boss Event",
+							uuid = "e4f1ccd5-eb40-56f8-8ec4-94dd3fa03098",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "cb63199a-5804-7ebb-a99f-e74d683c3de9",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Water Prison · Boss Return",
+				eventType = 26,
+				mechanicTime = 391.903,
+				name = "[Core] Water Prison · Recall Boss and Provoke",
+				timeRange = true,
+				timelineIndex = 110,
+				timerEndOffset = 8,
+				timerStartOffset = -3,
+				uuid = "9f92adbf-a8c2-a89b-8853-44798ee68905",
+				version = 2,
+			},
+		},
 	},
 	[111] = 
 	{
@@ -12257,6 +12633,114 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 5,
+		},
+	},
+	[112] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Split · KB Cancel",
+				uuid = "3059050f-eb5d-e094-a7bf-65194ff930c0",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							gVar = "ACR_RikuPLD3_KBCancel",
+							gVarValue = 2,
+							uuid = "14ad5f23-6ce1-87ce-a42a-c5ee892aa2d2",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10SplitKBCancel=true\nself.used=true",
+							name = "Mark split override",
+							uuid = "789eb27d-6f54-0ff3-965c-e7f5d03f49ae",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+				},
+				displayPath = "Split · KB Cancel",
+				mechanicTime = 406.262,
+				name = "[QT] KB Cancel OFF · Split",
+				timeRange = true,
+				timelineIndex = 112,
+				timerEndOffset = 4,
+				timerStartOffset = -1,
+				uuid = "8a143b07-71db-e35c-b9c5-c8c606551d9f",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							conditions = 
+							{
+								
+								{
+									"a887bcd0-fea6-5489-8de7-5349c1a6c728",
+									true,
+								},
+							},
+							gVar = "ACR_RikuPLD3_KBCancel",
+							uuid = "fabce79d-6b5d-7b73-bf2e-5338b3f4054e",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return eventArgs.oldData~=nil and eventArgs.oldData.m10SplitKBCancel==true",
+							dequeueIfLuaFalse = true,
+							name = "Split override was active",
+							uuid = "a887bcd0-fea6-5489-8de7-5349c1a6c728",
+							version = 3,
+						},
+					},
+				},
+				displayPath = "Split · KB Cancel",
+				eventType = 9,
+				mechanicTime = 406.262,
+				name = "[QT] KB Cancel ON · Wipe Recovery",
+				timeRange = true,
+				timelineIndex = 112,
+				timerEndOffset = 200,
+				timerStartOffset = -420,
+				uuid = "ca911171-9653-912d-b3d7-c642273a2dc4",
+				version = 2,
+			},
 		},
 	},
 	[114] = 
@@ -13050,6 +13534,58 @@ local tbl =
 				version = 2,
 			},
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Split · KB Cancel",
+				uuid = "da3b8493-e99d-5c4e-9160-cb05971f7232",
+			},
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "ACR",
+							gVar = "ACR_RikuPLD3_KBCancel",
+							uuid = "7ee406c4-029e-ffd0-a04a-15ac40315266",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "data.m10SplitKBCancel=nil\nself.used=true",
+							name = "Clear split override",
+							uuid = "df52d7ad-880e-cb7f-bedb-b281c695df0d",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+				},
+				displayPath = "Split · KB Cancel",
+				mechanicTime = 453.278,
+				name = "[QT] KB Cancel ON · Split End",
+				timeRange = true,
+				timelineIndex = 127,
+				timerEndOffset = 5,
+				timerStartOffset = 0.5,
+				uuid = "16d44b29-dba7-cc38-88cc-a97cd3de53d5",
+				version = 2,
+			},
+		},
 	},
 	[128] = 
 	{
@@ -13475,7 +14011,6 @@ local tbl =
 						{
 							actionID = 7386,
 							allowInterrupt = true,
-							atomicPriority = true,
 							conditions = 
 							{
 								
@@ -13485,12 +14020,12 @@ local tbl =
 								},
 								
 								{
-									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
+									"3b628de4-f50f-9358-b075-a259fd5f4eab",
 									true,
 								},
 								
 								{
-									"3b628de4-f50f-9358-b075-a259fd5f4eab",
+									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
 									true,
 								},
 								
@@ -13500,7 +14035,7 @@ local tbl =
 								},
 								
 								{
-									"563cf111-c255-c2b4-876d-0979bc989a17",
+									"dcfaef7f-de6b-949c-b2de-f5e8cdda6af3",
 									true,
 								},
 								
@@ -13516,60 +14051,7 @@ local tbl =
 							},
 							endIfUsed = true,
 							ignoreWeaveRules = true,
-							name = "WAR MT → Blue",
-							targetType = "Event Entity",
-							uuid = "208e13f6-7cb9-101c-ad95-ba4a71087d4c",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionID = 7386,
-							allowInterrupt = true,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"44e798d6-6cdd-11e1-85aa-a9fb1ff7c788",
-									true,
-								},
-								
-								{
-									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
-									true,
-								},
-								
-								{
-									"3b628de4-f50f-9358-b075-a259fd5f4eab",
-									true,
-								},
-								
-								{
-									"cc32e494-fa0b-d18e-83f7-d499d0af849f",
-									true,
-								},
-								
-								{
-									"acbdc0e4-c693-6500-bd7e-c71c86a20708",
-									true,
-								},
-								
-								{
-									"6cc60ad5-275d-3a44-8bf8-f01a800ad031",
-									true,
-								},
-								
-								{
-									"8fd3f655-c984-caf9-b369-8a12f6ed7435",
-									true,
-								},
-							},
-							endIfUsed = true,
-							ignoreWeaveRules = true,
-							name = "WAR ST → Red",
+							name = "WAR → My Boss",
 							targetType = "Event Entity",
 							uuid = "7dba8311-6c00-0bb3-8634-9570611cc2f3",
 							version = 2.1,
@@ -13581,7 +14063,6 @@ local tbl =
 						{
 							actionID = 16461,
 							allowInterrupt = true,
-							atomicPriority = true,
 							conditions = 
 							{
 								
@@ -13591,12 +14072,12 @@ local tbl =
 								},
 								
 								{
-									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
+									"2017cad9-6f91-ce8e-883b-2b627ff411a5",
 									true,
 								},
 								
 								{
-									"2017cad9-6f91-ce8e-883b-2b627ff411a5",
+									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
 									true,
 								},
 								
@@ -13606,7 +14087,7 @@ local tbl =
 								},
 								
 								{
-									"563cf111-c255-c2b4-876d-0979bc989a17",
+									"dcfaef7f-de6b-949c-b2de-f5e8cdda6af3",
 									true,
 								},
 								
@@ -13622,60 +14103,7 @@ local tbl =
 							},
 							endIfUsed = true,
 							ignoreWeaveRules = true,
-							name = "PLD MT → Blue",
-							targetType = "Event Entity",
-							uuid = "91c19add-cd85-e570-b19b-7372ae304833",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16461,
-							allowInterrupt = true,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"44e798d6-6cdd-11e1-85aa-a9fb1ff7c788",
-									true,
-								},
-								
-								{
-									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
-									true,
-								},
-								
-								{
-									"2017cad9-6f91-ce8e-883b-2b627ff411a5",
-									true,
-								},
-								
-								{
-									"cc32e494-fa0b-d18e-83f7-d499d0af849f",
-									true,
-								},
-								
-								{
-									"acbdc0e4-c693-6500-bd7e-c71c86a20708",
-									true,
-								},
-								
-								{
-									"6cc60ad5-275d-3a44-8bf8-f01a800ad031",
-									true,
-								},
-								
-								{
-									"8fd3f655-c984-caf9-b369-8a12f6ed7435",
-									true,
-								},
-							},
-							endIfUsed = true,
-							ignoreWeaveRules = true,
-							name = "PLD ST → Red",
+							name = "PLD → My Boss",
 							targetType = "Event Entity",
 							uuid = "3c33d88a-4122-b681-8545-ff56412c07b8",
 							version = 2.1,
@@ -13687,7 +14115,6 @@ local tbl =
 						{
 							actionID = 36926,
 							allowInterrupt = true,
-							atomicPriority = true,
 							conditions = 
 							{
 								
@@ -13697,12 +14124,12 @@ local tbl =
 								},
 								
 								{
-									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
+									"8ccd7fd0-cfec-6026-a7fc-dfd078bd2286",
 									true,
 								},
 								
 								{
-									"8ccd7fd0-cfec-6026-a7fc-dfd078bd2286",
+									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
 									true,
 								},
 								
@@ -13712,7 +14139,7 @@ local tbl =
 								},
 								
 								{
-									"563cf111-c255-c2b4-876d-0979bc989a17",
+									"dcfaef7f-de6b-949c-b2de-f5e8cdda6af3",
 									true,
 								},
 								
@@ -13728,60 +14155,7 @@ local tbl =
 							},
 							endIfUsed = true,
 							ignoreWeaveRules = true,
-							name = "DRK MT → Blue",
-							targetType = "Event Entity",
-							uuid = "f8ba1527-6c30-30a0-808b-9511862d3d5a",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionID = 36926,
-							allowInterrupt = true,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"44e798d6-6cdd-11e1-85aa-a9fb1ff7c788",
-									true,
-								},
-								
-								{
-									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
-									true,
-								},
-								
-								{
-									"8ccd7fd0-cfec-6026-a7fc-dfd078bd2286",
-									true,
-								},
-								
-								{
-									"cc32e494-fa0b-d18e-83f7-d499d0af849f",
-									true,
-								},
-								
-								{
-									"acbdc0e4-c693-6500-bd7e-c71c86a20708",
-									true,
-								},
-								
-								{
-									"6cc60ad5-275d-3a44-8bf8-f01a800ad031",
-									true,
-								},
-								
-								{
-									"8fd3f655-c984-caf9-b369-8a12f6ed7435",
-									true,
-								},
-							},
-							endIfUsed = true,
-							ignoreWeaveRules = true,
-							name = "DRK ST → Red",
+							name = "DRK → My Boss",
 							targetType = "Event Entity",
 							uuid = "917c2dc9-f00d-d466-842a-20e037d505f4",
 							version = 2.1,
@@ -13793,7 +14167,6 @@ local tbl =
 						{
 							actionID = 36934,
 							allowInterrupt = true,
-							atomicPriority = true,
 							conditions = 
 							{
 								
@@ -13803,12 +14176,12 @@ local tbl =
 								},
 								
 								{
-									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
+									"5d0c41a7-52a4-4452-ba5c-f5c4a05c1d07",
 									true,
 								},
 								
 								{
-									"5d0c41a7-52a4-4452-ba5c-f5c4a05c1d07",
+									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
 									true,
 								},
 								
@@ -13818,7 +14191,7 @@ local tbl =
 								},
 								
 								{
-									"563cf111-c255-c2b4-876d-0979bc989a17",
+									"dcfaef7f-de6b-949c-b2de-f5e8cdda6af3",
 									true,
 								},
 								
@@ -13834,60 +14207,7 @@ local tbl =
 							},
 							endIfUsed = true,
 							ignoreWeaveRules = true,
-							name = "GNB MT → Blue",
-							targetType = "Event Entity",
-							uuid = "c4b9eaad-3bc5-55ce-ac5f-3b5114e828e4",
-							version = 2.1,
-						},
-					},
-					
-					{
-						data = 
-						{
-							actionID = 36934,
-							allowInterrupt = true,
-							atomicPriority = true,
-							conditions = 
-							{
-								
-								{
-									"44e798d6-6cdd-11e1-85aa-a9fb1ff7c788",
-									true,
-								},
-								
-								{
-									"2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
-									true,
-								},
-								
-								{
-									"5d0c41a7-52a4-4452-ba5c-f5c4a05c1d07",
-									true,
-								},
-								
-								{
-									"cc32e494-fa0b-d18e-83f7-d499d0af849f",
-									true,
-								},
-								
-								{
-									"acbdc0e4-c693-6500-bd7e-c71c86a20708",
-									true,
-								},
-								
-								{
-									"6cc60ad5-275d-3a44-8bf8-f01a800ad031",
-									true,
-								},
-								
-								{
-									"8fd3f655-c984-caf9-b369-8a12f6ed7435",
-									true,
-								},
-							},
-							endIfUsed = true,
-							ignoreWeaveRules = true,
-							name = "GNB ST → Red",
+							name = "GNB → My Boss",
 							targetType = "Event Entity",
 							uuid = "2b961a4f-1180-1031-b8ee-dfd0523b41da",
 							version = 2.1,
@@ -13902,9 +14222,15 @@ local tbl =
 						{
 							category = "Event",
 							dequeueIfLuaFalse = true,
+							eventArgOptionType = 3,
 							eventArgType = 2,
 							eventSpellID = 46457,
-							name = "Jump Blue 46457",
+							name = "Jump 46456/46457",
+							spellIDList = 
+							{
+								46456,
+								46457,
+							},
 							uuid = "ae8cbf37-6178-5c63-a465-fa1d5aee6e75",
 							version = 3,
 						},
@@ -13913,23 +14239,10 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Event",
-							dequeueIfLuaFalse = true,
-							eventArgType = 2,
-							eventSpellID = 46456,
-							name = "Jump Red 46456",
-							uuid = "44e798d6-6cdd-11e1-85aa-a9fb1ff7c788",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
 							category = "Lua",
-							conditionLua = "local a=eventArgs\nlocal x=a.spellID==46457 and 95 or 105\nlocal cid=a.spellID==46457 and 14369 or 14370\nif a.entityContentID~=cid or not a.castPosX or not a.castPosZ then return false end\nreturn (a.castPosX-x)^2+(a.castPosZ-100)^2<=0.25^2",
+							conditionLua = "-- ST follows Red (46456 → 105,100); MT follows Blue (46457 → 95,100).\nlocal a=eventArgs\nlocal g=RikuduoGadget\nif not(g and g.is) then return false end\nlocal st=g.is(\"ST\") and not g.is(\"MT\")\nlocal mt=g.is(\"MT\") and not g.is(\"ST\")\nlocal blue=a.spellID==46457\nif not((blue and mt) or (not blue and st)) then return false end\nlocal cid=blue and 14369 or 14370\nif a.entityContentID~=cid or not a.castPosX or not a.castPosZ then return false end\nlocal x=blue and 95 or 105\nreturn (a.castPosX-x)^2+(a.castPosZ-100)^2<=0.25^2",
 							dequeueIfLuaFalse = true,
-							name = "Snaking jump destination",
+							name = "My boss jump (ST=Red, MT=Blue)",
 							uuid = "2ee21c90-fa4d-737f-b7b9-1cc9d3112284",
 							version = 3,
 						},
@@ -14002,28 +14315,6 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "local g=RikuduoGadget\nreturn (g and g.is and g.is(\"MT\") and not g.is(\"ST\")) or false",
-							name = "RoleMit MT",
-							uuid = "563cf111-c255-c2b4-876d-0979bc989a17",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "local g=RikuduoGadget\nreturn (g and g.is and g.is(\"ST\") and not g.is(\"MT\")) or false",
-							name = "RoleMit ST",
-							uuid = "acbdc0e4-c693-6500-bd7e-c71c86a20708",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
 							conditionLua = "-- The jump event reports its destination before the actor finishes moving.\n-- Wait for this exact caster, excluding helpers which share the ContentID.\nlocal a=eventArgs\nlocal e=TensorCore.mGetEntity(a.entityID)\nif not(e and e.pos and e.alive and e.targetable) then return false end\nlocal blue=a.spellID==46457\nlocal cid=blue and 14369 or 14370\nlocal model=blue and 19288 or 19287\nif e.contentid~=cid or Argus.getEntityModel(e)~=model then return false end\nlocal x=blue and 95 or 105\nreturn (e.pos.x-x)^2+(e.pos.z-100)^2+(e.pos.y)^2<=0.6^2",
 							name = "Exact boss landed",
 							uuid = "6cc60ad5-275d-3a44-8bf8-f01a800ad031",
@@ -14043,6 +14334,17 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "-- TEMP debug: prints boss/player state to the Minion console when it changes. Always true. Remove after testing.\nlocal a=eventArgs\nlocal e=TensorCore.mGetEntity(a.entityID)\nlocal p=TensorCore.mGetPlayer()\nlocal s\nif not(e and e.pos and p and p.pos) then\n  s=\"no entity\"\nelse\n  local dx,dz=e.pos.x-p.pos.x,e.pos.z-p.pos.z\n  s=string.format(\"boss %.1f,%.1f,%.1f alive=%s targ=%s model=%s dist=%.1f\",e.pos.x,e.pos.y,e.pos.z,tostring(e.alive),tostring(e.targetable),tostring(Argus.getEntityModel(e)),math.sqrt(dx*dx+dz*dz))\nend\nif s~=self.dbgLast then\n  self.dbgLast=s\n  d(\"[SnakingDash2] \"..Now()..\" spell \"..tostring(a.spellID)..\" \"..s)\nend\nreturn true",
+							name = "[DBG] Snaking trace (temp)",
+							uuid = "dcfaef7f-de6b-949c-b2de-f5e8cdda6af3",
+							version = 3,
+						},
+					},
 				},
 				displayPath = "Snaking Dash",
 				eventType = 2,
@@ -14050,8 +14352,8 @@ local tbl =
 				name = "Instant Dash · Snaking 2 Entry",
 				timeRange = true,
 				timelineIndex = 128,
-				timerEndOffset = 2,
-				timerStartOffset = -5,
+				timerEndOffset = 5,
+				timerStartOffset = -10,
 				uuid = "2048bd4d-0e72-75ed-9992-5b77cfe67faf",
 				version = 2,
 			},
@@ -19638,6 +19940,11 @@ local tbl =
 								},
 								
 								{
+									"f53ce66e-b4e4-d4c1-be76-0c4d27c78769",
+									true,
+								},
+								
+								{
 									"a875a7f6-5038-bd1f-8c54-7d9cef4a719f",
 									true,
 								},
@@ -19686,6 +19993,11 @@ local tbl =
 								
 								{
 									"d99cc6dd-5723-4089-a486-232fbddeb07e",
+									true,
+								},
+								
+								{
+									"f53ce66e-b4e4-d4c1-be76-0c4d27c78769",
 									true,
 								},
 								
@@ -19742,6 +20054,11 @@ local tbl =
 								},
 								
 								{
+									"f53ce66e-b4e4-d4c1-be76-0c4d27c78769",
+									true,
+								},
+								
+								{
 									"a875a7f6-5038-bd1f-8c54-7d9cef4a719f",
 									true,
 								},
@@ -19790,6 +20107,11 @@ local tbl =
 								
 								{
 									"27a5fe09-f2a4-58ab-9fa9-5aa1db9283aa",
+									true,
+								},
+								
+								{
+									"f53ce66e-b4e4-d4c1-be76-0c4d27c78769",
 									true,
 								},
 								
@@ -19969,6 +20291,18 @@ local tbl =
 							name = "Red >=3y",
 							partyTargetType = "Detection Target",
 							uuid = "a412d09b-a3de-ce4e-bfd8-058535c2e91a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "-- Per-hit eligibility: seeing Arm's Length skips this queued dash permanently.\n-- Continue checking until use, so a late Arm's Length also prevents the dash.\nif TensorCore.hasBuff(TensorCore.mGetPlayer(),1209) then\n    self.blockedByArms=true\nend\nreturn self.blockedByArms~=true",
+							dequeueIfLuaFalse = true,
+							name = "No Arm's Length · This Hit",
+							uuid = "f53ce66e-b4e4-d4c1-be76-0c4d27c78769",
 							version = 3,
 						},
 					},
