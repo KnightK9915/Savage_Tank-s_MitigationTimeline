@@ -7,6 +7,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M11S-Guide",
+				uuid = "c8c6616a-03da-ca4e-404e-bc9c8d1d715a",
+			},
+			inheritanceRoot = "Tank\\M11S-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M11S-TANKGENERAL",
 				uuid = "402d04ba-6101-2f56-8303-a024b699634a",
 			},
@@ -1955,6 +1966,17 @@ local tbl =
 	},
 	[14] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-Guide",
+				uuid = "7f0b21e8-4927-f55c-1063-e8bed8f64498",
+			},
+			inheritanceRoot = "Tank\\M11S-Guide",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -5841,6 +5863,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M11S-Guide",
+				uuid = "69ef65b8-69a0-645c-4226-01aa49cea6e8",
+			},
+			inheritanceRoot = "Tank\\M11S-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M11S-TANKGENERAL",
 				uuid = "54b0d3a8-5c29-40e4-2e0f-0dfa021de1b8",
 			},
@@ -7208,6 +7241,7 @@ local tbl =
 									"673f3c8f-4dd3-f8c2-a037-1eb83e582d63",
 									true,
 								},
+								
 								{
 									"42c7857d-8a89-4e4b-a045-78b6fe8ae9e5",
 									true,
@@ -7294,15 +7328,24 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
-							category = "Self",
 							buffCheckType = 6,
 							buffDuration = 2,
-							buffIDList = { 810, 811, 3255, 409, 1836, 82 },
-							matchAnyBuff = true,
+							buffIDList = 
+							{
+								810,
+								811,
+								3255,
+								409,
+								1836,
+								82,
+							},
+							category = "Self",
 							comparator = 2,
+							matchAnyBuff = true,
 							name = "Self not invulning",
 							uuid = "42c7857d-8a89-4e4b-a045-78b6fe8ae9e5",
 							version = 3,
@@ -7607,6 +7650,7 @@ local tbl =
 									"67dd8952-5ee8-d928-aef5-68d12e581bec",
 									true,
 								},
+								
 								{
 									"7fd5a78f-cd6c-487f-adb5-028cca659e82",
 									true,
@@ -7691,15 +7735,24 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
-							category = "Self",
 							buffCheckType = 6,
 							buffDuration = 2,
-							buffIDList = { 810, 811, 3255, 409, 1836, 82 },
-							matchAnyBuff = true,
+							buffIDList = 
+							{
+								810,
+								811,
+								3255,
+								409,
+								1836,
+								82,
+							},
+							category = "Self",
 							comparator = 2,
+							matchAnyBuff = true,
 							name = "Self not invulning",
 							uuid = "7fd5a78f-cd6c-487f-adb5-028cca659e82",
 							version = 3,
@@ -8460,12 +8513,34 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M11S-Guide",
+				uuid = "3c734e56-7372-81e2-602c-e33480540286",
+			},
+			inheritanceRoot = "Tank\\M11S-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M11S-TANKGENERAL",
 				uuid = "5f484f0e-5c73-8522-8a67-3e2cb5bc6d1e",
 			},
 			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
 			objectType = "folder",
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "cc60d1f7-a797-d26a-a461-1cb4f37501e6",
+			},
+			objectType = "folder",
+		},
+		
 		{
 			data = 
 			{
@@ -8582,16 +8657,17 @@ local tbl =
 					},
 				},
 				displayPath = "WAR",
-				timerEndOffset = -2.5,
 				mechanicTime = 299.027,
 				name = "Rampart (20)",
 				timeRange = true,
 				timelineIndex = 81,
+				timerEndOffset = -2.5,
 				timerStartOffset = -4.5,
 				uuid = "94f42480-bd01-45e4-9604-80f24f06ecb6",
 				version = 2,
 			},
 		},
+		
 		{
 			data = 
 			{
@@ -8711,11 +8787,11 @@ local tbl =
 					},
 				},
 				displayPath = "WAR",
-				timerEndOffset = -0.3,
 				mechanicTime = 299.027,
 				name = "BW (20)",
 				timeRange = true,
 				timelineIndex = 81,
+				timerEndOffset = -0.3,
 				timerStartOffset = -2,
 				uuid = "bef5296a-ab4a-46fc-9765-6689385d4a0b",
 				version = 2,
@@ -10363,11 +10439,11 @@ local tbl =
 					},
 				},
 				displayPath = "WAR",
-				timerEndOffset = -0.5,
 				mechanicTime = 318.199,
 				name = "Damnation (40)",
 				timeRange = true,
 				timelineIndex = 88,
+				timerEndOffset = -0.5,
 				timerStartOffset = -2.5,
 				uuid = "74d0a514-c595-f20d-893e-4df5e0af9097",
 				version = 2,
@@ -12565,6 +12641,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M11S-Guide",
+				uuid = "fa1b4286-e659-7002-2aa0-c1c84ba32d76",
+			},
+			inheritanceRoot = "Tank\\M11S-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M11S-TANKGENERAL",
 				uuid = "a749ad1e-13d8-7342-d95e-0f1850f5f2ae",
 			},
@@ -12618,6 +12705,17 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\draws",
 			objectType = "folder",
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "b85d20f3-2942-e9a0-bd98-62eda501e735",
+			},
+			objectType = "folder",
+		},
+		
 		{
 			data = 
 			{
@@ -12737,7 +12835,6 @@ local tbl =
 					},
 				},
 				displayPath = "WAR",
-				timerEndOffset = 0,
 				mechanicTime = 399.308,
 				name = "BW (20)",
 				timeRange = true,
@@ -12764,6 +12861,17 @@ local tbl =
 	},
 	[110] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-Guide",
+				uuid = "ce9d2843-e330-44f7-7437-5045698c0973",
+			},
+			inheritanceRoot = "Tank\\M11S-Guide",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -12800,6 +12908,17 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\savage6\\m11s\\modules\\core",
 			objectType = "folder",
 		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "WAR",
+				uuid = "d58137ce-a1ed-bf88-88f9-865021578c9b",
+			},
+			objectType = "folder",
+		},
+		
 		{
 			data = 
 			{
@@ -12919,7 +13038,6 @@ local tbl =
 					},
 				},
 				displayPath = "WAR",
-				timerEndOffset = 0,
 				mechanicTime = 431.354,
 				name = "BW (20)",
 				timeRange = true,
@@ -12971,6 +13089,17 @@ local tbl =
 	},
 	[121] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\M11S-Guide",
+				uuid = "ac8ce94b-de02-289f-959f-dc01265274fb",
+			},
+			inheritanceRoot = "Tank\\M11S-Guide",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -15687,12 +15816,12 @@ local tbl =
 					},
 				},
 				displayPath = "WAR",
-				timerEndOffset = -6,
 				mechanicTime = 557.386,
 				name = "Rampart (20)",
 				timeRange = true,
 				timelineIndex = 156,
-				timerStartOffset = -8,
+				timerEndOffset = -15,
+				timerStartOffset = -17,
 				uuid = "99b23bbe-870e-d893-bb3a-80390d224977",
 				version = 2,
 			},
@@ -17272,11 +17401,11 @@ local tbl =
 					},
 				},
 				displayPath = "WAR",
-				timerEndOffset = 12,
 				mechanicTime = 633.026,
 				name = "Rampart (20)",
 				timeRange = true,
 				timelineIndex = 174,
+				timerEndOffset = 12,
 				timerStartOffset = -2,
 				uuid = "7c8ab39b-0570-a3f2-b2e4-5fa352ec5e51",
 				version = 2,
@@ -17401,12 +17530,12 @@ local tbl =
 					},
 				},
 				displayPath = "WAR",
-				timerStartOffset = -1,
 				mechanicTime = 633.026,
 				name = "Damnation (40)",
 				timeRange = true,
 				timelineIndex = 174,
 				timerEndOffset = 0.5,
+				timerStartOffset = -1,
 				uuid = "32085520-b196-4f68-b4a1-c55a480c944e",
 				version = 2,
 			},
