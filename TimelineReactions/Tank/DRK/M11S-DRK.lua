@@ -7,6 +7,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M11S-Guide",
+				uuid = "2c4c8b74-6309-3908-1f20-afde91452324",
+			},
+			inheritanceRoot = "Tank\\M11S-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M11S-TANKGENERAL",
 				uuid = "64478e6c-3889-4458-38ad-20c6074ebfbc",
 			},
@@ -3723,17 +3734,6 @@ local tbl =
 	},
 	[41] = 
 	{
-		
-		{
-			data = 
-			{
-				displayPath = "",
-				name = "Tank\\M11S-Guide",
-				uuid = "ae2b93c0-dc56-1354-ac18-270e15b410b0",
-			},
-			inheritanceRoot = "Tank\\M11S-Guide",
-			objectType = "folder",
-		},
 		
 		{
 			data = 
@@ -15084,8 +15084,8 @@ local tbl =
 				name = "Rampart (20)",
 				timeRange = true,
 				timelineIndex = 156,
-				timerEndOffset = -6,
-				timerStartOffset = -8,
+				timerEndOffset = -15,
+				timerStartOffset = -17,
 				uuid = "e4ed8db2-0025-fe57-99e2-23e53f364b9f",
 				version = 2,
 			},
