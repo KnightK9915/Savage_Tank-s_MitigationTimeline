@@ -35,6 +35,7 @@ local tbl =
 									"a787167c-e665-8709-84d0-298a7dbe954a",
 									true,
 								},
+								
 								{
 									"f477b0f6-2ded-4837-8905-7fe6b700e08e",
 									true,
@@ -47,7 +48,6 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
 				},
 				conditions = 
 				{
@@ -107,9 +107,8 @@ local tbl =
 						},
 					},
 					
-
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and (RikuduoGadget.group_is(\"MTgroup\") or RikuduoGadget.group_is(\"STgroup\"))) or false\n",
@@ -118,7 +117,6 @@ local tbl =
 							version = 3,
 						},
 					},
-
 				},
 				mechanicTime = 10.203,
 				name = "Veil",
@@ -164,6 +162,7 @@ local tbl =
 									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
 									true,
 								},
+								
 								{
 									"8800dab8-b74f-45a5-a963-e8ddee2ed877",
 									true,
@@ -175,7 +174,6 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
 				},
 				conditions = 
 				{
@@ -236,9 +234,8 @@ local tbl =
 						},
 					},
 					
-
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and (RikuduoGadget.group_is(\"MTgroup\") or RikuduoGadget.group_is(\"STgroup\"))) or false\n",
@@ -247,7 +244,6 @@ local tbl =
 							version = 3,
 						},
 					},
-
 				},
 				mechanicTime = 10.203,
 				name = "Dark Missinary",
@@ -571,6 +567,7 @@ local tbl =
 									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
 									true,
 								},
+								
 								{
 									"3f98ca7a-a16e-4639-b38c-f69fb51483ce",
 									true,
@@ -583,7 +580,6 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
 				},
 				conditions = 
 				{
@@ -643,9 +639,8 @@ local tbl =
 						},
 					},
 					
-
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and (RikuduoGadget.group_is(\"MTgroup\") or RikuduoGadget.group_is(\"STgroup\"))) or false\n",
@@ -654,7 +649,6 @@ local tbl =
 							version = 3,
 						},
 					},
-
 				},
 				mechanicTime = 10.203,
 				name = "HoL",
@@ -699,6 +693,7 @@ local tbl =
 									"3e2075b4-140b-bff0-9500-2b8ae0ddf9da",
 									true,
 								},
+								
 								{
 									"16ae3781-c563-4d2d-b521-a55cd14c05a8",
 									true,
@@ -710,7 +705,6 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
 				},
 				conditions = 
 				{
@@ -771,9 +765,8 @@ local tbl =
 						},
 					},
 					
-
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and (RikuduoGadget.group_is(\"MTgroup\") or RikuduoGadget.group_is(\"STgroup\"))) or false\n",
@@ -782,7 +775,6 @@ local tbl =
 							version = 3,
 						},
 					},
-
 				},
 				mechanicTime = 10.203,
 				name = "Shake it off",
@@ -822,6 +814,7 @@ local tbl =
 									"7286744f-688c-9195-941e-46d65189cc2c",
 									true,
 								},
+								
 								{
 									"30cc017d-b500-4570-b248-8201bdfb4d35",
 									true,
@@ -877,9 +870,8 @@ local tbl =
 						inheritedIndex = 3,
 					},
 					
-
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -1236,8 +1228,6 @@ local tbl =
 	[14] = 
 	{
 		
-
-		
 		{
 			data = 
 			{
@@ -1404,6 +1394,7 @@ local tbl =
 									"c064a1c0-d48c-8d74-99dc-336181aac0ea",
 									true,
 								},
+								
 								{
 									"60e6b646-7546-4693-9553-b4c4c8832c3a",
 									true,
@@ -1415,7 +1406,6 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
-
 					
 					{
 						data = 
@@ -1438,6 +1428,7 @@ local tbl =
 									"c064a1c0-d48c-8d74-99dc-336181aac0ea",
 									true,
 								},
+								
 								{
 									"60e6b646-7546-4693-9553-b4c4c8832c3a",
 									true,
@@ -1451,7 +1442,6 @@ local tbl =
 						},
 						inheritedIndex = 2,
 					},
-
 					
 					{
 						data = 
@@ -1475,6 +1465,7 @@ local tbl =
 									"c064a1c0-d48c-8d74-99dc-336181aac0ea",
 									true,
 								},
+								
 								{
 									"60e6b646-7546-4693-9553-b4c4c8832c3a",
 									true,
@@ -1488,7 +1479,6 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
 				},
 				conditions = 
 				{
@@ -1546,8 +1536,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and (RikuduoGadget.group_is(\"MTgroup\") or RikuduoGadget.group_is(\"STgroup\"))) or false\n",
@@ -1556,7 +1547,6 @@ local tbl =
 							version = 3,
 						},
 					},
-
 				},
 				mechanicTime = 88.983,
 				name = "PoA",
@@ -2114,6 +2104,7 @@ local tbl =
 									"7d791b6a-44b6-2caa-9dad-e90ebb9f0371",
 									true,
 								},
+								
 								{
 									"053ba39b-5de6-4890-92d4-9a0521fcb61b",
 									true,
@@ -2125,7 +2116,6 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
-
 					
 					{
 						data = 
@@ -2148,6 +2138,7 @@ local tbl =
 									"7d791b6a-44b6-2caa-9dad-e90ebb9f0371",
 									true,
 								},
+								
 								{
 									"053ba39b-5de6-4890-92d4-9a0521fcb61b",
 									true,
@@ -2161,7 +2152,6 @@ local tbl =
 						},
 						inheritedIndex = 2,
 					},
-
 					
 					{
 						data = 
@@ -2185,6 +2175,7 @@ local tbl =
 									"7d791b6a-44b6-2caa-9dad-e90ebb9f0371",
 									true,
 								},
+								
 								{
 									"053ba39b-5de6-4890-92d4-9a0521fcb61b",
 									true,
@@ -2198,7 +2189,6 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
 				},
 				conditions = 
 				{
@@ -2256,8 +2246,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and (RikuduoGadget.group_is(\"MTgroup\") or RikuduoGadget.group_is(\"STgroup\"))) or false\n",
@@ -2266,7 +2257,6 @@ local tbl =
 							version = 3,
 						},
 					},
-
 				},
 				mechanicTime = 115.387,
 				name = "PoA",
@@ -2363,6 +2353,7 @@ local tbl =
 									"a787167c-e665-8709-84d0-298a7dbe954a",
 									true,
 								},
+								
 								{
 									"2ee3fd71-56b1-4c1a-9e7c-f1343384b692",
 									true,
@@ -2433,8 +2424,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -2488,6 +2480,7 @@ local tbl =
 									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
 									true,
 								},
+								
 								{
 									"e4633502-ad47-4938-88ed-43b207c5dc52",
 									true,
@@ -2558,8 +2551,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -2612,6 +2606,7 @@ local tbl =
 									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
 									true,
 								},
+								
 								{
 									"fa2df959-d339-4593-a9bd-48d1f9514c40",
 									true,
@@ -2682,8 +2677,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -2736,6 +2732,7 @@ local tbl =
 									"3e2075b4-140b-bff0-9500-2b8ae0ddf9da",
 									true,
 								},
+								
 								{
 									"3ae92f61-c496-4373-bfcc-349540c703af",
 									true,
@@ -2806,8 +2803,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -2855,6 +2853,7 @@ local tbl =
 									"7286744f-688c-9195-941e-46d65189cc2c",
 									true,
 								},
+								
 								{
 									"04188069-1494-41d1-a960-f58002d49b77",
 									true,
@@ -2909,8 +2908,9 @@ local tbl =
 						},
 						inheritedIndex = 3,
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -2967,6 +2967,7 @@ local tbl =
 									"a787167c-e665-8709-84d0-298a7dbe954a",
 									true,
 								},
+								
 								{
 									"51f6070e-4a21-4d30-b6a1-93ec4f26c273",
 									true,
@@ -3037,8 +3038,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -3048,11 +3050,11 @@ local tbl =
 						},
 					},
 				},
-				timerEndOffset = -10,
 				mechanicTime = 149.637,
 				name = "Veil",
 				timeRange = true,
 				timelineIndex = 40,
+				timerEndOffset = -10,
 				timerStartOffset = -14.5,
 				uuid = "349798c7-2966-4028-b671-6458116fc65d",
 				version = 2,
@@ -3092,6 +3094,7 @@ local tbl =
 									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
 									true,
 								},
+								
 								{
 									"aa590bee-e0f3-4dfd-b3ab-31355a5eff70",
 									true,
@@ -3162,8 +3165,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -3173,11 +3177,11 @@ local tbl =
 						},
 					},
 				},
-				timerEndOffset = -10,
 				mechanicTime = 149.637,
 				name = "Dark Missinary",
 				timeRange = true,
 				timelineIndex = 40,
+				timerEndOffset = -10,
 				timerStartOffset = -14.5,
 				uuid = "479e3557-f420-784f-99ac-ebc989a9d887",
 				version = 2,
@@ -3216,6 +3220,7 @@ local tbl =
 									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
 									true,
 								},
+								
 								{
 									"6fbed3a2-b51d-40a9-b867-5b58c6983e97",
 									true,
@@ -3286,8 +3291,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -3297,11 +3303,11 @@ local tbl =
 						},
 					},
 				},
-				timerEndOffset = -10,
 				mechanicTime = 149.637,
 				name = "HoL",
 				timeRange = true,
 				timelineIndex = 40,
+				timerEndOffset = -10,
 				timerStartOffset = -14.5,
 				uuid = "e450e331-622c-d146-8d43-0176068a00ae",
 				version = 2,
@@ -3341,6 +3347,7 @@ local tbl =
 									"3e2075b4-140b-bff0-9500-2b8ae0ddf9da",
 									true,
 								},
+								
 								{
 									"c11a943e-e51f-4ed1-a840-8a0644b2feff",
 									true,
@@ -3411,8 +3418,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -3422,11 +3430,11 @@ local tbl =
 						},
 					},
 				},
-				timerEndOffset = -10,
 				mechanicTime = 149.637,
 				name = "Shake it off",
 				timeRange = true,
 				timelineIndex = 40,
+				timerEndOffset = -10,
 				timerStartOffset = -14.5,
 				uuid = "77dbfd5e-2cac-82c1-9b16-698e0fc154e3",
 				version = 2,
@@ -3461,6 +3469,7 @@ local tbl =
 									"7286744f-688c-9195-941e-46d65189cc2c",
 									true,
 								},
+								
 								{
 									"bfdc9bd1-1fcb-45c8-8fae-68cd59c852fd",
 									true,
@@ -3515,8 +3524,9 @@ local tbl =
 						},
 						inheritedIndex = 3,
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -3526,11 +3536,11 @@ local tbl =
 						},
 					},
 				},
-				timerEndOffset = -10,
 				mechanicTime = 149.637,
 				name = "Reprisal",
 				timeRange = true,
 				timelineIndex = 40,
+				timerEndOffset = -10,
 				timerStartOffset = -14.5,
 				uuid = "1d397fb0-8742-f4c6-be66-3b3b804057c5",
 				version = 2,
@@ -4158,8 +4168,6 @@ local tbl =
 	[61] = 
 	{
 		
-
-		
 		{
 			data = 
 			{
@@ -4613,6 +4621,7 @@ local tbl =
 									"a787167c-e665-8709-84d0-298a7dbe954a",
 									true,
 								},
+								
 								{
 									"24574278-fd19-4923-8bcc-48f33b0e8326",
 									true,
@@ -4625,7 +4634,6 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
 				},
 				conditions = 
 				{
@@ -4684,8 +4692,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and (RikuduoGadget.group_is(\"MTgroup\") or RikuduoGadget.group_is(\"STgroup\"))) or false\n",
@@ -4694,7 +4703,6 @@ local tbl =
 							version = 3,
 						},
 					},
-
 				},
 				mechanicTime = 239.246,
 				name = "Veil",
@@ -4740,6 +4748,7 @@ local tbl =
 									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
 									true,
 								},
+								
 								{
 									"62934a64-7456-4ce2-9ea1-9687a3ca5505",
 									true,
@@ -4751,7 +4760,6 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
 				},
 				conditions = 
 				{
@@ -4811,8 +4819,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and (RikuduoGadget.group_is(\"MTgroup\") or RikuduoGadget.group_is(\"STgroup\"))) or false\n",
@@ -4821,7 +4830,6 @@ local tbl =
 							version = 3,
 						},
 					},
-
 				},
 				mechanicTime = 239.246,
 				name = "Dark Missinary",
@@ -4866,6 +4874,7 @@ local tbl =
 									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
 									true,
 								},
+								
 								{
 									"c49d867f-e39f-46f9-b2bb-252b21096f8f",
 									true,
@@ -4878,7 +4887,6 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
 				},
 				conditions = 
 				{
@@ -4937,8 +4945,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and (RikuduoGadget.group_is(\"MTgroup\") or RikuduoGadget.group_is(\"STgroup\"))) or false\n",
@@ -4947,7 +4956,6 @@ local tbl =
 							version = 3,
 						},
 					},
-
 				},
 				mechanicTime = 239.246,
 				name = "HoL",
@@ -4992,6 +5000,7 @@ local tbl =
 									"3e2075b4-140b-bff0-9500-2b8ae0ddf9da",
 									true,
 								},
+								
 								{
 									"11838b6f-b84a-4434-bbff-99fddea7393a",
 									true,
@@ -5003,7 +5012,6 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
 				},
 				conditions = 
 				{
@@ -5063,8 +5071,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and (RikuduoGadget.group_is(\"MTgroup\") or RikuduoGadget.group_is(\"STgroup\"))) or false\n",
@@ -5073,7 +5082,6 @@ local tbl =
 							version = 3,
 						},
 					},
-
 				},
 				mechanicTime = 239.246,
 				name = "Shake it off",
@@ -5113,6 +5121,7 @@ local tbl =
 									"7286744f-688c-9195-941e-46d65189cc2c",
 									true,
 								},
+								
 								{
 									"e0b40454-5b52-4086-85f9-6c56e951dac3",
 									true,
@@ -5167,8 +5176,9 @@ local tbl =
 						},
 						inheritedIndex = 3,
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -5244,6 +5254,44 @@ local tbl =
 							version = 2.1,
 						},
 					},
+					
+					{
+						data = 
+						{
+							actionID = 7537,
+							conditions = 
+							{
+								
+								{
+									"1cf22338-6be1-c0d4-aa26-ed11facbbe5a",
+									true,
+								},
+								
+								{
+									"26dd59ae-8810-85a5-b8fa-7ebbb3f6a611",
+									true,
+								},
+								
+								{
+									"baf701f8-690d-b089-aa38-44b178534705",
+									true,
+								},
+								
+								{
+									"86ff7544-c103-36dd-a4d6-07d0a3ee5b40",
+									true,
+								},
+								
+								{
+									"2b2f906c-9001-726c-ad1d-cc13f03a8d3a",
+									true,
+								},
+							},
+							targetType = "Other Tank",
+							uuid = "5934fb94-fcba-724f-ac8b-b9df5d87423c",
+							version = 2.1,
+						},
+					},
 				},
 				conditions = 
 				{
@@ -5276,7 +5324,9 @@ local tbl =
 						data = 
 						{
 							category = "Filter",
+							filterTargetSubtype = "Highest HP",
 							filterTargetType = "ContentID",
+							name = "Tyrant (highest HP)",
 							partyTargetContentID = 14305,
 							uuid = "1d32a6c8-4a19-c648-a83f-728f1bcb726c",
 							version = 3,
@@ -5323,21 +5373,272 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "1cf22338-6be1-c0d4-aa26-ed11facbbe5a",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "baf701f8-690d-b089-aa38-44b178534705",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionCDValue = 0.1,
+							actionID = 7537,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "86ff7544-c103-36dd-a4d6-07d0a3ee5b40",
+							version = 3,
+						},
+					},
 				},
 				mechanicTime = 251.683,
 				name = "Provoke",
 				timeRange = true,
 				timelineIndex = 66,
-				timerStartOffset = -15,
+				timerEndOffset = -1,
+				timerStartOffset = -5,
 				uuid = "4531a72f-d421-ac6a-9b6f-fb71a504ef32",
+				version = 2,
+			},
+		},
+	},
+	[68] = 
+	{
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7533,
+							conditions = 
+							{
+								
+								{
+									"d1e25766-1cfb-d3ab-b785-c8cfe4196a24",
+									true,
+								},
+								
+								{
+									"925629d2-b0a9-95bb-abbf-a4630dd6fc13",
+									true,
+								},
+								
+								{
+									"576be330-e575-f12f-a8a3-edee1fbee313",
+									true,
+								},
+								
+								{
+									"90c1a34a-fbf6-8604-be5c-10984e330315",
+									true,
+								},
+								
+								{
+									"d12c7766-415a-ba88-a692-1032bb170911",
+									true,
+								},
+								
+								{
+									"e549e9e2-7603-4d81-b98a-24538c392d8b",
+									true,
+								},
+							},
+							targetType = "Detection Target",
+							uuid = "2850c3da-c6e5-e8b9-9102-65b5d7293c80",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 7537,
+							conditions = 
+							{
+								
+								{
+									"f0bfdb27-bdc9-2741-a076-000fe1a098b9",
+									true,
+								},
+								
+								{
+									"925629d2-b0a9-95bb-abbf-a4630dd6fc13",
+									true,
+								},
+								
+								{
+									"4886865e-81ba-efd3-8f7d-1fdbb3c5bcb9",
+									true,
+								},
+								
+								{
+									"def5db4d-2130-da2c-b9cc-1a3db64e79d8",
+									true,
+								},
+								
+								{
+									"e549e9e2-7603-4d81-b98a-24538c392d8b",
+									true,
+								},
+							},
+							targetType = "Other Tank",
+							uuid = "87c9581b-86cd-6a99-b7c5-7afd815fa591",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "PLD Job",
+							uuid = "d1e25766-1cfb-d3ab-b785-c8cfe4196a24",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "925629d2-b0a9-95bb-abbf-a4630dd6fc13",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							name = "RoleMit MT",
+							uuid = "576be330-e575-f12f-a8a3-edee1fbee313",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionCDValue = 0.1,
+							actionID = 7533,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "90c1a34a-fbf6-8604-be5c-10984e330315",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Filter",
+							filterTargetSubtype = "Highest HP",
+							filterTargetType = "ContentID",
+							name = "Tyrant (highest HP)",
+							partyTargetContentID = 14305,
+							uuid = "d12c7766-415a-ba88-a692-1032bb170911",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local me = Player\nif not me then return false end\n\nlocal list = EntityList(\"contentid=14305\") or {}\nlocal found = false\n\nfor _, e in pairs(list) do\n    if e and e.id ~= 0 then\n        found = true\n        if e.targetid == me.id then\n            return false\n        end\n    end\nend\n\nreturn found\n",
+							name = "Tyrant not targeting self",
+							uuid = "e549e9e2-7603-4d81-b98a-24538c392d8b",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							name = "RoleMit ST",
+							uuid = "4886865e-81ba-efd3-8f7d-1fdbb3c5bcb9",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Party",
+							conditionType = 8,
+							dequeueIfLuaFalse = true,
+							jobIDList = 
+							{
+								19,
+							},
+							name = "Other Tank is PLD",
+							partyTargetType = "Other Tank",
+							uuid = "f0bfdb27-bdc9-2741-a076-000fe1a098b9",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionCDValue = 0.1,
+							actionID = 7537,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "def5db4d-2130-da2c-b9cc-1a3db64e79d8",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 254.886,
+				name = "Provoke back (PLD)",
+				timeRange = true,
+				timelineIndex = 68,
+				timerEndOffset = 8,
+				timerStartOffset = 1.2000000476837,
+				uuid = "bf3d86ae-d85d-ac82-8bb6-7e7619485800",
 				version = 2,
 			},
 		},
 	},
 	[81] = 
 	{
-		
-
 		
 		{
 			data = 
@@ -5361,6 +5662,7 @@ local tbl =
 									"cb983461-0f8f-cacc-a8d3-98369d4c5123",
 									true,
 								},
+								
 								{
 									"5f0d470f-6cb9-4206-b8c5-c971c10ba2fa",
 									true,
@@ -5372,7 +5674,6 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
-
 					
 					{
 						data = 
@@ -5390,6 +5691,7 @@ local tbl =
 									"794486f4-30b7-2daf-8df8-6dc83b3e723d",
 									true,
 								},
+								
 								{
 									"5f0d470f-6cb9-4206-b8c5-c971c10ba2fa",
 									true,
@@ -5403,7 +5705,6 @@ local tbl =
 						},
 						inheritedIndex = 2,
 					},
-
 					
 					{
 						data = 
@@ -5422,6 +5723,7 @@ local tbl =
 									"cb983461-0f8f-cacc-a8d3-98369d4c5123",
 									true,
 								},
+								
 								{
 									"5f0d470f-6cb9-4206-b8c5-c971c10ba2fa",
 									true,
@@ -5435,7 +5737,6 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
 				},
 				conditions = 
 				{
@@ -5482,8 +5783,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and (RikuduoGadget.group_is(\"MTgroup\") or RikuduoGadget.group_is(\"STgroup\"))) or false\n",
@@ -5492,7 +5794,6 @@ local tbl =
 							version = 3,
 						},
 					},
-
 				},
 				mechanicTime = 299.027,
 				name = "PoA",
@@ -6380,8 +6681,6 @@ local tbl =
 	[104] = 
 	{
 		
-
-		
 		{
 			data = 
 			{
@@ -6759,13 +7058,11 @@ local tbl =
 				uuid = "b35adb8e-43ae-4164-ad1b-6f326cb433c1",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 2,
 		},
 	},
 	[110] = 
 	{
-		
-
 		
 		{
 			data = 
@@ -6832,7 +7129,7 @@ local tbl =
 				uuid = "b9a74569-5413-31bc-82cf-2ee9875db8a6",
 				version = 2,
 			},
-			inheritedIndex = 2,
+			inheritedIndex = 1,
 		},
 		
 		{
@@ -7145,7 +7442,7 @@ local tbl =
 				uuid = "9b1b6bf7-d819-6071-9812-99ca0b05ff17",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 2,
 		},
 	},
 	[120] = 
@@ -7183,6 +7480,7 @@ local tbl =
 									"a787167c-e665-8709-84d0-298a7dbe954a",
 									true,
 								},
+								
 								{
 									"53f469d8-dd65-4cbd-8cfe-1b7358bac6a5",
 									true,
@@ -7253,8 +7551,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -7308,6 +7607,7 @@ local tbl =
 									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
 									true,
 								},
+								
 								{
 									"55b7e8d1-946f-4024-b629-e0c0358f5952",
 									true,
@@ -7378,8 +7678,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -7422,6 +7723,7 @@ local tbl =
 									"7d791b6a-44b6-2caa-9dad-e90ebb9f0371",
 									true,
 								},
+								
 								{
 									"149d7f87-a918-4cd1-be0f-f31c6a3c4f19",
 									true,
@@ -7433,7 +7735,6 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
-
 					
 					{
 						data = 
@@ -7451,6 +7752,7 @@ local tbl =
 									"7d791b6a-44b6-2caa-9dad-e90ebb9f0371",
 									true,
 								},
+								
 								{
 									"149d7f87-a918-4cd1-be0f-f31c6a3c4f19",
 									true,
@@ -7464,7 +7766,6 @@ local tbl =
 						},
 						inheritedIndex = 2,
 					},
-
 					
 					{
 						data = 
@@ -7483,6 +7784,7 @@ local tbl =
 									"7d791b6a-44b6-2caa-9dad-e90ebb9f0371",
 									true,
 								},
+								
 								{
 									"149d7f87-a918-4cd1-be0f-f31c6a3c4f19",
 									true,
@@ -7496,7 +7798,6 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
 				},
 				conditions = 
 				{
@@ -7542,8 +7843,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and (RikuduoGadget.group_is(\"MTgroup\") or RikuduoGadget.group_is(\"STgroup\"))) or false\n",
@@ -7552,7 +7854,6 @@ local tbl =
 							version = 3,
 						},
 					},
-
 				},
 				mechanicTime = 451.511,
 				name = "PoA",
@@ -7596,6 +7897,7 @@ local tbl =
 									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
 									true,
 								},
+								
 								{
 									"2da57b64-598e-41a3-a762-b10b2dca8040",
 									true,
@@ -7666,8 +7968,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -7720,6 +8023,7 @@ local tbl =
 									"3e2075b4-140b-bff0-9500-2b8ae0ddf9da",
 									true,
 								},
+								
 								{
 									"80d58dbe-c69f-4b02-8601-832e50709c25",
 									true,
@@ -7790,8 +8094,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -7839,6 +8144,7 @@ local tbl =
 									"7286744f-688c-9195-941e-46d65189cc2c",
 									true,
 								},
+								
 								{
 									"55dc0306-811c-42df-8e9c-bac5b390e5f5",
 									true,
@@ -7893,8 +8199,9 @@ local tbl =
 						},
 						inheritedIndex = 3,
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -7918,8 +8225,6 @@ local tbl =
 	},
 	[121] = 
 	{
-		
-
 		
 		{
 			data = 
@@ -7986,7 +8291,7 @@ local tbl =
 				uuid = "abc22dcd-e11f-fa00-95e3-1f9ffc858a4d",
 				version = 2,
 			},
-			inheritedIndex = 2,
+			inheritedIndex = 1,
 		},
 		
 		{
@@ -8299,7 +8604,7 @@ local tbl =
 				uuid = "64bc47c9-e342-35f7-94df-bb1507620acc",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 2,
 		},
 	},
 	[127] = 
@@ -8337,6 +8642,7 @@ local tbl =
 									"a787167c-e665-8709-84d0-298a7dbe954a",
 									true,
 								},
+								
 								{
 									"c1982572-b700-4433-98c2-9087efe70fa7",
 									true,
@@ -8407,8 +8713,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -8462,6 +8769,7 @@ local tbl =
 									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
 									true,
 								},
+								
 								{
 									"a91226bc-e674-4597-b907-5896bae93779",
 									true,
@@ -8532,8 +8840,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -8586,6 +8895,7 @@ local tbl =
 									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
 									true,
 								},
+								
 								{
 									"efd85ac9-055c-43f7-aa9c-11f71d63d59f",
 									true,
@@ -8656,8 +8966,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -8710,6 +9021,7 @@ local tbl =
 									"3e2075b4-140b-bff0-9500-2b8ae0ddf9da",
 									true,
 								},
+								
 								{
 									"4d95948b-7082-48f1-af55-14f3066c8de8",
 									true,
@@ -8780,8 +9092,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -8829,6 +9142,7 @@ local tbl =
 									"7286744f-688c-9195-941e-46d65189cc2c",
 									true,
 								},
+								
 								{
 									"3d7b8750-4be6-4b21-84ec-f95a2e18161d",
 									true,
@@ -8883,8 +9197,9 @@ local tbl =
 						},
 						inheritedIndex = 3,
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -9381,6 +9696,7 @@ local tbl =
 									"7286744f-688c-9195-941e-46d65189cc2c",
 									true,
 								},
+								
 								{
 									"88dc6456-a870-4b90-b93b-a3899a0bfa25",
 									true,
@@ -9435,8 +9751,9 @@ local tbl =
 						},
 						inheritedIndex = 3,
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -9446,11 +9763,11 @@ local tbl =
 						},
 					},
 				},
-				timerEndOffset = -5,
 				mechanicTime = 521.886,
 				name = "Reprisal",
 				timeRange = true,
 				timelineIndex = 144,
+				timerEndOffset = -5,
 				timerStartOffset = -6,
 				uuid = "49917abe-4b53-dc59-8a91-9052bd8c8e69",
 				version = 2,
@@ -9545,6 +9862,7 @@ local tbl =
 									"a787167c-e665-8709-84d0-298a7dbe954a",
 									true,
 								},
+								
 								{
 									"edcf03e8-c343-492b-b3e4-a840ff4f00ab",
 									true,
@@ -9615,8 +9933,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -9626,11 +9945,11 @@ local tbl =
 						},
 					},
 				},
-				timerEndOffset = -2.5,
 				mechanicTime = 579.511,
 				name = "Veil",
 				timeRange = true,
 				timelineIndex = 160,
+				timerEndOffset = -2.5,
 				timerStartOffset = -4.5,
 				uuid = "4ddc45c6-1c49-ca4e-9419-8811ef6d9e16",
 				version = 2,
@@ -9670,6 +9989,7 @@ local tbl =
 									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
 									true,
 								},
+								
 								{
 									"65c494b3-69dd-444c-8bdf-26752f565c38",
 									true,
@@ -9740,8 +10060,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -9751,11 +10072,11 @@ local tbl =
 						},
 					},
 				},
-				timerEndOffset = -2.5,
 				mechanicTime = 579.511,
 				name = "Dark Missinary",
 				timeRange = true,
 				timelineIndex = 160,
+				timerEndOffset = -2.5,
 				timerStartOffset = -4.5,
 				uuid = "a1bbb125-c2a5-462d-a199-89f4dc25279e",
 				version = 2,
@@ -9794,6 +10115,7 @@ local tbl =
 									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
 									true,
 								},
+								
 								{
 									"b149775c-792e-44e8-99a4-3a31b5f795d1",
 									true,
@@ -9864,8 +10186,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -9875,11 +10198,11 @@ local tbl =
 						},
 					},
 				},
-				timerEndOffset = -2.5,
 				mechanicTime = 579.511,
 				name = "HoL",
 				timeRange = true,
 				timelineIndex = 160,
+				timerEndOffset = -2.5,
 				timerStartOffset = -4.5,
 				uuid = "8272b3c2-0774-fd11-81f4-62f7e7ed1d97",
 				version = 2,
@@ -9919,6 +10242,7 @@ local tbl =
 									"3e2075b4-140b-bff0-9500-2b8ae0ddf9da",
 									true,
 								},
+								
 								{
 									"3e40720b-11eb-4664-819c-2b95e6955655",
 									true,
@@ -9989,8 +10313,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
@@ -10000,11 +10325,11 @@ local tbl =
 						},
 					},
 				},
-				timerEndOffset = -2.5,
 				mechanicTime = 579.511,
 				name = "Shake it off",
 				timeRange = true,
 				timelineIndex = 160,
+				timerEndOffset = -2.5,
 				timerStartOffset = -4.5,
 				uuid = "3e16d0ab-fcb2-600d-9611-ad33907a0c11",
 				version = 2,
@@ -10039,6 +10364,7 @@ local tbl =
 									"7286744f-688c-9195-941e-46d65189cc2c",
 									true,
 								},
+								
 								{
 									"5e37f84e-e8a4-49cf-9a0a-b369135414c4",
 									true,
@@ -10093,8 +10419,9 @@ local tbl =
 						},
 						inheritedIndex = 3,
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -10185,6 +10512,7 @@ local tbl =
 									"a787167c-e665-8709-84d0-298a7dbe954a",
 									true,
 								},
+								
 								{
 									"248cc550-1b2d-4ffd-a33a-754436db1fe3",
 									true,
@@ -10255,8 +10583,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -10266,11 +10595,11 @@ local tbl =
 						},
 					},
 				},
-				timerEndOffset = -9,
 				mechanicTime = 601.964,
 				name = "Veil",
 				timeRange = true,
 				timelineIndex = 166,
+				timerEndOffset = -9,
 				timerStartOffset = -10.5,
 				uuid = "a66285a1-23e9-7e25-b886-bbd7b27c46e3",
 				version = 2,
@@ -10310,6 +10639,7 @@ local tbl =
 									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
 									true,
 								},
+								
 								{
 									"b8b6bb6b-1b2b-4587-b6de-a43b8b6cea07",
 									true,
@@ -10380,8 +10710,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -10424,6 +10755,7 @@ local tbl =
 									"7d791b6a-44b6-2caa-9dad-e90ebb9f0371",
 									true,
 								},
+								
 								{
 									"6b55cc85-648c-40b3-9520-db0c60fc3813",
 									true,
@@ -10435,7 +10767,6 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
-
 					
 					{
 						data = 
@@ -10453,6 +10784,7 @@ local tbl =
 									"7d791b6a-44b6-2caa-9dad-e90ebb9f0371",
 									true,
 								},
+								
 								{
 									"6b55cc85-648c-40b3-9520-db0c60fc3813",
 									true,
@@ -10466,7 +10798,6 @@ local tbl =
 						},
 						inheritedIndex = 2,
 					},
-
 					
 					{
 						data = 
@@ -10485,6 +10816,7 @@ local tbl =
 									"7d791b6a-44b6-2caa-9dad-e90ebb9f0371",
 									true,
 								},
+								
 								{
 									"6b55cc85-648c-40b3-9520-db0c60fc3813",
 									true,
@@ -10498,7 +10830,6 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
 				},
 				conditions = 
 				{
@@ -10544,8 +10875,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and (RikuduoGadget.group_is(\"MTgroup\") or RikuduoGadget.group_is(\"STgroup\"))) or false\n",
@@ -10554,7 +10886,6 @@ local tbl =
 							version = 3,
 						},
 					},
-
 				},
 				mechanicTime = 601.964,
 				name = "PoA",
@@ -10598,6 +10929,7 @@ local tbl =
 									"a6929435-5dcb-3407-8d89-b38a0596d1ac",
 									true,
 								},
+								
 								{
 									"1b1f6b63-8270-4ce6-bbb6-7bbd8fdfea86",
 									true,
@@ -10668,8 +11000,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -10723,6 +11056,7 @@ local tbl =
 									"3e2075b4-140b-bff0-9500-2b8ae0ddf9da",
 									true,
 								},
+								
 								{
 									"fd00af87-1f6b-4d97-8302-0980f4c37978",
 									true,
@@ -10793,8 +11127,9 @@ local tbl =
 							version = 3,
 						},
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"STgroup\")) or false\n",
@@ -10843,6 +11178,7 @@ local tbl =
 									"7286744f-688c-9195-941e-46d65189cc2c",
 									true,
 								},
+								
 								{
 									"9322c47c-fdf4-46c2-8edf-b843ed2b4f5d",
 									true,
@@ -10897,8 +11233,9 @@ local tbl =
 						},
 						inheritedIndex = 3,
 					},
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is and RikuduoGadget.group_is(\"MTgroup\")) or false\n",
