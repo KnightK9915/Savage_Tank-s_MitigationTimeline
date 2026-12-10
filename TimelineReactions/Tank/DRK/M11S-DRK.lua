@@ -7742,6 +7742,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "86761fa5-f509-a781-0be8-6da7c8c148f5",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "DRK",
 				uuid = "dbbb1a65-5808-341a-99af-d64e6a5ead08",
 			},

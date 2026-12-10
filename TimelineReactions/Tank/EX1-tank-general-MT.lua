@@ -39,7 +39,7 @@ local tbl =
 							buffCheckType = 2,
 							buffID = 1193,
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -56,6 +56,76 @@ local tbl =
 	},
 	[19] = 
 	{
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16471,
+							conditions = 
+							{
+								
+								{
+									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+									true,
+								},
+								
+								{
+									"6c24d3ac-9a13-46b4-a43e-32bf04c73cea",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16471,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								32,
+							},
+							uuid = "6c24d3ac-9a13-46b4-a43e-32bf04c73cea",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 137.8,
+				name = "Dark Missinary",
+				timeRange = true,
+				timelineIndex = 19,
+				timerOffset = -10,
+				timerStartOffset = -10,
+				uuid = "a1cc8008-ff51-fc1d-9340-b6c6749d68b3",
+				version = 2,
+			},
+		},
 		
 		{
 			data = 
@@ -99,7 +169,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "d509fc50-866e-82e0-a683-7f673386a79e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -113,7 +183,7 @@ local tbl =
 								19,
 							},
 							uuid = "f7efa3e3-3217-73f2-af99-4b22c2a1ac7c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -128,76 +198,6 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 2,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							conditions = 
-							{
-								
-								{
-									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-									true,
-								},
-								
-								{
-									"6c24d3ac-9a13-46b4-a43e-32bf04c73cea",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								32,
-							},
-							uuid = "6c24d3ac-9a13-46b4-a43e-32bf04c73cea",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 137.8,
-				name = "Dark Missinary",
-				timeRange = true,
-				timelineIndex = 19,
-				timerOffset = -10,
-				timerStartOffset = -10,
-				uuid = "a1cc8008-ff51-fc1d-9340-b6c6749d68b3",
-				version = 2,
-			},
 		},
 		
 		{
@@ -241,7 +241,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -255,7 +255,7 @@ local tbl =
 								21,
 							},
 							uuid = "006ba683-bc0b-419b-96e7-be67a9c9b228",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -310,7 +310,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -324,7 +324,7 @@ local tbl =
 								37,
 							},
 							uuid = "7f8d2501-7819-d791-8621-aa9a67d3b436",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -378,7 +378,7 @@ local tbl =
 							buffCheckType = 2,
 							buffID = 1193,
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -393,6 +393,76 @@ local tbl =
 	},
 	[39] = 
 	{
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16471,
+							conditions = 
+							{
+								
+								{
+									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+									true,
+								},
+								
+								{
+									"6c24d3ac-9a13-46b4-a43e-32bf04c73cea",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 16471,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								32,
+							},
+							uuid = "6c24d3ac-9a13-46b4-a43e-32bf04c73cea",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 1026.4,
+				name = "Dark Missinary",
+				timeRange = true,
+				timelineIndex = 39,
+				timerOffset = -10,
+				timerStartOffset = -10,
+				uuid = "a78627b0-6a37-56ed-9e3c-4bf9422029bb",
+				version = 2,
+			},
+		},
 		
 		{
 			data = 
@@ -436,7 +506,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "d509fc50-866e-82e0-a683-7f673386a79e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -450,7 +520,7 @@ local tbl =
 								19,
 							},
 							uuid = "f7efa3e3-3217-73f2-af99-4b22c2a1ac7c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -465,76 +535,6 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 2,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							conditions = 
-							{
-								
-								{
-									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-									true,
-								},
-								
-								{
-									"6c24d3ac-9a13-46b4-a43e-32bf04c73cea",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								32,
-							},
-							uuid = "6c24d3ac-9a13-46b4-a43e-32bf04c73cea",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 1026.4,
-				name = "Dark Missinary",
-				timeRange = true,
-				timelineIndex = 39,
-				timerOffset = -10,
-				timerStartOffset = -10,
-				uuid = "a78627b0-6a37-56ed-9e3c-4bf9422029bb",
-				version = 2,
-			},
 		},
 		
 		{
@@ -578,7 +578,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -592,7 +592,7 @@ local tbl =
 								21,
 							},
 							uuid = "006ba683-bc0b-419b-96e7-be67a9c9b228",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -647,7 +647,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -661,7 +661,7 @@ local tbl =
 								37,
 							},
 							uuid = "7f8d2501-7819-d791-8621-aa9a67d3b436",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -715,7 +715,7 @@ local tbl =
 							buffCheckType = 2,
 							buffID = 1193,
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -767,7 +767,7 @@ local tbl =
 							buffCheckType = 2,
 							buffID = 1193,
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -783,60 +783,6 @@ local tbl =
 	},
 	[62] = 
 	{
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 3540,
-							conditions = 
-							{
-								
-								{
-									"d509fc50-866e-82e0-a683-7f673386a79e",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
-							ignoreWeaveRules = true,
-							uuid = "208d8d0c-038a-0156-ae05-da413fbdfa98",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 3540,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "d509fc50-866e-82e0-a683-7f673386a79e",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 2144.9,
-				name = "Veil",
-				timeRange = true,
-				timelineIndex = 62,
-				timerEndOffset = -1,
-				timerOffset = -10,
-				timerStartOffset = -10,
-				uuid = "c31cbf47-8d40-ca13-aa57-b555d904f62b",
-				version = 2,
-			},
-			inheritedIndex = 2,
-		},
 		
 		{
 			data = 
@@ -879,7 +825,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -893,7 +839,7 @@ local tbl =
 								32,
 							},
 							uuid = "6c24d3ac-9a13-46b4-a43e-32bf04c73cea",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -906,6 +852,60 @@ local tbl =
 				uuid = "f1d240ed-c6a8-ebb5-a66c-bd1470ed9ada",
 				version = 2,
 			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 3540,
+							conditions = 
+							{
+								
+								{
+									"d509fc50-866e-82e0-a683-7f673386a79e",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_CD",
+							ignoreWeaveRules = true,
+							uuid = "208d8d0c-038a-0156-ae05-da413fbdfa98",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 3540,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "d509fc50-866e-82e0-a683-7f673386a79e",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 2144.9,
+				name = "Veil",
+				timeRange = true,
+				timelineIndex = 62,
+				timerEndOffset = -1,
+				timerOffset = -10,
+				timerStartOffset = -10,
+				uuid = "c31cbf47-8d40-ca13-aa57-b555d904f62b",
+				version = 2,
+			},
+			inheritedIndex = 2,
 		},
 		
 		{
@@ -949,7 +949,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -963,7 +963,7 @@ local tbl =
 								21,
 							},
 							uuid = "006ba683-bc0b-419b-96e7-be67a9c9b228",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1018,7 +1018,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1032,7 +1032,7 @@ local tbl =
 								37,
 							},
 							uuid = "7f8d2501-7819-d791-8621-aa9a67d3b436",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1086,7 +1086,7 @@ local tbl =
 							buffCheckType = 2,
 							buffID = 1193,
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1139,7 +1139,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "d509fc50-866e-82e0-a683-7f673386a79e",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1197,7 +1197,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1211,7 +1211,7 @@ local tbl =
 								32,
 							},
 							uuid = "6c24d3ac-9a13-46b4-a43e-32bf04c73cea",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1267,7 +1267,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1281,7 +1281,7 @@ local tbl =
 								21,
 							},
 							uuid = "006ba683-bc0b-419b-96e7-be67a9c9b228",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1336,7 +1336,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1350,7 +1350,7 @@ local tbl =
 								37,
 							},
 							uuid = "7f8d2501-7819-d791-8621-aa9a67d3b436",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1368,8 +1368,8 @@ local tbl =
 	inheritedProfiles = 
 	{
 	},
-	mapID = 1196,
-	version = 2,
+	timelineName = "valigarmanda-ex",
+	version = "1.0.2",
 }
 
 

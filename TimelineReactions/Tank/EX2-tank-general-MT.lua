@@ -39,7 +39,7 @@ local tbl =
 							buffCheckType = 2,
 							buffID = 1193,
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -91,7 +91,7 @@ local tbl =
 							buffCheckType = 2,
 							buffID = 1193,
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -146,7 +146,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "d509fc50-866e-82e0-a683-7f673386a79e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -160,7 +160,7 @@ local tbl =
 								19,
 							},
 							uuid = "f7efa3e3-3217-73f2-af99-4b22c2a1ac7c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -218,7 +218,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -232,7 +232,7 @@ local tbl =
 								32,
 							},
 							uuid = "6c24d3ac-9a13-46b4-a43e-32bf04c73cea",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -243,75 +243,6 @@ local tbl =
 				timerOffset = -10,
 				timerStartOffset = -10,
 				uuid = "a284025e-1097-2968-8ffb-b17b1308990b",
-				version = 2,
-			},
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7388,
-							conditions = 
-							{
-								
-								{
-									"c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
-									true,
-								},
-								
-								{
-									"006ba683-bc0b-419b-96e7-be67a9c9b228",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "83ae2ac2-4e1e-673e-befc-12d5802ce1cd",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7388,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								21,
-							},
-							uuid = "006ba683-bc0b-419b-96e7-be67a9c9b228",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 74.2,
-				name = "Shake it off",
-				timeRange = true,
-				timelineIndex = 11,
-				timerStartOffset = -10,
-				uuid = "4cc80723-13e3-f68f-a5a7-c4aad83a7c23",
 				version = 2,
 			},
 		},
@@ -357,7 +288,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -371,7 +302,7 @@ local tbl =
 								37,
 							},
 							uuid = "7f8d2501-7819-d791-8621-aa9a67d3b436",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -384,6 +315,75 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 4,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7388,
+							conditions = 
+							{
+								
+								{
+									"c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
+									true,
+								},
+								
+								{
+									"006ba683-bc0b-419b-96e7-be67a9c9b228",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "83ae2ac2-4e1e-673e-befc-12d5802ce1cd",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7388,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								21,
+							},
+							uuid = "006ba683-bc0b-419b-96e7-be67a9c9b228",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 74.2,
+				name = "Shake it off",
+				timeRange = true,
+				timelineIndex = 11,
+				timerStartOffset = -10,
+				uuid = "4cc80723-13e3-f68f-a5a7-c4aad83a7c23",
+				version = 2,
+			},
 		},
 	},
 	[22] = 
@@ -425,7 +425,7 @@ local tbl =
 							buffCheckType = 2,
 							buffID = 1193,
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -440,55 +440,6 @@ local tbl =
 	},
 	[32] = 
 	{
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7535,
-							conditions = 
-							{
-								
-								{
-									"5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
-							ignoreWeaveRules = true,
-							targetType = "Current Target",
-							uuid = "c9c9cc18-aa2e-c48a-bebe-6ab6f4e7c114",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							buffCheckType = 2,
-							buffID = 1193,
-							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 202.4,
-				name = "Reprisal",
-				timelineIndex = 32,
-				timerOffset = -5,
-				uuid = "57a6d501-b518-8d22-bcf7-15e62dea3638",
-				version = 2,
-			},
-		},
 		
 		{
 			data = 
@@ -532,7 +483,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "d509fc50-866e-82e0-a683-7f673386a79e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -546,7 +497,7 @@ local tbl =
 								19,
 							},
 							uuid = "f7efa3e3-3217-73f2-af99-4b22c2a1ac7c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -561,6 +512,55 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7535,
+							conditions = 
+							{
+								
+								{
+									"5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_CD",
+							ignoreWeaveRules = true,
+							targetType = "Current Target",
+							uuid = "c9c9cc18-aa2e-c48a-bebe-6ab6f4e7c114",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							buffCheckType = 2,
+							buffID = 1193,
+							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 202.4,
+				name = "Reprisal",
+				timelineIndex = 32,
+				timerOffset = -5,
+				uuid = "57a6d501-b518-8d22-bcf7-15e62dea3638",
+				version = 2,
+			},
 		},
 		
 		{
@@ -604,7 +604,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -618,7 +618,7 @@ local tbl =
 								32,
 							},
 							uuid = "6c24d3ac-9a13-46b4-a43e-32bf04c73cea",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -629,75 +629,6 @@ local tbl =
 				timerOffset = -10,
 				timerStartOffset = -10,
 				uuid = "7760a679-7f90-0fca-bbcf-ac7bcea82b5e",
-				version = 2,
-			},
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7388,
-							conditions = 
-							{
-								
-								{
-									"c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
-									true,
-								},
-								
-								{
-									"006ba683-bc0b-419b-96e7-be67a9c9b228",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "83ae2ac2-4e1e-673e-befc-12d5802ce1cd",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7388,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								21,
-							},
-							uuid = "006ba683-bc0b-419b-96e7-be67a9c9b228",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 202.4,
-				name = "Shake it off",
-				timeRange = true,
-				timelineIndex = 32,
-				timerStartOffset = -10,
-				uuid = "1e9f14c8-0df4-23c9-a107-e32bb114eeaa",
 				version = 2,
 			},
 		},
@@ -743,7 +674,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -757,7 +688,7 @@ local tbl =
 								37,
 							},
 							uuid = "7f8d2501-7819-d791-8621-aa9a67d3b436",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -770,6 +701,75 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 4,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7388,
+							conditions = 
+							{
+								
+								{
+									"c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
+									true,
+								},
+								
+								{
+									"006ba683-bc0b-419b-96e7-be67a9c9b228",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "83ae2ac2-4e1e-673e-befc-12d5802ce1cd",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7388,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								21,
+							},
+							uuid = "006ba683-bc0b-419b-96e7-be67a9c9b228",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 202.4,
+				name = "Shake it off",
+				timeRange = true,
+				timelineIndex = 32,
+				timerStartOffset = -10,
+				uuid = "1e9f14c8-0df4-23c9-a107-e32bb114eeaa",
+				version = 2,
+			},
 		},
 	},
 	[34] = 
@@ -811,7 +811,7 @@ local tbl =
 							buffCheckType = 2,
 							buffID = 1193,
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -863,7 +863,7 @@ local tbl =
 							buffCheckType = 2,
 							buffID = 1193,
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -921,7 +921,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "d509fc50-866e-82e0-a683-7f673386a79e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -935,7 +935,7 @@ local tbl =
 								19,
 							},
 							uuid = "f7efa3e3-3217-73f2-af99-4b22c2a1ac7c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -993,7 +993,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1007,7 +1007,7 @@ local tbl =
 								32,
 							},
 							uuid = "6c24d3ac-9a13-46b4-a43e-32bf04c73cea",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1063,7 +1063,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1077,7 +1077,7 @@ local tbl =
 								21,
 							},
 							uuid = "006ba683-bc0b-419b-96e7-be67a9c9b228",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1132,7 +1132,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1146,7 +1146,7 @@ local tbl =
 								37,
 							},
 							uuid = "7f8d2501-7819-d791-8621-aa9a67d3b436",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1200,7 +1200,7 @@ local tbl =
 							buffCheckType = 2,
 							buffID = 1193,
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1258,7 +1258,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "d509fc50-866e-82e0-a683-7f673386a79e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1272,7 +1272,7 @@ local tbl =
 								19,
 							},
 							uuid = "f7efa3e3-3217-73f2-af99-4b22c2a1ac7c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1330,7 +1330,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1344,7 +1344,7 @@ local tbl =
 								32,
 							},
 							uuid = "6c24d3ac-9a13-46b4-a43e-32bf04c73cea",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1400,7 +1400,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1414,7 +1414,7 @@ local tbl =
 								21,
 							},
 							uuid = "006ba683-bc0b-419b-96e7-be67a9c9b228",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1469,7 +1469,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1483,7 +1483,7 @@ local tbl =
 								37,
 							},
 							uuid = "7f8d2501-7819-d791-8621-aa9a67d3b436",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1537,7 +1537,7 @@ local tbl =
 							buffCheckType = 2,
 							buffID = 1193,
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1552,55 +1552,6 @@ local tbl =
 	},
 	[80] = 
 	{
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7535,
-							conditions = 
-							{
-								
-								{
-									"5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-									true,
-								},
-							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
-							ignoreWeaveRules = true,
-							targetType = "Current Target",
-							uuid = "c9c9cc18-aa2e-c48a-bebe-6ab6f4e7c114",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							buffCheckType = 2,
-							buffID = 1193,
-							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 573.5,
-				name = "Reprisal",
-				timelineIndex = 80,
-				timerOffset = -5,
-				uuid = "edb99ca4-2bf5-a8d9-a04a-f8d81d2d0a33",
-				version = 2,
-			},
-		},
 		
 		{
 			data = 
@@ -1644,7 +1595,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "d509fc50-866e-82e0-a683-7f673386a79e",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1658,7 +1609,7 @@ local tbl =
 								19,
 							},
 							uuid = "f7efa3e3-3217-73f2-af99-4b22c2a1ac7c",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1673,6 +1624,55 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 1,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7535,
+							conditions = 
+							{
+								
+								{
+									"5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_CD",
+							ignoreWeaveRules = true,
+							targetType = "Current Target",
+							uuid = "c9c9cc18-aa2e-c48a-bebe-6ab6f4e7c114",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							buffCheckType = 2,
+							buffID = 1193,
+							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 573.5,
+				name = "Reprisal",
+				timelineIndex = 80,
+				timerOffset = -5,
+				uuid = "edb99ca4-2bf5-a8d9-a04a-f8d81d2d0a33",
+				version = 2,
+			},
 		},
 		
 		{
@@ -1716,7 +1716,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1730,7 +1730,7 @@ local tbl =
 								32,
 							},
 							uuid = "6c24d3ac-9a13-46b4-a43e-32bf04c73cea",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1741,75 +1741,6 @@ local tbl =
 				timerOffset = -10,
 				timerStartOffset = -10,
 				uuid = "0614dcb5-efeb-6925-b315-1920abc89d9f",
-				version = 2,
-			},
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7388,
-							conditions = 
-							{
-								
-								{
-									"c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
-									true,
-								},
-								
-								{
-									"006ba683-bc0b-419b-96e7-be67a9c9b228",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "83ae2ac2-4e1e-673e-befc-12d5802ce1cd",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 7388,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
-							version = 2,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								21,
-							},
-							uuid = "006ba683-bc0b-419b-96e7-be67a9c9b228",
-							version = 2,
-						},
-					},
-				},
-				mechanicTime = 573.5,
-				name = "Shake it off",
-				timeRange = true,
-				timelineIndex = 80,
-				timerStartOffset = -10,
-				uuid = "dd9fc94c-0a1d-154a-aeed-13237e7123f5",
 				version = 2,
 			},
 		},
@@ -1855,7 +1786,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 4,
 							uuid = "a810d2af-ef39-5b67-9d5f-95b37d750c7a",
-							version = 2,
+							version = 3,
 						},
 					},
 					
@@ -1869,7 +1800,7 @@ local tbl =
 								37,
 							},
 							uuid = "7f8d2501-7819-d791-8621-aa9a67d3b436",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1882,6 +1813,75 @@ local tbl =
 				version = 2,
 			},
 			inheritedIndex = 4,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7388,
+							conditions = 
+							{
+								
+								{
+									"c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
+									true,
+								},
+								
+								{
+									"006ba683-bc0b-419b-96e7-be67a9c9b228",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "83ae2ac2-4e1e-673e-befc-12d5802ce1cd",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7388,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "c59381a9-a0cc-60ea-8a36-f27fa7afb9c0",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								21,
+							},
+							uuid = "006ba683-bc0b-419b-96e7-be67a9c9b228",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 573.5,
+				name = "Shake it off",
+				timeRange = true,
+				timelineIndex = 80,
+				timerStartOffset = -10,
+				uuid = "dd9fc94c-0a1d-154a-aeed-13237e7123f5",
+				version = 2,
+			},
 		},
 	},
 	[87] = 
@@ -1923,7 +1923,7 @@ local tbl =
 							buffCheckType = 2,
 							buffID = 1193,
 							uuid = "5d8c1a06-2729-6214-9cb3-bf4683e9f41f",
-							version = 2,
+							version = 3,
 						},
 					},
 				},
@@ -1939,8 +1939,8 @@ local tbl =
 	inheritedProfiles = 
 	{
 	},
-	mapID = 1201,
-	version = 2,
+	timelineName = "zoraal-ja-ex",
+	version = "1.0.2",
 }
 
 

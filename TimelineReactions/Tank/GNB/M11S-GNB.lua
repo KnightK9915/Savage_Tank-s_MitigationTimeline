@@ -2980,17 +2980,6 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
-				name = "Tank\\M11S-Guide",
-				uuid = "c754cf58-7698-076c-1f60-cd9627a61848",
-			},
-			inheritanceRoot = "Tank\\M11S-Guide",
-			objectType = "folder",
-		},
-		
-		{
-			data = 
-			{
-				displayPath = "",
 				name = "store\\anyone\\savage6\\m11s\\modules\\optimization",
 				uuid = "fdd91c15-0163-0961-e083-0d232861b105",
 			},

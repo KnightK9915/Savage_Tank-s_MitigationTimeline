@@ -139,6 +139,132 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 16471,
+							conditions = 
+							{
+								
+								{
+									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
+									true,
+								},
+								
+								{
+									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+									true,
+								},
+								
+								{
+									"322dd20f-009d-0bff-941f-f877ce997638",
+									true,
+								},
+								
+								{
+									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+									true,
+								},
+								
+								{
+									"12a75b3f-682f-eac6-8ded-0a71d3e61687",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16471,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1362,
+								1839,
+							},
+							category = "Self",
+							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+							version = 3,
+						},
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								32,
+							},
+							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
+							name = "ST group",
+							uuid = "12a75b3f-682f-eac6-8ded-0a71d3e61687",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 14.2,
+				name = "Dark Missinary",
+				timeRange = true,
+				timelineIndex = 2,
+				timerOffset = -10,
+				timerStartOffset = -4.5,
+				uuid = "56b08b28-a6f6-b519-b7c2-1cf07f4faa1d",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
 							actionID = 16160,
 							conditions = 
 							{
@@ -253,133 +379,7 @@ local tbl =
 				uuid = "70230c4b-204f-7351-9c12-2df24665f2b3",
 				version = 2,
 			},
-			inheritedIndex = 4,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							conditions = 
-							{
-								
-								{
-									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
-									true,
-								},
-								
-								{
-									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-									true,
-								},
-								
-								{
-									"322dd20f-009d-0bff-941f-f877ce997638",
-									true,
-								},
-								
-								{
-									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-									true,
-								},
-								
-								{
-									"12a75b3f-682f-eac6-8ded-0a71d3e61687",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								32,
-							},
-							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1362,
-								1839,
-							},
-							category = "Self",
-							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"STgroup\")) or false",
-							name = "ST group",
-							uuid = "12a75b3f-682f-eac6-8ded-0a71d3e61687",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 14.2,
-				name = "Dark Missinary",
-				timeRange = true,
-				timelineIndex = 2,
-				timerOffset = -10,
-				timerStartOffset = -4.5,
-				uuid = "56b08b28-a6f6-b519-b7c2-1cf07f4faa1d",
-				version = 2,
-			},
+			inheritedIndex = 3,
 		},
 		
 		{
@@ -457,20 +457,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								21,
-							},
-							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffID = 1457,
 							buffIDList = 
@@ -484,6 +470,20 @@ local tbl =
 							version = 3,
 						},
 						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								21,
+							},
+							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
+							version = 3,
+						},
 					},
 					
 					{
@@ -1751,6 +1751,116 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 16471,
+							conditions = 
+							{
+								
+								{
+									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
+									true,
+								},
+								
+								{
+									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+									true,
+								},
+								
+								{
+									"322dd20f-009d-0bff-941f-f877ce997638",
+									true,
+								},
+								
+								{
+									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16471,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1362,
+								1839,
+							},
+							category = "Self",
+							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+							version = 3,
+						},
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								32,
+							},
+							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 141.2,
+				name = "Dark Missinary",
+				timeRange = true,
+				timelineIndex = 20,
+				timerOffset = -10,
+				timerStartOffset = -8.5,
+				uuid = "c2d92e5e-3fd8-a6c5-ba18-696d01a7ca74",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
 							actionID = 16160,
 							conditions = 
 							{
@@ -1850,117 +1960,7 @@ local tbl =
 				uuid = "dd198391-3e31-20fa-acc7-5f4a4eae018e",
 				version = 2,
 			},
-			inheritedIndex = 4,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							conditions = 
-							{
-								
-								{
-									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
-									true,
-								},
-								
-								{
-									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-									true,
-								},
-								
-								{
-									"322dd20f-009d-0bff-941f-f877ce997638",
-									true,
-								},
-								
-								{
-									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								32,
-							},
-							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1362,
-								1839,
-							},
-							category = "Self",
-							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-				},
-				mechanicTime = 141.2,
-				name = "Dark Missinary",
-				timeRange = true,
-				timelineIndex = 20,
-				timerOffset = -10,
-				timerStartOffset = -8.5,
-				uuid = "c2d92e5e-3fd8-a6c5-ba18-696d01a7ca74",
-				version = 2,
-			},
+			inheritedIndex = 3,
 		},
 		
 		{
@@ -2033,20 +2033,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								21,
-							},
-							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffID = 1457,
 							buffIDList = 
@@ -2060,6 +2046,20 @@ local tbl =
 							version = 3,
 						},
 						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								21,
+							},
+							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
+							version = 3,
+						},
 					},
 				},
 				mechanicTime = 141.2,
@@ -3039,7 +3039,7 @@ local tbl =
 				uuid = "1d941314-8daf-88c9-8cf1-24a82caa478b",
 				version = 2,
 			},
-			inheritedIndex = 4,
+			inheritedIndex = 3,
 		},
 	},
 	[35] = 
@@ -3111,7 +3111,7 @@ local tbl =
 				uuid = "1150522f-31cd-9928-bb9f-c4fdaf4078dd",
 				version = 2,
 			},
-			inheritedIndex = 3,
+			inheritedIndex = 1,
 		},
 	},
 	[42] = 
@@ -3267,6 +3267,116 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 16471,
+							conditions = 
+							{
+								
+								{
+									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
+									true,
+								},
+								
+								{
+									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+									true,
+								},
+								
+								{
+									"322dd20f-009d-0bff-941f-f877ce997638",
+									true,
+								},
+								
+								{
+									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16471,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1362,
+								1839,
+							},
+							category = "Self",
+							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+							version = 3,
+						},
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								32,
+							},
+							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 519.7,
+				name = "Dark Missinary",
+				timeRange = true,
+				timelineIndex = 45,
+				timerOffset = -10,
+				timerStartOffset = -13.5,
+				uuid = "d3141af8-ccd4-9f54-a821-4d73690faf65",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
 							actionID = 16160,
 							conditions = 
 							{
@@ -3378,116 +3488,6 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 16471,
-							conditions = 
-							{
-								
-								{
-									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
-									true,
-								},
-								
-								{
-									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-									true,
-								},
-								
-								{
-									"322dd20f-009d-0bff-941f-f877ce997638",
-									true,
-								},
-								
-								{
-									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								32,
-							},
-							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1362,
-								1839,
-							},
-							category = "Self",
-							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-				},
-				mechanicTime = 519.7,
-				name = "Dark Missinary",
-				timeRange = true,
-				timelineIndex = 45,
-				timerOffset = -10,
-				timerStartOffset = -13.5,
-				uuid = "d3141af8-ccd4-9f54-a821-4d73690faf65",
-				version = 2,
-			},
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
 							actionID = 7388,
 							conditions = 
 							{
@@ -3549,20 +3549,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								21,
-							},
-							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffID = 1457,
 							buffIDList = 
@@ -3576,6 +3562,20 @@ local tbl =
 							version = 3,
 						},
 						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								21,
+							},
+							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
+							version = 3,
+						},
 					},
 				},
 				mechanicTime = 519.7,
@@ -3871,6 +3871,119 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 3540,
+							conditions = 
+							{
+								
+								{
+									"6a49330b-844e-31fa-96c9-18ecbe6b49bd",
+									true,
+								},
+								
+								{
+									"d509fc50-866e-82e0-a683-7f673386a79e",
+									true,
+								},
+								
+								{
+									"28cd0d5b-62ee-dcf0-9a27-a18b72f8e80d",
+									true,
+								},
+								
+								{
+									"a787167c-e665-8709-84d0-298a7dbe954a",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_CD",
+							ignoreWeaveRules = true,
+							uuid = "208d8d0c-038a-0156-ae05-da413fbdfa98",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "6a49330b-844e-31fa-96c9-18ecbe6b49bd",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							actionID = 7385,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "d509fc50-866e-82e0-a683-7f673386a79e",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								19,
+							},
+							uuid = "28cd0d5b-62ee-dcf0-9a27-a18b72f8e80d",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1839,
+								1894,
+								1362,
+							},
+							category = "Self",
+							uuid = "a787167c-e665-8709-84d0-298a7dbe954a",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 593.6,
+				name = "PoA",
+				timeRange = true,
+				timelineIndex = 55,
+				timerEndOffset = 3,
+				timerOffset = -10,
+				timerStartOffset = -1.5,
+				uuid = "fa11e722-5c00-ec2a-a3fc-e52b64bafcf3",
+				version = 2,
+			},
+			inheritedIndex = 2,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
 							actionID = 16160,
 							conditions = 
 							{
@@ -3982,116 +4095,6 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 16471,
-							conditions = 
-							{
-								
-								{
-									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
-									true,
-								},
-								
-								{
-									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-									true,
-								},
-								
-								{
-									"322dd20f-009d-0bff-941f-f877ce997638",
-									true,
-								},
-								
-								{
-									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								32,
-							},
-							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1362,
-								1839,
-							},
-							category = "Self",
-							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-				},
-				mechanicTime = 593.6,
-				name = "Dark Missinary",
-				timeRange = true,
-				timelineIndex = 55,
-				timerOffset = -10,
-				timerStartOffset = -6.5,
-				uuid = "5adeafdf-a202-6f11-ab21-c988ab150d10",
-				version = 2,
-			},
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
 							actionID = 7388,
 							conditions = 
 							{
@@ -4153,20 +4156,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								21,
-							},
-							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffID = 1457,
 							buffIDList = 
@@ -4180,6 +4169,20 @@ local tbl =
 							version = 3,
 						},
 						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								21,
+							},
+							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
+							version = 3,
+						},
 					},
 				},
 				mechanicTime = 593.6,
@@ -4293,34 +4296,33 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 3540,
+							actionID = 16471,
 							conditions = 
 							{
 								
 								{
-									"6a49330b-844e-31fa-96c9-18ecbe6b49bd",
+									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
 									true,
 								},
 								
 								{
-									"d509fc50-866e-82e0-a683-7f673386a79e",
+									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
 									true,
 								},
 								
 								{
-									"28cd0d5b-62ee-dcf0-9a27-a18b72f8e80d",
+									"322dd20f-009d-0bff-941f-f877ce997638",
 									true,
 								},
 								
 								{
-									"a787167c-e665-8709-84d0-298a7dbe954a",
+									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
 									true,
 								},
 							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuDRK3_CD",
 							ignoreWeaveRules = true,
-							uuid = "208d8d0c-038a-0156-ae05-da413fbdfa98",
+							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
 							version = 2.1,
 						},
 					},
@@ -4334,7 +4336,7 @@ local tbl =
 							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
-							uuid = "6a49330b-844e-31fa-96c9-18ecbe6b49bd",
+							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
 							version = 3,
 						},
 						inheritedIndex = 1,
@@ -4343,25 +4345,11 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 7385,
+							actionID = 16471,
 							category = "Self",
 							comparator = 2,
 							conditionType = 4,
-							uuid = "d509fc50-866e-82e0-a683-7f673386a79e",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								19,
-							},
-							uuid = "28cd0d5b-62ee-dcf0-9a27-a18b72f8e80d",
+							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
 							version = 3,
 						},
 					},
@@ -4374,27 +4362,39 @@ local tbl =
 							buffIDList = 
 							{
 								1457,
-								1839,
-								1894,
 								1362,
+								1839,
 							},
 							category = "Self",
-							uuid = "a787167c-e665-8709-84d0-298a7dbe954a",
+							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+							version = 3,
+						},
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								32,
+							},
+							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
 							version = 3,
 						},
 					},
 				},
 				mechanicTime = 593.6,
-				name = "PoA",
+				name = "Dark Missinary",
 				timeRange = true,
 				timelineIndex = 55,
-				timerEndOffset = 3,
 				timerOffset = -10,
-				timerStartOffset = -1.5,
-				uuid = "fa11e722-5c00-ec2a-a3fc-e52b64bafcf3",
+				timerStartOffset = -6.5,
+				uuid = "5adeafdf-a202-6f11-ab21-c988ab150d10",
 				version = 2,
 			},
-			inheritedIndex = 1,
 		},
 	},
 	[61] = 
@@ -4835,6 +4835,116 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 16471,
+							conditions = 
+							{
+								
+								{
+									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
+									true,
+								},
+								
+								{
+									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+									true,
+								},
+								
+								{
+									"322dd20f-009d-0bff-941f-f877ce997638",
+									true,
+								},
+								
+								{
+									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16471,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1362,
+								1839,
+							},
+							category = "Self",
+							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+							version = 3,
+						},
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								32,
+							},
+							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 664.2,
+				name = "Dark Missinary",
+				timeRange = true,
+				timelineIndex = 64,
+				timerOffset = -10,
+				timerStartOffset = -13.5,
+				uuid = "e598b8b4-eb83-9a44-a0c4-4c888babbc74",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
 							actionID = 16160,
 							conditions = 
 							{
@@ -4946,116 +5056,6 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 16471,
-							conditions = 
-							{
-								
-								{
-									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
-									true,
-								},
-								
-								{
-									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-									true,
-								},
-								
-								{
-									"322dd20f-009d-0bff-941f-f877ce997638",
-									true,
-								},
-								
-								{
-									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								32,
-							},
-							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1362,
-								1839,
-							},
-							category = "Self",
-							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-				},
-				mechanicTime = 664.2,
-				name = "Dark Missinary",
-				timeRange = true,
-				timelineIndex = 64,
-				timerOffset = -10,
-				timerStartOffset = -13.5,
-				uuid = "e598b8b4-eb83-9a44-a0c4-4c888babbc74",
-				version = 2,
-			},
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
 							actionID = 7388,
 							conditions = 
 							{
@@ -5117,20 +5117,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								21,
-							},
-							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffID = 1457,
 							buffIDList = 
@@ -5144,6 +5130,20 @@ local tbl =
 							version = 3,
 						},
 						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								21,
+							},
+							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
+							version = 3,
+						},
 					},
 				},
 				mechanicTime = 664.2,
@@ -5700,6 +5700,119 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 3540,
+							conditions = 
+							{
+								
+								{
+									"6a49330b-844e-31fa-96c9-18ecbe6b49bd",
+									true,
+								},
+								
+								{
+									"d509fc50-866e-82e0-a683-7f673386a79e",
+									true,
+								},
+								
+								{
+									"28cd0d5b-62ee-dcf0-9a27-a18b72f8e80d",
+									true,
+								},
+								
+								{
+									"a787167c-e665-8709-84d0-298a7dbe954a",
+									true,
+								},
+							},
+							endIfUsed = true,
+							gVar = "ACR_RikuPLD3_CD",
+							ignoreWeaveRules = true,
+							uuid = "208d8d0c-038a-0156-ae05-da413fbdfa98",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "6a49330b-844e-31fa-96c9-18ecbe6b49bd",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							actionID = 7385,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "d509fc50-866e-82e0-a683-7f673386a79e",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								19,
+							},
+							uuid = "28cd0d5b-62ee-dcf0-9a27-a18b72f8e80d",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1839,
+								1894,
+								1362,
+							},
+							category = "Self",
+							uuid = "a787167c-e665-8709-84d0-298a7dbe954a",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 760.4,
+				name = "PoA",
+				timeRange = true,
+				timelineIndex = 76,
+				timerEndOffset = 3,
+				timerOffset = -10,
+				timerStartOffset = -1.5,
+				uuid = "c5cdc083-88c1-c6f1-855e-3debab1381f5",
+				version = 2,
+			},
+			inheritedIndex = 2,
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
 							actionID = 16160,
 							conditions = 
 							{
@@ -5811,116 +5924,6 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 16471,
-							conditions = 
-							{
-								
-								{
-									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
-									true,
-								},
-								
-								{
-									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-									true,
-								},
-								
-								{
-									"322dd20f-009d-0bff-941f-f877ce997638",
-									true,
-								},
-								
-								{
-									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								32,
-							},
-							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1362,
-								1839,
-							},
-							category = "Self",
-							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-				},
-				mechanicTime = 760.4,
-				name = "Dark Missinary",
-				timeRange = true,
-				timelineIndex = 76,
-				timerOffset = -10,
-				timerStartOffset = -6.5,
-				uuid = "1758dbde-062d-4795-9b2f-21f464431547",
-				version = 2,
-			},
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
 							actionID = 7388,
 							conditions = 
 							{
@@ -5982,20 +5985,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								21,
-							},
-							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffID = 1457,
 							buffIDList = 
@@ -6009,6 +5998,20 @@ local tbl =
 							version = 3,
 						},
 						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								21,
+							},
+							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
+							version = 3,
+						},
 					},
 				},
 				mechanicTime = 760.4,
@@ -6122,34 +6125,33 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 3540,
+							actionID = 16471,
 							conditions = 
 							{
 								
 								{
-									"6a49330b-844e-31fa-96c9-18ecbe6b49bd",
+									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
 									true,
 								},
 								
 								{
-									"d509fc50-866e-82e0-a683-7f673386a79e",
+									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
 									true,
 								},
 								
 								{
-									"28cd0d5b-62ee-dcf0-9a27-a18b72f8e80d",
+									"322dd20f-009d-0bff-941f-f877ce997638",
 									true,
 								},
 								
 								{
-									"a787167c-e665-8709-84d0-298a7dbe954a",
+									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
 									true,
 								},
 							},
-							endIfUsed = true,
-							gVar = "ACR_RikuPLD3_CD",
+							gVar = "ACR_RikuDRK3_CD",
 							ignoreWeaveRules = true,
-							uuid = "208d8d0c-038a-0156-ae05-da413fbdfa98",
+							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
 							version = 2.1,
 						},
 					},
@@ -6163,7 +6165,7 @@ local tbl =
 							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning",
 							name = "Bot Running",
-							uuid = "6a49330b-844e-31fa-96c9-18ecbe6b49bd",
+							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
 							version = 3,
 						},
 						inheritedIndex = 1,
@@ -6172,25 +6174,11 @@ local tbl =
 					{
 						data = 
 						{
-							actionID = 7385,
+							actionID = 16471,
 							category = "Self",
 							comparator = 2,
 							conditionType = 4,
-							uuid = "d509fc50-866e-82e0-a683-7f673386a79e",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								19,
-							},
-							uuid = "28cd0d5b-62ee-dcf0-9a27-a18b72f8e80d",
+							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
 							version = 3,
 						},
 					},
@@ -6203,27 +6191,39 @@ local tbl =
 							buffIDList = 
 							{
 								1457,
-								1839,
-								1894,
 								1362,
+								1839,
 							},
 							category = "Self",
-							uuid = "a787167c-e665-8709-84d0-298a7dbe954a",
+							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+							version = 3,
+						},
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								32,
+							},
+							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
 							version = 3,
 						},
 					},
 				},
 				mechanicTime = 760.4,
-				name = "PoA",
+				name = "Dark Missinary",
 				timeRange = true,
 				timelineIndex = 76,
-				timerEndOffset = 3,
 				timerOffset = -10,
-				timerStartOffset = -1.5,
-				uuid = "c5cdc083-88c1-c6f1-855e-3debab1381f5",
+				timerStartOffset = -6.5,
+				uuid = "1758dbde-062d-4795-9b2f-21f464431547",
 				version = 2,
 			},
-			inheritedIndex = 1,
 		},
 	},
 	[80] = 
@@ -6748,6 +6748,132 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 16471,
+							conditions = 
+							{
+								
+								{
+									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
+									true,
+								},
+								
+								{
+									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+									true,
+								},
+								
+								{
+									"322dd20f-009d-0bff-941f-f877ce997638",
+									true,
+								},
+								
+								{
+									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+									true,
+								},
+								
+								{
+									"1999bfcf-40f2-9e8a-97af-0894b2e45fc4",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16471,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1362,
+								1839,
+							},
+							category = "Self",
+							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+							version = 3,
+						},
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								32,
+							},
+							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"MTgroup\")) or false",
+							name = "GroupMit MT",
+							uuid = "1999bfcf-40f2-9e8a-97af-0894b2e45fc4",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 847.9,
+				name = "Dark Missinary",
+				timeRange = true,
+				timelineIndex = 87,
+				timerOffset = -10,
+				timerStartOffset = -5.5,
+				uuid = "94143951-b55f-d47b-930e-8444f85aae43",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
 							actionID = 16160,
 							conditions = 
 							{
@@ -6863,133 +6989,7 @@ local tbl =
 				uuid = "bacdfb8a-fa0f-fa13-879a-8fdd1bdb7587",
 				version = 2,
 			},
-			inheritedIndex = 4,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							conditions = 
-							{
-								
-								{
-									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
-									true,
-								},
-								
-								{
-									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-									true,
-								},
-								
-								{
-									"322dd20f-009d-0bff-941f-f877ce997638",
-									true,
-								},
-								
-								{
-									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-									true,
-								},
-								
-								{
-									"1999bfcf-40f2-9e8a-97af-0894b2e45fc4",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								32,
-							},
-							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1362,
-								1839,
-							},
-							category = "Self",
-							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"MTgroup\")) or false",
-							name = "GroupMit MT",
-							uuid = "1999bfcf-40f2-9e8a-97af-0894b2e45fc4",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 847.9,
-				name = "Dark Missinary",
-				timeRange = true,
-				timelineIndex = 87,
-				timerOffset = -10,
-				timerStartOffset = -5.5,
-				uuid = "94143951-b55f-d47b-930e-8444f85aae43",
-				version = 2,
-			},
+			inheritedIndex = 3,
 		},
 		
 		{
@@ -7067,20 +7067,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								21,
-							},
-							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffID = 1457,
 							buffIDList = 
@@ -7094,6 +7080,20 @@ local tbl =
 							version = 3,
 						},
 						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								21,
+							},
+							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
+							version = 3,
+						},
 					},
 					
 					{
@@ -7348,6 +7348,132 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 16471,
+							conditions = 
+							{
+								
+								{
+									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
+									true,
+								},
+								
+								{
+									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+									true,
+								},
+								
+								{
+									"322dd20f-009d-0bff-941f-f877ce997638",
+									true,
+								},
+								
+								{
+									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+									true,
+								},
+								
+								{
+									"1999bfcf-40f2-9e8a-97af-0894b2e45fc4",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16471,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1362,
+								1839,
+							},
+							category = "Self",
+							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+							version = 3,
+						},
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								32,
+							},
+							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"MTgroup\")) or false",
+							name = "GroupMit MT",
+							uuid = "1999bfcf-40f2-9e8a-97af-0894b2e45fc4",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 862.3,
+				name = "Dark Missinary",
+				timeRange = true,
+				timelineIndex = 88,
+				timerOffset = -10,
+				timerStartOffset = -5.5,
+				uuid = "c303ca16-56a5-f83e-bca6-085befd0625d",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
 							actionID = 16160,
 							conditions = 
 							{
@@ -7463,133 +7589,7 @@ local tbl =
 				uuid = "03cb8f3b-34d5-f51e-bc39-99c0ec679142",
 				version = 2,
 			},
-			inheritedIndex = 4,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							conditions = 
-							{
-								
-								{
-									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
-									true,
-								},
-								
-								{
-									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-									true,
-								},
-								
-								{
-									"322dd20f-009d-0bff-941f-f877ce997638",
-									true,
-								},
-								
-								{
-									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-									true,
-								},
-								
-								{
-									"1999bfcf-40f2-9e8a-97af-0894b2e45fc4",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								32,
-							},
-							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1362,
-								1839,
-							},
-							category = "Self",
-							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"MTgroup\")) or false",
-							name = "GroupMit MT",
-							uuid = "1999bfcf-40f2-9e8a-97af-0894b2e45fc4",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 862.3,
-				name = "Dark Missinary",
-				timeRange = true,
-				timelineIndex = 88,
-				timerOffset = -10,
-				timerStartOffset = -5.5,
-				uuid = "c303ca16-56a5-f83e-bca6-085befd0625d",
-				version = 2,
-			},
+			inheritedIndex = 3,
 		},
 		
 		{
@@ -7667,20 +7667,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								21,
-							},
-							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffID = 1457,
 							buffIDList = 
@@ -7694,6 +7680,20 @@ local tbl =
 							version = 3,
 						},
 						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								21,
+							},
+							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
+							version = 3,
+						},
 					},
 					
 					{
@@ -7948,6 +7948,132 @@ local tbl =
 					{
 						data = 
 						{
+							actionID = 16471,
+							conditions = 
+							{
+								
+								{
+									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
+									true,
+								},
+								
+								{
+									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+									true,
+								},
+								
+								{
+									"322dd20f-009d-0bff-941f-f877ce997638",
+									true,
+								},
+								
+								{
+									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+									true,
+								},
+								
+								{
+									"1999bfcf-40f2-9e8a-97af-0894b2e45fc4",
+									true,
+								},
+							},
+							gVar = "ACR_RikuDRK3_CD",
+							ignoreWeaveRules = true,
+							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
+							version = 3,
+						},
+						inheritedIndex = 1,
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16471,
+							category = "Self",
+							comparator = 2,
+							conditionType = 4,
+							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							buffCheckType = 6,
+							buffID = 1457,
+							buffIDList = 
+							{
+								1457,
+								1362,
+								1839,
+							},
+							category = "Self",
+							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
+							version = 3,
+						},
+						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								32,
+							},
+							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"MTgroup\")) or false",
+							name = "GroupMit MT",
+							uuid = "1999bfcf-40f2-9e8a-97af-0894b2e45fc4",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 872.4,
+				name = "Dark Missinary",
+				timeRange = true,
+				timelineIndex = 89,
+				timerOffset = -10,
+				timerStartOffset = -5.5,
+				uuid = "430dced9-dad3-a9bc-a9f4-38a88030bbcd",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
 							actionID = 16160,
 							conditions = 
 							{
@@ -8063,133 +8189,7 @@ local tbl =
 				uuid = "592655a5-ef60-856c-adb0-5e68a04360a5",
 				version = 2,
 			},
-			inheritedIndex = 4,
-		},
-		
-		{
-			data = 
-			{
-				actions = 
-				{
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							conditions = 
-							{
-								
-								{
-									"c61a0421-fa49-c741-abbd-ffd29ab11e62",
-									true,
-								},
-								
-								{
-									"142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-									true,
-								},
-								
-								{
-									"322dd20f-009d-0bff-941f-f877ce997638",
-									true,
-								},
-								
-								{
-									"e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-									true,
-								},
-								
-								{
-									"1999bfcf-40f2-9e8a-97af-0894b2e45fc4",
-									true,
-								},
-							},
-							gVar = "ACR_RikuDRK3_CD",
-							ignoreWeaveRules = true,
-							uuid = "32970969-7f85-6bc8-90e1-4f30e8ce8093",
-							version = 2.1,
-						},
-					},
-				},
-				conditions = 
-				{
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return FFXIV_Common_BotRunning",
-							name = "Bot Running",
-							uuid = "c61a0421-fa49-c741-abbd-ffd29ab11e62",
-							version = 3,
-						},
-						inheritedIndex = 1,
-					},
-					
-					{
-						data = 
-						{
-							actionID = 16471,
-							category = "Self",
-							comparator = 2,
-							conditionType = 4,
-							uuid = "142e7d5f-3fc7-8773-b581-c9fe1ad51671",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								32,
-							},
-							uuid = "322dd20f-009d-0bff-941f-f877ce997638",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffID = 1457,
-							buffIDList = 
-							{
-								1457,
-								1362,
-								1839,
-							},
-							category = "Self",
-							uuid = "e17d5cf3-fee4-4a84-82d2-63f39144d1cb",
-							version = 3,
-						},
-						inheritedIndex = 3,
-					},
-					
-					{
-						data = 
-						{
-							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.group_is(\"MTgroup\")) or false",
-							name = "GroupMit MT",
-							uuid = "1999bfcf-40f2-9e8a-97af-0894b2e45fc4",
-							version = 3,
-						},
-					},
-				},
-				mechanicTime = 872.4,
-				name = "Dark Missinary",
-				timeRange = true,
-				timelineIndex = 89,
-				timerOffset = -10,
-				timerStartOffset = -5.5,
-				uuid = "430dced9-dad3-a9bc-a9f4-38a88030bbcd",
-				version = 2,
-			},
+			inheritedIndex = 3,
 		},
 		
 		{
@@ -8267,20 +8267,6 @@ local tbl =
 					{
 						data = 
 						{
-							category = "Self",
-							conditionType = 14,
-							jobIDList = 
-							{
-								21,
-							},
-							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
-							version = 3,
-						},
-					},
-					
-					{
-						data = 
-						{
 							buffCheckType = 6,
 							buffID = 1457,
 							buffIDList = 
@@ -8294,6 +8280,20 @@ local tbl =
 							version = 3,
 						},
 						inheritedIndex = 3,
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 14,
+							jobIDList = 
+							{
+								21,
+							},
+							uuid = "cfdfeb27-fd18-76d8-915e-3d53780d23cf",
+							version = 3,
+						},
 					},
 					
 					{

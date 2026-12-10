@@ -7,6 +7,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\EX6-Guide",
+				uuid = "c04af2f0-96e4-0af4-435e-1da29f5a2f60",
+			},
+			inheritanceRoot = "Tank\\EX6-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "store\\anyone\\extremes\\doomtrain\\modules\\core",
 				uuid = "03bedca1-1204-794d-772b-3b17285a2031",
 			},
@@ -1749,6 +1760,17 @@ local tbl =
 	},
 	[37] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX6-Guide",
+				uuid = "4cc971ad-4976-74b1-ffd6-e84beddc755d",
+			},
+			inheritanceRoot = "Tank\\EX6-Guide",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4052,6 +4074,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\EX6-Guide",
+				uuid = "d3a6d0c4-e58d-9d28-08d4-790a91c72234",
+			},
+			inheritanceRoot = "Tank\\EX6-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "store\\anyone\\extremes\\doomtrain\\modules\\draws",
 				uuid = "6daaa015-5860-0f29-f170-0c83ee834b45",
 			},
@@ -4271,6 +4304,17 @@ local tbl =
 	},
 	[71] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX6-Guide",
+				uuid = "a4517b4f-7509-09e3-933c-af71af00093f",
+			},
+			inheritanceRoot = "Tank\\EX6-Guide",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -5689,6 +5733,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\EX6-Guide",
+				uuid = "31d29017-ee24-778b-51d0-6319c2f3a747",
+			},
+			inheritanceRoot = "Tank\\EX6-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "store\\anyone\\extremes\\doomtrain\\modules\\draws",
 				uuid = "c2aeca58-f952-e05c-fdc0-915a25a48448",
 			},
@@ -6468,6 +6523,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\EX6-Guide",
+				uuid = "ae10c989-155d-533d-07d6-f2ebc37afa79",
+			},
+			inheritanceRoot = "Tank\\EX6-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "store\\anyone\\extremes\\doomtrain\\modules\\draws",
 				uuid = "9921544a-408c-769e-11f1-493c2f332fba",
 			},
@@ -7167,6 +7233,17 @@ local tbl =
 	},
 	[99] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX6-Guide",
+				uuid = "79974e1d-049f-e909-9eec-e69b62a4b04d",
+			},
+			inheritanceRoot = "Tank\\EX6-Guide",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -8003,6 +8080,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\EX6-Guide",
+				uuid = "6b0b126d-2927-2001-b1f2-b6cbce5108dd",
+			},
+			inheritanceRoot = "Tank\\EX6-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "store\\anyone\\extremes\\doomtrain\\modules\\draws",
 				uuid = "3b1af1ce-be83-7fd2-59ef-e89c51428cbe",
 			},
@@ -8788,6 +8876,17 @@ local tbl =
 	},
 	[120] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX6-Guide",
+				uuid = "d09bea9e-cc3f-6532-d1cb-beb49fa31cce",
+			},
+			inheritanceRoot = "Tank\\EX6-Guide",
+			objectType = "folder",
+		},
 		
 		{
 			data = 

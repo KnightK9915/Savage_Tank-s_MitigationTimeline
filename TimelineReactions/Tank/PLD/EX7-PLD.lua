@@ -7,6 +7,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\EX7-Guide",
+				uuid = "fb9290be-6451-6292-cc11-e8f032e817ae",
+			},
+			inheritanceRoot = "Tank\\EX7-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "store\\anyone\\extremes\\enuo\\modules\\core",
 				uuid = "1ab94aa0-dc99-7134-ff75-305adc60c9f0",
 			},

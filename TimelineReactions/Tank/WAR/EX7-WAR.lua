@@ -7,6 +7,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\EX7-Guide",
+				uuid = "817e859a-ce0a-e88e-96c1-6dfc576dc3ca",
+			},
+			inheritanceRoot = "Tank\\EX7-Guide",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "store\\anyone\\extremes\\enuo\\modules\\core",
 				uuid = "5053e28c-513c-bad0-e353-e4f6ac4ca39c",
 			},
@@ -16,6 +27,17 @@ local tbl =
 	},
 	
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "Tank\\EX7-Guide",
+				uuid = "84b8e25d-c5f1-ce71-b64c-41b3c9e6554d",
+			},
+			inheritanceRoot = "Tank\\EX7-Guide",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
