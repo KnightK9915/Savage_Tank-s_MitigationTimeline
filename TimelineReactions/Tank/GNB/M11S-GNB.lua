@@ -6157,6 +6157,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "efa2d87d-3d6f-8379-684c-66aff8e2460d",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "GNB",
 				uuid = "7f27efc1-ecc2-6c75-990b-b7acb4c51045",
 			},
@@ -10438,6 +10449,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "030f5a62-8c4a-aa0e-4ada-95f0d2af67f2",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "store\\anyone\\savage6\\m11s\\modules\\core",
 				uuid = "0c44388d-14c6-88e9-4772-9fef0d80a8dd",
 			},
@@ -11358,7 +11380,6 @@ local tbl =
 							category = "Self",
 							comparator = 2,
 							conditionType = 4,
-							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
 							version = 3,
 						},
@@ -11380,7 +11401,7 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and RikuduoGadget.is(\"MT\")) or false",
 							name = "RoleMit MT",
 							uuid = "ebe0ca92-5578-a2f9-84cb-511cb3181787",
 							version = 3,
@@ -11400,11 +11421,12 @@ local tbl =
 				},
 				displayPath = "GNB",
 				mechanicTime = 490.182,
-				name = "HoC (15)",
+				name = "Heart of Corundum (15%, extra 15% for 4s)",
 				timeRange = true,
 				timelineIndex = 129,
+				timerEndOffset = -0.212,
 				timerOffset = -1,
-				timerStartOffset = -2,
+				timerStartOffset = -1.582,
 				uuid = "ec7e17f8-c77a-a43d-8360-3b0d88464bb1",
 				version = 2,
 			},
@@ -11466,7 +11488,7 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and RikuduoGadget.is(\"MT\")) or false",
 							name = "RoleMit MT",
 							uuid = "15a0269a-5d6a-cfb5-8878-3f15c84eb45c",
 							version = 3,
@@ -11497,13 +11519,13 @@ local tbl =
 					},
 				},
 				displayPath = "GNB",
-				enabled = false,
 				mechanicTime = 490.182,
-				name = "Camou (10)",
+				name = "Camouflage (10%)",
 				timeRange = true,
 				timelineIndex = 129,
+				timerEndOffset = -2.082,
 				timerOffset = -10,
-				timerStartOffset = -10,
+				timerStartOffset = -4.582,
 				uuid = "c53c18ba-f93c-f1bb-bb16-ccff281977db",
 				version = 2,
 			},
@@ -11676,7 +11698,7 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and RikuduoGadget.is(\"MT\")) or false",
 							name = "RoleMit MT",
 							uuid = "64b89849-d595-b613-81a4-a5311d8c7ce5",
 							version = 3,
@@ -11696,10 +11718,11 @@ local tbl =
 				},
 				displayPath = "GNB",
 				mechanicTime = 490.182,
-				name = "Great Nebula (40)",
+				name = "Great Nebula (40%)",
 				timeRange = true,
 				timelineIndex = 129,
-				timerStartOffset = -10,
+				timerEndOffset = -3.382,
+				timerStartOffset = -7.182,
 				uuid = "4ce8ea5f-61c8-6c39-b19c-d3ea16973ee3",
 				version = 2,
 			},
@@ -11731,6 +11754,16 @@ local tbl =
 								
 								{
 									"afef5f3e-5ea0-5d44-9992-83bbd212786a",
+									true,
+								},
+								
+								{
+									"479fafc8-c34b-425f-bb69-e9b93a97ae77",
+									true,
+								},
+								
+								{
+									"2ad6c015-0340-6d2e-8291-d449bc53562a",
 									true,
 								},
 							},
@@ -11780,14 +11813,37 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "479fafc8-c34b-425f-bb69-e9b93a97ae77",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local p=TensorCore.mGetPlayer()\nlocal a=ActionList:Get(1,16151)\nreturn (p and a and a:IsReady(p.id)) or false",
+							name = "Charge available",
+							uuid = "2ad6c015-0340-6d2e-8291-d449bc53562a",
+							version = 3,
+						},
+					},
 				},
 				displayPath = "GNB",
 				mechanicTime = 490.182,
-				name = "Aurora (regen) self",
+				name = "Aurora (regen)",
 				throttleTime = 500,
 				timeRange = true,
 				timelineIndex = 129,
-				timerEndOffset = 10,
+				timerEndOffset = 2.968,
+				timerStartOffset = 1.668,
 				uuid = "ef8abe87-3c05-da47-9425-af95aa51b6a2",
 				version = 2,
 			},
@@ -11889,6 +11945,7 @@ local tbl =
 					},
 				},
 				displayPath = "GNB",
+				enabled = false,
 				mechanicTime = 490.182,
 				name = "Aurora (regen) ST",
 				throttleTime = 500,
@@ -12171,11 +12228,6 @@ local tbl =
 									"5eeeb9eb-0dfb-f416-a771-4100c284e9dc",
 									true,
 								},
-								
-								{
-									"49324302-26ab-e148-a94e-0ecdde44caac",
-									true,
-								},
 							},
 							endIfUsed = true,
 							gVar = "ACR_RikuGNB3_CD",
@@ -12195,7 +12247,6 @@ local tbl =
 							category = "Self",
 							comparator = 2,
 							conditionType = 4,
-							dequeueIfLuaFalse = true,
 							uuid = "aa47d4db-e3a7-7873-b33f-fc4b5b63ee52",
 							version = 3,
 						},
@@ -12205,7 +12256,7 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and RikuduoGadget.is(\"ST\")) or false",
 							name = "RoleMit ST",
 							uuid = "cbf45802-aac3-ae7a-94ee-152cd8aed9c9",
 							version = 3,
@@ -12234,37 +12285,15 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffDuration = 2,
-							buffIDList = 
-							{
-								810,
-								811,
-								3255,
-								409,
-								1836,
-								82,
-							},
-							category = "Party",
-							comparator = 2,
-							name = "MT not invulning",
-							partyTargetType = "Other Tank",
-							uuid = "49324302-26ab-e148-a94e-0ecdde44caac",
-							version = 3,
-						},
-					},
 				},
 				displayPath = "GNB",
 				mechanicTime = 494.058,
-				name = "HoC (15)",
+				name = "Heart of Corundum (15%, extra 15% for 4s)",
 				timeRange = true,
 				timelineIndex = 133,
+				timerEndOffset = -0.878,
 				timerOffset = -1,
-				timerStartOffset = -2,
+				timerStartOffset = -2.208,
 				uuid = "5a434a33-efc8-d13b-b9e8-9a4cf931a961",
 				version = 2,
 			},
@@ -12296,11 +12325,6 @@ local tbl =
 								
 								{
 									"b4bd9641-4e79-597b-b71f-2469fe7fa813",
-									true,
-								},
-								
-								{
-									"e70a6727-93fa-55bc-9094-21c7f2be3f2f",
 									true,
 								},
 							},
@@ -12342,7 +12366,7 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and RikuduoGadget.is(\"ST\")) or false",
 							name = "RoleMit ST",
 							uuid = "26fc5c00-febd-75b3-8c65-6d4fcae4a33a",
 							version = 3,
@@ -12360,38 +12384,15 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffDuration = 2,
-							buffIDList = 
-							{
-								810,
-								811,
-								3255,
-								409,
-								1836,
-								82,
-							},
-							category = "Party",
-							comparator = 2,
-							name = "MT not invulning",
-							partyTargetType = "Other Tank",
-							uuid = "e70a6727-93fa-55bc-9094-21c7f2be3f2f",
-							version = 3,
-						},
-					},
 				},
 				displayPath = "GNB",
-				enabled = false,
 				mechanicTime = 494.058,
-				name = "Camou (10)",
+				name = "Camouflage (10%)",
 				timeRange = true,
 				timelineIndex = 133,
+				timerEndOffset = -5.958,
 				timerOffset = -10,
-				timerStartOffset = -5,
+				timerStartOffset = -8.458,
 				uuid = "82606523-8723-708d-b0cb-037889510e5f",
 				version = 2,
 			},
@@ -12552,11 +12553,6 @@ local tbl =
 									"36e5afbd-7dd3-5bab-bb2d-1629569686b6",
 									true,
 								},
-								
-								{
-									"d1baebc0-40cd-d332-8795-9d99bf84a2e9",
-									true,
-								},
 							},
 							endIfUsed = true,
 							gVar = "ACR_RikuGNB3_CD",
@@ -12586,7 +12582,7 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and RikuduoGadget.is(\"ST\")) or false",
 							name = "RoleMit ST",
 							uuid = "dfaad91e-209f-d416-94b3-90aae5141977",
 							version = 3,
@@ -12615,36 +12611,14 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffDuration = 2,
-							buffIDList = 
-							{
-								810,
-								811,
-								3255,
-								409,
-								1836,
-								82,
-							},
-							category = "Party",
-							comparator = 2,
-							name = "MT not invulning",
-							partyTargetType = "Other Tank",
-							uuid = "d1baebc0-40cd-d332-8795-9d99bf84a2e9",
-							version = 3,
-						},
-					},
 				},
 				displayPath = "GNB",
 				mechanicTime = 494.058,
-				name = "Great Nebula (40)",
+				name = "Great Nebula (40%)",
 				timeRange = true,
 				timelineIndex = 133,
-				timerStartOffset = -4,
+				timerEndOffset = -7.2579998970032,
+				timerStartOffset = -11.057999610901,
 				uuid = "939b56d0-7d4a-b9d9-9738-be96b40bf462",
 				version = 2,
 			},
@@ -12676,6 +12650,16 @@ local tbl =
 								
 								{
 									"afef5f3e-5ea0-5d44-9992-83bbd212786a",
+									true,
+								},
+								
+								{
+									"94de4af0-f1d1-dee2-bdcf-04d6aa963632",
+									true,
+								},
+								
+								{
+									"8ff8152b-5dfd-e5d3-98a5-3835eaf80e71",
 									true,
 								},
 							},
@@ -12725,14 +12709,37 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and (RikuduoGadget.is(\"MT\") or RikuduoGadget.is(\"ST\"))) or false",
+							name = "RoleMit MT or ST",
+							uuid = "94de4af0-f1d1-dee2-bdcf-04d6aa963632",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local p=TensorCore.mGetPlayer()\nlocal a=ActionList:Get(1,16151)\nreturn (p and a and a:IsReady(p.id)) or false",
+							name = "Charge available",
+							uuid = "8ff8152b-5dfd-e5d3-98a5-3835eaf80e71",
+							version = 3,
+						},
+					},
 				},
 				displayPath = "GNB",
 				mechanicTime = 494.058,
-				name = "Aurora (regen) self",
+				name = "Aurora (regen)",
 				throttleTime = 500,
 				timeRange = true,
 				timelineIndex = 133,
-				timerEndOffset = 10,
+				timerEndOffset = 2.5920000076294,
+				timerStartOffset = 0.29199999570847,
 				uuid = "f9081b17-f3d6-74d2-a502-7c64dbbe872a",
 				version = 2,
 			},
@@ -12771,6 +12778,11 @@ local tbl =
 									"0f7fbe53-f84c-2fac-ae25-8781e1022427",
 									true,
 								},
+								
+								{
+									"4290655a-bcd9-ab8d-be5d-18b0b57bd55b",
+									true,
+								},
 							},
 							endIfUsed = true,
 							gVar = "ACR_RikuGNB3_Tankbar_AuroraOT",
@@ -12792,7 +12804,7 @@ local tbl =
 							comparator = 2,
 							conditionType = 2,
 							hpValue = 70,
-							partyTargetType = "Main Tank",
+							partyTargetType = "Other Tank",
 							uuid = "7ea95bcb-8a32-aac2-883a-7834a0254830",
 							version = 3,
 						},
@@ -12802,7 +12814,7 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and RikuduoGadget.is(\"ST\")) or false",
 							name = "RoleMit ST",
 							uuid = "0f7fbe53-f84c-2fac-ae25-8781e1022427",
 							version = 3,
@@ -12832,14 +12844,26 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local p=TensorCore.mGetPlayer()\nlocal a=ActionList:Get(1,16151)\nreturn (p and a and a:IsReady(p.id)) or false",
+							name = "Charge available",
+							uuid = "4290655a-bcd9-ab8d-be5d-18b0b57bd55b",
+							version = 3,
+						},
+					},
 				},
 				displayPath = "GNB",
 				mechanicTime = 494.058,
-				name = "Aurora (regen) ST",
+				name = "Aurora (regen)",
 				throttleTime = 500,
 				timeRange = true,
 				timelineIndex = 133,
-				timerEndOffset = 10,
+				timerEndOffset = 3.942,
+				timerStartOffset = 1.492,
 				uuid = "084c3a14-5052-c5f5-b947-1bdab513fa02",
 				version = 2,
 			},

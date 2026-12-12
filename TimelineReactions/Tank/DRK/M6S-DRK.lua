@@ -7,6 +7,39 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\core",
+				uuid = "5167bf29-d948-711d-e899-7a27aada99d9",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "819544e9-1007-fbf5-9e97-f93bbf545739",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+				uuid = "747b1923-a4d8-4a57-ef55-c305179ce573",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M6S-TANKGENERAL",
 				uuid = "49c5e2a2-6665-9b4e-c9da-42642f856c32",
 			},
@@ -16,6 +49,17 @@ local tbl =
 	},
 	
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "d5110e72-980b-878e-4638-86906413ed82",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -882,8 +926,55 @@ local tbl =
 			objectType = "folder",
 		},
 	}, 
+	[6] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "e0ebe386-91ab-ce1a-7fc7-2c64fefd7d16",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[7] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\core",
+				uuid = "036e5763-a473-adbf-9d6b-2845b215a7d3",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "9765009f-96c4-9cd3-6b76-381d4facc36f",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+				uuid = "848779f1-d35d-434d-16a4-520f489bd2c1",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -893,6 +984,45 @@ local tbl =
 				uuid = "90cdb748-4bda-149c-fa10-b4364fca2b58",
 			},
 			inheritanceRoot = "Tank\\M6S-TANKGENERAL",
+			objectType = "folder",
+		},
+	},
+	[8] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "f0576ca8-ab8b-79d4-3744-12eac8d9f7f8",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+				uuid = "316b3adc-36d6-de30-e087-526e2627802c",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
+	[10] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "3000f74b-7c2e-aa9f-a57a-29c16690c11b",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
 			objectType = "folder",
 		},
 	},
@@ -912,6 +1042,17 @@ local tbl =
 	},
 	[13] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "577d7da0-53b8-4754-6061-7d6a729c58f0",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -1800,6 +1941,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "79e075b4-7c5c-d8c0-31ab-a09ed3ce8a44",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M6S-TANKGENERAL",
 				uuid = "ef3108b3-4f0e-a9bf-fff6-a12de9785943",
 			},
@@ -1977,6 +2129,20 @@ local tbl =
 			},
 		},
 	},
+	[19] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "972edafa-4038-550e-6f55-f11027d6ce4a",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[20] = 
 	{
 		
@@ -1991,8 +2157,44 @@ local tbl =
 			objectType = "folder",
 		},
 	},
+	[22] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "429561f8-0d71-300c-bfb9-36064a24da48",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[24] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\core",
+				uuid = "35d2d380-34da-2884-9fe0-d01eb1c55370",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "0c1bff5e-5369-ccca-7660-81401cea322e",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2146,8 +2348,44 @@ local tbl =
 			},
 		},
 	},
+	[25] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "ecdfdd57-498b-73c3-6062-9769342eda67",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[28] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\core",
+				uuid = "4be0e75c-0600-d918-23e4-49024bbe618c",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "ddcf5782-30db-4b36-bd3c-e35c5a7e4292",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -2167,6 +2405,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+				uuid = "24f1f35b-fdd7-ff37-f4fc-90a542386eab",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M6S-TANKGENERAL",
 				uuid = "1d7d5bea-d59a-73ae-1152-c4845516cdfa",
 			},
@@ -2176,6 +2425,17 @@ local tbl =
 	},
 	[31] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "748abbe8-13c6-9bbc-b985-486296a1aaf8",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -3066,6 +3326,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+				uuid = "45690e17-5ab0-f1fb-929c-6fa17edd6c27",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M6S-TANKGENERAL",
 				uuid = "f07d170e-7050-158a-aef5-6db8d8f6221e",
 			},
@@ -3940,6 +4211,20 @@ local tbl =
 			},
 		},
 	},
+	[38] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+				uuid = "434e8563-c7d6-405f-ff17-cafd0dbd6673",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
 	[39] = 
 	{
 		
@@ -3956,6 +4241,39 @@ local tbl =
 	},
 	[40] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\core",
+				uuid = "a762371e-4e64-1c42-4d55-b9d8d4d3b70e",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "4715a640-74ef-2d9c-9fb2-c4f694175f10",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+				uuid = "3cc9b104-63aa-0b88-a773-81f2a21a8654",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -4731,6 +5049,17 @@ local tbl =
 	},
 	[42] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+				uuid = "e7f6b446-b6b8-7e3a-5885-94e04c5e73d6",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -6386,6 +6715,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+				uuid = "cc96cb9b-79f1-213f-d583-909980c1adeb",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M6S-TANKGENERAL",
 				uuid = "8e1e062a-9791-5aa6-032b-0a607798603a",
 			},
@@ -6947,6 +7287,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+				uuid = "09717b77-634b-b24b-dbee-329196640f87",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M6S-TANKGENERAL",
 				uuid = "8c8ac3ee-b733-f89a-2852-d7684ab0a07e",
 			},
@@ -6968,8 +7319,33 @@ local tbl =
 			objectType = "folder",
 		},
 	},
+	[55] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "fe75c4ba-f39d-437e-c82f-4be0bd69740a",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[56] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+				uuid = "a40e1c3b-ed65-f547-4779-6d55a391c98b",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -7851,6 +8227,34 @@ local tbl =
 			objectType = "folder",
 		},
 	},
+	[60] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "3faeb7e6-bf81-9fe2-1590-29504fa061b6",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[61] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "a41a467f-9624-88db-8cf8-22b9c1c2c18f",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[62] = 
 	{
 		
@@ -7872,6 +8276,28 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\core",
+				uuid = "e32d51b5-726c-10b9-5a05-04e76461fea5",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "b100d3ad-380c-5899-6869-c5fb5b56cafd",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M6S-TANKGENERAL",
 				uuid = "b94d05c6-f47e-3d12-2648-e32465471396",
 			},
@@ -7881,6 +8307,28 @@ local tbl =
 	},
 	[65] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\core",
+				uuid = "6f8c8ad7-a497-5a33-1e30-f0058c076a87",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "7a590c4b-af5e-8c4f-7e97-92ddb0e8d61b",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -7907,8 +8355,83 @@ local tbl =
 			objectType = "folder",
 		},
 	},
+	[76] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "986a88bb-db96-063f-75ba-e421ce65554b",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[77] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "bef39ac2-b4c8-f1a6-d037-9418208d63d2",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[82] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "c19f6c4e-6f82-a372-32b1-0980aa805d5e",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
 	[85] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\core",
+				uuid = "4603a111-5756-a155-5fdb-d823f807b181",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "7d843971-0755-7ccd-738d-035f566a3081",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+				uuid = "a9da8a5b-e478-527f-4b90-c4b1c72105ab",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -7928,6 +8451,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "7b325e94-8ac9-01a8-b518-425a445566a4",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M6S-TANKGENERAL",
 				uuid = "5216a613-a130-2c47-9a91-d949849ad8a3",
 			},
@@ -7937,6 +8471,17 @@ local tbl =
 	},
 	[90] = 
 	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "14444143-cb11-aee7-054f-005985c36293",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
 		
 		{
 			data = 
@@ -8818,9 +9363,76 @@ local tbl =
 			objectType = "folder",
 		},
 	},
+	[93] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "a0ecb918-af30-a67c-3cb4-0ea212ef19e8",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[96] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\core",
+				uuid = "88ff9c2d-8f5a-2771-e72b-daf3f260e8dd",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\core",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "98bbe265-7dc6-3851-c19e-da0fa2d23bb5",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+	},
+	[97] = 
+	{
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\draws",
+				uuid = "d829fd8c-e107-aec8-4f7c-7a36de0c591c",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\draws",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
+				name = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+				uuid = "b3c1cf38-ccdb-dd7c-0373-07326065b208",
+			},
+			inheritanceRoot = "store\\anyone\\savage5\\r6s\\modules\\optimization",
+			objectType = "folder",
+		},
+	},
 	inheritedProfiles = 
 	{
 		"Tank\\M6S-TANKGENERAL",
+		"store\\anyone\\savage5\\r6s\\modules\\core",
+		"store\\anyone\\savage5\\r6s\\modules\\draws",
+		"store\\anyone\\savage5\\r6s\\modules\\optimization",
 	},
 	timelineName = "r6s",
 	version = "1.0.2",

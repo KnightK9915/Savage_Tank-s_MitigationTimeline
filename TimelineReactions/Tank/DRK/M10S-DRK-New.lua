@@ -7,6 +7,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M10S-Guide-New",
+				uuid = "d2ca0618-db2d-6a0c-a2a3-64f21fb93e08",
+			},
+			inheritanceRoot = "Tank\\M10S-Guide-New",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "Tank\\M10S-TANKGENERAL-New",
 				uuid = "1f8ae6c4-f4a1-3d60-f41b-009629587a54",
 			},

@@ -7192,6 +7192,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "52c2258b-daa9-f3b7-a533-175d956a1b1b",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "WAR",
 				uuid = "28c42a8d-6d5e-db62-8678-7fc73321996f",
 			},
@@ -12558,6 +12569,17 @@ local tbl =
 			data = 
 			{
 				displayPath = "",
+				name = "Tank\\M11S-TANKGENERAL",
+				uuid = "b711899c-0595-f998-e7a0-88c2269a80ec",
+			},
+			inheritanceRoot = "Tank\\M11S-TANKGENERAL",
+			objectType = "folder",
+		},
+		
+		{
+			data = 
+			{
+				displayPath = "",
 				name = "store\\anyone\\savage6\\m11s\\modules\\core",
 				uuid = "379ddc0b-f608-0027-364c-5ced750f8a9b",
 			},
@@ -13207,7 +13229,7 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and RikuduoGadget.is(\"MT\")) or false",
 							name = "RoleMit MT",
 							uuid = "9f852441-bc51-a651-9f50-9f455fcc5ce8",
 							version = 3,
@@ -13239,10 +13261,11 @@ local tbl =
 				},
 				displayPath = "WAR",
 				mechanicTime = 490.182,
-				name = "BW (20)",
+				name = "Bloodwhetting (10%, extra 10% for 4s)",
 				timeRange = true,
 				timelineIndex = 129,
-				timerStartOffset = -2.5,
+				timerEndOffset = -0.212,
+				timerStartOffset = -1.582,
 				uuid = "3dff9606-b8a9-ce02-888d-7beeef225c40",
 				version = 2,
 			},
@@ -13404,7 +13427,7 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and RikuduoGadget.is(\"MT\")) or false",
 							name = "RoleMit MT",
 							uuid = "36c371d2-c8ba-9ef8-9fac-8d437f6a80c2",
 							version = 3,
@@ -13436,11 +13459,12 @@ local tbl =
 				},
 				displayPath = "WAR",
 				mechanicTime = 490.182,
-				name = "Damnation (40)",
+				name = "Damnation (40%)",
 				timeRange = true,
 				timelineIndex = 129,
+				timerEndOffset = -3.382,
 				timerOffset = -5,
-				timerStartOffset = -5,
+				timerStartOffset = -7.182,
 				uuid = "2f03eeec-dd40-48ee-8b94-961c6f31ed1a",
 				version = 2,
 			},
@@ -13502,7 +13526,7 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"MT\")) or false\n",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and RikuduoGadget.is(\"MT\")) or false",
 							name = "RoleMit MT",
 							uuid = "c3afbee2-38a7-eeeb-9283-ca457023b6d7",
 							version = 3,
@@ -13534,11 +13558,12 @@ local tbl =
 				},
 				displayPath = "WAR",
 				mechanicTime = 490.182,
-				name = "ToB (HP Upscale)",
+				name = "Thrill of Battle (HP +20%)",
 				timeRange = true,
 				timelineIndex = 129,
+				timerEndOffset = -1.982,
 				timerOffset = -1,
-				timerStartOffset = -8,
+				timerStartOffset = -4.182,
 				uuid = "16122ed9-f1ab-17e2-ad28-023b3413f699",
 				version = 2,
 			},
@@ -13877,6 +13902,11 @@ local tbl =
 									"74edd8bd-5e32-5e37-a337-cc09805a0121",
 									true,
 								},
+								
+								{
+									"68b1059b-a220-dc96-83c1-925af42f2533",
+									true,
+								},
 							},
 							endIfUsed = true,
 							gVar = "ACR_RikuWAR3_CD",
@@ -13923,14 +13953,25 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and RikuduoGadget.is(\"MT\")) or false",
+							name = "RoleMit MT",
+							uuid = "68b1059b-a220-dc96-83c1-925af42f2533",
+							version = 3,
+						},
+					},
 				},
 				displayPath = "WAR",
 				mechanicTime = 490.182,
-				name = "Equilibrium (Regen)",
+				name = "Equilibrium (heal + regen)",
 				timeRange = true,
 				timelineIndex = 129,
-				timerEndOffset = 10,
-				timerStartOffset = 1,
+				timerEndOffset = 2.968,
+				timerStartOffset = 1.668,
 				uuid = "281a6256-a4e1-4e47-9e01-89fe6012b513",
 				version = 2,
 			},
@@ -14280,11 +14321,6 @@ local tbl =
 									"7da54576-d46a-29e5-8ca2-0cc984100507",
 									true,
 								},
-								
-								{
-									"673f3c8f-4dd3-f8c2-a037-1eb83e582d63",
-									true,
-								},
 							},
 							endIfUsed = true,
 							gVar = "ACR_RikuWAR3_CD",
@@ -14326,7 +14362,7 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and RikuduoGadget.is(\"ST\")) or false",
 							name = "RoleMit ST",
 							uuid = "0f1f6025-1451-6d44-b738-ac6127fc792e",
 							version = 3,
@@ -14344,36 +14380,14 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffDuration = 2,
-							buffIDList = 
-							{
-								810,
-								811,
-								3255,
-								409,
-								1836,
-								82,
-							},
-							category = "Party",
-							comparator = 2,
-							name = "MT not invulning",
-							partyTargetType = "Other Tank",
-							uuid = "673f3c8f-4dd3-f8c2-a037-1eb83e582d63",
-							version = 3,
-						},
-					},
 				},
 				displayPath = "WAR",
 				mechanicTime = 494.058,
-				name = "BW (20)",
+				name = "Bloodwhetting (10%, extra 10% for 4s)",
 				timeRange = true,
 				timelineIndex = 133,
-				timerStartOffset = -2.5,
+				timerEndOffset = -0.878,
+				timerStartOffset = -2.208,
 				uuid = "fed90878-38b5-323a-9193-7b362027b00c",
 				version = 2,
 			},
@@ -14534,11 +14548,6 @@ local tbl =
 									"50a4a32e-b816-ba1d-97ae-915cb22ccd2e",
 									true,
 								},
-								
-								{
-									"905bb9e2-40cf-7cd0-a59d-7549f13a71b1",
-									true,
-								},
 							},
 							endIfUsed = true,
 							gVar = "ACR_RikuWAR3_CD",
@@ -14578,7 +14587,7 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and RikuduoGadget.is(\"ST\")) or false",
 							name = "RoleMit ST",
 							uuid = "2d536a46-b386-c668-a572-dba47b26b279",
 							version = 3,
@@ -14596,37 +14605,15 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffDuration = 2,
-							buffIDList = 
-							{
-								810,
-								811,
-								3255,
-								409,
-								1836,
-								82,
-							},
-							category = "Party",
-							comparator = 2,
-							name = "MT not invulning",
-							partyTargetType = "Other Tank",
-							uuid = "905bb9e2-40cf-7cd0-a59d-7549f13a71b1",
-							version = 3,
-						},
-					},
 				},
 				displayPath = "WAR",
 				mechanicTime = 494.058,
-				name = "Damnation (40)",
+				name = "Damnation (40%)",
 				timeRange = true,
 				timelineIndex = 133,
+				timerEndOffset = -7.258,
 				timerOffset = -5,
-				timerStartOffset = -4,
+				timerStartOffset = -11.058,
 				uuid = "784f566a-601c-0167-a88c-19f618eba081",
 				version = 2,
 			},
@@ -14658,11 +14645,6 @@ local tbl =
 								
 								{
 									"d736fa32-a95a-a3ad-b945-b57d62776b1b",
-									true,
-								},
-								
-								{
-									"67dd8952-5ee8-d928-aef5-68d12e581bec",
 									true,
 								},
 							},
@@ -14704,7 +14686,7 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return (RikuduoGadget and RikuduoGadget.is(\"ST\")) or false\n",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and RikuduoGadget.is(\"ST\")) or false",
 							name = "RoleMit ST",
 							uuid = "8b96eba9-2165-1430-98da-0c290bc3dedf",
 							version = 3,
@@ -14722,37 +14704,15 @@ local tbl =
 							version = 3,
 						},
 					},
-					
-					{
-						data = 
-						{
-							buffCheckType = 6,
-							buffDuration = 2,
-							buffIDList = 
-							{
-								810,
-								811,
-								3255,
-								409,
-								1836,
-								82,
-							},
-							category = "Party",
-							comparator = 2,
-							name = "MT not invulning",
-							partyTargetType = "Other Tank",
-							uuid = "67dd8952-5ee8-d928-aef5-68d12e581bec",
-							version = 3,
-						},
-					},
 				},
 				displayPath = "WAR",
 				mechanicTime = 494.058,
-				name = "ToB (HP Upscale)",
+				name = "Thrill of Battle (HP +20%)",
 				timeRange = true,
 				timelineIndex = 133,
+				timerEndOffset = -5.8579998016357,
 				timerOffset = -1,
-				timerStartOffset = -5,
+				timerStartOffset = -8.0579996109009,
 				uuid = "122a185d-892c-4ba2-b249-3f9c8343bd33",
 				version = 2,
 			},
@@ -15091,6 +15051,11 @@ local tbl =
 									"74edd8bd-5e32-5e37-a337-cc09805a0121",
 									true,
 								},
+								
+								{
+									"c196ad75-5b94-864c-91b7-b4e4b9297522",
+									true,
+								},
 							},
 							endIfUsed = true,
 							gVar = "ACR_RikuWAR3_CD",
@@ -15137,14 +15102,25 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return (RikuduoGadget and RikuduoGadget.is and (RikuduoGadget.is(\"MT\") or RikuduoGadget.is(\"ST\"))) or false",
+							name = "RoleMit MT or ST",
+							uuid = "c196ad75-5b94-864c-91b7-b4e4b9297522",
+							version = 3,
+						},
+					},
 				},
 				displayPath = "WAR",
 				mechanicTime = 494.058,
-				name = "Equilibrium (Regen)",
+				name = "Equilibrium (heal + regen)",
 				timeRange = true,
 				timelineIndex = 133,
-				timerEndOffset = 10,
-				timerStartOffset = 1,
+				timerEndOffset = 2.592,
+				timerStartOffset = 0.292,
 				uuid = "fef57044-b4e1-7895-a14f-beaa414257e4",
 				version = 2,
 			},

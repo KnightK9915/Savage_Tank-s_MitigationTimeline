@@ -4343,6 +4343,7 @@ local tbl =
 									true,
 								},
 							},
+							endIfUsed = true,
 							gVar = "ACR_TensorWeeb3_CD",
 							ignoreWeaveRules = true,
 							targetContentID = 14369,
@@ -4385,6 +4386,7 @@ local tbl =
 									true,
 								},
 							},
+							endIfUsed = true,
 							gVar = "ACR_TensorWeeb3_CD",
 							ignoreWeaveRules = true,
 							targetContentID = 14369,
@@ -4427,6 +4429,7 @@ local tbl =
 									true,
 								},
 							},
+							endIfUsed = true,
 							gVar = "ACR_TensorWeeb3_CD",
 							ignoreWeaveRules = true,
 							targetContentID = 14369,
@@ -4469,6 +4472,7 @@ local tbl =
 									true,
 								},
 							},
+							endIfUsed = true,
 							gVar = "ACR_TensorWeeb3_CD",
 							ignoreWeaveRules = true,
 							targetContentID = 14369,
@@ -4573,7 +4577,6 @@ local tbl =
 						},
 					},
 				},
-				enabled = false,
 				eventType = 2,
 				mechanicTime = 225.152,
 				name = "Instant Dash",
@@ -5415,7 +5418,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 66,
 				timerEndOffset = -1,
-				timerStartOffset = -5,
+				timerStartOffset = -12.5,
 				uuid = "4531a72f-d421-ac6a-9b6f-fb71a504ef32",
 				version = 2,
 			},
@@ -5828,11 +5831,6 @@ local tbl =
 								},
 								
 								{
-									"10938913-c01d-53ff-b131-d705854b2ea0",
-									true,
-								},
-								
-								{
 									"fadacd08-84f1-679b-9ad3-253ae69f2ead",
 									true,
 								},
@@ -5844,6 +5842,11 @@ local tbl =
 								
 								{
 									"529d3257-1e25-9ac0-a9c2-d3ebfc46a8fe",
+									true,
+								},
+								
+								{
+									"10938913-c01d-53ff-b131-d705854b2ea0",
 									true,
 								},
 							},
@@ -5872,11 +5875,6 @@ local tbl =
 								},
 								
 								{
-									"10938913-c01d-53ff-b131-d705854b2ea0",
-									true,
-								},
-								
-								{
 									"fadacd08-84f1-679b-9ad3-253ae69f2ead",
 									true,
 								},
@@ -5888,6 +5886,11 @@ local tbl =
 								
 								{
 									"529d3257-1e25-9ac0-a9c2-d3ebfc46a8fe",
+									true,
+								},
+								
+								{
+									"10938913-c01d-53ff-b131-d705854b2ea0",
 									true,
 								},
 							},
@@ -5916,11 +5919,6 @@ local tbl =
 								},
 								
 								{
-									"10938913-c01d-53ff-b131-d705854b2ea0",
-									true,
-								},
-								
-								{
 									"fadacd08-84f1-679b-9ad3-253ae69f2ead",
 									true,
 								},
@@ -5932,6 +5930,11 @@ local tbl =
 								
 								{
 									"529d3257-1e25-9ac0-a9c2-d3ebfc46a8fe",
+									true,
+								},
+								
+								{
+									"10938913-c01d-53ff-b131-d705854b2ea0",
 									true,
 								},
 							},
@@ -5960,11 +5963,6 @@ local tbl =
 								},
 								
 								{
-									"10938913-c01d-53ff-b131-d705854b2ea0",
-									true,
-								},
-								
-								{
 									"fadacd08-84f1-679b-9ad3-253ae69f2ead",
 									true,
 								},
@@ -5976,6 +5974,11 @@ local tbl =
 								
 								{
 									"529d3257-1e25-9ac0-a9c2-d3ebfc46a8fe",
+									true,
+								},
+								
+								{
+									"10938913-c01d-53ff-b131-d705854b2ea0",
 									true,
 								},
 							},
@@ -6045,8 +6048,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "-- 没有目标直接 false\nif not Player or not Player:GetTarget() then\n    return false\nend\n\nlocal target = Player:GetTarget()\n\n-- 确保目标有效\nif not target or not target.pos then\n    return false\nend\n\n-- 计算平面距离（XZ）\nlocal dx = Player.pos.x - target.pos.x\nlocal dz = Player.pos.z - target.pos.z\nlocal distance = math.sqrt(dx * dx + dz * dz)\n\n-- 大于 3 米时返回 true\nreturn distance > 3.0\n",
-							name = "Out of Range",
+							conditionLua = "-- Use the same boss as the dash, even when the player's current target differs.\nlocal id=eventArgs.detectionTargetID\nlocal p=TensorCore.mGetPlayer()\nlocal boss=id and TensorCore.mGetEntity(id)\nif not (p and p.alive and boss and boss.contentid==14305 and boss.alive and boss.targetable) then return false end\nlocal skill=p.job==19 and 9 or p.job==21 and 31 or p.job==32 and 3617 or p.job==37 and 16137\nlocal melee=skill and ActionList:Get(1,skill)\n-- distance2d already excludes both hit radii. The live melee skill range\n-- includes action range adjustments, independent of the dash range.\nlocal reach=melee and melee.range\nlocal gap=boss.distance2d\nif type(reach)~=\"number\" or reach<=0 or type(gap)~=\"number\" or not (gap>reach) then return false end\nreturn melee:IsInRange(id)==false",
+							name = "Boss beyond melee range",
 							uuid = "10938913-c01d-53ff-b131-d705854b2ea0",
 							version = 3,
 						},
@@ -6067,8 +6070,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "local p = TensorCore.mGetPlayer()\nif not p then return false end\n\nlocal myTethers = Argus.getTethersOnEnt(p.id)\n\nif myTethers ~= nil and #myTethers > 0 then\n    return true\nend\n\nreturn false",
-							name = "Have TB Tether",
+							conditionLua = "local p=TensorCore.mGetPlayer()\nif not (p and p.alive) then return false end\nfor _,line in pairs(Argus.getTethersOnEnt(p.id) or {}) do\n    if line.targetid==p.id and (line.type==356 or line.type==100) then\n        local src=line.sourceid and TensorCore.mGetEntity(line.sourceid)\n        if src and src.contentid==14305 then return true end\n    end\nend\nreturn false",
+							name = "Meteorain tether on me",
 							uuid = "f06ac7c9-e997-57b7-bd3d-1c842aebd411",
 							version = 3,
 						},
@@ -6119,11 +6122,6 @@ local tbl =
 								},
 								
 								{
-									"10938913-c01d-53ff-b131-d705854b2ea0",
-									true,
-								},
-								
-								{
 									"fadacd08-84f1-679b-9ad3-253ae69f2ead",
 									true,
 								},
@@ -6135,6 +6133,11 @@ local tbl =
 								
 								{
 									"529d3257-1e25-9ac0-a9c2-d3ebfc46a8fe",
+									true,
+								},
+								
+								{
+									"10938913-c01d-53ff-b131-d705854b2ea0",
 									true,
 								},
 							},
@@ -6163,11 +6166,6 @@ local tbl =
 								},
 								
 								{
-									"10938913-c01d-53ff-b131-d705854b2ea0",
-									true,
-								},
-								
-								{
 									"fadacd08-84f1-679b-9ad3-253ae69f2ead",
 									true,
 								},
@@ -6179,6 +6177,11 @@ local tbl =
 								
 								{
 									"529d3257-1e25-9ac0-a9c2-d3ebfc46a8fe",
+									true,
+								},
+								
+								{
+									"10938913-c01d-53ff-b131-d705854b2ea0",
 									true,
 								},
 							},
@@ -6207,11 +6210,6 @@ local tbl =
 								},
 								
 								{
-									"10938913-c01d-53ff-b131-d705854b2ea0",
-									true,
-								},
-								
-								{
 									"fadacd08-84f1-679b-9ad3-253ae69f2ead",
 									true,
 								},
@@ -6223,6 +6221,11 @@ local tbl =
 								
 								{
 									"529d3257-1e25-9ac0-a9c2-d3ebfc46a8fe",
+									true,
+								},
+								
+								{
+									"10938913-c01d-53ff-b131-d705854b2ea0",
 									true,
 								},
 							},
@@ -6251,11 +6254,6 @@ local tbl =
 								},
 								
 								{
-									"10938913-c01d-53ff-b131-d705854b2ea0",
-									true,
-								},
-								
-								{
 									"fadacd08-84f1-679b-9ad3-253ae69f2ead",
 									true,
 								},
@@ -6267,6 +6265,11 @@ local tbl =
 								
 								{
 									"529d3257-1e25-9ac0-a9c2-d3ebfc46a8fe",
+									true,
+								},
+								
+								{
+									"10938913-c01d-53ff-b131-d705854b2ea0",
 									true,
 								},
 							},
@@ -6336,8 +6339,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "-- 没有目标直接 false\nif not Player or not Player:GetTarget() then\n    return false\nend\n\nlocal target = Player:GetTarget()\n\n-- 确保目标有效\nif not target or not target.pos then\n    return false\nend\n\n-- 计算平面距离（XZ）\nlocal dx = Player.pos.x - target.pos.x\nlocal dz = Player.pos.z - target.pos.z\nlocal distance = math.sqrt(dx * dx + dz * dz)\n\n-- 大于 3 米时返回 true\nreturn distance > 3.0\n",
-							name = "Out of Range",
+							conditionLua = "-- Use the same boss as the dash, even when the player's current target differs.\nlocal id=eventArgs.detectionTargetID\nlocal p=TensorCore.mGetPlayer()\nlocal boss=id and TensorCore.mGetEntity(id)\nif not (p and p.alive and boss and boss.contentid==14305 and boss.alive and boss.targetable) then return false end\nlocal skill=p.job==19 and 9 or p.job==21 and 31 or p.job==32 and 3617 or p.job==37 and 16137\nlocal melee=skill and ActionList:Get(1,skill)\n-- distance2d already excludes both hit radii. The live melee skill range\n-- includes action range adjustments, independent of the dash range.\nlocal reach=melee and melee.range\nlocal gap=boss.distance2d\nif type(reach)~=\"number\" or reach<=0 or type(gap)~=\"number\" or not (gap>reach) then return false end\nreturn melee:IsInRange(id)==false",
+							name = "Boss beyond melee range",
 							uuid = "10938913-c01d-53ff-b131-d705854b2ea0",
 							version = 3,
 						},
@@ -6358,8 +6361,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "local p = TensorCore.mGetPlayer()\nif not p then return false end\n\nlocal myTethers = Argus.getTethersOnEnt(p.id)\n\nif myTethers ~= nil and #myTethers > 0 then\n    return true\nend\n\nreturn false",
-							name = "Have TB Tether",
+							conditionLua = "local p=TensorCore.mGetPlayer()\nif not (p and p.alive) then return false end\nfor _,line in pairs(Argus.getTethersOnEnt(p.id) or {}) do\n    if line.targetid==p.id and (line.type==356 or line.type==100) then\n        local src=line.sourceid and TensorCore.mGetEntity(line.sourceid)\n        if src and src.contentid==14305 then return true end\n    end\nend\nreturn false",
+							name = "Meteorain tether on me",
 							uuid = "f06ac7c9-e997-57b7-bd3d-1c842aebd411",
 							version = 3,
 						},
@@ -6410,11 +6413,6 @@ local tbl =
 								},
 								
 								{
-									"10938913-c01d-53ff-b131-d705854b2ea0",
-									true,
-								},
-								
-								{
 									"fadacd08-84f1-679b-9ad3-253ae69f2ead",
 									true,
 								},
@@ -6426,6 +6424,11 @@ local tbl =
 								
 								{
 									"529d3257-1e25-9ac0-a9c2-d3ebfc46a8fe",
+									true,
+								},
+								
+								{
+									"10938913-c01d-53ff-b131-d705854b2ea0",
 									true,
 								},
 							},
@@ -6454,11 +6457,6 @@ local tbl =
 								},
 								
 								{
-									"10938913-c01d-53ff-b131-d705854b2ea0",
-									true,
-								},
-								
-								{
 									"fadacd08-84f1-679b-9ad3-253ae69f2ead",
 									true,
 								},
@@ -6470,6 +6468,11 @@ local tbl =
 								
 								{
 									"529d3257-1e25-9ac0-a9c2-d3ebfc46a8fe",
+									true,
+								},
+								
+								{
+									"10938913-c01d-53ff-b131-d705854b2ea0",
 									true,
 								},
 							},
@@ -6498,11 +6501,6 @@ local tbl =
 								},
 								
 								{
-									"10938913-c01d-53ff-b131-d705854b2ea0",
-									true,
-								},
-								
-								{
 									"fadacd08-84f1-679b-9ad3-253ae69f2ead",
 									true,
 								},
@@ -6514,6 +6512,11 @@ local tbl =
 								
 								{
 									"529d3257-1e25-9ac0-a9c2-d3ebfc46a8fe",
+									true,
+								},
+								
+								{
+									"10938913-c01d-53ff-b131-d705854b2ea0",
 									true,
 								},
 							},
@@ -6542,11 +6545,6 @@ local tbl =
 								},
 								
 								{
-									"10938913-c01d-53ff-b131-d705854b2ea0",
-									true,
-								},
-								
-								{
 									"fadacd08-84f1-679b-9ad3-253ae69f2ead",
 									true,
 								},
@@ -6558,6 +6556,11 @@ local tbl =
 								
 								{
 									"529d3257-1e25-9ac0-a9c2-d3ebfc46a8fe",
+									true,
+								},
+								
+								{
+									"10938913-c01d-53ff-b131-d705854b2ea0",
 									true,
 								},
 							},
@@ -6627,8 +6630,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "-- 没有目标直接 false\nif not Player or not Player:GetTarget() then\n    return false\nend\n\nlocal target = Player:GetTarget()\n\n-- 确保目标有效\nif not target or not target.pos then\n    return false\nend\n\n-- 计算平面距离（XZ）\nlocal dx = Player.pos.x - target.pos.x\nlocal dz = Player.pos.z - target.pos.z\nlocal distance = math.sqrt(dx * dx + dz * dz)\n\n-- 大于 3 米时返回 true\nreturn distance > 3.0\n",
-							name = "Out of Range",
+							conditionLua = "-- Use the same boss as the dash, even when the player's current target differs.\nlocal id=eventArgs.detectionTargetID\nlocal p=TensorCore.mGetPlayer()\nlocal boss=id and TensorCore.mGetEntity(id)\nif not (p and p.alive and boss and boss.contentid==14305 and boss.alive and boss.targetable) then return false end\nlocal skill=p.job==19 and 9 or p.job==21 and 31 or p.job==32 and 3617 or p.job==37 and 16137\nlocal melee=skill and ActionList:Get(1,skill)\n-- distance2d already excludes both hit radii. The live melee skill range\n-- includes action range adjustments, independent of the dash range.\nlocal reach=melee and melee.range\nlocal gap=boss.distance2d\nif type(reach)~=\"number\" or reach<=0 or type(gap)~=\"number\" or not (gap>reach) then return false end\nreturn melee:IsInRange(id)==false",
+							name = "Boss beyond melee range",
 							uuid = "10938913-c01d-53ff-b131-d705854b2ea0",
 							version = 3,
 						},
@@ -6649,8 +6652,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "local p = TensorCore.mGetPlayer()\nif not p then return false end\n\nlocal myTethers = Argus.getTethersOnEnt(p.id)\n\nif myTethers ~= nil and #myTethers > 0 then\n    return true\nend\n\nreturn false",
-							name = "Have TB Tether",
+							conditionLua = "local p=TensorCore.mGetPlayer()\nif not (p and p.alive) then return false end\nfor _,line in pairs(Argus.getTethersOnEnt(p.id) or {}) do\n    if line.targetid==p.id and (line.type==356 or line.type==100) then\n        local src=line.sourceid and TensorCore.mGetEntity(line.sourceid)\n        if src and src.contentid==14305 then return true end\n    end\nend\nreturn false",
+							name = "Meteorain tether on me",
 							uuid = "f06ac7c9-e997-57b7-bd3d-1c842aebd411",
 							version = 3,
 						},
@@ -6678,6 +6681,305 @@ local tbl =
 			inheritedIndex = 1,
 		},
 	},
+	[102] = 
+	{
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							aType = "Lua",
+							actionLua = "local me=TensorCore.mGetPlayer()\nif not (me and me.alive and me.pos) then return end\ndata.m11sSplitDash={at=Now(),id=me.id,x=me.pos.x,z=me.pos.z,air=me.pos.y>1}\nself.used=true",
+							conditions = 
+							{
+								
+								{
+									"17a4f310-2879-194e-9168-f427836d3b6e",
+									true,
+								},
+							},
+							uuid = "bf5e6b99-bc9d-8963-ba83-d0cfbf4b28d7",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Event",
+							eventArgType = 2,
+							eventSpellID = 47760,
+							name = "Flatliner 47760",
+							uuid = "17a4f310-2879-194e-9168-f427836d3b6e",
+							version = 3,
+						},
+					},
+				},
+				eventType = 2,
+				mechanicTime = 360.996,
+				name = "Flatliner - Knockback Trigger",
+				timeRange = true,
+				timelineIndex = 102,
+				timerEndOffset = 2,
+				timerStartOffset = -2,
+				uuid = "41745397-5efd-8654-81eb-2b8344d40890",
+				version = 2,
+			},
+		},
+		
+		{
+			data = 
+			{
+				actions = 
+				{
+					
+					{
+						data = 
+						{
+							actionID = 7386,
+							allowInterrupt = true,
+							conditions = 
+							{
+								
+								{
+									"c6092f81-0f1a-966c-af2b-e9c1f8145bac",
+									true,
+								},
+								
+								{
+									"4ea1d25b-f84e-a91c-8b9d-2a6246c14232",
+									true,
+								},
+								
+								{
+									"f30f389a-a0d3-602d-8c4c-52c55b391dab",
+									true,
+								},
+								
+								{
+									"c7148489-aa00-d426-be10-0547aa7f4b38",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							targetType = "Current Target",
+							uuid = "c1a626f8-b402-58be-b3d3-9c2f5e0e5b94",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 16461,
+							allowInterrupt = true,
+							conditions = 
+							{
+								
+								{
+									"874dd062-d82f-3f9a-87b1-e2be305921e4",
+									true,
+								},
+								
+								{
+									"4ea1d25b-f84e-a91c-8b9d-2a6246c14232",
+									true,
+								},
+								
+								{
+									"f30f389a-a0d3-602d-8c4c-52c55b391dab",
+									true,
+								},
+								
+								{
+									"c7148489-aa00-d426-be10-0547aa7f4b38",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							targetType = "Current Target",
+							uuid = "00aa71bc-0513-b06c-bffc-bec15562b32f",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36926,
+							allowInterrupt = true,
+							conditions = 
+							{
+								
+								{
+									"5807bb3a-14df-551c-bfa2-c9c2c70827ed",
+									true,
+								},
+								
+								{
+									"4ea1d25b-f84e-a91c-8b9d-2a6246c14232",
+									true,
+								},
+								
+								{
+									"f30f389a-a0d3-602d-8c4c-52c55b391dab",
+									true,
+								},
+								
+								{
+									"c7148489-aa00-d426-be10-0547aa7f4b38",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							targetType = "Current Target",
+							uuid = "df29230c-26a6-c7be-b7e1-57f989349847",
+							version = 2.1,
+						},
+					},
+					
+					{
+						data = 
+						{
+							actionID = 36934,
+							allowInterrupt = true,
+							conditions = 
+							{
+								
+								{
+									"a0c09c12-c6d5-af82-a578-a8fd8d89cf2d",
+									true,
+								},
+								
+								{
+									"4ea1d25b-f84e-a91c-8b9d-2a6246c14232",
+									true,
+								},
+								
+								{
+									"f30f389a-a0d3-602d-8c4c-52c55b391dab",
+									true,
+								},
+								
+								{
+									"c7148489-aa00-d426-be10-0547aa7f4b38",
+									true,
+								},
+							},
+							endIfUsed = true,
+							ignoreWeaveRules = true,
+							targetType = "Current Target",
+							uuid = "c039897a-45a6-dbca-be26-cb88be94d603",
+							version = 2.1,
+						},
+					},
+				},
+				conditions = 
+				{
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "WARRIOR",
+							name = "Warrior",
+							uuid = "c6092f81-0f1a-966c-af2b-e9c1f8145bac",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "PALADIN",
+							name = "Paladin",
+							uuid = "874dd062-d82f-3f9a-87b1-e2be305921e4",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "DARKKNIGHT",
+							name = "Darkknight",
+							uuid = "5807bb3a-14df-551c-bfa2-c9c2c70827ed",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Self",
+							conditionType = 13,
+							jobValue = "GUNBREAKER",
+							name = "Gunbreaker",
+							uuid = "a0c09c12-c6d5-af82-a578-a8fd8d89cf2d",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local t=Player and Player:GetTarget()\nif not (t and t.contentid==14305 and t.targetable and t.pos and Player.pos) then return false end\nlocal dx,dz=Player.pos.x-t.pos.x,Player.pos.z-t.pos.z\nreturn dx*dx+dz*dz>9",
+							name = "Boss beyond 3y",
+							uuid = "c7148489-aa00-d426-be10-0547aa7f4b38",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "return FFXIV_Common_BotRunning",
+							name = "Bot Running",
+							uuid = "f30f389a-a0d3-602d-8c4c-52c55b391dab",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local k=data.m11sSplitDash\nif not k then return false end\nlocal now=Now()\nlocal me=TensorCore.mGetPlayer()\nif now-k.at>=5000 or not (me and me.alive and me.id==k.id and me.pos) then\n    data.m11sSplitDash=nil\n    return false\nend\nlocal p=me.pos\nif p.y>1 then k.air=true end\nif math.abs(p.y)>0.1 then k.ground=nil;return false end\nif k.air then return true end\n-- If height updates were missed, require a large displacement and a stable landing.\nlocal dx,dz=p.x-k.x,p.z-k.z\nif dx*dx+dz*dz<64 then k.ground=nil;return false end\nif not k.ground or (p.x-k.gx)^2+(p.z-k.gz)^2>0.04 then\n    k.ground,k.gx,k.gz=now,p.x,p.z\n    return false\nend\nreturn now-k.ground>=100",
+							name = "Flatliner landed",
+							uuid = "4ea1d25b-f84e-a91c-8b9d-2a6246c14232",
+							version = 3,
+						},
+					},
+				},
+				mechanicTime = 360.996,
+				name = "Flatliner - Instant Dash",
+				timeRange = true,
+				timelineIndex = 102,
+				timerEndOffset = 5,
+				timerStartOffset = -2,
+				uuid = "765a593f-0391-ec79-a452-2b5645896adb",
+				version = 2,
+			},
+		},
+	},
 	[104] = 
 	{
 		
@@ -6691,7 +6993,7 @@ local tbl =
 						data = 
 						{
 							aType = "Lua",
-							actionLua = "data.knockbackcasted = true\nself.used = true",
+							actionLua = "local me=TensorCore.mGetPlayer()\nif not (me and me.pos) then return end\ndata.m11sBaitDash={wave=0,id=me.id,at=Now(),airborne=me.pos.y>1}\nself.used=true",
 							conditions = 
 							{
 								
@@ -6729,8 +7031,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "if Player and Player.pos then\n    if Player.pos.y > 1 then\n        return true\n    end\nend\n\nreturn false",
-							name = "flying",
+							conditionLua = "local s=data.m11sMajestic\nlocal me=TensorCore.mGetPlayer()\nif not (me and me.alive and s and s.wave==0 and s.lineCount==4 and #s.noLine==4\n    and (s.state==\"TowerBait\" or s.state==\"MarkerBait\") and not s.lines[me.id]) then return false end\nfor i=1,4 do\n    if s.noLine[i]==me.id then return true end\nend\nreturn false",
+							name = "Untethered baiter",
 							uuid = "a39425fd-a79f-3ec8-996f-f8663a5d2b7b",
 							version = 3,
 						},
@@ -6938,12 +7240,27 @@ local tbl =
 						data = 
 						{
 							aType = "Lua",
-							actionLua = "data.knockbackcasted = nil\nself.used = true",
+							actionLua = "data.m11sBaitDash=nil\nself.used=true",
 							conditions = 
 							{
 								
 								{
 									"3afc1fef-78f5-0037-b868-d3ffdf2eea91",
+									true,
+								},
+								
+								{
+									"fadacd08-84f1-679b-9ad3-253ae69f2ead",
+									true,
+								},
+								
+								{
+									"10938913-c01d-53ff-b131-d705854b2ea0",
+									true,
+								},
+								
+								{
+									"215e429d-be41-8e75-ac18-cb4596456147",
 									true,
 								},
 							},
@@ -7043,8 +7360,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.knockbackcasted == true",
-							name = "Knockbacked",
+							conditionLua = "local k=data.m11sBaitDash\nlocal s=data.m11sMajestic\nif not (k and k.wave==0 and s and s.wave==k.wave and Now()-k.at<5000\n    and (s.state==\"TowerBait\" or s.state==\"MarkerBait\")) then return false end\nlocal me=TensorCore.mGetPlayer()\nif not (me and me.alive and me.id==k.id and me.pos) then return false end\nif me.pos.y>1 then k.airborne=true end\nreturn k.airborne and math.abs(me.pos.y)<=0.1",
+							name = "Baiter landed",
 							uuid = "3afc1fef-78f5-0037-b868-d3ffdf2eea91",
 							version = 3,
 						},
@@ -7055,6 +7372,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 104,
 				timerEndOffset = 5,
+				timerStartOffset = -2,
 				uuid = "b35adb8e-43ae-4164-ad1b-6f326cb433c1",
 				version = 2,
 			},
@@ -7074,7 +7392,7 @@ local tbl =
 						data = 
 						{
 							aType = "Lua",
-							actionLua = "data.knockbackcasted = true\nself.used = true",
+							actionLua = "local me=TensorCore.mGetPlayer()\nif not (me and me.pos) then return end\ndata.m11sBaitDash={wave=1,id=me.id,at=Now(),airborne=me.pos.y>1}\nself.used=true",
 							conditions = 
 							{
 								
@@ -7112,8 +7430,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "if Player and Player.pos then\n    if Player.pos.y > 1 then\n        return true\n    end\nend\n\nreturn false",
-							name = "flying",
+							conditionLua = "local s=data.m11sMajestic\nlocal me=TensorCore.mGetPlayer()\nif not (me and me.alive and s and s.wave==1 and s.lineCount==4 and #s.noLine==4\n    and (s.state==\"TowerBait\" or s.state==\"MarkerBait\") and not s.lines[me.id]) then return false end\nfor i=1,4 do\n    if s.noLine[i]==me.id then return true end\nend\nreturn false",
+							name = "Untethered baiter",
 							uuid = "a39425fd-a79f-3ec8-996f-f8663a5d2b7b",
 							version = 3,
 						},
@@ -7322,12 +7640,27 @@ local tbl =
 						data = 
 						{
 							aType = "Lua",
-							actionLua = "data.knockbackcasted = nil\nself.used = true",
+							actionLua = "data.m11sBaitDash=nil\nself.used=true",
 							conditions = 
 							{
 								
 								{
 									"3afc1fef-78f5-0037-b868-d3ffdf2eea91",
+									true,
+								},
+								
+								{
+									"fadacd08-84f1-679b-9ad3-253ae69f2ead",
+									true,
+								},
+								
+								{
+									"10938913-c01d-53ff-b131-d705854b2ea0",
+									true,
+								},
+								
+								{
+									"215e429d-be41-8e75-ac18-cb4596456147",
 									true,
 								},
 							},
@@ -7427,8 +7760,8 @@ local tbl =
 						data = 
 						{
 							category = "Lua",
-							conditionLua = "return data.knockbackcasted == true",
-							name = "Knockbacked",
+							conditionLua = "local k=data.m11sBaitDash\nlocal s=data.m11sMajestic\nif not (k and k.wave==1 and s and s.wave==k.wave and Now()-k.at<5000\n    and (s.state==\"TowerBait\" or s.state==\"MarkerBait\")) then return false end\nlocal me=TensorCore.mGetPlayer()\nif not (me and me.alive and me.id==k.id and me.pos) then return false end\nif me.pos.y>1 then k.airborne=true end\nreturn k.airborne and math.abs(me.pos.y)<=0.1",
+							name = "Baiter landed",
 							uuid = "3afc1fef-78f5-0037-b868-d3ffdf2eea91",
 							version = 3,
 						},
@@ -7439,6 +7772,7 @@ local tbl =
 				timeRange = true,
 				timelineIndex = 110,
 				timerEndOffset = 5,
+				timerStartOffset = -2,
 				uuid = "9b1b6bf7-d819-6071-9812-99ca0b05ff17",
 				version = 2,
 			},
